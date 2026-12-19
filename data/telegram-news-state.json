@@ -1026,6 +1026,21 @@
       "detectedRegion": "Общие новости",
       "relevance": "direct",
       "siteEligible": "1"
+    },
+    {
+      "id": "https://t.me/evenkya_life/13766",
+      "title": "В рубрике «Наша Эвенкия» сегодня Тура Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+      "source": "Эвенкийская жизнь · Telegram",
+      "url": "https://t.me/evenkya_life/13766",
+      "published": "2026-12-19T17:12+04:00",
+      "day": "2026-12-19",
+      "description": "В рубрике «Наша Эвенкия» сегодня Тура Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+      "socialPlatform": "Telegram",
+      "detectedRelevance": "context",
+      "configuredSource": "1",
+      "image": "https://cdn4.telesco.pe/file/Ab4oO5A0vAwdpm35R3EGQ81_uNAHPtjw12xorNYzdmgAfrh7V99f9aO3r40o_eVVP6kjvPFyIJoQj52A1JhRrFyUcIvxcm2fdqmuv5P2SREQsp2jxeXrD1QOQbaMetFVtCFMqcFDgOSv-kKMdultqT9Zl-qRsNUNm5MjAEk4Qwa81uewJ36YhK42GgxRqiCA_IAYZtuOP16es1NryqC2wXz9l3CJOMMgLqThCs2uaEmhWAsfGQCfR2CksC4h0bLRH6fKMxh0Ls0xy2E2LdEsNfjpGxQcHgJ_JWqTmP6nHEuPnqIlHWCWNgwTy7woBgUExYsD0FhqZx4KV7UY5VYuDw.jpg",
+      "relevance": "context",
+      "siteEligible": "1"
     }
   ],
   "deliveredUrls": {}
