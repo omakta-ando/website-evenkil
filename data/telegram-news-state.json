@@ -1061,6 +1061,35 @@
       "detectedRegion": "Якутия",
       "relevance": "direct",
       "siteEligible": "1"
+    },
+    {
+      "id": "https://t.me/evenkya_life/13771",
+      "title": "Козочка с новогодним характером! Ефрем, 10 лет, из посёлка Ессей подготовил особенную участницу нашего конкурса — симпатичную козочку, символ наступающего года. Получилась настояща",
+      "source": "Эвенкийская жизнь · Telegram",
+      "url": "https://t.me/evenkya_life/13771",
+      "published": "2026-12-20T15:15+04:00",
+      "day": "2026-12-20",
+      "description": "Козочка с новогодним характером! Ефрем, 10 лет, из посёлка Ессей подготовил особенную участницу нашего конкурса — симпатичную козочку, символ наступающего года. Получилась настоящая новогодняя красавица! Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+      "socialPlatform": "Telegram",
+      "detectedRelevance": "context",
+      "configuredSource": "1",
+      "image": "https://cdn4.telesco.pe/file/jaz6MSU2jOAgkrOy_buREZuIgIxrw9ES-95DOf9t6Ux13JY1qmtLWwFPMF2qZVy9xLY2iu5rbzBwmRVEyQUPqG9BAmAwNeEH1Uuu1JsOehjvoXHuTkXvEztFoivXczn98jSNTusBJL6lQhYB98Eo1E3LpZJe5XEfcWnkDcS6TdORb2NLQ5BK7CcTr4YXT5jWpEZp2UHiFPI1DvOOIYoFVXCxXfUt7CCOm1CKVkKH-esisw_jKRs-p_Jb1yHLeuSDacUaEyrhr3e5QXhGr_fgCp0DlcGUoaWgoN_Rf5B7JgADOq9KRddTbY0maraUl3isx7_Z2i3zK5CfkuPKlZKPSg.jpg",
+      "relevance": "context",
+      "siteEligible": "1"
+    },
+    {
+      "id": "CBMiaEFVX3lxTE83VkF1Rk1UcmFGdjYyOEZKalRnNE00bk5WRUYxUUFwbnBQdVd2dTVMVU9JRWR5MUxzdTZVd0I3RFFlSnFRWndPRkItaVpBbktpQkROcEhpbjltNmZ0d0RVeGJfb2I4Yl9X",
+      "title": "Как Эвенки Гнали ЛОСЯ Три Дня по Насту БЕЗ РУЖЬЯ И СОБАК - RUTUBE",
+      "source": "RUTUBE",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83VkF1Rk1UcmFGdjYyOEZKalRnNE00bk5WRUYxUUFwbnBQdVd2dTVMVU9JRWR5MUxzdTZVd0I3RFFlSnFRWndPRkItaVpBbktpQkROcEhpbjltNmZ0d0RVeGJfb2I4Yl9X?oc=5",
+      "published": "2026-12-18T09:02+04:00",
+      "day": "2026-12-18",
+      "description": "Как Эвенки Гнали ЛОСЯ Три Дня по Насту БЕЗ РУЖЬЯ И СОБАК RUTUBE",
+      "ilkenEvenki": "0",
+      "configuredSource": "0",
+      "needsFullText": "0",
+      "relevance": "direct",
+      "siteEligible": "1"
     }
   ],
   "deliveredUrls": {}
