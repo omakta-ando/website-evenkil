@@ -1,14 +1,95 @@
 window.newsStories=[
   {
-    "region": "Красноярский край",
-    "date": "2026-12-29",
+    "region": "Общие новости",
+    "date": "2026-12-30",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Эвенкии открыли зимники на Чиринду, Ессей и Эконду В Эвенкии введены в эксплуатацию два северных зимних направления — от Туры до Чиринды, а также на Ессей и до Эконды. Об этом со",
-    "desc": "В Эвенкии открыли зимники на Чиринду, Ессей и Эконду В Эвенкии введены в эксплуатацию два северных зимних направления — от Туры до Чиринды, а также на Ессей и до Эконды. Об этом сообщили в управлении автомобильных дорог Эвенкийского округа. Движение по этим маршрутам уже запущено, и первые машины с продуктами дошли до населённых пунктов. На сегодняшний день приняты в эксплуатацию два северных направления. Открыты уча",
+    "title": "ВАЖНО ЗНАТЬ ЖИТЕЛЯМ ТУРЫ Дорогие земляки! Новогодние и рождественские праздники — время отдыха, но важные службы продолжают работать, чтобы обеспечить вашу безопасность и комфорт",
+    "desc": "ВАЖНО ЗНАТЬ ЖИТЕЛЯМ ТУРЫ Дорогие земляки! Новогодние и рождественские праздники — время отдыха, но важные службы продолжают работать, чтобы обеспечить вашу безопасность и комфорт. Редакция газеты «Эвенкийская жизнь» собрала актуальную информацию о режиме работы аптеки, больницы, экстренных и аварийных служб. Сохраните этот пост — пусть он будет под рукой на случай, если понадобится помощь. Аптека №79 — 02.01.2027 — с",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13886",
-    "image": "https://cdn4.telesco.pe/file/u_v1LrzOqYTlnQx9DluvViG1eA7HAGvXbQmD2NgpqpFBGdDBWTvEBliVHH7kilAraXf9yeK0-__krh0GeCJavvznFBFV8WsGJKPkLO4ryqFYFrKdBiM5Ckl8er-tqJHlpqpqtLBdseZGY56X1j1jcGSEjqMkfgBeYKo_M6vDAp7lJndx1iBjqThL-EtRKs2BjpcFFeglKulF0hSherRyQKufvCZ6m6O5BWgvuA0sZMyaXX8kA4PD_HVNCxkC7BGQwoCDSqT2oVamDzZC59RMo2BVWGURc1gWeBnSBrxnlgjD3UY7NlGX9rZaV-YyY6AR9-w8uZmeFrTL081EWYJK3A.jpg"
+    "link": "https://t.me/evenkya_life/13904",
+    "image": "https://cdn4.telesco.pe/file/fT16Qeqf3WNog022_bEXCpiz73zgNizw9siahoHRgoupLJ3UgJpiGXiWTeXor_3ab9MikQtGDdqhHpbjusyCOqdpQWS5veSKk1jDpfjzGFysRBZLi7BIi2af_BVgRBqS-hm4HN-TcWWAB8nBfcGGCkVAN1PU8ti-b6y-6xBQHjy3bFbO1QnV9w4xjcmc6XUct6YNFMWyj5fdjCvUiH1Wad2JjmpSJ9pIYlcihsczZuSPo3tPc6R_fMNJ8yZeQGLMqkvZ92GQbtENRJOop73bYlD7A6erjLbHpPhrWx1iX--6Tr5vHwsnGm7dz_L81GJ4EqBWsbT4xlZoHpDC1PvWtw.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-12-30",
+    "source": "amurmedia.ru",
+    "title": "Еще две ледовые переправы открыли в Хабаровском крае",
+    "desc": "Еще две ледовые переправы начали работу в Хабаровском крае. Одна из них расположена в Охотском муниципальном округе на реке Охота, вторая — в районе имени Полины Осипенко через реку Амгунь вблизи села Удинск. Об этом сообщили в Главном управлении МЧС России по Хабаровскому краю.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2728028"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-30",
+    "source": "Бирария · Telegram",
+    "title": "Итоги 2026 года: открываем новые горизонты Бирарии! Друзья, в этом году мы продолжили открывать для вас удивительный мир Приамурья — его природные сокровища, историю и культуру нар",
+    "desc": "Итоги 2026 года: открываем новые горизонты Бирарии! Друзья, в этом году мы продолжили открывать для вас удивительный мир Приамурья — его природные сокровища, историю и культуру народов, веками живущих на берегах Амура и его притоков. ▫ Расширили географию путешествий В мае впервые отправились с туристами «Бирарии» за пределы ЕАО — к древним петроглифам Сикачи-Аляна в Хабаровском крае. В каталоге появился маршрут, зна",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4584",
+    "image": "https://cdn4.telesco.pe/file/AxUb49WXqOg_ZAlLAppDlGDy_l1lJ6ev2QYwGWsywVx991ZdNWhSFNHNyRZeQd6pDwb4xX2vpDqIw-RwjIXqfwnregEq9QGzpjVusbUB7hcgueMQX7hnsvBg-iI0JHm-DKlJcjs7Hi77E2mXwFz81531Aghqt4P38lKK1d90QVFgg6WJASUysbnEhNLecQm8l0RaMaFLkdQjT-vvkodJeO7ueY_viasd3sJuiUcDfKDY8dLThnsX2kLkaBuM49tdyzMiz59sNOeVWESYzKT5suFRWrV9us7vTJl0yiCe7-A92qQ0i3ADw-k6kwjTFuGIRZ7ITp8HwSffE8_mVS6WVw.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-30",
+    "source": "livebir.ru",
+    "title": "От Долины тигров до ВЭФ: как «Бирария» открывает ЕАО для туристов со всей страны",
+    "desc": "Впервые за один год команда «Бирарии» организовала два масштабных этнофестиваля (6+) в разных районах Еврейской автономной области",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://livebir.ru/ot-doliny-tigrov-do-vef-kak-birariia-otkryvaet-eao-dlia-turistov-so-vsei-strany"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-30",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Центр \"Арун\" поздравляет с наступающим Новым Годом!",
+    "desc": "Пусть Новый год принесёт яркие события, интересные проекты и новые возможности!",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/czentr-arun-pozdravlyaet-s-nastupayushhim-novyim-godom.html"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-30",
+    "source": "Арктический обозреватель",
+    "title": "Северный завоз перевыполнен: в Арктику доставили 1,3 млн тонн топлива к зиме - Арктический обозреватель",
+    "desc": "Северный завоз перевыполнен: в Арктику доставили 1,3 млн тонн топлива к зиме Арктический обозреватель",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15dFRSLTd5SWZSZVIyWUIzbW1wbm4ybXMyVTlhTkZWdWVSMUdjVS1sSVlQTGNRLUFybDl3Q3l3?oc=5"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-30",
+    "source": "Таймырский телеграф",
+    "title": "Эвенки: таёжные охотники с озера Хантайского - Таймырский телеграф",
+    "desc": "Эвенки: таёжные охотники с озера Хантайского Таймырский телеграф",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUVdGN3ZYYV9aSTVvRHBldGt4cFItOEhIakVBemJZbDZ6Tlh0SXlNekNFWHdCbDVUZnZ0WUZLaTFQRGxuaS1YT2l5ekZmRWVwRzBFbklualVUNHFwX3V3YThDTHNuT3Rpbm1xSHdudE5Ubnhybi1id2ZIRkNJOFJVTWVR?oc=5"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-30",
+    "source": "ttelegraf.ru",
+    "title": "Эвенки: таёжные охотники с озера Хантайского",
+    "desc": "«Таймырский телеграф» продолжает знакомить читателей с культурой и языком коренных жителей Заполярья",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ttelegraf.ru/news/evenki-tayozhnye-ohotniki-s-ozera-hantajskogo"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-30",
+    "source": "gorodnabire.ru",
+    "title": "В ЕАО создают новую географию путешествий и открывают забытое наследие",
+    "desc": "Биробиджан, 30 декабря, «Город на Бире» - Культурно-туристический бренд «Бирария» подвёл итоги 2026 года, объединившего новые маршруты, этнофестивали, образовательные проекты и федеральное признание. Древние амурские петроглифы, легенды коренных народов, традиционные ремёсла и природные достопримечательности Малого Хингана становятся основой нового туристического предложения на Дальнем Востоке. Уже три года команда «",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://gorodnabire.ru/index.php/component/content/article/63003-v-eao-sozdayut-novuyu-geografiyu-puteshestvij-i-otkryvayut-zabytoe-nasledie?catid=13"
   },
   {
     "region": "Якутия",
@@ -30,16 +111,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://t.me/yk24ru/93961",
     "image": "https://cdn4.telesco.pe/file/fMlBCrbmiUkGk_GygDq3wuQ3PKwh2RHHMRYUifpT1IFr9eIjujxh_ElgLuPqZ_Rw3EjbPzPs2gILhvqNvaLkqlSEKbZAi_AN_BUE443-dxhQiWJ0thfkx2Rp2ClPlxm02sZtLtXpcghdBmmmPNByjruHZHXM294k4PDjKBqc-MsWFqFZN-9JjTCBGq2VKiWE1WWukz0EykHW955AK6-WW2fJqmM7gWkendv_s_MArSnBXeSUU-gPTu85RJVeLdRfRy7m_pKXXpRy90aZgnli0Q_NAQIenMapgEdlV-AxF0rt-fTELpPPuX8mbaHVUIBi6dkSIWlSIxgi_dbka4Tcaw.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-29",
-    "source": "amurmedia.ru",
-    "title": "Итоги дня: былинный театр, шальные деньги, охотская рыба и новогодний транспорт",
-    "desc": "Самые читаемые новости нашего информагентства за 29 декабря",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2727226"
   },
   {
     "region": "Бурятия",
@@ -82,15 +153,14 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHBSZndBelFuWkxxdWNKVTZkOVVyd1F1alE5b2d4ZTJPWDNGak9GVGVTdG5yOWstSk5SZloyWnRLblZHOTZ3bWhlY2ZLUlpnVGFSR01WeHUxZ2R5ODZSVTlKSVljZkpSb2c2SmdSd3NpM1RYMlpsdUMwXzliWkpTYk1vbE05d2o1dmRQUQ?oc=5"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-28",
-    "source": "Бирария · Telegram",
-    "title": "Книжная полка Бирарии: «Мэргэн и его друзья» Знаете ли вы, что имя нашего новогоднего волшебника Деда Мэргэна встречается в сказках коренных народов Приамурья? Сегодня знакомим вас",
-    "desc": "Книжная полка Бирарии: «Мэргэн и его друзья» Знаете ли вы, что имя нашего новогоднего волшебника Деда Мэргэна встречается в сказках коренных народов Приамурья? Сегодня знакомим вас с нанайской народной сказкой «Мэргэн и его друзья» (0+). Её главный герой — отважный и добрый молодой охотник, которому предстоит пройти испытания, обрести верных друзей и убедиться в силе взаимопомощи. Сказку записали и обработали исследо",
+    "region": "Общие новости",
+    "date": "2026-12-29",
+    "source": "prospect.com.ru",
+    "title": "Россия перевыполнила план северного завоза топлива в отдаленные регионы - prospect.com.ru",
+    "desc": "Россия перевыполнила план северного завоза топлива в отдаленные регионы prospect.com.ru",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4580",
-    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVl6UWxQSE9oWVNhVEc2NC11TGlVRzE5X25qaXVhSzl1eEJ3elozNGJuTFhhQ3FaUmhtV1FoRG1fQVFfSzFtdEZkLVF5REJzcm1sOWxpNWRfRVJKbkh5eHMtLWxHNWk3UTRHcUxxQjdNRmpuNnQyNzVVbUxuc1RWT2poSS1DdmtneHJadGdLWlVoaWRuSW9sSGxQSkRUMEIxZEdMaE1YMGJLdFI2Q2Y3aElpQlA?oc=5"
   },
   {
     "region": "Зарубежные источники",
@@ -124,14 +194,14 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14VnFIeXU1cldscDNOSHBkMGMwemMxemZLVjhKbHlYRkJfT0Myd0dtaW4zcGRFQU5ucDJrWGNHSEtjNUg5eEREb1hTMzFzLUhTY3ZkdTFRRHU3aXJUcWpfWmxoTnNaalU1QUlFNWVnSzZlUFpXaEEwVXI4U3I?oc=5"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-26",
-    "source": "livebir.ru",
-    "title": "Итоги 2026 года: два Этнофеста «Бирария», одна большая семья!",
-    "desc": "Уходящий год стал особенным для команды «Биробиджана молодого». Впервые за историю «Бирарии» провели сразу два этнофестиваля в разных уголках Еврейской автономной области, которые суммарно собрали более 3 000 участников",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://livebir.ru/itogi-2026-goda-dva-etnofesta-birariia-odna-bolshaia-semia"
+    "region": "Общие новости",
+    "date": "2026-12-27",
+    "source": "RUTUBE",
+    "title": "Эвенки, эпизод 2: У каждого юного эвенка есть мечта CGTN - RUTUBE",
+    "desc": "Эвенки, эпизод 2: У каждого юного эвенка есть мечта CGTN RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4QUpRLUE5SWxYeWxyRkFfc0pTLVVWX21wOEwzQi1lVTFNMGw3bkJ1ZWpHS21zQ3d3LXBwcVROR2RuaDQ3WUdoTHI5QmQ3STgybWFoWDRhZ1FNdjNBLXR5S3RDeXFQMThD?oc=5"
   },
   {
     "region": "Якутия",
@@ -216,6 +286,26 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
+    "date": "2026-12-25",
+    "source": "news.kmnsoyuz.ru",
+    "title": "На Колыме подвели итоги года для коренных малочисленных народов Севера",
+    "desc": "В правительстве Магаданской области прошло заключительное в 2026 году заседание Совета по вопросам коренных малочисленных народов Севера. Главные темы – традиционное рыболовство, поддержка общин и сохранение языков. The post На Колыме подвели итоги года для коренных малочисленных народов Севера appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.kmnsoyuz.ru/news/54980"
+  },
+  {
+    "region": "Забайкальский край",
+    "date": "2026-12-25",
+    "source": "Одноклассники",
+    "title": "Эвенки Каларского округа завоевали четыре призовых места на Международном молодёжном фестивале традиций и промыслов... | Интересный контент в группе Ночной КРАСНОКАМЕНСК в ОК (Одноклассники) - Одноклассники",
+    "desc": "Эвенки Каларского округа завоевали четыре призовых места на Международном молодёжном фестивале традиций и промыслов... | Интересный контент в группе Ночной КРАСНОКАМЕНСК в ОК (Одноклассники) Одноклассники",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaeTJPNWpPb01JYjBfLVBEbjV2ajBtTHkyWEZBbVZVd1BaaDZ3YzZnUFA1anNYaHBBNGJ6dVdPanh5a2lPU2o1T19fekR4aUtBQUs4Yk1IRHBHMGtjbThWNDhIaWZSTm8?oc=5"
+  },
+  {
+    "region": "Общие новости",
     "date": "2026-12-24",
     "source": "chita.ru",
     "title": "«Она доверяла людям»: охотник хладнокровно застрелил прикормленную лису на глазах у туристов — зачем он это сделал",
@@ -223,26 +313,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://www.chita.ru/text/incidents/2026/12/25/76856640"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-24",
-    "source": "RUTUBE",
-    "title": "VLOG ЭВЕНКИЙСКИЙ НАРОДНЫЙ ПРАЗДНИК «ЭДЭРИЛ БАКАЛДЫН» | День оленевода | 2025 🦌 - RUTUBE",
-    "desc": "VLOG ЭВЕНКИЙСКИЙ НАРОДНЫЙ ПРАЗДНИК «ЭДЭРИЛ БАКАЛДЫН» | День оленевода | 2025 🦌 RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53RDdreXlOcm5LQXZjdy1fRWNWcFFzTUx2Vm0tYlhfMWFmZlpnZ1R1Z1dScWtXN3JHM1lPbndVa04wZ3JCTFFQOEZ5UjNEVktraFJFSTJGMVdHR0FNLTNXZjVzRjRLcXlW?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-12-24",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Её голос невозможно забыть. 90 лет исполнилось автору и ведущей эвенкийской радиопрограммы «Биракан»",
-    "desc": "С 1994 года автором и редактором передачи «Биракан» Радио Бурятии была Зинаида Романовна Делбонова",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://arun-rb.ru/eyo-golos-nevozmozhno-zabyit-90-let-ispolnilos-avtoru-i-vedushhej-evenkijskoj-radioprogrammyi-birakan.html"
   },
   {
     "region": "Зарубежные источники",
@@ -264,26 +334,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GemxhckZBUHhvM3Eydkd2ZzZiNTA5Sk1CX0R0TWFpdWFJWFZfX0FzUDc2dV82bUhzSlhoVVZOQXloRXNLR1NDRkZON3NGX2tyakRQTENaRFUxVmYweDJmMC1ESVQ?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-23",
-    "source": "Арктический обозреватель",
-    "title": "Северный завоз в Арктику: утвержден свежий план поставок после 4 млн тонн грузов - Арктический обозреватель",
-    "desc": "Северный завоз в Арктику: утвержден свежий план поставок после 4 млн тонн грузов Арктический обозреватель",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBlVmRPNGlGaFI0aC1JNWhfcjM4WHA0djdNU3JCYW5Bd3BldmVMS0ZXemVkU2hzVWgxX3BhaDV3?oc=5"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-12-23",
-    "source": "news.kmnsoyuz.ru",
-    "title": "Якутия готовится принимать Всероссийский форум оленеводов",
-    "desc": "В Якутске прошел круглый стол «Развитие северного оленеводства в Республике Саха (Якутия): ключевые проблемы и решение на уровне хозяйств и регионов». Встреча стала подготовкой к Всероссийскому форуму оленеводов, который пройдет в феврале 2027 года в Москве. The post Якутия готовится принимать Всероссийский форум оленеводов appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/54940"
   },
   {
     "region": "Бурятия",
@@ -364,16 +414,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pQkprQW12aUFWNWRXaGl0TnlIQWcwV21Odms1djRlbHY2TVhuNkIwWlpsblZUZlU4OE10SGZ3Q0l4VXRIQlFPV3FLX0ZpR0U?oc=5"
-  },
-  {
-    "region": "Красноярский край",
-    "date": "2026-12-17",
-    "source": "Таймырский телеграф",
-    "title": "Правительство края упростило получение выплат для оленеводов и охотников Эвенкии - Таймырский телеграф",
-    "desc": "Правительство края упростило получение выплат для оленеводов и охотников Эвенкии Таймырский телеграф",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONkw5QUxxSVdwQjZXTFVHS19yTGRYQmxubXNDVEZkMV9pblRrZkF1Q2YzNG1KRVlaVEVDUXV6R2pSZEdRVnUyRUJaQkZibTh6UXdZVXNIMThOU1Y0dnk1am5fQmZfLW8wVzZaMnZpYk5ZMXdEcE9fU0NTN0xOSGpvZklETEk4c0stbC03Y29RNWkzX0dhd1Zva25Dd042ZXMxN0Q1OTlpVzVuRlltOFVlRzhJbw?oc=5"
   },
   {
     "region": "Хабаровский край",
@@ -464,16 +504,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mYTZ4d3FCNDRvdVBxeVYxZkJNcXVfYVJNeW9aZ3dxd1l3NVZIckg3SDM5cjBjSzQ4QzBpRUdPMjFGVjFRdHZIYUlJUkMxQkQ0RlpXZ0VaZVFPQWVCbW1JYmVKcTBBOW9lenhmeQ?oc=5"
-  },
-  {
-    "region": "Красноярский край",
-    "date": "2026-12-12",
-    "source": "prospect.com.ru",
-    "title": "Летевший в Эвенкию самолет вернулся в Красноярск - prospect.com.ru",
-    "desc": "Летевший в Эвенкию самолет вернулся в Красноярск prospect.com.ru",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGlDYkhjTGkwMkdTZ3V5U1V6NVJyRWRSakg3aFBPYTZYaDdDUGRIOTk4N1BRU012SnhsRG1pdmttZWZFODNaV2xYUjVwQ28xdEpqal9QZkxnbXJadnZ2R3N2cm1IaUNzQzBnUkVPQllnbnpXUEVxZ2toanBaUS1XZUN6ai04S1lHeU9LSlREcWd0T0tmYnZ0Q21B?oc=5"
   },
   {
     "region": "Красноярский край",
@@ -857,16 +887,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcTZwU0tETjVzOWxrMGc2OHRJRDY3dlVybHVyVFNkSWlhOXhiUU43TWViaEtSWG9VNVpHRnJxaWktc0dTYzlSYW1IcjNSLWU4SWdPVXA0Zm15Q0F3MU9yV2NVS19QNGdtRFpELWJQM2dUaTZWT3pDdmh0VU5xb2o5UExuNUhmMUoySlREY2ttTTdiUkM3b1HSAZsBQVVfeXFMTnBYc3BzRFpWSkhlY3ZpYVdzX3R4dFQyTmhhdl9ZeVQtMmt5dVE5ZFpfZlhwaU9keDNXS2hkcXBpU3NPTVhfSDdqazhKUGZUUEFlLXdONUpEZkRBOUk5S0RqOThIdjlRbERpS2tySzY4bDNvY28zcFhacGhnaDhtd3V3d1lIZU1FdUtTWFVaQ1dhdmdsX092N0dfVmc?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-26",
-    "source": "Одноклассники",
-    "title": "Смотрите видео \"Почему Эвенки не делают ручки из рога\" в ОК. Плеер Видео - Одноклассники",
-    "desc": "Смотрите видео \"Почему Эвенки не делают ручки из рога\" в ОК. Плеер Видео Одноклассники",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHSkh6dUd5N0x2WEFyQ2lDWkJQY2xBZnh0U01nMFJFRXdMTWRlQTc1OHM0VV9WTS1FSmp5VWhkbFVPZDZFMmtlV2wtWVBUR0k?oc=5"
   },
   {
     "region": "Общие новости",
@@ -1919,12 +1939,73 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-12-29",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Преподаватель из Байкита стал одним из победителей всероссийского фотоконкурса Учитель из Байкита Александр Родин вошел в число 14 победителей Всероссийского фотоконкурса «Красота",
-    "desc": "Преподаватель из Байкита стал одним из победителей всероссийского фотоконкурса Учитель из Байкита Александр Родин вошел в число 14 победителей Всероссийского фотоконкурса «Красота народов России», организованного Русским географическим обществом. На конкурс, который проходил в социальной сети «ВКонтакте», поступили сотни работ из разных уголков страны. В своих фотографиях участники запечатлели национальные праздники,",
+    "title": "В Эвенкии открыли зимники на Чиринду, Ессей и Эконду В Эвенкии введены в эксплуатацию два северных зимних направления — от Туры до Чиринды, а также на Ессей и до Эконды. Об этом со",
+    "desc": "В Эвенкии открыли зимники на Чиринду, Ессей и Эконду В Эвенкии введены в эксплуатацию два северных зимних направления — от Туры до Чиринды, а также на Ессей и до Эконды. Об этом сообщили в управлении автомобильных дорог Эвенкийского округа. Движение по этим маршрутам уже запущено, и первые машины с продуктами дошли до населённых пунктов. На сегодняшний день приняты в эксплуатацию два северных направления. Открыты уча",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/evenkya_life/13886",
+    "image": "https://cdn4.telesco.pe/file/u_v1LrzOqYTlnQx9DluvViG1eA7HAGvXbQmD2NgpqpFBGdDBWTvEBliVHH7kilAraXf9yeK0-__krh0GeCJavvznFBFV8WsGJKPkLO4ryqFYFrKdBiM5Ckl8er-tqJHlpqpqtLBdseZGY56X1j1jcGSEjqMkfgBeYKo_M6vDAp7lJndx1iBjqThL-EtRKs2BjpcFFeglKulF0hSherRyQKufvCZ6m6O5BWgvuA0sZMyaXX8kA4PD_HVNCxkC7BGQwoCDSqT2oVamDzZC59RMo2BVWGURc1gWeBnSBrxnlgjD3UY7NlGX9rZaV-YyY6AR9-w8uZmeFrTL081EWYJK3A.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-29",
+    "source": "amurmedia.ru",
+    "title": "Итоги дня: былинный театр, шальные деньги, охотская рыба и новогодний транспорт",
+    "desc": "Самые читаемые новости нашего информагентства за 29 декабря",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2727226"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-28",
+    "source": "Бирария · Telegram",
+    "title": "Книжная полка Бирарии: «Мэргэн и его друзья» Знаете ли вы, что имя нашего новогоднего волшебника Деда Мэргэна встречается в сказках коренных народов Приамурья? Сегодня знакомим вас",
+    "desc": "Книжная полка Бирарии: «Мэргэн и его друзья» Знаете ли вы, что имя нашего новогоднего волшебника Деда Мэргэна встречается в сказках коренных народов Приамурья? Сегодня знакомим вас с нанайской народной сказкой «Мэргэн и его друзья» (0+). Её главный герой — отважный и добрый молодой охотник, которому предстоит пройти испытания, обрести верных друзей и убедиться в силе взаимопомощи. Сказку записали и обработали исследо",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4580",
+    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-26",
+    "source": "livebir.ru",
+    "title": "Итоги 2026 года: два Этнофеста «Бирария», одна большая семья!",
+    "desc": "Уходящий год стал особенным для команды «Биробиджана молодого». Впервые за историю «Бирарии» провели сразу два этнофестиваля в разных уголках Еврейской автономной области, которые суммарно собрали более 3 000 участников",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://livebir.ru/itogi-2026-goda-dva-etnofesta-birariia-odna-bolshaia-semia"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-30",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Ансамбль «Гулувун» выступил в новогодней программе в парке «Кристальный»",
+    "desc": "Зрители смогли окунуться в атмосферу эвенкийского национального колорита и энергии танца",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://t.me/evenkya_life/13879",
-    "image": "https://cdn4.telesco.pe/file/u_v1LrzOqYTlnQx9DluvViG1eA7HAGvXbQmD2NgpqpFBGdDBWTvEBliVHH7kilAraXf9yeK0-__krh0GeCJavvznFBFV8WsGJKPkLO4ryqFYFrKdBiM5Ckl8er-tqJHlpqpqtLBdseZGY56X1j1jcGSEjqMkfgBeYKo_M6vDAp7lJndx1iBjqThL-EtRKs2BjpcFFeglKulF0hSherRyQKufvCZ6m6O5BWgvuA0sZMyaXX8kA4PD_HVNCxkC7BGQwoCDSqT2oVamDzZC59RMo2BVWGURc1gWeBnSBrxnlgjD3UY7NlGX9rZaV-YyY6AR9-w8uZmeFrTL081EWYJK3A.jpg"
+    "link": "https://arun-rb.ru/ansambl-%C2%ABguluvun%C2%BB-vyistupil-v-novogodnej-programme-v-parke-%C2%ABkristalnyij%C2%BB.html"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-23",
+    "source": "Арктический обозреватель",
+    "title": "Северный завоз в Арктику: утвержден свежий план поставок после 4 млн тонн грузов - Арктический обозреватель",
+    "desc": "Северный завоз в Арктику: утвержден свежий план поставок после 4 млн тонн грузов Арктический обозреватель",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBlVmRPNGlGaFI0aC1JNWhfcjM4WHA0djdNU3JCYW5Bd3BldmVMS0ZXemVkU2hzVWgxX3BhaDV3?oc=5"
+  },
+  {
+    "region": "Красноярский край",
+    "date": "2026-12-17",
+    "source": "Таймырский телеграф",
+    "title": "Правительство края упростило получение выплат для оленеводов и охотников Эвенкии - Таймырский телеграф",
+    "desc": "Правительство края упростило получение выплат для оленеводов и охотников Эвенкии Таймырский телеграф",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONkw5QUxxSVdwQjZXTFVHS19yTGRYQmxubXNDVEZkMV9pblRrZkF1Q2YzNG1KRVlaVEVDUXV6R2pSZEdRVnUyRUJaQkZibTh6UXdZVXNIMThOU1Y0dnk1am5fQmZfLW8wVzZaMnZpYk5ZMXdEcE9fU0NTN0xOSGpvZklETEk4c0stbC03Y29RNWkzX0dhd1Zva25Dd042ZXMxN0Q1OTlpVzVuRlltOFVlRzhJbw?oc=5"
   },
   {
     "region": "Якутия",
@@ -1948,16 +2029,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/K09Spn_i5wpOgBzH9x01pf8li29fm2K8PAfT9iWpKaaT0YXU2YyffSkXfFkh791Zu2lv7taPZSgXYI14CAxopyqI1GADkxfBYpZiCgoYSpqthTkpoDvtEB6hyCC1Qyeff7nA-zHC0VHB8gEz2KRu6UAk2UFNWxN_mGyh6_CAcRnQrLwOTxSkZuD57CNc0UCxj98W1RlTPmTD03nXy6ONEm1X4Hkzy4lDcZao10gMT7YU50bNAHIfEROYHZi7VMF0dVAEZ_mpEgnNSmqnvIRrkfmevxkrwKFrvH0ZrAOv-wJjbz-Gu1gxtHyUs0qPtWBmVq1FrgXQpbBz2uxlGn4wyw.jpg"
   },
   {
-    "region": "Хабаровский край",
-    "date": "2026-12-29",
-    "source": "amurmedia.ru",
-    "title": "365 тонн охотской рыбы отправили из Хабаровского края в два региона России",
-    "desc": "Груз железнодорожным транспортом направили в Калужскую и Нижегородскую области",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2726626"
-  },
-  {
     "region": "Бурятия",
     "date": "2026-12-10",
     "source": "infpol.ru",
@@ -1978,15 +2049,24 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODBzc2FDRzBpaDl1NkZ4a2Q4WlN5ZjQ2a190NnAwMDQ2NmI5bGEzb3M3TmJTeHpEUDhJbXBjUzBMV0VoQW05aDY0aXhsdEZfRVkwZENuOWgwUC1xOVgyMHVtNkVfcWI1MzFCUnJEOFFYUmhGblNHT0M3bGdKd3FMbHJTRExjdmVLZlpRMXloWndVMlJ3d2hCbnA2b3NtV1h1ZmtkZWt3bFFYdC1ZS1ExelZUUjVLQQ?oc=5"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-28",
-    "source": "Бирария · Telegram",
-    "title": "«Апокачи»: год, когда мудрость предков стала увлечением детей Бирарии В 2026 году мы вместе сделали большой шаг к возрождению традиционной нанайской настольной игры «Апокачи» (0+)",
-    "desc": "«Апокачи»: год, когда мудрость предков стала увлечением детей Бирарии В 2026 году мы вместе сделали большой шаг к возрождению традиционной нанайской настольной игры «Апокачи» (0+) и сохранению культурного наследия коренных народов Приамурья. Проект реализуется при поддержке Фонда президентских грантов. Чего удалось достичь за этот год? ▪ В четырёх школах Еврейской автономной области открылись бесплатные кружки по «Ап",
+    "region": "Общие новости",
+    "date": "2026-12-29",
+    "source": "Энергетика и промышленность России",
+    "title": "РФ перевыполнила план северного завоза топлива в отдаленные регионы страны - Энергетика и промышленность России",
+    "desc": "РФ перевыполнила план северного завоза топлива в отдаленные регионы страны Энергетика и промышленность России",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4570",
-    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xcHFRdXR4OTgzdHpQbGVJTGEyWmZFNzFYQkROTmd4RG5SR3RxMmZ0aW54QkpJcW1IYm9ZbnZ4Z3BuNmtmWTRSVTRNeFNyZUtfYzVkS2RJT1NKZw?oc=5"
+  },
+  {
+    "region": "Красноярский край",
+    "date": "2026-12-12",
+    "source": "prospect.com.ru",
+    "title": "Летевший в Эвенкию самолет вернулся в Красноярск - prospect.com.ru",
+    "desc": "Летевший в Эвенкию самолет вернулся в Красноярск prospect.com.ru",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGlDYkhjTGkwMkdTZ3V5U1V6NVJyRWRSakg3aFBPYTZYaDdDUGRIOTk4N1BRU012SnhsRG1pdmttZWZFODNaV2xYUjVwQ28xdEpqal9QZkxnbXJadnZ2R3N2cm1IaUNzQzBnUkVPQllnbnpXUEVxZ2toanBaUS1XZUN6ai04S1lHeU9LSlREcWd0T0tmYnZ0Q21B?oc=5"
   },
   {
     "region": "Зарубежные источники",
@@ -2020,14 +2100,14 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTS1ZSzhmanhxMVNxb3Q4cTE1UlcwbGVjUFZuZnpvSGxtNG5WdmN6VngwdnAybDlIaFhwY254UUpsY2c0U01rU0FWZFc2MUF6cTBNdmlmV2d5ZmZqcS1yaTVWck5DdHdmUWc4STk5eUxSdmJrYTMwa0c0LXVySExsblQxX0N2dHNDZ0ZRWmVOcTBSMXdqMEFmaWJkOWRZbDRoUEtGaUhGc3lVZw?oc=5"
   },
   {
-    "region": "Еврейская автономная область",
+    "region": "Общие новости",
     "date": "2026-12-24",
-    "source": "livebir.ru",
-    "title": "Более 300 человек посетили экспозицию «Хранители древностей Бирарии» в Биробиджане",
-    "desc": "В культурно-туристическом центре «Бирария» в Биробиджане подведены предварительные итоги реализации образовательного и просветительского проекта «Хранители древностей Бирарии» (6+), поддержанного Фондом президентских грантов",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://livebir.ru/bolee-300-chelovek-posetili-ekspozitsiiu-khraniteli-drevnostei-birarii-v-birobidzhane"
+    "source": "RUTUBE",
+    "title": "VLOG ЭВЕНКИЙСКИЙ НАРОДНЫЙ ПРАЗДНИК «ЭДЭРИЛ БАКАЛДЫН» | День оленевода | 2025 🦌 - RUTUBE",
+    "desc": "VLOG ЭВЕНКИЙСКИЙ НАРОДНЫЙ ПРАЗДНИК «ЭДЭРИЛ БАКАЛДЫН» | День оленевода | 2025 🦌 RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53RDdreXlOcm5LQXZjdy1fRWNWcFFzTUx2Vm0tYlhfMWFmZlpnZ1R1Z1dScWtXN3JHM1lPbndVa04wZ3JCTFFQOEZ5UjNEVktraFJFSTJGMVdHR0FNLTNXZjVzRjRLcXlW?oc=5"
   },
   {
     "region": "Якутия",
@@ -2111,6 +2191,26 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUNYcEFRY1JYc1U0QlMxbGRPbEZRaVRjUFh2OVg4Z05MUzU0YmJfZDRVLVFlemNmSWxVVE9KV3hNSHNtR21HUzczdjBTbXdKWDlhYm5GS3YzX1FaUTRlaEk1Q2N3UG85elI5cW9LN2o5VWEzOEh4bVBaX2dVTTIwRUhLYWdhY0tTVVhTQmotSnhpbFlnb3dFcTE2LTd1N1lmYV9Z?oc=5"
   },
   {
+    "region": "Якутия",
+    "date": "2026-12-23",
+    "source": "news.kmnsoyuz.ru",
+    "title": "Якутия готовится принимать Всероссийский форум оленеводов",
+    "desc": "В Якутске прошел круглый стол «Развитие северного оленеводства в Республике Саха (Якутия): ключевые проблемы и решение на уровне хозяйств и регионов». Встреча стала подготовкой к Всероссийскому форуму оленеводов, который пройдет в феврале 2027 года в Москве. The post Якутия готовится принимать Всероссийский форум оленеводов appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.kmnsoyuz.ru/news/54940"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-26",
+    "source": "Одноклассники",
+    "title": "Смотрите видео \"Почему Эвенки не делают ручки из рога\" в ОК. Плеер Видео - Одноклассники",
+    "desc": "Смотрите видео \"Почему Эвенки не делают ручки из рога\" в ОК. Плеер Видео Одноклассники",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHSkh6dUd5N0x2WEFyQ2lDWkJQY2xBZnh0U01nMFJFRXdMTWRlQTc1OHM0VV9WTS1FSmp5VWhkbFVPZDZFMmtlV2wtWVBUR0k?oc=5"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-12-07",
     "source": "chita.ru",
@@ -2119,26 +2219,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://www.chita.ru/text/world/2026/12/07/76814335"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-24",
-    "source": "RUTUBE",
-    "title": "Зачем эвенки делали татуировки на лице? - RUTUBE",
-    "desc": "Зачем эвенки делали татуировки на лице? RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3NHVGbUJPSW9LcU9vbVc5X2JnZ2c1dS1mUTdOVGxhdklfM2VKYVVjRTFydEE4TWdCVTNvZDgtZUhqN0VMa1NPcDFjdzMzd21EdmI3OFJTanNTUlVyazNwUFlkUm9oeDBG?oc=5"
-  },
-  {
-    "region": "Забайкальский край",
-    "date": "2026-12-24",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Эпизоды фестиваля эвенкийской культуры им. В.С. Гончикова - 2026",
-    "desc": "Здесь собраны наиболее яркие моменты заключительного гала-концерта, где выступали исполнители и творческие коллективы эвенков со всех регионов России.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/epizodyi-festivalya-evenkijskoj-kulturyi-im-vs-gonchikova-2026.html"
   },
   {
     "region": "Зарубежные источники",
@@ -2160,26 +2240,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ITm1CZUxFMUF4Z2xwZUFDUkEyR2J1UWkzRFN6Nmd5WElDcndLSXZmVHFFeW4wQzd3TmFlUUJad0JOUjlzbUlpV2xyVFNJOHg0UVU1THdGVXRyX2h0WUNmZGxNbG40ZHc?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-18",
-    "source": "Арктический обозреватель",
-    "title": "Северный завоз в Арктику: регионы запасли 100 % топлива на зиму - Арктический обозреватель",
-    "desc": "Северный завоз в Арктику: регионы запасли 100 % топлива на зиму Арктический обозреватель",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFB5SVBwMGFvZ2laUlVLOXRrM0wzTmtQR3gzSVNzWnhiclJhMFFBMWU4NDVuQkFLUUNoLVVYOFBR?oc=5"
-  },
-  {
-    "region": "Красноярский край",
-    "date": "2026-12-03",
-    "source": "news.kmnsoyuz.ru",
-    "title": "Оленеводы Таймыра, Эвенкии и Туруханского района получат солнечные электроустановки",
-    "desc": "В Красноярском крае завершился прием заявлений на новую меру поддержки коренных малочисленных народов Севера. Мобильные солнечные электроустановки получат 30 семей оленеводов и промысловиков, ведущих кочевой образ жизни. The post Оленеводы Таймыра, Эвенкии и Туруханского района получат солнечные электроустановки appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/54689"
   },
   {
     "region": "Бурятия",
@@ -2252,16 +2312,6 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04Ymthc3ktUXBDNFJBNXFfbC1oYV9SdmlEUzItMFY2N2lHc1NxeHVnS2V1SmVubUZVU2s2YVh0QTFHOThvRmpESlFsWFRkOEU?oc=5"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-02",
-    "source": "Таймырский телеграф",
-    "title": "Из Мексики в арктическую тундру: телеканал RT снял на Таймыре фильм о кочевой жизни оленеводов - Таймырский телеграф",
-    "desc": "Из Мексики в арктическую тундру: телеканал RT снял на Таймыре фильм о кочевой жизни оленеводов Таймырский телеграф",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjhwdGRKbFBWbVhFcWRrZWptekJNU3dBMHNsUWNkZ1J1RmNLS2VpSEg5NWN4cFluRmViNWRkZmxYc3VqOEo3cy1OdGp6T29PWU5VQVhnNWhqRE55WVcydUtIOThwWlVMOWVZTUhFVi1lbU9kZVhaSVp1Skt0eWYtNVFHM0s3OXF0RDV3VmdyUGRYR2I1SHJoQWREa2cyWWhUNm9qZEZ1cXJ2V19kbWNIR3JMMjNsb08xdGdkZ1p2Y1ExT1RDclAw?oc=5"
-  },
-  {
     "region": "Иркутская область",
     "date": "2026-12-11",
     "source": "Твой Иркутск",
@@ -2310,16 +2360,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BZGJQT1R0U2dXR2xNVThkQmxzbldfcE9oRlFlcHBYQ3lwcDVFWXNGM2R4aHh1Yk1nOHdDY0txUm92YUU0UUxMVmEzWEprTndjSWUtZkpmUTVYNUNESEp4OHBRaUl6T2x5aXU1WA?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-30",
-    "source": "prospect.com.ru",
-    "title": "Россия и Япония начали переговоры о квотах на вылов рыбы на 2027 год - prospect.com.ru",
-    "desc": "Россия и Япония начали переговоры о квотах на вылов рыбы на 2027 год prospect.com.ru",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVJtMThYaEdQNU9tSUp6eDR4MEo4d2hKSkw2MTVpVkRhYm9VTnY3RWFJYW9zeEdfZUNQZTBwZndGbTc0dmEzdTlmaURTa3dVUGc0aTZGMUdZX3J6TUNqdWpGRHNRcEVYOWM4cXEwSGJCUmJZc2hJcFVOTlFIWkxncVl1N1RkUVVNVmJ4VnFWUTdqRkctM29BaXhmTlQxWk91MzZtWUF1NWFFYmRFbGE5a1Ruamc?oc=5"
   },
   {
     "region": "Красноярский край",
@@ -2552,16 +2592,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFFMQnFlcWdrelZCcnFyVkJDaTJveGdCcmNoek9XNW5JRDFyQ3FBS1V0ampuQnI5ZlljbDEwRlhST3dmc0xycXg4N1BhSk8wZk9pOUFJaVJhNDBocGg4ZDAwUTc0LXFPWC1PeEs3TnpfMGpzaTMyOVJnQUpjcElBWkhCcVlYLThqazRoYXg3NWRWamhPZTlGd0VEcTI1VDRlbTBNeW9fY0phanF3UndJLdIBtgFBVV95cUxNSmVpWkNwWnJaSGNpUVBpcEx5Si1ZaHFlSFY2Qi1PTFBVMkl2YXI1NmgwMHAxTHpVMVhKSEc5dVBxUm5VYTVCQ1ZseHRPX0dlS3l6emdlaC1HRzRKMTVoT0ktdmhJcE9SMHdqSmtwLWtvdGYwTXVZVXBuZmk1RTVUaXNiSjcxbngzNDFaOU1HeUV5WVllb1N5QmFYOVdMczJaNDVJZi1wUFhBRWVaZjBKUjZlMjBCdw?oc=5"
-  },
-  {
-    "region": "Приморский край",
-    "date": "2026-11-16",
-    "source": "Одноклассники",
-    "title": "Эвенки — малочисленный народ Приморья - Одноклассники",
-    "desc": "Эвенки — малочисленный народ Приморья Одноклассники",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMikgVBVV95cUxPU3JOVHAzemZmSnU3VnNGRmdnUFdPMWNfRko4Y2JfNkxWUnYxREk1SFJVUWYzSmN1cWZwSGJuTTNhRnc3aUhaekNDMkVOS2lxLUV6Y1VWbjUtY20zRXc0cWJmaGdGa0xOeGtZV3ExblVVV3dEOUJiZHk1SjlxSk1veUJxSWlnOVVHNUtGV0htWHhFMHR3Q3ZuSDBET1R1aGlmQkpBRWdVdC1pN0NkN0pDcFNyWFhqUWp1a0gyRExMOWgzV09hQko0TUxzSlJ3WVhxaVpscUQ5SFZmWnVpb09Oa3E3MWExS1FzUm1CRllGOWY5b0hoNmJycXROMlQwWWVzZnNEVHdTbjE2ZEJCNlM1X0FPaFJQSndXRjJSS3Q2aXZIWnZIa0xVZWpiVl95VEVZa2EwTFBZWVRlazA0aUg4RS1HWGdvQXRRaV91alNmaXYwWVdibVlsemVyMTNyM3lNTUFEcGgyamotTXhCaG9jYTNEeTBlZEZTYVA1NUlCc2NieGVFN25Ca1VMSlRiX3lyOXl2Y1hJYXZ6X2NwT1F4M0V0eHNsaVk4TWdqZFk0VmxLR3I4eGwzdThMMXJKcmJYTS1TVklpY0xnNTVNZVhYbDF0aWpnVFRiMllldmMwZ25xYjJMVmNJYXNzSVdsVmZDRVBNdkxGNjhoYkt1bGhodHBORFBVRTloTldCOEFDV0ZTWXNDNFZRTnhmWm45Wk9RN3RRVlVFcVFrQmlDMkZTR3BySFJJbVZ4MjdqVnkwN2VlaU1qZlBxbzBzS0o3YVZ5ekV4QzRMaWl4aDVXZWVwcVFzdVdmSkdHS243NUgxckJHYUg1Vmlmdnh1WWZhQ0pPU2p0d0tfVW4xZ3dDVnpUYzZn?oc=5"
   },
   {
     "region": "Еврейская автономная область",
@@ -2962,14 +2992,75 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Дмитрий Трапеев — бронзовый призёр первенства Красноярского края по вольной борьбе На первенстве Красноярского края по вольной борьбе среди юношей и девушек до 18 лет на ковёр вышл",
-    "desc": "Дмитрий Трапеев — бронзовый призёр первенства Красноярского края по вольной борьбе На первенстве Красноярского края по вольной борьбе среди юношей и девушек до 18 лет на ковёр вышли 5 спортсменов из Туры. Дмитрий Трапеев занял 3-е место в весовой категории до 51 кг. Ещё один участник команды — Билол Крумов — в категории до 92 кг стал пятым. Вольная борьба — это спорт характера, выдержки и умения собраться в решающий ",
+    "title": "Преподаватель из Байкита стал одним из победителей всероссийского фотоконкурса Учитель из Байкита Александр Родин вошел в число 14 победителей Всероссийского фотоконкурса «Красота",
+    "desc": "Преподаватель из Байкита стал одним из победителей всероссийского фотоконкурса Учитель из Байкита Александр Родин вошел в число 14 победителей Всероссийского фотоконкурса «Красота народов России», организованного Русским географическим обществом. На конкурс, который проходил в социальной сети «ВКонтакте», поступили сотни работ из разных уголков страны. В своих фотографиях участники запечатлели национальные праздники,",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/evenkya_life/13879",
+    "image": "https://cdn4.telesco.pe/file/u_v1LrzOqYTlnQx9DluvViG1eA7HAGvXbQmD2NgpqpFBGdDBWTvEBliVHH7kilAraXf9yeK0-__krh0GeCJavvznFBFV8WsGJKPkLO4ryqFYFrKdBiM5Ckl8er-tqJHlpqpqtLBdseZGY56X1j1jcGSEjqMkfgBeYKo_M6vDAp7lJndx1iBjqThL-EtRKs2BjpcFFeglKulF0hSherRyQKufvCZ6m6O5BWgvuA0sZMyaXX8kA4PD_HVNCxkC7BGQwoCDSqT2oVamDzZC59RMo2BVWGURc1gWeBnSBrxnlgjD3UY7NlGX9rZaV-YyY6AR9-w8uZmeFrTL081EWYJK3A.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-12-29",
+    "source": "amurmedia.ru",
+    "title": "365 тонн охотской рыбы отправили из Хабаровского края в два региона России",
+    "desc": "Груз железнодорожным транспортом направили в Калужскую и Нижегородскую области",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13869",
-    "image": "https://cdn4.telesco.pe/file/F3nQVEbdDT6thhdl2PSd56OpTdCjVVlGLwgHlzC_o4useGwBecg2Zw1kHSoQxcYF_14Jg__g0373n6SgxkZ4oBvH70Yn_dI_rWfYVj9tBdYvVCV-g96ioVajVjzpFqq4Kw1HN19_LlFMIvZxLjq27WItuSb_X3gmUW3gjOQ3_86AqfBgrM1syYwyQnEUtuemojB5wWF5Or4lQJjwxbb0mWatfEDiMmMJX8ncfGPYjG8tx10np638KEkpLFC_xu34GMRbAOmZgJdGExTJtMD5gDHYLwg-HvrnjEMSaaEFXdwNYvEmuATbbDaQnJdMJmRJ4VfUEtAoEQrHvn1T-xRyqQ.jpg"
+    "link": "https://amurmedia.ru/news/2726626"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-28",
+    "source": "Бирария · Telegram",
+    "title": "«Апокачи»: год, когда мудрость предков стала увлечением детей Бирарии В 2026 году мы вместе сделали большой шаг к возрождению традиционной нанайской настольной игры «Апокачи» (0+)",
+    "desc": "«Апокачи»: год, когда мудрость предков стала увлечением детей Бирарии В 2026 году мы вместе сделали большой шаг к возрождению традиционной нанайской настольной игры «Апокачи» (0+) и сохранению культурного наследия коренных народов Приамурья. Проект реализуется при поддержке Фонда президентских грантов. Чего удалось достичь за этот год? ▪ В четырёх школах Еврейской автономной области открылись бесплатные кружки по «Ап",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4570",
+    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-24",
+    "source": "livebir.ru",
+    "title": "Более 300 человек посетили экспозицию «Хранители древностей Бирарии» в Биробиджане",
+    "desc": "В культурно-туристическом центре «Бирария» в Биробиджане подведены предварительные итоги реализации образовательного и просветительского проекта «Хранители древностей Бирарии» (6+), поддержанного Фондом президентских грантов",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://livebir.ru/bolee-300-chelovek-posetili-ekspozitsiiu-khraniteli-drevnostei-birarii-v-birobidzhane"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-12-30",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Идея для украшения ёлочной игрушки в эвенкийском стиле",
+    "desc": "Фото и идея от хабаровских мастериц Верхнебуреинского района",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/ideya-dlya-ukrasheniya-yolochnoj-igrushki-v-evenkijskom-stile.html"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-18",
+    "source": "Арктический обозреватель",
+    "title": "Северный завоз в Арктику: регионы запасли 100 % топлива на зиму - Арктический обозреватель",
+    "desc": "Северный завоз в Арктику: регионы запасли 100 % топлива на зиму Арктический обозреватель",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFB5SVBwMGFvZ2laUlVLOXRrM0wzTmtQR3gzSVNzWnhiclJhMFFBMWU4NDVuQkFLUUNoLVVYOFBR?oc=5"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-02",
+    "source": "Таймырский телеграф",
+    "title": "Из Мексики в арктическую тундру: телеканал RT снял на Таймыре фильм о кочевой жизни оленеводов - Таймырский телеграф",
+    "desc": "Из Мексики в арктическую тундру: телеканал RT снял на Таймыре фильм о кочевой жизни оленеводов Таймырский телеграф",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjhwdGRKbFBWbVhFcWRrZWptekJNU3dBMHNsUWNkZ1J1RmNLS2VpSEg5NWN4cFluRmViNWRkZmxYc3VqOEo3cy1OdGp6T29PWU5VQVhnNWhqRE55WVcydUtIOThwWlVMOWVZTUhFVi1lbU9kZVhaSVp1Skt0eWYtNVFHM0s3OXF0RDV3VmdyUGRYR2I1SHJoQWREa2cyWWhUNm9qZEZ1cXJ2V19kbWNIR3JMMjNsb08xdGdkZ1p2Y1ExT1RDclAw?oc=5"
   },
   {
     "region": "Общие новости",
@@ -2993,25 +3084,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/K09Spn_i5wpOgBzH9x01pf8li29fm2K8PAfT9iWpKaaT0YXU2YyffSkXfFkh791Zu2lv7taPZSgXYI14CAxopyqI1GADkxfBYpZiCgoYSpqthTkpoDvtEB6hyCC1Qyeff7nA-zHC0VHB8gEz2KRu6UAk2UFNWxN_mGyh6_CAcRnQrLwOTxSkZuD57CNc0UCxj98W1RlTPmTD03nXy6ONEm1X4Hkzy4lDcZao10gMT7YU50bNAHIfEROYHZi7VMF0dVAEZ_mpEgnNSmqnvIRrkfmevxkrwKFrvH0ZrAOv-wJjbz-Gu1gxtHyUs0qPtWBmVq1FrgXQpbBz2uxlGn4wyw.jpg"
   },
   {
-    "region": "Хабаровский край",
-    "date": "2026-12-22",
-    "source": "amurmedia.ru",
-    "title": "Тепло вернулось в дома Охотска после масштабных перебоев с отоплением",
-    "desc": "В поселке Охотск Хабаровского края восстановлено стабильное теплоснабжение более 80 жилых домов. Авария на угольной котельной устранена, отопление подается в нормативном режиме.",
+    "region": "Общие новости",
+    "date": "2026-11-30",
+    "source": "prospect.com.ru",
+    "title": "Россия и Япония начали переговоры о квотах на вылов рыбы на 2027 год - prospect.com.ru",
+    "desc": "Россия и Япония начали переговоры о квотах на вылов рыбы на 2027 год prospect.com.ru",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://amurmedia.ru/news/2719616"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-27",
-    "source": "Бирария · Telegram",
-    "title": "Декабрь. Время немного остановиться В этом году я решил практически весь декабрь посвятить себе и своим близким. Провёл неделю с сыном, побывал в родной Бире, помогал родителям с р",
-    "desc": "Декабрь. Время немного остановиться В этом году я решил практически весь декабрь посвятить себе и своим близким. Провёл неделю с сыном, побывал в родной Бире, помогал родителям с ремонтом. Уже неделю нахожусь в Москве, проводим время вместе с любимой Эвелиной. Если честно, за этот год я сильно устал. В какой-то момент поймал себя на мысли, что даже результаты проектов, в которые вложил столько сил, уже не приносят пр",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4569",
-    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVJtMThYaEdQNU9tSUp6eDR4MEo4d2hKSkw2MTVpVkRhYm9VTnY3RWFJYW9zeEdfZUNQZTBwZndGbTc0dmEzdTlmaURTa3dVUGc0aTZGMUdZX3J6TUNqdWpGRHNRcEVYOWM4cXEwSGJCUmJZc2hJcFVOTlFIWkxncVl1N1RkUVVNVmJ4VnFWUTdqRkctM29BaXhmTlQxWk91MzZtWUF1NWFFYmRFbGE5a1Ruamc?oc=5"
   },
   {
     "region": "Зарубежные источники",
@@ -3035,14 +3115,14 @@ window.newsStories=[
     "link": "https://ethnoinfo.ru/ambassador-ketov-zhenshhina-kotoraya-smenila-imya-na-rodovoe-chtoby-narod-chislom-v-tysyachu-ne-ischez-iz-pamyati"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-03",
-    "source": "livebir.ru",
-    "title": "У тебя еще есть шанс увидеть бесплатно первую экспозицию артефактов, найденных в ЕАО",
-    "desc": "Приходите в гости к хранителям древностей! По субботам с 11:00 до 17:00 культурно-туристический центр «Бирария» открывает двери для всех, кто любит истории, тайны и настоящие артефакты",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://livebir.ru/u-tebia-eshche-est-shans-uvidet-besplatno-pervuiu-ekspozitsiiu-artefaktov-naidennykh-v-eao"
+    "region": "Общие новости",
+    "date": "2026-12-24",
+    "source": "RUTUBE",
+    "title": "Зачем эвенки делали татуировки на лице? - RUTUBE",
+    "desc": "Зачем эвенки делали татуировки на лице? RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3NHVGbUJPSW9LcU9vbVc5X2JnZ2c1dS1mUTdOVGxhdklfM2VKYVVjRTFydEE4TWdCVTNvZDgtZUhqN0VMa1NPcDFjdzMzd21EdmI3OFJTanNTUlVyazNwUFlkUm9oeDBG?oc=5"
   },
   {
     "region": "Якутия",
@@ -3126,6 +3206,26 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWVg2U3BRdkxMWDFkU0Q4M1JNYjd6cGFvWkdqTnR1UGFhNVU5em9ZWTc0cnpvUlJMOUlOYU16ZUwyRzY3ckVFUjdmQzhJdDBQb21UQ0EwNDN3NkNKbERIUmtRdGZCRnNKSEtTUU9KN3pSelcyVmtLV2hQLXcwM0hBQ18tbGZRYmpXYUhja2dfczFsWkZ6c0Z5Z2RSX2tKNjBESkMw?oc=5"
   },
   {
+    "region": "Красноярский край",
+    "date": "2026-12-03",
+    "source": "news.kmnsoyuz.ru",
+    "title": "Оленеводы Таймыра, Эвенкии и Туруханского района получат солнечные электроустановки",
+    "desc": "В Красноярском крае завершился прием заявлений на новую меру поддержки коренных малочисленных народов Севера. Мобильные солнечные электроустановки получат 30 семей оленеводов и промысловиков, ведущих кочевой образ жизни. The post Оленеводы Таймыра, Эвенкии и Туруханского района получат солнечные электроустановки appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.kmnsoyuz.ru/news/54689"
+  },
+  {
+    "region": "Приморский край",
+    "date": "2026-11-16",
+    "source": "Одноклассники",
+    "title": "Эвенки — малочисленный народ Приморья - Одноклассники",
+    "desc": "Эвенки — малочисленный народ Приморья Одноклассники",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMikgVBVV95cUxPU3JOVHAzemZmSnU3VnNGRmdnUFdPMWNfRko4Y2JfNkxWUnYxREk1SFJVUWYzSmN1cWZwSGJuTTNhRnc3aUhaekNDMkVOS2lxLUV6Y1VWbjUtY20zRXc0cWJmaGdGa0xOeGtZV3ExblVVV3dEOUJiZHk1SjlxSk1veUJxSWlnOVVHNUtGV0htWHhFMHR3Q3ZuSDBET1R1aGlmQkpBRWdVdC1pN0NkN0pDcFNyWFhqUWp1a0gyRExMOWgzV09hQko0TUxzSlJ3WVhxaVpscUQ5SFZmWnVpb09Oa3E3MWExS1FzUm1CRllGOWY5b0hoNmJycXROMlQwWWVzZnNEVHdTbjE2ZEJCNlM1X0FPaFJQSndXRjJSS3Q2aXZIWnZIa0xVZWpiVl95VEVZa2EwTFBZWVRlazA0aUg4RS1HWGdvQXRRaV91alNmaXYwWVdibVlsemVyMTNyM3lNTUFEcGgyamotTXhCaG9jYTNEeTBlZEZTYVA1NUlCc2NieGVFN25Ca1VMSlRiX3lyOXl2Y1hJYXZ6X2NwT1F4M0V0eHNsaVk4TWdqZFk0VmxLR3I4eGwzdThMMXJKcmJYTS1TVklpY0xnNTVNZVhYbDF0aWpnVFRiMllldmMwZ25xYjJMVmNJYXNzSVdsVmZDRVBNdkxGNjhoYkt1bGhodHBORFBVRTloTldCOEFDV0ZTWXNDNFZRTnhmWm45Wk9RN3RRVlVFcVFrQmlDMkZTR3BySFJJbVZ4MjdqVnkwN2VlaU1qZlBxbzBzS0o3YVZ5ekV4QzRMaWl4aDVXZWVwcVFzdVdmSkdHS243NUgxckJHYUg1Vmlmdnh1WWZhQ0pPU2p0d0tfVW4xZ3dDVnpUYzZn?oc=5"
+  },
+  {
     "region": "Забайкальский край",
     "date": "2026-11-22",
     "source": "chita.ru",
@@ -3134,26 +3234,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://www.chita.ru/text/animals/2026/11/22/76778492"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-24",
-    "source": "RUTUBE",
-    "title": "Главный эвенкийский праздник «Бакалдын» - RUTUBE",
-    "desc": "Главный эвенкийский праздник «Бакалдын» RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UaVd5Uko1LXJGOVdyQk9YX21Pb3hPUl85a3N4cy1BNHA4U2QxRzRWV19oWmF0MnJ2QnhWU19kNEF6b1hFdHFOd1lFcVV2cVpYMVNYejRZMUtUNDJMYnM4OTFIb3NIREdS?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-12-11",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Министр культуры Бурятии Соелма Дагаева - о фестивале имени Гончикова",
-    "desc": "Руководитель Министерства культуры Республики Бурятия высоко оценила этнокультурное мероприятие эвенков",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/ministr-kulturyi-buryatii-soelma-dagaeva-o-festivale-imenni-gonchikova.html"
   },
   {
     "region": "Зарубежные источники",
@@ -3175,26 +3255,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KbjByWEZTU3RXUWw2UU9lbUEzWEMzRFhzalJUWEVkVjNTT0NMR3A2ZnMyVUp6VzduNW5pMEFreWxadnpHMVNreDFVbkdTYUpn?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-24",
-    "source": "Арктический обозреватель",
-    "title": "Таймыр: семье оленевода Владислава Сигунея построили новый дом - Арктический обозреватель",
-    "desc": "Таймыр: семье оленевода Владислава Сигунея построили новый дом Арктический обозреватель",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9zUEFwaE1RaGRxNDlXWWtRQnJ0OUlIcHYybFRudG5PWHRULVF4TVlaYkRMejl4SXIxS21YejNR?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-12-02",
-    "source": "news.kmnsoyuz.ru",
-    "title": "Фестиваль в Бурятии собрал эвенков из разных регионов и показал богатство родной культуры",
-    "desc": "В Бурятии с аншлагом прошёл XII Межрегиональный фестиваль эвенкийской культуры имени В.С. Гончикова. Желающих попасть на финальный гала-концерт оказалось больше, чем мест в зале Бурятского драматического театра. The post Фестиваль в Бурятии собрал эвенков из разных регионов и показал богатство родной культуры appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54673"
   },
   {
     "region": "Якутия",
@@ -3227,16 +3287,6 @@ window.newsStories=[
     "link": "https://ampravda.ru/2026/12/04/teplye-svetlye-so-vsemi-kommunikaciiami-za-god-v-amurskoi-oblasti-postroili-13-sovremennyx-fapov"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-23",
-    "source": "Таймырский телеграф",
-    "title": "От тундры до собственного дома: как краевая программа меняет жизнь оленеводов Таймыра - Таймырский телеграф",
-    "desc": "От тундры до собственного дома: как краевая программа меняет жизнь оленеводов Таймыра Таймырский телеграф",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV1M4YzVYQ2tfVUdpMldQUTJTSlNSOENYSGJPMzViV2RzcVpCUF9UTGxjTlJuMGlRRkp4RllQeDdfc3FTblV1N1hfbUNWWWhRMW9ucXpkTzVvSHlGUjhNNTk5S0prMDJZWVZ4WDdPWFotR1JtTWVCeV82YVFLTlZjVXh5dXl4LUJoM2VhcWpnX21tTnJtcHR6OEtTanNnLS1XYUlpTmhYRmI0UURNQjVKbUthRlR4Y0Vq?oc=5"
-  },
-  {
     "region": "Хабаровский край",
     "date": "2026-10-22",
     "source": "Transsibinfo",
@@ -3265,16 +3315,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVhHYkxpcXpOcFlUSDc0dGFlQlk0bnFVRzFrYWl6Nk4zM0h0dmw2OVJ6ekhqeHQ4dzJBa1NvTDcwZVhhbnFfME1GRFdjRnlJR1UxbGpVYklzY29JMlcwSTBkS1Q0RGY2bnZ1OHRvQ3RfanJ6Z2hlYlR4bDdsMnJHV0ViNUVaeGkxWDRnemw3czJEMXlYRmQ4?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-21",
-    "source": "prospect.com.ru",
-    "title": "От тигроведения до оленеводства: чему учат школьников в разных регионах России - prospect.com.ru",
-    "desc": "От тигроведения до оленеводства: чему учат школьников в разных регионах России prospect.com.ru",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk51cjZxMzFJNV9DbTdEXzdfaW44OTBCVE5uSTI2RGN3Rm1KdE5LTmJKTGVBNVcyXzlfRnBKSkVkV3Zpd0Ezd2s3U09XSThvUnpUMVlPTUx5VFZ6aF9GakJWcUV5RjdEUmpZSVB1aTJGcG5Nc0d3QW5XZ2dHTDBMUjZiOTJkRmNRdWdQU0FsZnlmc1BwbmpWMzVXYjhyM0xfeE9HNzhtZE5CSmZWX1prOGFhU1BXeHg5SGNkdVF3MA?oc=5"
   },
   {
     "region": "Красноярский край",
@@ -3456,16 +3496,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1dfQkNnN21FMFhpX1JwLXNmN0FsMW00M1g4TXppMTZ5aVMyb2dBZElqSlp4eFJKWHBib19fQ0h0QzVUYXBBMHBNSUh6T3htaDgycnNmd0pCU3dTVzY2d0FQSC0wYTlxSzd2aGRVUGNfZEVoNkF3VTdSM1VBNzhPc0FwOVRWcjZuZWl5WWdMdHVsSzVyaXRQRTZTY3RHZ9IBowFBVV95cUxPWnlLZ3liSEhpb0w3d0tXajcxdVVjQ3Y0MzB1bGQ4YXl2cTNHQTBaX0dyWXktNmlpVGVVMS1rMlpkOWJmMWtESVhoTVhLTXozT1Vpc3pVNURtRF9YQm9yRnBoeEI0QVh4NXQ5UFk4VjhHZFBkakVmWHdiUXY1R1JvWGFnbzFjNHpobEpBUlNPUUZka1hVUE1ONFN4MHZ2dXY5N2g0?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-13",
-    "source": "Одноклассники",
-    "title": "В Приамурье хотят внедрить новые форматы изучения эвенкийского языка. - Одноклассники",
-    "desc": "В Приамурье хотят внедрить новые форматы изучения эвенкийского языка. Одноклассники",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxNeWFuMG9qckU1SUg5YTlvb2dNS3p5dEJQNlowSDZwLXVrRmJsZDg3N3BHTURTUFRKWW1CdlVTSzFiMVVKZzFFOFhjaGoyZHpxdUxSTElCS3hRaXNuRUd2Qll5VFdYS0V0UjRPZGpHbkRQRlZhNnFUNmlldVFpY1c0cVdsQjFHTURXX0xWX0FDMFJVWVdBNlV2ek1JaHFiOTV2NHlEMzlZd082TFlfd3ZPenotcDBkVTBXVHo4ZEVJT3lIbTVWTlNDeHhlamNsWkI2VGFlS0VpM0Z2MVpsRFhwQ1FrNUhfWTY0bVZ5akcxaHMxclpJOTJ1dU8wREt5WW9uUG94cWs0eFh4eFdRTmtRUDlIY09vU0JwR3J0dVh5SF9hMnV6Sjh1U1dGdDlFWjl6cGl4b2pNUmFqS3BJYm1XNEZpaktKbGlqWVp0cGxsNzJQSDdTSG5nMmZxek5oZVJMbU9GenBxTDRyTk9DQ3p4SzJMMjRsSDdwOTd5ODJKUTRSOUVYdmVZTnhRTGltRHktZkxRZHhma2FaQW9GY2RuNkdabnNSbkpCSGlxM1BraWpPd2FKYlRoX1gyRElIZUYyU2s1TktJSmlPbzZTY0NCTlBpeWFSbWxFa3BLQ2RSVzNjZjExV2tCelh2eGw5UWd6bEFsdWRNaXRGT25WNXNUZTZYTjRIc3ZGRmc?oc=5"
   },
   {
     "region": "Еврейская автономная область",
@@ -3658,14 +3688,75 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-26",
+    "date": "2026-12-28",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Чтобы мечты детей сбывались Руководители Эвенкии присоединились к Всероссийской акции «Елка желаний». В акции участвуют дети, которым особенно нужна поддержка - подопечные Комплекс",
-    "desc": "Чтобы мечты детей сбывались Руководители Эвенкии присоединились к Всероссийской акции «Елка желаний». В акции участвуют дети, которым особенно нужна поддержка - подопечные Комплексного центра социального обслуживания населения. Желания ребят были написаны на игрушках,которые украсили новогоднюю ёлку центра. Глава Эвенкийского муниципального округа Андрей Гаюльский снял с ёлки игрушку с желанием Александра — мальчик м",
+    "title": "Дмитрий Трапеев — бронзовый призёр первенства Красноярского края по вольной борьбе На первенстве Красноярского края по вольной борьбе среди юношей и девушек до 18 лет на ковёр вышл",
+    "desc": "Дмитрий Трапеев — бронзовый призёр первенства Красноярского края по вольной борьбе На первенстве Красноярского края по вольной борьбе среди юношей и девушек до 18 лет на ковёр вышли 5 спортсменов из Туры. Дмитрий Трапеев занял 3-е место в весовой категории до 51 кг. Ещё один участник команды — Билол Крумов — в категории до 92 кг стал пятым. Вольная борьба — это спорт характера, выдержки и умения собраться в решающий ",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/evenkya_life/13869",
+    "image": "https://cdn4.telesco.pe/file/F3nQVEbdDT6thhdl2PSd56OpTdCjVVlGLwgHlzC_o4useGwBecg2Zw1kHSoQxcYF_14Jg__g0373n6SgxkZ4oBvH70Yn_dI_rWfYVj9tBdYvVCV-g96ioVajVjzpFqq4Kw1HN19_LlFMIvZxLjq27WItuSb_X3gmUW3gjOQ3_86AqfBgrM1syYwyQnEUtuemojB5wWF5Or4lQJjwxbb0mWatfEDiMmMJX8ncfGPYjG8tx10np638KEkpLFC_xu34GMRbAOmZgJdGExTJtMD5gDHYLwg-HvrnjEMSaaEFXdwNYvEmuATbbDaQnJdMJmRJ4VfUEtAoEQrHvn1T-xRyqQ.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-12-22",
+    "source": "amurmedia.ru",
+    "title": "Тепло вернулось в дома Охотска после масштабных перебоев с отоплением",
+    "desc": "В поселке Охотск Хабаровского края восстановлено стабильное теплоснабжение более 80 жилых домов. Авария на угольной котельной устранена, отопление подается в нормативном режиме.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2719616"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-27",
+    "source": "Бирария · Telegram",
+    "title": "Декабрь. Время немного остановиться В этом году я решил практически весь декабрь посвятить себе и своим близким. Провёл неделю с сыном, побывал в родной Бире, помогал родителям с р",
+    "desc": "Декабрь. Время немного остановиться В этом году я решил практически весь декабрь посвятить себе и своим близким. Провёл неделю с сыном, побывал в родной Бире, помогал родителям с ремонтом. Уже неделю нахожусь в Москве, проводим время вместе с любимой Эвелиной. Если честно, за этот год я сильно устал. В какой-то момент поймал себя на мысли, что даже результаты проектов, в которые вложил столько сил, уже не приносят пр",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://t.me/evenkya_life/13851",
-    "image": "https://cdn4.telesco.pe/file/uOQy-Y_9IAmBrQmicOw6v4vujEsiFo554Tb-LR9wZTkWZ3xQLivIbjRv9SwjMGPLgncVN7F1DXPwPEWpraWJR8TMwvG-2EeFnPgTZcIU4G3i5-PxrKMtxA4GtKiaB2zvOm3jGQj7QWQO-XNvIGTJYW4hcBjeSDJ00MuO6jfw2FIDUNysivRfK-uMQTnA309sVOrAqHC-EXazXheEaglMn8R4P4TiYSfRP3eoXmlpn0bWOwRwZyqdKSSYyyJXb9foUjmcCFukRux2YcXwmOmgJ8SOvf8YD_6x1nxegTxKpOkI4QdHC6cPktdeGHbR22_313veyiZUSgqCLMgrjzCTmQ.jpg"
+    "link": "https://t.me/biraria/4569",
+    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-03",
+    "source": "livebir.ru",
+    "title": "У тебя еще есть шанс увидеть бесплатно первую экспозицию артефактов, найденных в ЕАО",
+    "desc": "Приходите в гости к хранителям древностей! По субботам с 11:00 до 17:00 культурно-туристический центр «Бирария» открывает двери для всех, кто любит истории, тайны и настоящие артефакты",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://livebir.ru/u-tebia-eshche-est-shans-uvidet-besplatno-pervuiu-ekspozitsiiu-artefaktov-naidennykh-v-eao"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-12-29",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Центр «Арун» побывал в гостях у Зинаиды Романовны Делбоновой",
+    "desc": "Известную эвенкийскую общественницу Бурятии поздравили с 90-летним юбилеем",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/czentr-arun-pobyival-v-gostyax-u-zinaidyi-romanovnyi-delbonovoj.html"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-24",
+    "source": "Арктический обозреватель",
+    "title": "Таймыр: семье оленевода Владислава Сигунея построили новый дом - Арктический обозреватель",
+    "desc": "Таймыр: семье оленевода Владислава Сигунея построили новый дом Арктический обозреватель",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9zUEFwaE1RaGRxNDlXWWtRQnJ0OUlIcHYybFRudG5PWHRULVF4TVlaYkRMejl4SXIxS21YejNR?oc=5"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-23",
+    "source": "Таймырский телеграф",
+    "title": "От тундры до собственного дома: как краевая программа меняет жизнь оленеводов Таймыра - Таймырский телеграф",
+    "desc": "От тундры до собственного дома: как краевая программа меняет жизнь оленеводов Таймыра Таймырский телеграф",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV1M4YzVYQ2tfVUdpMldQUTJTSlNSOENYSGJPMzViV2RzcVpCUF9UTGxjTlJuMGlRRkp4RllQeDdfc3FTblV1N1hfbUNWWWhRMW9ucXpkTzVvSHlGUjhNNTk5S0prMDJZWVZ4WDdPWFotR1JtTWVCeV82YVFLTlZjVXh5dXl4LUJoM2VhcWpnX21tTnJtcHR6OEtTanNnLS1XYUlpTmhYRmI0UURNQjVKbUthRlR4Y0Vq?oc=5"
   },
   {
     "region": "Общие новости",
@@ -3689,25 +3780,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/WjZnlcA86UgIM5mu5ZHGoDnMtzi8q88JD6PfMcfadUBTul58B1DWWeExXOqmpdy6jV6DBjZx7uir--DYl_VjWBkPnMTtOcchAZEm8updgtuVJYKFReSMmvZ-_oWqhw3_8yIUEMsbU3R5iqLsycIIuIRWHAG_5hk1wJSNkFrm6dGmw0udVoDp4-WpeVnC0gFaCXX-KfpZILRrXsw2NiPNyHaZROcdVajlhc-7yIHYrmYDCX55-MBK9InHkS8gWFZ5xuITIr2zWtehhhCPf7nxxVAWsF_Xa0NnpT2V-WMXpJQART5brbFu-ivFRGxQ6I_QpTYS0-ThbKuExObyN4-t7A.jpg"
   },
   {
-    "region": "Хабаровский край",
-    "date": "2026-12-14",
-    "source": "amurmedia.ru",
-    "title": "Аварийную бригаду из Хабаровска направили в Охотск для ремонта котельной",
-    "desc": "Аварийная бригада из Хабаровска направлена в Охотск для ремонта котельной МКУ 10,5 МВт. Подробности ликвидации аварии и проверки хода работ замминистра ЖКХ края.",
+    "region": "Общие новости",
+    "date": "2026-11-21",
+    "source": "prospect.com.ru",
+    "title": "От тигроведения до оленеводства: чему учат школьников в разных регионах России - prospect.com.ru",
+    "desc": "От тигроведения до оленеводства: чему учат школьников в разных регионах России prospect.com.ru",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://amurmedia.ru/news/2711944"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-26",
-    "source": "Бирария · Telegram",
-    "title": "Итоги 2026 года: два Этнофеста «Бирария», одна большая семья! Уходящий год стал особенным для нашей команды. Впервые за историю «Бирарии» мы провели сразу два этнофестиваля в разны",
-    "desc": "Итоги 2026 года: два Этнофеста «Бирария», одна большая семья! Уходящий год стал особенным для нашей команды. Впервые за историю «Бирарии» мы провели сразу два этнофестиваля в разных уголках Еврейской автономной области, которые суммарно собрали более 3 000 участников. III Этнофест «Бирария» в Долине тигров В 20 июне мы вновь встретились на берегу реки Биры, среди живописных сопок Малого Хингана в посёлке Теплоозёрск.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4558",
-    "image": "https://cdn4.telesco.pe/file/j65QBZ7cXC8PSzqSYHknwe_b-3ci2JF4mNH94L5ZJkWTyNHoFG6RVFz3l6EvFwNSyaqUneskR3zrTXfZ_2iwH9N9gddw5pgUYOnho3Q1gVb2OKhoKER2BJSJ0EMDKHzTstwYCPJ2rNLTyN3yZJbzcINmQ2dR3pjMcIpVlN6eWtXXEhPgB9bBqpmin9Mqa5tfVhSXs0df7HqXCkBM7Yh83xEoSPBk6oTBWo3QTZYy6lXo0zg8QyLRPAftDYwV9Kq-3a2P5CKizhKeutlWbQ2N6qJfaBkVvdP_9v21nkWrZN1rLE9RTaN_MUNt972MSERnUiHtMN-bh9aQY2PZiKsjEw.jpg"
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk51cjZxMzFJNV9DbTdEXzdfaW44OTBCVE5uSTI2RGN3Rm1KdE5LTmJKTGVBNVcyXzlfRnBKSkVkV3Zpd0Ezd2s3U09XSThvUnpUMVlPTUx5VFZ6aF9GakJWcUV5RjdEUmpZSVB1aTJGcG5Nc0d3QW5XZ2dHTDBMUjZiOTJkRmNRdWdQU0FsZnlmc1BwbmpWMzVXYjhyM0xfeE9HNzhtZE5CSmZWX1prOGFhU1BXeHg5SGNkdVF3MA?oc=5"
   },
   {
     "region": "Зарубежные источники",
@@ -3731,14 +3811,14 @@ window.newsStories=[
     "link": "https://ethnoinfo.ru/korennye-narody-voshli-v-arkticheskuyu-strategiyu-chem-zapomnilas-pervaya-dekada-dekabrya"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-27",
-    "source": "livebir.ru",
-    "title": "Туризм в ЕАО набирает обороты: Губернатор Мария Костюк отметила вклад «Бирарии»",
-    "desc": "На прямой линии губернатор ЕАО Мария Костюк ответила на несколько десятков вопросов, и одна из актуальных тем – развитие туризма в регионе. Особенно приятно, что в своем выступлении глава региона отметила проект \"Бирария",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://livebir.ru/turizm-v-eao-nabiraet-oboroty-gubernator-mariia-kostiuk-otmetila-vklad-birarii"
+    "region": "Общие новости",
+    "date": "2026-12-24",
+    "source": "RUTUBE",
+    "title": "Главный эвенкийский праздник «Бакалдын» - RUTUBE",
+    "desc": "Главный эвенкийский праздник «Бакалдын» RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UaVd5Uko1LXJGOVdyQk9YX21Pb3hPUl85a3N4cy1BNHA4U2QxRzRWV19oWmF0MnJ2QnhWU19kNEF6b1hFdHFOd1lFcVV2cVpYMVNYejRZMUtUNDJMYnM4OTFIb3NIREdS?oc=5"
   },
   {
     "region": "Общие новости",
@@ -3812,6 +3892,26 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeEpacGJ1dmN6NHI2d2N6Vm5Mdk1mR2JMdVB1ZGU0bTVwVnQ5WVU5b01IVEZsZWtnOWRtRXpER2hCaTk4WjhZbHlGTnpKOVVUZjdseWJvbWhjRGFXb3doSTdyMGlOa0dZc0h6b0hLanV3ZE1mSEk1bUhLSjNQLUpWeQ?oc=5"
   },
   {
+    "region": "Бурятия",
+    "date": "2026-12-02",
+    "source": "news.kmnsoyuz.ru",
+    "title": "Фестиваль в Бурятии собрал эвенков из разных регионов и показал богатство родной культуры",
+    "desc": "В Бурятии с аншлагом прошёл XII Межрегиональный фестиваль эвенкийской культуры имени В.С. Гончикова. Желающих попасть на финальный гала-концерт оказалось больше, чем мест в зале Бурятского драматического театра. The post Фестиваль в Бурятии собрал эвенков из разных регионов и показал богатство родной культуры appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.kmnsoyuz.ru/news/54673"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-13",
+    "source": "Одноклассники",
+    "title": "В Приамурье хотят внедрить новые форматы изучения эвенкийского языка. - Одноклассники",
+    "desc": "В Приамурье хотят внедрить новые форматы изучения эвенкийского языка. Одноклассники",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxNeWFuMG9qckU1SUg5YTlvb2dNS3p5dEJQNlowSDZwLXVrRmJsZDg3N3BHTURTUFRKWW1CdlVTSzFiMVVKZzFFOFhjaGoyZHpxdUxSTElCS3hRaXNuRUd2Qll5VFdYS0V0UjRPZGpHbkRQRlZhNnFUNmlldVFpY1c0cVdsQjFHTURXX0xWX0FDMFJVWVdBNlV2ek1JaHFiOTV2NHlEMzlZd082TFlfd3ZPenotcDBkVTBXVHo4ZEVJT3lIbTVWTlNDeHhlamNsWkI2VGFlS0VpM0Z2MVpsRFhwQ1FrNUhfWTY0bVZ5akcxaHMxclpJOTJ1dU8wREt5WW9uUG94cWs0eFh4eFdRTmtRUDlIY09vU0JwR3J0dVh5SF9hMnV6Sjh1U1dGdDlFWjl6cGl4b2pNUmFqS3BJYm1XNEZpaktKbGlqWVp0cGxsNzJQSDdTSG5nMmZxek5oZVJMbU9GenBxTDRyTk9DQ3p4SzJMMjRsSDdwOTd5ODJKUTRSOUVYdmVZTnhRTGltRHktZkxRZHhma2FaQW9GY2RuNkdabnNSbkpCSGlxM1BraWpPd2FKYlRoX1gyRElIZUYyU2s1TktJSmlPbzZTY0NCTlBpeWFSbWxFa3BLQ2RSVzNjZjExV2tCelh2eGw5UWd6bEFsdWRNaXRGT25WNXNUZTZYTjRIc3ZGRmc?oc=5"
+  },
+  {
     "region": "Забайкальский край",
     "date": "2026-11-07",
     "source": "chita.ru",
@@ -3820,26 +3920,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://www.chita.ru/text/animals/2026/11/07/76750857"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-24",
-    "source": "RUTUBE",
-    "title": "#БАКАЛДЫН-2021 - RUTUBE",
-    "desc": "#БАКАЛДЫН-2021 RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pb0ZURTVWU2hnREg2VExwSlA0Und4TlctYXFubGlXT2JEUEEtUS1MMVB3N0huYUREc1ZjWmlKMTQ0QjdtVS12N0wxamFycDJqUWNnY2ZsRjZ6Z0hhQjFxeGdsc3h2NEpU?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-11",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Эвeнки co вceй cтpaны coбpaлиcь в Улaн-Удэ - сюжет телеканала \"Ариг Ус\"",
-    "desc": "Учacтники из пяти peгиoнoв пpиexaли нa фecтивaль эвeнкийcкoй кyльтypы имeни Bиктopa Гoнчикoвa.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/evenki-co-vcej-ctpanyi-cobpalic-v-ulan-ude-syuzhet-telekanala-arig-us.html"
   },
   {
     "region": "Зарубежные источники",
@@ -3851,26 +3931,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wTnA2TWtILUxuZ0xFMmd3QmRwV2p1QmQ5NmxXaGJnSFVLUFB0UDFjT1l6MFRJV3QyMWxaZnpQQXFHemkxaGh2UmROc1dzWV9pdjFsTmNn?oc=5",
     "overviewRu": "В Рейкьявике на полях форума Arctic Circle прошла встреча об изменении климата и жизни сообщества эвенков-оленеводов. Жители Аолугуи рассказали о сезонном выпасе оленей и традиционных знаниях о тайге; участники обсудили, как этот опыт помогает сохранять культуру и может учитываться в диалоге об устойчивом развитии Арктики."
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-17",
-    "source": "Арктический обозреватель",
-    "title": "Северный завоз в Арктику: Кабмин пополнил реестр грузов первой категории - Арктический обозреватель",
-    "desc": "Северный завоз в Арктику: Кабмин пополнил реестр грузов первой категории Арктический обозреватель",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9USm16S25JZllOeEdvVmw3YnZSdzhsX2ROclowaEJ5UkliN2Jyc3lHR2pFcC1HQ19TRjlrRndn?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-27",
-    "source": "news.kmnsoyuz.ru",
-    "title": "На Таймыре запустили мобильный цех по переработке оленины, рыбы и дикоросов",
-    "desc": "Ключевая особенность комплекса – мобильность. Модули с оборудованием для приемки, переработки, хранения и упаковки можно перемещать непосредственно к местам кочевий оленеводов и ведения традиционного промысла. The post На Таймыре запустили мобильный цех по переработке оленины, рыбы и дикоросов appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/54624"
   },
   {
     "region": "Якутия",
@@ -3903,16 +3963,6 @@ window.newsStories=[
     "link": "https://ampravda.ru/2026/11/27/amurcanka-polucila-grant-na-china-friendly-klub-dlia-znakomstva-rossiiskix-i-kitaiskix-studentov"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-23",
-    "source": "Таймырский телеграф",
-    "title": "В Таймырском колледже назвали лучших молодых оленеводов - Таймырский телеграф",
-    "desc": "В Таймырском колледже назвали лучших молодых оленеводов Таймырский телеграф",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdUNKWVN2NGJldUVRQWYxZWQ0VkdxLXlxT05aa0NyVFotc3A3aC1VVWNnWmtaMFdMZU5KSVRRdkZJdVcxRjVmYjZrSEVQVFZPVjFoazhoSFJMLXlmZWx5Q1lWSXZyTU8xeVh2akRvRDFQNXBoeVpvUE5idlJkRHhkNkVRaHpKbnV2bHQ5U2ZNRHI0b1U?oc=5"
-  },
-  {
     "region": "Хабаровский край",
     "date": "2026-10-31",
     "source": "PROKHAB.RU",
@@ -3931,16 +3981,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLW1qOVVWd0x3d01OeVYtMS1fX213X0d2WWdGYUFEdUV3WWNJMDdtX296b0lORUVqNjFpbThsdE5FMHZpSTBnYXA1a1hPankwVno2Mi1zbUtDTGFLZ1dMUmtfSDZXSGpHeDZWTEp0WXFTQjB2RHRDREJ2anMwRlpZdGI4cll6d29CclFDMGYtZFhwVTc3WEhqbWZWbEVJSS1Y?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-14",
-    "source": "prospect.com.ru",
-    "title": "В России приняли закон о северном завозе. Что в нём предусмотрели - prospect.com.ru",
-    "desc": "В России приняли закон о северном завозе. Что в нём предусмотрели prospect.com.ru",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0JraVJrblAzZDE2N19aZXdfLVQxYkwxRWN5Uk5DTWZaWFlJdlotWEVBZjk3eklJUXFoZ0RHV0ZYUFlQU1V5Ym9tZXNfdzBEcHRWZVU1b2RycTI5a0poNjhBR01MMVVDWjF6YVNOMGhNMEI3emE3bFlUZ2F6UFBERmZTeTU3alhsWWk0c2M2VGJWRWo1ZE53c0NsVUlleGp4UDBWNzc5TnVEYV9u?oc=5"
   },
   {
     "region": "Красноярский край",
@@ -4084,16 +4124,6 @@ window.newsStories=[
     "link": "https://nts-tv.ru/events/osobennosti-kultury-evenkiyskogo-naroda-izuchayut-deti-v-spetsialnoy-shkole-v-erbogachene"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-13",
-    "source": "Одноклассники",
-    "title": "В Приамурье хотят внедрить новые форматы изучения эвенкийского языка. - Одноклассники",
-    "desc": "В Приамурье хотят внедрить новые форматы изучения эвенкийского языка. Одноклассники",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qUFY4RTlBc3hMSXh4NWZzTmtJYTkyWDltNjhncUZNUkE4dEFDNVNWdlEyNHRQSUlWV2NYYTd0NnZBUExaRC1aV29pOVVlcGptVjJzSmFKME5JMWpCWlYtV052MHptQTg?oc=5"
-  },
-  {
     "region": "Якутия",
     "date": "2026-10-27",
     "source": "YakutiaMedia",
@@ -4165,12 +4195,73 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-12-26",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Подведены итоги окружного видеоконкурса, посвященного 100-летию Николая Оёгира В Эвенкийском округе завершился конкурс «Оставляя метки на пути…», организованный Департаментом по де",
-    "desc": "Подведены итоги окружного видеоконкурса, посвященного 100-летию Николая Оёгира В Эвенкийском округе завершился конкурс «Оставляя метки на пути…», организованный Департаментом по делам коренных народов Севера и Эвенкийской библиотечной системой. В конкурсе участвовали жители от 7 лет в двух форматах: сольное выступление и семейное творчество. Они декламировали стихи, создавали театральные постановки и сцены по мотивам",
+    "title": "Чтобы мечты детей сбывались Руководители Эвенкии присоединились к Всероссийской акции «Елка желаний». В акции участвуют дети, которым особенно нужна поддержка - подопечные Комплекс",
+    "desc": "Чтобы мечты детей сбывались Руководители Эвенкии присоединились к Всероссийской акции «Елка желаний». В акции участвуют дети, которым особенно нужна поддержка - подопечные Комплексного центра социального обслуживания населения. Желания ребят были написаны на игрушках,которые украсили новогоднюю ёлку центра. Глава Эвенкийского муниципального округа Андрей Гаюльский снял с ёлки игрушку с желанием Александра — мальчик м",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/evenkya_life/13851",
+    "image": "https://cdn4.telesco.pe/file/uOQy-Y_9IAmBrQmicOw6v4vujEsiFo554Tb-LR9wZTkWZ3xQLivIbjRv9SwjMGPLgncVN7F1DXPwPEWpraWJR8TMwvG-2EeFnPgTZcIU4G3i5-PxrKMtxA4GtKiaB2zvOm3jGQj7QWQO-XNvIGTJYW4hcBjeSDJ00MuO6jfw2FIDUNysivRfK-uMQTnA309sVOrAqHC-EXazXheEaglMn8R4P4TiYSfRP3eoXmlpn0bWOwRwZyqdKSSYyyJXb9foUjmcCFukRux2YcXwmOmgJ8SOvf8YD_6x1nxegTxKpOkI4QdHC6cPktdeGHbR22_313veyiZUSgqCLMgrjzCTmQ.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-12-14",
+    "source": "amurmedia.ru",
+    "title": "Аварийную бригаду из Хабаровска направили в Охотск для ремонта котельной",
+    "desc": "Аварийная бригада из Хабаровска направлена в Охотск для ремонта котельной МКУ 10,5 МВт. Подробности ликвидации аварии и проверки хода работ замминистра ЖКХ края.",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13855",
-    "image": "https://cdn4.telesco.pe/file/T0kVT7nER8Q5brJaji7z5vFnOa4aNrP04U6p_b_28_HhnLuJSowGQF0fwUoOnCT7ZdMO8POlQw8iZzxk7mpaFl9mYtY9Jqla2ZgIxwjUibz_7Ei6QQAPzhorRC5aiLoHLUnCxAfK0MTsrmrwJknzELwOg1VObfKuMj2Jh4tQsJSnWs3IRngmYVASSXFQifnCqhLsxZrx6kfrVXVQbsdYNASao5rhln0YqIgtSsIhADka_c3HWFQyosYFx0i1X2w47wEUzF8XbAMH8DKRhMA0RuN1G_5HTUT6Uyl5fS1MaPlB9Ec-yG5932iXY14nzgxmixta297Y53ROCIwliIjysA.jpg"
+    "link": "https://amurmedia.ru/news/2711944"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-26",
+    "source": "Бирария · Telegram",
+    "title": "Итоги 2026 года: два Этнофеста «Бирария», одна большая семья! Уходящий год стал особенным для нашей команды. Впервые за историю «Бирарии» мы провели сразу два этнофестиваля в разны",
+    "desc": "Итоги 2026 года: два Этнофеста «Бирария», одна большая семья! Уходящий год стал особенным для нашей команды. Впервые за историю «Бирарии» мы провели сразу два этнофестиваля в разных уголках Еврейской автономной области, которые суммарно собрали более 3 000 участников. III Этнофест «Бирария» в Долине тигров В 20 июне мы вновь встретились на берегу реки Биры, среди живописных сопок Малого Хингана в посёлке Теплоозёрск.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4558",
+    "image": "https://cdn4.telesco.pe/file/j65QBZ7cXC8PSzqSYHknwe_b-3ci2JF4mNH94L5ZJkWTyNHoFG6RVFz3l6EvFwNSyaqUneskR3zrTXfZ_2iwH9N9gddw5pgUYOnho3Q1gVb2OKhoKER2BJSJ0EMDKHzTstwYCPJ2rNLTyN3yZJbzcINmQ2dR3pjMcIpVlN6eWtXXEhPgB9bBqpmin9Mqa5tfVhSXs0df7HqXCkBM7Yh83xEoSPBk6oTBWo3QTZYy6lXo0zg8QyLRPAftDYwV9Kq-3a2P5CKizhKeutlWbQ2N6qJfaBkVvdP_9v21nkWrZN1rLE9RTaN_MUNt972MSERnUiHtMN-bh9aQY2PZiKsjEw.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-27",
+    "source": "livebir.ru",
+    "title": "Туризм в ЕАО набирает обороты: Губернатор Мария Костюк отметила вклад «Бирарии»",
+    "desc": "На прямой линии губернатор ЕАО Мария Костюк ответила на несколько десятков вопросов, и одна из актуальных тем – развитие туризма в регионе. Особенно приятно, что в своем выступлении глава региона отметила проект \"Бирария",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://livebir.ru/turizm-v-eao-nabiraet-oboroty-gubernator-mariia-kostiuk-otmetila-vklad-birarii"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-12-24",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Её голос невозможно забыть. 90 лет исполнилось автору и ведущей эвенкийской радиопрограммы «Биракан»",
+    "desc": "С 1994 года автором и редактором передачи «Биракан» Радио Бурятии была Зинаида Романовна Делбонова",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://arun-rb.ru/eyo-golos-nevozmozhno-zabyit-90-let-ispolnilos-avtoru-i-vedushhej-evenkijskoj-radioprogrammyi-birakan.html"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-17",
+    "source": "Арктический обозреватель",
+    "title": "Северный завоз в Арктику: Кабмин пополнил реестр грузов первой категории - Арктический обозреватель",
+    "desc": "Северный завоз в Арктику: Кабмин пополнил реестр грузов первой категории Арктический обозреватель",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9USm16S25JZllOeEdvVmw3YnZSdzhsX2ROclowaEJ5UkliN2Jyc3lHR2pFcC1HQ19TRjlrRndn?oc=5"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-23",
+    "source": "Таймырский телеграф",
+    "title": "В Таймырском колледже назвали лучших молодых оленеводов - Таймырский телеграф",
+    "desc": "В Таймырском колледже назвали лучших молодых оленеводов Таймырский телеграф",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdUNKWVN2NGJldUVRQWYxZWQ0VkdxLXlxT05aa0NyVFotc3A3aC1VVWNnWmtaMFdMZU5KSVRRdkZJdVcxRjVmYjZrSEVQVFZPVjFoazhoSFJMLXlmZWx5Q1lWSXZyTU8xeVh2akRvRDFQNXBoeVpvUE5idlJkRHhkNkVRaHpKbnV2bHQ5U2ZNRHI0b1U?oc=5"
   },
   {
     "region": "Якутия",
@@ -4194,25 +4285,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/qdPc4jvzF5S28ZWL02x2vXuzbnTkOcrt1N5ms6g7hH060uOJdXXF4jhH3en4Qu8cp_S5jc7QBCyH7W1Pfdai3-XGbv8zEv0oZJN6yzUAdL4RnVLZ0XTdxjm1ABfjzueDUHUfbsccvkm83ss33SGdOAAnOb0Dhn9apLrQdbb0hL7KoFZ2bAwGhy6N9dFrMFZzFi5Pu5aqVCfgjN65GyLO1NFLRl6164exO4TBqmBF8U2nk1FxoYwRsYyc2XimlCOZYQ473M0mCTUCXEOJ_uWSjo1HqXKYp9pNcG2e7TldUQT6Sj5jvoSabNbNZOCSQJ5bkWg1H16MDmhekOwZneli8g.jpg"
   },
   {
-    "region": "Хабаровский край",
-    "date": "2026-12-06",
-    "source": "amurmedia.ru",
-    "title": "Правила промысла волосатого краба, судака и симы изменят в Хабаровском крае",
-    "desc": "В Хабаровском крае расширят возможности рыболовства. Росрыболовство утвердило новые правила добычи симы, судака и волосатого краба. Подробности изменений и сроки.",
+    "region": "Общие новости",
+    "date": "2026-10-14",
+    "source": "prospect.com.ru",
+    "title": "В России приняли закон о северном завозе. Что в нём предусмотрели - prospect.com.ru",
+    "desc": "В России приняли закон о северном завозе. Что в нём предусмотрели prospect.com.ru",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://amurmedia.ru/news/2704209"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-25",
-    "source": "Бирария · Telegram",
-    "title": "Не знаешь, куда сходить в Биробиджане? КТЦ «Бирария» приглашает на Дни открытых дверей 4 и 5 января В новогодние праздники культурно‑туристический центр «Бирария» в Биробиджане отк",
-    "desc": "Не знаешь, куда сходить в Биробиджане? КТЦ «Бирария» приглашает на Дни открытых дверей 4 и 5 января В новогодние праздники культурно‑туристический центр «Бирария» в Биробиджане открывает свои двери для всех желающих! 4 и 5 января мы приглашаем жителей и гостей города на бесплатные экскурсии по экспозиции проекта «Хранители древностей Бирарии». Это уникальная возможность в праздничные дни увидеть более 300 подлинных а",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4536",
-    "image": "https://cdn4.telesco.pe/file/DzWBzU0spKdT43zyAKIt-cAXW-cA0HPtxhheUdk56xpTh6aV3VJ4xUGw7fP6vYDC4oWR6aY6xCkDfYExz74YxVMf5Yjwr-K0tD4AO8kAl3D61myg7Ib7gnve91pF7amWJuwxLLvyFXlEG-bVghQAxGdrZXDsJaK0exefaDRZMC7kuLwlMxqC66Rkp1Szctg5jU4O_niEahSw7BqABJoI18wrigkrfBQ_geKUGnfrg0Q9deGZpHLIgs81_5rD_eevii2MKqw2Z3_7128Odmgkn6GIqQRp0hZvCviZEDdgszhnippMW4yg1SP8oFDz0BIBUlxtoydgRAfmRTDOdAsYJA.jpg"
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0JraVJrblAzZDE2N19aZXdfLVQxYkwxRWN5Uk5DTWZaWFlJdlotWEVBZjk3eklJUXFoZ0RHV0ZYUFlQU1V5Ym9tZXNfdzBEcHRWZVU1b2RycTI5a0poNjhBR01MMVVDWjF6YVNOMGhNMEI3emE3bFlUZ2F6UFBERmZTeTU3alhsWWk0c2M2VGJWRWo1ZE53c0NsVUlleGp4UDBWNzc5TnVEYV9u?oc=5"
   },
   {
     "region": "Зарубежные источники",
@@ -4236,14 +4316,14 @@ window.newsStories=[
     "link": "https://ethnoinfo.ru/etnodajdzhest-ot-dolganskoj-legendy-v-yakutii-do-ramayany-na-andamanskih-ostrovah-glavnoe-na-4-dekabrya-2026-goda"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-23",
-    "source": "livebir.ru",
-    "title": "Бренд «Бирария» из ЕАО второй год подряд вошел в полуфинал Российской премии креативных индустрий",
-    "desc": "В число полуфиналистов престижной федеральной награды в специальной номинации «Креативный код наследия» (при поддержке ПАО «Газпром») вошел дальневосточный культурно-туристический бренд «Бирария»",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://livebir.ru/brend-birariia-iz-eao-vtoroi-god-podriad-voshel-v-polufinal-rossiiskoi-premii-kreativnykh-industrii"
+    "region": "Общие новости",
+    "date": "2026-12-24",
+    "source": "RUTUBE",
+    "title": "#БАКАЛДЫН-2021 - RUTUBE",
+    "desc": "#БАКАЛДЫН-2021 RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pb0ZURTVWU2hnREg2VExwSlA0Und4TlctYXFubGlXT2JEUEEtUS1MMVB3N0huYUREc1ZjWmlKMTQ0QjdtVS12N0wxamFycDJqUWNnY2ZsRjZ6Z0hhQjFxeGdsc3h2NEpU?oc=5"
   },
   {
     "region": "Якутия",
@@ -4307,6 +4387,26 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSDZnNTV2bWhjN0wwUVNXSEV3UWdNNG9tUGVLZk5XakVtdnk5ZGRPd1dFVlJkWFZvbUhZTlp6ZnMxaVNHeGxfY3R1MkdCWHd5V19BdVNxMVZvMjNaVXNMWnpoOEc2dDVWcDFuY3Rya0E0RGVPZ0sxaFBYT2IyOWZmaWZDMnFoQQ?oc=5"
   },
   {
+    "region": "Общие новости",
+    "date": "2026-11-27",
+    "source": "news.kmnsoyuz.ru",
+    "title": "На Таймыре запустили мобильный цех по переработке оленины, рыбы и дикоросов",
+    "desc": "Ключевая особенность комплекса – мобильность. Модули с оборудованием для приемки, переработки, хранения и упаковки можно перемещать непосредственно к местам кочевий оленеводов и ведения традиционного промысла. The post На Таймыре запустили мобильный цех по переработке оленины, рыбы и дикоросов appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.kmnsoyuz.ru/news/54624"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-13",
+    "source": "Одноклассники",
+    "title": "В Приамурье хотят внедрить новые форматы изучения эвенкийского языка. - Одноклассники",
+    "desc": "В Приамурье хотят внедрить новые форматы изучения эвенкийского языка. Одноклассники",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qUFY4RTlBc3hMSXh4NWZzTmtJYTkyWDltNjhncUZNUkE4dEFDNVNWdlEyNHRQSUlWV2NYYTd0NnZBUExaRC1aV29pOVVlcGptVjJzSmFKME5JMWpCWlYtV052MHptQTg?oc=5"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-10-28",
     "source": "chita.ru",
@@ -4315,36 +4415,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://www.chita.ru/text/animals/2026/10/28/76727293"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-21",
-    "source": "RUTUBE",
-    "title": "ЧЕГО СТОИТ ОПАСАТЬСЯ В БЕСКРАЙНИХ ЛЕСАХ СИБИРИ? Пять загадочных таёжных историй от эвенков - RUTUBE",
-    "desc": "ЧЕГО СТОИТ ОПАСАТЬСЯ В БЕСКРАЙНИХ ЛЕСАХ СИБИРИ? Пять загадочных таёжных историй от эвенков RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96X0J0eTJoMFBISkZMbWZfNW5OVkxMNUR6TlFnN2huWW50bC1BMEluemxlTXNWeURja05reEtVZkt3eHI0NTNmWlJ4Tkg0SzB1bHA1ZUtFYVJHUkV4di1kUnVUcTF0aDVY?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-12-05",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Член Общественной палаты Бурятии - о фестивале имени Гончикова - 2026",
-    "desc": "Дарья Берелтуева делится впечатлениями о мероприятии",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/chlen-obshhestvennoj-palatyi-buryatii-o-festivale-imeni-gonchikova-2026.html"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-11-26",
-    "source": "news.kmnsoyuz.ru",
-    "title": "Бакалдын в Иенгре признан лучшим туристическим событием страны",
-    "desc": "Гран-при общенационального финала международной премии Russian Event Awards в Ярославле национальный эвенкийский праздник получил в номинации «Лучшее туристическое событие, посвящённое Году единства народов России». The post Бакалдын в Иенгре признан лучшим туристическим событием страны appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54615"
   },
   {
     "region": "Якутия",
@@ -4367,16 +4437,6 @@ window.newsStories=[
     "link": "https://ampravda.ru/2026/11/10/do-38-tonny-meda-za-sezon-pcelovod-iz-bureiskogo-okruga-otkryl-paseku-na-dalnevostocnom-gektare"
   },
   {
-    "region": "Красноярский край",
-    "date": "2026-10-30",
-    "source": "Таймырский телеграф",
-    "title": "Грантовый проект «Аюкан» помогает сохранить эвенкийскую культуру и приобщить к ней детей Ванавары - Таймырский телеграф",
-    "desc": "Грантовый проект «Аюкан» помогает сохранить эвенкийскую культуру и приобщить к ней детей Ванавары Таймырский телеграф",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSW10TDlsNTNpUDNCNVk2TDZhTkoyalgteXdCZ0Q5OTNGSVlxdGNraHZpOU1BaWQtNE84WnJ0cDVYOUJYbFA5dzcyX3NvcjJqYUlKczg0MEZRMXZJSk5TUG9VWkFRUHRGTTNEN0lUVnc0V1ZfUkViQVhWakNzLTRobG5rMndJOWtrZUw3YkpydTFCVzFyOWEwMUFwV0ZVZGdaVHpheUpsd05QLWdfQUZzZkRRdmgtRm9mZjBTVHExOXcyaHNWQWc?oc=5"
-  },
-  {
     "region": "Хабаровский край",
     "date": "2026-10-09",
     "source": "PROKHAB.RU",
@@ -4385,16 +4445,6 @@ window.newsStories=[
     "tags": "региональный контекст север традиционные промыслы",
     "relevance": "context",
     "link": "https://prokhab.ru/brakoner-pod-maskoj-obshhiny-v-habarovskom-krae-peresmatrivayut-pravila-tradiczionnogo-rybolovstva/"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-10-06",
-    "source": "prospect.com.ru",
-    "title": "В Якутии распорядились устранить задержки при доставке жизнеобеспечивающих грузов - prospect.com.ru",
-    "desc": "В Якутии распорядились устранить задержки при доставке жизнеобеспечивающих грузов prospect.com.ru",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaU5OMV9RaWMzSmhUdzhvUE1tOTFkajk1d0hBaF9HbUtBVzNzYUNCZnZna3ZpUVp1bGhaOTJJT0trYm5zVGEtWm9GWnB2dnRFeHBSSWRVejlJOUtqcDAyN0tlM2RSb3E4T1ZwdG9ZWUtST25MVkVQQVkwbDk5aGtXenJYVE1pc1lIV3NSZ2doUXRvYjJ2TEkxQ0ZlVnI4SHZmZE5wTXZ1LVhzYVBjaENkQk5SNWVJX2ZvY0JsOFRfRllkUXRXS0E?oc=5"
   },
   {
     "region": "Красноярский край",
@@ -4488,16 +4538,6 @@ window.newsStories=[
     "link": "https://interfax.ru/russia/1122391"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-12",
-    "source": "Одноклассники",
-    "title": "Пять интересных фактов об эвенках — древнем народе Сибири. - Одноклассники",
-    "desc": "Пять интересных фактов об эвенках — древнем народе Сибири. Одноклассники",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzMjBZdzYxbzZ4bWdhTDdyTTVNLV91ejdvd1VVMFBRM0N0b3g1R0NPV2U1OFBTZHN5Q3NKc09WbTZvcEFXNF91SldITHJaMjBXczZSV2tnLVlIam1oZTR6eWhBSmtQWDQ?oc=5"
-  },
-  {
     "region": "Якутия",
     "date": "2026-10-11",
     "source": "YakutiaMedia",
@@ -4537,15 +4577,66 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTExhWDhxNGpaYlltUUlLaTB6TW9LcGMwS1dXNFZlU0ZHaHVwbHFZa1BDTG15SGs5S1RtbDFBdDg3ZDJNalpJTEY0TjlRcVZtTHVKQTJidXVibElOVV9RWGUwM1hpX0l2UE5jNkxVTGtpZDhGeFNnQjBqeHZPVmJodE4xV1JxV2JfWG5HUlQ4WXJIem9RQmVyRjI5VUpGU1hha1o3RWhrTEN6NjRoQk9BbUF3cmx1OUw0dlZQcGk5QlFxbjAxTTU4?oc=5"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-25",
+    "region": "Красноярский край",
+    "date": "2026-12-26",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Редакционная елка украшена игрушками, сделанными детьми Мы подвели итоги нашего конкурса «Елочные игрушки маленьких мастеров», который был объявлен в начале декабря. Каждый день к",
-    "desc": "Редакционная елка украшена игрушками, сделанными детьми Мы подвели итоги нашего конкурса «Елочные игрушки маленьких мастеров», который был объявлен в начале декабря. Каждый день к нам в редакцию ребята приносили свои замечательные работы. Поступило около 100 новогодних поделок Итак, называем победителей! Номинация «В гостях у редакции»: • «Путешествие овечки на воздушном шаре ЭЖ», Михаил Маймага, 10 лет, Тура • «Корр",
+    "title": "Подведены итоги окружного видеоконкурса, посвященного 100-летию Николая Оёгира В Эвенкийском округе завершился конкурс «Оставляя метки на пути…», организованный Департаментом по де",
+    "desc": "Подведены итоги окружного видеоконкурса, посвященного 100-летию Николая Оёгира В Эвенкийском округе завершился конкурс «Оставляя метки на пути…», организованный Департаментом по делам коренных народов Севера и Эвенкийской библиотечной системой. В конкурсе участвовали жители от 7 лет в двух форматах: сольное выступление и семейное творчество. Они декламировали стихи, создавали театральные постановки и сцены по мотивам",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13841",
-    "image": "https://cdn4.telesco.pe/file/uOQy-Y_9IAmBrQmicOw6v4vujEsiFo554Tb-LR9wZTkWZ3xQLivIbjRv9SwjMGPLgncVN7F1DXPwPEWpraWJR8TMwvG-2EeFnPgTZcIU4G3i5-PxrKMtxA4GtKiaB2zvOm3jGQj7QWQO-XNvIGTJYW4hcBjeSDJ00MuO6jfw2FIDUNysivRfK-uMQTnA309sVOrAqHC-EXazXheEaglMn8R4P4TiYSfRP3eoXmlpn0bWOwRwZyqdKSSYyyJXb9foUjmcCFukRux2YcXwmOmgJ8SOvf8YD_6x1nxegTxKpOkI4QdHC6cPktdeGHbR22_313veyiZUSgqCLMgrjzCTmQ.jpg"
+    "link": "https://t.me/evenkya_life/13855",
+    "image": "https://cdn4.telesco.pe/file/T0kVT7nER8Q5brJaji7z5vFnOa4aNrP04U6p_b_28_HhnLuJSowGQF0fwUoOnCT7ZdMO8POlQw8iZzxk7mpaFl9mYtY9Jqla2ZgIxwjUibz_7Ei6QQAPzhorRC5aiLoHLUnCxAfK0MTsrmrwJknzELwOg1VObfKuMj2Jh4tQsJSnWs3IRngmYVASSXFQifnCqhLsxZrx6kfrVXVQbsdYNASao5rhln0YqIgtSsIhADka_c3HWFQyosYFx0i1X2w47wEUzF8XbAMH8DKRhMA0RuN1G_5HTUT6Uyl5fS1MaPlB9Ec-yG5932iXY14nzgxmixta297Y53ROCIwliIjysA.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-12-06",
+    "source": "amurmedia.ru",
+    "title": "Правила промысла волосатого краба, судака и симы изменят в Хабаровском крае",
+    "desc": "В Хабаровском крае расширят возможности рыболовства. Росрыболовство утвердило новые правила добычи симы, судака и волосатого краба. Подробности изменений и сроки.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2704209"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-25",
+    "source": "Бирария · Telegram",
+    "title": "Не знаешь, куда сходить в Биробиджане? КТЦ «Бирария» приглашает на Дни открытых дверей 4 и 5 января В новогодние праздники культурно‑туристический центр «Бирария» в Биробиджане отк",
+    "desc": "Не знаешь, куда сходить в Биробиджане? КТЦ «Бирария» приглашает на Дни открытых дверей 4 и 5 января В новогодние праздники культурно‑туристический центр «Бирария» в Биробиджане открывает свои двери для всех желающих! 4 и 5 января мы приглашаем жителей и гостей города на бесплатные экскурсии по экспозиции проекта «Хранители древностей Бирарии». Это уникальная возможность в праздничные дни увидеть более 300 подлинных а",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4536",
+    "image": "https://cdn4.telesco.pe/file/DzWBzU0spKdT43zyAKIt-cAXW-cA0HPtxhheUdk56xpTh6aV3VJ4xUGw7fP6vYDC4oWR6aY6xCkDfYExz74YxVMf5Yjwr-K0tD4AO8kAl3D61myg7Ib7gnve91pF7amWJuwxLLvyFXlEG-bVghQAxGdrZXDsJaK0exefaDRZMC7kuLwlMxqC66Rkp1Szctg5jU4O_niEahSw7BqABJoI18wrigkrfBQ_geKUGnfrg0Q9deGZpHLIgs81_5rD_eevii2MKqw2Z3_7128Odmgkn6GIqQRp0hZvCviZEDdgszhnippMW4yg1SP8oFDz0BIBUlxtoydgRAfmRTDOdAsYJA.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-23",
+    "source": "livebir.ru",
+    "title": "Бренд «Бирария» из ЕАО второй год подряд вошел в полуфинал Российской премии креативных индустрий",
+    "desc": "В число полуфиналистов престижной федеральной награды в специальной номинации «Креативный код наследия» (при поддержке ПАО «Газпром») вошел дальневосточный культурно-туристический бренд «Бирария»",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://livebir.ru/brend-birariia-iz-eao-vtoroi-god-podriad-voshel-v-polufinal-rossiiskoi-premii-kreativnykh-industrii"
+  },
+  {
+    "region": "Забайкальский край",
+    "date": "2026-12-24",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Эпизоды фестиваля эвенкийской культуры им. В.С. Гончикова - 2026",
+    "desc": "Здесь собраны наиболее яркие моменты заключительного гала-концерта, где выступали исполнители и творческие коллективы эвенков со всех регионов России.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/epizodyi-festivalya-evenkijskoj-kulturyi-im-vs-gonchikova-2026.html"
+  },
+  {
+    "region": "Красноярский край",
+    "date": "2026-10-30",
+    "source": "Таймырский телеграф",
+    "title": "Грантовый проект «Аюкан» помогает сохранить эвенкийскую культуру и приобщить к ней детей Ванавары - Таймырский телеграф",
+    "desc": "Грантовый проект «Аюкан» помогает сохранить эвенкийскую культуру и приобщить к ней детей Ванавары Таймырский телеграф",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSW10TDlsNTNpUDNCNVk2TDZhTkoyalgteXdCZ0Q5OTNGSVlxdGNraHZpOU1BaWQtNE84WnJ0cDVYOUJYbFA5dzcyX3NvcjJqYUlKczg0MEZRMXZJSk5TUG9VWkFRUHRGTTNEN0lUVnc0V1ZfUkViQVhWakNzLTRobG5rMndJOWtrZUw3YkpydTFCVzFyOWEwMUFwV0ZVZGdaVHpheUpsd05QLWdfQUZzZkRRdmgtRm9mZjBTVHExOXcyaHNWQWc?oc=5"
   },
   {
     "region": "Якутия",
@@ -4569,25 +4660,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/eum3p4Lfo7GUeCBRm5VF2LWmLr82FY8cjJppMxAPEUirZyRzUl-t2enBqKT9_MSDgeBcLE5oAJcvfDYGsM58A6JET_rm5Skq6Dlr9SHXSD78it5Oc70wyRwD-mu_a4wfYlE1NYZxr1khlLqdS_zvfh6M8fTwRLtanKw1ShsE9spGY4RogG090hY9ahffsjSOKEOy58Dio30FR7wnYX0IfSbcBCiORXJwhzYVc-pmj5FpSak6RItGIa6J3cyB1w7cH10U6NBBG87L5Oigr_ZjzgNW10L3z_UvDIPWQaAKCUB_ya8Jdu_RI2q_pXk31AB9PtO1kYQcANdur6LZOVVzFw.jpg"
   },
   {
-    "region": "Хабаровский край",
-    "date": "2026-12-03",
-    "source": "amurmedia.ru",
-    "title": "Тайны дальневосточной флоры раскрыли на выставке \"Ботанический перекресток\" в Хабаровске",
-    "desc": "Экспозиция музея Гродекова объединила истории научных экспедиций и знания коренных народов о растительном мире родного края",
+    "region": "Якутия",
+    "date": "2026-10-06",
+    "source": "prospect.com.ru",
+    "title": "В Якутии распорядились устранить задержки при доставке жизнеобеспечивающих грузов - prospect.com.ru",
+    "desc": "В Якутии распорядились устранить задержки при доставке жизнеобеспечивающих грузов prospect.com.ru",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://amurmedia.ru/news/2699869"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-24",
-    "source": "Бирария · Telegram",
-    "title": "«Бирария» получила звание «Признание года» от Центра «Мой бизнес» в ЕАО В Еврейской автономной области подвели «Итоги года 2026» от Центра «Мой бизнес ЕАО» — церемонию, где чествов",
-    "desc": "«Бирария» получила звание «Признание года» от Центра «Мой бизнес» в ЕАО В Еврейской автономной области подвели «Итоги года 2026» от Центра «Мой бизнес ЕАО» — церемонию, где чествовали предпринимателей и команды, которые в течение года создавали новые проекты, развивали локальную экономику и вдохновляли других. Звание «Признание года» в этом году получил культурно-туристический бренд «Бирария». Награду вручили сооснов",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4535",
-    "image": "https://cdn4.telesco.pe/file/LrfWqrdlI10PhdmRSKK06WmP2sPrThwDgKp9qsNAq0Zn0Xt5jFOI7yqEzVNzaG94-3VzIU6bV03M8zSCThcylLxxLZCWHkO3VT3tFcR1RQ9DIGd6W-9Xm7lPjicoarvlGMEvYAPjtw2vRnjI2PURukX4sBsfM7y0zm64ICsPp5p7W0bg08N0HTfsJFZdsxBECSo-qt_9InGN-NLeoy8cP02coXx-gcUn51-NPN_QY38xjArPSX9uY4aAp1TX52gQXXXw9UHQpXK3_kEaRy-fgdTlsvpOJQeUMiQBjd9yuMsx52tlUf_BGHqtYE4B5twxCDzIZX0XYg-KmK318l5iwQ.jpg"
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaU5OMV9RaWMzSmhUdzhvUE1tOTFkajk1d0hBaF9HbUtBVzNzYUNCZnZna3ZpUVp1bGhaOTJJT0trYm5zVGEtWm9GWnB2dnRFeHBSSWRVejlJOUtqcDAyN0tlM2RSb3E4T1ZwdG9ZWUtST25MVkVQQVkwbDk5aGtXenJYVE1pc1lIV3NSZ2doUXRvYjJ2TEkxQ0ZlVnI4SHZmZE5wTXZ1LVhzYVBjaENkQk5SNWVJX2ZvY0JsOFRfRllkUXRXS0E?oc=5"
   },
   {
     "region": "Зарубежные источники",
@@ -4611,14 +4691,14 @@ window.newsStories=[
     "link": "https://ethnoinfo.ru/narody-kaspiya-kto-zhivyot-u-vody-kotoraya-uhodit"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-04",
-    "source": "livebir.ru",
-    "title": "В День народного единства — по следам бираров: первый зимний поход на Тигриную сопку",
-    "desc": "Сегодня, 4 ноября, в День народного единства, по новой экотропе «По следам бираров на Тигриную сопку» (6+) прошел праздничный поход. В нем приняли участие 30 человек — туристы из Биробиджана",
+    "region": "Общие новости",
+    "date": "2026-12-21",
+    "source": "RUTUBE",
+    "title": "ЧЕГО СТОИТ ОПАСАТЬСЯ В БЕСКРАЙНИХ ЛЕСАХ СИБИРИ? Пять загадочных таёжных историй от эвенков - RUTUBE",
+    "desc": "ЧЕГО СТОИТ ОПАСАТЬСЯ В БЕСКРАЙНИХ ЛЕСАХ СИБИРИ? Пять загадочных таёжных историй от эвенков RUTUBE",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://livebir.ru/v-den-narodnogo-edinstva-po-sledam-birarov-pervyi-zimnii-pokhod-na-tigrinuiu-sopku"
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96X0J0eTJoMFBISkZMbWZfNW5OVkxMNUR6TlFnN2huWW50bC1BMEluemxlTXNWeURja05reEtVZkt3eHI0NTNmWlJ4Tkg0SzB1bHA1ZUtFYVJHUkV4di1kUnVUcTF0aDVY?oc=5"
   },
   {
     "region": "Якутия",
@@ -4682,6 +4762,26 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVXpnUWlhSGdBNjZCckI3cVJ2RlpWSFRnZEdoWHdIUC1ocmZQcjZ1Mnc4LU9xaW93RUlySkRQVjdwYkZtMG1GeU95Vm9iUlNjRVRMWXZ2VG1NT0tHcG1aV0o1N2hvRzlESkMtTHk0Mi1wRjlRMmhZWm90YnplMTk2MkY3LUJpVkxyNENOZkRR?oc=5"
   },
   {
+    "region": "Якутия",
+    "date": "2026-11-26",
+    "source": "news.kmnsoyuz.ru",
+    "title": "Бакалдын в Иенгре признан лучшим туристическим событием страны",
+    "desc": "Гран-при общенационального финала международной премии Russian Event Awards в Ярославле национальный эвенкийский праздник получил в номинации «Лучшее туристическое событие, посвящённое Году единства народов России». The post Бакалдын в Иенгре признан лучшим туристическим событием страны appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.kmnsoyuz.ru/news/54615"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-12",
+    "source": "Одноклассники",
+    "title": "Пять интересных фактов об эвенках — древнем народе Сибири. - Одноклассники",
+    "desc": "Пять интересных фактов об эвенках — древнем народе Сибири. Одноклассники",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzMjBZdzYxbzZ4bWdhTDdyTTVNLV91ejdvd1VVMFBRM0N0b3g1R0NPV2U1OFBTZHN5Q3NKc09WbTZvcEFXNF91SldITHJaMjBXczZSV2tnLVlIam1oZTR6eWhBSmtQWDQ?oc=5"
+  },
+  {
     "region": "Приморский край",
     "date": "2026-10-20",
     "source": "chita.ru",
@@ -4690,36 +4790,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://www.chita.ru/text/animals/2026/10/20/76708264"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-19",
-    "source": "RUTUBE",
-    "title": "Аристократами Сибири Эвенки #народ #сибирь #тундра #шаманы #эвенки #религия #традиции #мир #история - RUTUBE",
-    "desc": "Аристократами Сибири Эвенки #народ #сибирь #тундра #шаманы #эвенки #религия #традиции #мир #история RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWlZoZzFocE9scjYwU2R6V2RGZWxxUmZsU3lUSE1hVmJBUkdTU3ZrSmZUcTJSMmpsYUZET1pPcDJMS3pMWUpKMUZ1U2RZVW5hdTZDdFk2M3ROaWlCaVZEby1pOFlPTUxR?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-04",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Певец Ян Соловьёв - о фестивале эвенкийской культуры имени Гончикова",
-    "desc": "Один из победителей фестиваля - сольный певец, участник ансамбля \"Гулувун\" и лидер проекта \"Янгукан\" делится впечатлениями",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/pevecz-yan-solovyov-o-festivale-evenkijskoj-kulturyi-imeni-gonchikova.html"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-11-25",
-    "source": "news.kmnsoyuz.ru",
-    "title": "Эвенкийские оленеводы покажут мастер-класс по плетению маута",
-    "desc": "В Нерюнгринском районе Якутии с 24 по 26 ноября работает съёмочная группа проекта «7 народов – 7 мастеров: Наследие традиций», поддержанного Президентским фондом культурных инициатив. Сейчас экспедиция находится на середине своего маршрута. The post Эвенкийские оленеводы покажут мастер-класс по плетению маута appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54584"
   },
   {
     "region": "Якутия",
@@ -4740,16 +4810,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ampravda.ru/2026/10/13/socialnye-proekty-i-perspektivy-gruzovyx-perevozok-glava-priamuria-vstretilsia-s-nacalnikom-zabzd"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-28",
-    "source": "Таймырский телеграф",
-    "title": "Перевыпас северных оленей грозит истощением пастбищ Арктики - Таймырский телеграф",
-    "desc": "Перевыпас северных оленей грозит истощением пастбищ Арктики Таймырский телеграф",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRnNhYnlmTDRfZFJzMjd2b3Y4UWMxMC1zMFJrRlpodkNzbTNXcVlFNUs4N1dmWlktNkNrUE9kczJOejJpelN1cVlZTEpYeU5rR1ZRQkxOa2NCODkzMmZhUHBNaHU5bEF2OEx5MW5oV1lGaWQ1ckZFMk1HdEV3dll2RDhYUHRZNGVrRlNvRmp3M2JZdl82Yk1MQmZR?oc=5"
   },
   {
     "region": "Хабаровский край",
@@ -4833,16 +4893,6 @@ window.newsStories=[
     "link": "https://www.interfax.ru/russia/1122160"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-08",
-    "source": "Одноклассники",
-    "title": "Смотрите видео \"Эвенки, оленеводы из Юктэ, великий таежный народ. Фильм Дмитрия Кремнёва\" в ОК. Плеер Видео - Одноклассники",
-    "desc": "Смотрите видео \"Эвенки, оленеводы из Юктэ, великий таежный народ. Фильм Дмитрия Кремнёва\" в ОК. Плеер Видео Одноклассники",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVnNMWEtnZ1FsUUJrc2pSLTgzX1RqN1ZKM01LRm9SbW5jeTNEdm9HSS1DcXZsTmlfbVdoR2ltMXFxMUFKeW9UUTYzTFBoN21IRnJZZWppWFBueDFWNFNwRV9sOUY?oc=5"
-  },
-  {
     "region": "Якутия",
     "date": "2026-10-10",
     "source": "YakutiaMedia",
@@ -4873,15 +4923,66 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSklyNERwbFNTb2NYUkZFT2hHR2h2dzJZdFJPekdKbUw1bF9PbFNyRDVRdHBHSEItZUdWSmtFYTdLRTF1N2RISjZDSmotcWttZTVRcVQ4bHRjS0xHUS1PQURDR0M2QzduWlRYRFh6bXlRQ3lvRGxWVGktdV9xTFNybEpjbHFqRm56a29EcnpRcF9MWlJOcEVZckxTODVVNlliM2c?oc=5"
   },
   {
-    "region": "Красноярский край",
-    "date": "2026-12-24",
+    "region": "Общие новости",
+    "date": "2026-12-25",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Рождественские пряники в подарок Расписные пряники прочно вошли в культуру русского народа. Традиция дарить их на Рождество и Святки, а также Пасху насчитывает уже несколько сотен",
-    "desc": "Рождественские пряники в подарок Расписные пряники прочно вошли в культуру русского народа. Традиция дарить их на Рождество и Святки, а также Пасху насчитывает уже несколько сотен лет. В Архангельской области – пряники в виде животных, а в Вязьме и Туле – с печатным орнаментом и начинкой из варенья. В XII-XXIII вв. в Россию с Востока и Индии стали активно завозить пряности: гвоздику, кардамон, корицу, имбирь, которые",
+    "title": "Редакционная елка украшена игрушками, сделанными детьми Мы подвели итоги нашего конкурса «Елочные игрушки маленьких мастеров», который был объявлен в начале декабря. Каждый день к",
+    "desc": "Редакционная елка украшена игрушками, сделанными детьми Мы подвели итоги нашего конкурса «Елочные игрушки маленьких мастеров», который был объявлен в начале декабря. Каждый день к нам в редакцию ребята приносили свои замечательные работы. Поступило около 100 новогодних поделок Итак, называем победителей! Номинация «В гостях у редакции»: • «Путешествие овечки на воздушном шаре ЭЖ», Михаил Маймага, 10 лет, Тура • «Корр",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13829",
-    "image": "https://cdn4.telesco.pe/file/Od1jFLCo87XCrGR3l7qxU5Y9qaflI850CBuB0pw8yLIxT6ZBaAzp7PYQlDfj36HV8iOkuLlGs92S4g6U7I8ZUngKvYZKtg165428wtygDLPZ1C0bSUhUdyMcCh7hbhQCsxsJX4EEeV_oQ-X05p6FYWlazsGn3ZIvnom1ZyLUpdmB1OFGQ7HVJ6zXjyOY0CuWgWT_SWCLcEr_DnvvuyTVwaZlqBeWigH8EE3nf_z7KoaOZ7kXKq4R0pMSyUIuLzwRNbp5fHGPNglXWR--AJ1Va8uT6VGw2XF6TJTLWmf3LGyR_1yZL_Bc3dQRguRTqvXRSNFT86capfYg286dyzYp1g.jpg"
+    "link": "https://t.me/evenkya_life/13841",
+    "image": "https://cdn4.telesco.pe/file/uOQy-Y_9IAmBrQmicOw6v4vujEsiFo554Tb-LR9wZTkWZ3xQLivIbjRv9SwjMGPLgncVN7F1DXPwPEWpraWJR8TMwvG-2EeFnPgTZcIU4G3i5-PxrKMtxA4GtKiaB2zvOm3jGQj7QWQO-XNvIGTJYW4hcBjeSDJ00MuO6jfw2FIDUNysivRfK-uMQTnA309sVOrAqHC-EXazXheEaglMn8R4P4TiYSfRP3eoXmlpn0bWOwRwZyqdKSSYyyJXb9foUjmcCFukRux2YcXwmOmgJ8SOvf8YD_6x1nxegTxKpOkI4QdHC6cPktdeGHbR22_313veyiZUSgqCLMgrjzCTmQ.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-12-03",
+    "source": "amurmedia.ru",
+    "title": "Тайны дальневосточной флоры раскрыли на выставке \"Ботанический перекресток\" в Хабаровске",
+    "desc": "Экспозиция музея Гродекова объединила истории научных экспедиций и знания коренных народов о растительном мире родного края",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2699869"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-24",
+    "source": "Бирария · Telegram",
+    "title": "«Бирария» получила звание «Признание года» от Центра «Мой бизнес» в ЕАО В Еврейской автономной области подвели «Итоги года 2026» от Центра «Мой бизнес ЕАО» — церемонию, где чествов",
+    "desc": "«Бирария» получила звание «Признание года» от Центра «Мой бизнес» в ЕАО В Еврейской автономной области подвели «Итоги года 2026» от Центра «Мой бизнес ЕАО» — церемонию, где чествовали предпринимателей и команды, которые в течение года создавали новые проекты, развивали локальную экономику и вдохновляли других. Звание «Признание года» в этом году получил культурно-туристический бренд «Бирария». Награду вручили сооснов",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4535",
+    "image": "https://cdn4.telesco.pe/file/LrfWqrdlI10PhdmRSKK06WmP2sPrThwDgKp9qsNAq0Zn0Xt5jFOI7yqEzVNzaG94-3VzIU6bV03M8zSCThcylLxxLZCWHkO3VT3tFcR1RQ9DIGd6W-9Xm7lPjicoarvlGMEvYAPjtw2vRnjI2PURukX4sBsfM7y0zm64ICsPp5p7W0bg08N0HTfsJFZdsxBECSo-qt_9InGN-NLeoy8cP02coXx-gcUn51-NPN_QY38xjArPSX9uY4aAp1TX52gQXXXw9UHQpXK3_kEaRy-fgdTlsvpOJQeUMiQBjd9yuMsx52tlUf_BGHqtYE4B5twxCDzIZX0XYg-KmK318l5iwQ.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-04",
+    "source": "livebir.ru",
+    "title": "В День народного единства — по следам бираров: первый зимний поход на Тигриную сопку",
+    "desc": "Сегодня, 4 ноября, в День народного единства, по новой экотропе «По следам бираров на Тигриную сопку» (6+) прошел праздничный поход. В нем приняли участие 30 человек — туристы из Биробиджана",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://livebir.ru/v-den-narodnogo-edinstva-po-sledam-birarov-pervyi-zimnii-pokhod-na-tigrinuiu-sopku"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-12-11",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Министр культуры Бурятии Соелма Дагаева - о фестивале имени Гончикова",
+    "desc": "Руководитель Министерства культуры Республики Бурятия высоко оценила этнокультурное мероприятие эвенков",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/ministr-kulturyi-buryatii-soelma-dagaeva-o-festivale-imenni-gonchikova.html"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-28",
+    "source": "Таймырский телеграф",
+    "title": "Перевыпас северных оленей грозит истощением пастбищ Арктики - Таймырский телеграф",
+    "desc": "Перевыпас северных оленей грозит истощением пастбищ Арктики Таймырский телеграф",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRnNhYnlmTDRfZFJzMjd2b3Y4UWMxMC1zMFJrRlpodkNzbTNXcVlFNUs4N1dmWlktNkNrUE9kczJOejJpelN1cVlZTEpYeU5rR1ZRQkxOa2NCODkzMmZhUHBNaHU5bEF2OEx5MW5oV1lGaWQ1ckZFMk1HdEV3dll2RDhYUHRZNGVrRlNvRmp3M2JZdl82Yk1MQmZR?oc=5"
   },
   {
     "region": "Якутия",
@@ -4905,27 +5006,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/eum3p4Lfo7GUeCBRm5VF2LWmLr82FY8cjJppMxAPEUirZyRzUl-t2enBqKT9_MSDgeBcLE5oAJcvfDYGsM58A6JET_rm5Skq6Dlr9SHXSD78it5Oc70wyRwD-mu_a4wfYlE1NYZxr1khlLqdS_zvfh6M8fTwRLtanKw1ShsE9spGY4RogG090hY9ahffsjSOKEOy58Dio30FR7wnYX0IfSbcBCiORXJwhzYVc-pmj5FpSak6RItGIa6J3cyB1w7cH10U6NBBG87L5Oigr_ZjzgNW10L3z_UvDIPWQaAKCUB_ya8Jdu_RI2q_pXk31AB9PtO1kYQcANdur6LZOVVzFw.jpg"
   },
   {
-    "region": "Хабаровский край",
-    "date": "2026-11-27",
-    "source": "amurmedia.ru",
-    "title": "В Хабаровске приступили к установке главной новогодней ёлки края",
-    "desc": "Зелёная красавица \"вырастет\" до 18 метров в высоту, традиционно став центральным элементом праздничного оформления новогоднего городка",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2695501"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-24",
-    "source": "Бирария · Telegram",
-    "title": "Более 300 человек уже стали участниками экспозиции «Хранители древностей Бирарии» Экспозиция «Хранители древностей Бирарии» (6+) в культурно‑туристическом центре «Бирария» продолжа",
-    "desc": "Более 300 человек уже стали участниками экспозиции «Хранители древностей Бирарии» Экспозиция «Хранители древностей Бирарии» (6+) в культурно‑туристическом центре «Бирария» продолжает собирать гостей. На сегодняшний день её участниками стали более 300 человек — жителей и гостей Еврейской автономной области, которым удалось своими глазами увидеть подлинные артефакты коренных народов Приамурья. Проект реализуется при по",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4528",
-    "image": "https://cdn4.telesco.pe/file/LrfWqrdlI10PhdmRSKK06WmP2sPrThwDgKp9qsNAq0Zn0Xt5jFOI7yqEzVNzaG94-3VzIU6bV03M8zSCThcylLxxLZCWHkO3VT3tFcR1RQ9DIGd6W-9Xm7lPjicoarvlGMEvYAPjtw2vRnjI2PURukX4sBsfM7y0zm64ICsPp5p7W0bg08N0HTfsJFZdsxBECSo-qt_9InGN-NLeoy8cP02coXx-gcUn51-NPN_QY38xjArPSX9uY4aAp1TX52gQXXXw9UHQpXK3_kEaRy-fgdTlsvpOJQeUMiQBjd9yuMsx52tlUf_BGHqtYE4B5twxCDzIZX0XYg-KmK318l5iwQ.jpg"
-  },
-  {
     "region": "Зарубежные источники",
     "date": "2026-12-23",
     "source": "微博",
@@ -4947,14 +5027,14 @@ window.newsStories=[
     "link": "https://ethnoinfo.ru/pravo-na-zemlyu-kak-pastbishha-protivostoyat-promyshlennym-proektam-v-skandinavii-kanade-i-rossii"
   },
   {
-    "region": "Амурская область",
-    "date": "2026-10-28",
-    "source": "livebir.ru",
-    "title": "Пряжки «амурского типа»: как выглядела мода чжурчжэней XII–XIII веков",
-    "desc": "В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция из 11 бронзовых пряжек поясного набора амурского типа, датируемых XII–XIII веками. Это настоящий индикатор культуры амурских чжурчжэней",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://livebir.ru/priazhki-amurskogo-tipa-kak-vygliadela-moda-chzhurchzhenei-xii-xiii-vekov"
+    "region": "Общие новости",
+    "date": "2026-12-19",
+    "source": "RUTUBE",
+    "title": "Аристократами Сибири Эвенки #народ #сибирь #тундра #шаманы #эвенки #религия #традиции #мир #история - RUTUBE",
+    "desc": "Аристократами Сибири Эвенки #народ #сибирь #тундра #шаманы #эвенки #религия #традиции #мир #история RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWlZoZzFocE9scjYwU2R6V2RGZWxxUmZsU3lUSE1hVmJBUkdTU3ZrSmZUcTJSMmpsYUZET1pPcDJMS3pMWUpKMUZ1U2RZVW5hdTZDdFk2M3ROaWlCaVZEby1pOFlPTUxR?oc=5"
   },
   {
     "region": "Общие новости",
@@ -5018,34 +5098,24 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmNwenFPeFgybVZ3ZnNmeUpzVlh5bGYxT1ZiUEVCRlJkdWR1TmN1ZjBLUl9KREpfWlc1TVhpaENpNE4ybm9pbFB1YmlQRkd5QmRkUEgweFFUcU11ZEZvOEUyY2ppTFNuZkR0Q3BWVWlULVFSTmF6WVk1dDFhTktXZjQ1WWRrVkwwSjhfWFJB?oc=5"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-18",
-    "source": "RUTUBE",
-    "title": "Как Эвенки Гнали ЛОСЯ Три Дня по Насту БЕЗ РУЖЬЯ И СОБАК - RUTUBE",
-    "desc": "Как Эвенки Гнали ЛОСЯ Три Дня по Насту БЕЗ РУЖЬЯ И СОБАК RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83VkF1Rk1UcmFGdjYyOEZKalRnNE00bk5WRUYxUUFwbnBQdVd2dTVMVU9JRWR5MUxzdTZVd0I3RFFlSnFRWndPRkItaVpBbktpQkROcEhpbjltNmZ0d0RVeGJfb2I4Yl9X?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-12-04",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Сюжет телеканала БГТРК о XII фестивале эвенкийской культуры имени Виктора Гончикова",
-    "desc": "Зрителям представили национальные танцы, песни и декоративно-прикладное искусство артистов и мастеров из Бурятии и других регионов",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/syuzhet-telekanala-bgtrk-o-xii-festivale-evenkijskoj-kulturyi-imeni-viktora-gonchikova.html"
-  },
-  {
-    "region": "Красноярский край",
-    "date": "2026-11-20",
+    "region": "Якутия",
+    "date": "2026-11-25",
     "source": "news.kmnsoyuz.ru",
-    "title": "В Красноярском крае продолжается поддержка оленеводов и промысловиков",
-    "desc": "Мера поддержки распространяется на представителей коренных малочисленных народов Таймыра, Эвенкии и Туруханского округа, которые занимаются оленеводством, промысловой охотой или рыболовством, нуждаются в улучшении жилищных условий и имеют земельный участок. The post В Красноярском крае продолжается поддержка оленеводов и промысловиков appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/54548"
+    "title": "Эвенкийские оленеводы покажут мастер-класс по плетению маута",
+    "desc": "В Нерюнгринском районе Якутии с 24 по 26 ноября работает съёмочная группа проекта «7 народов – 7 мастеров: Наследие традиций», поддержанного Президентским фондом культурных инициатив. Сейчас экспедиция находится на середине своего маршрута. The post Эвенкийские оленеводы покажут мастер-класс по плетению маута appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.kmnsoyuz.ru/news/54584"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-08",
+    "source": "Одноклассники",
+    "title": "Смотрите видео \"Эвенки, оленеводы из Юктэ, великий таежный народ. Фильм Дмитрия Кремнёва\" в ОК. Плеер Видео - Одноклассники",
+    "desc": "Смотрите видео \"Эвенки, оленеводы из Юктэ, великий таежный народ. Фильм Дмитрия Кремнёва\" в ОК. Плеер Видео Одноклассники",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MVnNMWEtnZ1FsUUJrc2pSLTgzX1RqN1ZKM01LRm9SbW5jeTNEdm9HSS1DcXZsTmlfbVdoR2ltMXFxMUFKeW9UUTYzTFBoN21IRnJZZWppWFBueDFWNFNwRV9sOUY?oc=5"
   },
   {
     "region": "Якутия",
@@ -5056,16 +5126,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://yakutia-daily.ru/vyacheslav-alekseev-s-izmeneniyami-v-konstitucziyu-respubliki-soglasen"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-27",
-    "source": "Таймырский телеграф",
-    "title": "Оленеводы и промысловики получат новые балки - Таймырский телеграф",
-    "desc": "Оленеводы и промысловики получат новые балки Таймырский телеграф",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1bnR2UG9WamJibGJuQjZJN2t6QWZJVFpGQ1J1OUlMeVVPZHp2dlVEelNxNV9zdWxRbW40OW1PdGg2bWRwcm1WUGZxV09rSXZGNk03QkY5dlMyZ09uaEpnLVFWZXpTSF9HcmtZOTJfMDJKZi1pM3VFcW9zVQ?oc=5"
   },
   {
     "region": "Красноярский край",
@@ -5108,16 +5168,6 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB4bktsUFUxSTNGY01ieks0LXc4V3ZEZmpIc0l4ZGhTeEFuZEhVUUFLNlRPR3RVUVczOU1sbnY5eFlDbDRNU01z?oc=5"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-05",
-    "source": "Одноклассники",
-    "title": "Смотрите видео \"Последние племена. Эвенки\" в ОК. Плеер Видео - Одноклассники",
-    "desc": "Смотрите видео \"Последние племена. Эвенки\" в ОК. Плеер Видео Одноклассники",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrQVVWQS1LOW83M3JHRmFjRUlNaUdZakptRjVZazEzajRKYVY5VE1Xa1NEYzhlcWpWaV85eEdKUDRXUm81eHJuY3RrX2Q4RTA?oc=5"
-  },
-  {
     "region": "Якутия",
     "date": "2026-10-08",
     "source": "YakutiaMedia",
@@ -5139,14 +5189,65 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Жителей Эвенкии просят не пропустить срок подачи сведений о традиционном рыболовстве Енисейское территориальное управление Росрыболовства напоминает представителям коренных малочис",
-    "desc": "Жителей Эвенкии просят не пропустить срок подачи сведений о традиционном рыболовстве Енисейское территориальное управление Росрыболовства напоминает представителям коренных малочисленных народов Севера, Сибири и Дальнего Востока и их общинам: нужно сдать сведения о добыче рыбы за 2026 год. Сделать это надо не позднее 30 января 2027 года. Документы можно подать тремя способами: —лично; — по почте; — на электронную поч",
+    "title": "Рождественские пряники в подарок Расписные пряники прочно вошли в культуру русского народа. Традиция дарить их на Рождество и Святки, а также Пасху насчитывает уже несколько сотен",
+    "desc": "Рождественские пряники в подарок Расписные пряники прочно вошли в культуру русского народа. Традиция дарить их на Рождество и Святки, а также Пасху насчитывает уже несколько сотен лет. В Архангельской области – пряники в виде животных, а в Вязьме и Туле – с печатным орнаментом и начинкой из варенья. В XII-XXIII вв. в Россию с Востока и Индии стали активно завозить пряности: гвоздику, кардамон, корицу, имбирь, которые",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13801",
-    "image": "https://cdn4.telesco.pe/file/KvOwQihUCkkIsdYB2tysxpUi2LTe_BQV7P8_F7BsodFDaMPkQ9K1iYhaz_EaVOsEoH_HvezdLhSi7Rh1jpvNfmvBo7NlNCK4ajfBNujN0QRCsvKSPxI1ED6b9CSpVx9023YGMcpLvKlKbiNCt5WXQYnIeI4oPhJL7CIlVcMawu2Zo2iqa_OzSCzupjL3rxzL4ptS2sk-mli9rquNDLNYieEUlpCE-oUiKBs0kl-qCe-7f8Nq4Po0EPPgIZJd8er88xYI3IJ1Ghrg3aRjPFKrSiZaLKKi0gLRBHcZI2hJkoMPNPtgfrdPbt289U5hoYa2ets0fHrLEte4KNrCc2R8cQ.jpg"
+    "link": "https://t.me/evenkya_life/13829",
+    "image": "https://cdn4.telesco.pe/file/Od1jFLCo87XCrGR3l7qxU5Y9qaflI850CBuB0pw8yLIxT6ZBaAzp7PYQlDfj36HV8iOkuLlGs92S4g6U7I8ZUngKvYZKtg165428wtygDLPZ1C0bSUhUdyMcCh7hbhQCsxsJX4EEeV_oQ-X05p6FYWlazsGn3ZIvnom1ZyLUpdmB1OFGQ7HVJ6zXjyOY0CuWgWT_SWCLcEr_DnvvuyTVwaZlqBeWigH8EE3nf_z7KoaOZ7kXKq4R0pMSyUIuLzwRNbp5fHGPNglXWR--AJ1Va8uT6VGw2XF6TJTLWmf3LGyR_1yZL_Bc3dQRguRTqvXRSNFT86capfYg286dyzYp1g.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-11-27",
+    "source": "amurmedia.ru",
+    "title": "В Хабаровске приступили к установке главной новогодней ёлки края",
+    "desc": "Зелёная красавица \"вырастет\" до 18 метров в высоту, традиционно став центральным элементом праздничного оформления новогоднего городка",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2695501"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-24",
+    "source": "Бирария · Telegram",
+    "title": "Более 300 человек уже стали участниками экспозиции «Хранители древностей Бирарии» Экспозиция «Хранители древностей Бирарии» (6+) в культурно‑туристическом центре «Бирария» продолжа",
+    "desc": "Более 300 человек уже стали участниками экспозиции «Хранители древностей Бирарии» Экспозиция «Хранители древностей Бирарии» (6+) в культурно‑туристическом центре «Бирария» продолжает собирать гостей. На сегодняшний день её участниками стали более 300 человек — жителей и гостей Еврейской автономной области, которым удалось своими глазами увидеть подлинные артефакты коренных народов Приамурья. Проект реализуется при по",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4528",
+    "image": "https://cdn4.telesco.pe/file/LrfWqrdlI10PhdmRSKK06WmP2sPrThwDgKp9qsNAq0Zn0Xt5jFOI7yqEzVNzaG94-3VzIU6bV03M8zSCThcylLxxLZCWHkO3VT3tFcR1RQ9DIGd6W-9Xm7lPjicoarvlGMEvYAPjtw2vRnjI2PURukX4sBsfM7y0zm64ICsPp5p7W0bg08N0HTfsJFZdsxBECSo-qt_9InGN-NLeoy8cP02coXx-gcUn51-NPN_QY38xjArPSX9uY4aAp1TX52gQXXXw9UHQpXK3_kEaRy-fgdTlsvpOJQeUMiQBjd9yuMsx52tlUf_BGHqtYE4B5twxCDzIZX0XYg-KmK318l5iwQ.jpg"
+  },
+  {
+    "region": "Амурская область",
+    "date": "2026-10-28",
+    "source": "livebir.ru",
+    "title": "Пряжки «амурского типа»: как выглядела мода чжурчжэней XII–XIII веков",
+    "desc": "В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция из 11 бронзовых пряжек поясного набора амурского типа, датируемых XII–XIII веками. Это настоящий индикатор культуры амурских чжурчжэней",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://livebir.ru/priazhki-amurskogo-tipa-kak-vygliadela-moda-chzhurchzhenei-xii-xiii-vekov"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-11",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Эвeнки co вceй cтpaны coбpaлиcь в Улaн-Удэ - сюжет телеканала \"Ариг Ус\"",
+    "desc": "Учacтники из пяти peгиoнoв пpиexaли нa фecтивaль эвeнкийcкoй кyльтypы имeни Bиктopa Гoнчикoвa.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/evenki-co-vcej-ctpanyi-cobpalic-v-ulan-ude-syuzhet-telekanala-arig-us.html"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-27",
+    "source": "Таймырский телеграф",
+    "title": "Оленеводы и промысловики получат новые балки - Таймырский телеграф",
+    "desc": "Оленеводы и промысловики получат новые балки Таймырский телеграф",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1bnR2UG9WamJibGJuQjZJN2t6QWZJVFpGQ1J1OUlMeVVPZHp2dlVEelNxNV9zdWxRbW40OW1PdGg2bWRwcm1WUGZxV09rSXZGNk03QkY5dlMyZ09uaEpnLVFWZXpTSF9HcmtZOTJfMDJKZi1pM3VFcW9zVQ?oc=5"
   },
   {
     "region": "Якутия",
@@ -5170,27 +5271,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-27",
-    "source": "amurmedia.ru",
-    "title": "Лимиты на охоту на бурого медведя отменили",
-    "desc": "С 27 ноября Минприроды пересматривает квоты на добычу бурого хищника",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2695168"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-20",
-    "source": "Бирария · Telegram",
-    "title": "Сильнейшие выпускники «МедиаАкселератора ЕАО» получили призы от «Бирарии» В биробиджанском центре «МОСТ» состоялась торжественная церемония закрытия образовательного молодёжного пр",
-    "desc": "Сильнейшие выпускники «МедиаАкселератора ЕАО» получили призы от «Бирарии» В биробиджанском центре «МОСТ» состоялась торжественная церемония закрытия образовательного молодёжного проекта для юных журналистов «МедиаАкселератор ЕАО» (0+). Проект длился почти полгода: школьники работали с наставниками, выполняли домашние задания и учились у экспертов в сфере медиа на творческой смене в лагере «Алые паруса», показав отлич",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4518",
-    "image": "https://cdn4.telesco.pe/file/nS8fjFZmXdLhOhrftn-pFGpqdjl1A8SYdlYR_-NITl81O-64t8eyNfeFoY9dY8pfB_WsXptINJnRrogXd7BqQTR68JZ-JGwADwleSmWvjtyjPUYiKbJHsg5GdaunZzwfy_J-zzHlSeJzHQr-ocMBTUhsH1IXwalRSF3piP3qVw3eYVFMzPDjGSD_PK_x6THNS6MWDTYbGMpumTJLdpcUKAH6gGHSVQmAWW3g4rmnNpOh0fzQ1WsTzfxbUDpPNStP3hGC8l0zd-cpH8B_X_t8f7M4GB_S_1pzNzMUudfjyMDMsJynBrMInlGuxrbPJUTWEHzVFSwVJCEc8iVrdhLH6A.jpg"
-  },
-  {
     "region": "Зарубежные источники",
     "date": "2026-12-21",
     "source": "央视网",
@@ -5212,14 +5292,14 @@ window.newsStories=[
     "link": "https://ethnoinfo.ru/ekonomika-olenevodstva-kto-vladeet-stadom-na-yamale"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-10-23",
-    "source": "livebir.ru",
-    "title": "Станьте участником бесплатной экскурсии по выставке «Хранители древностей Бирарии»",
-    "desc": "Запущено бронирование мест на бесплатную экскурсию по постоянной экспозиции «Хранители древностей Бирарии» в культурно-туристическом центре «Бирария» (г. Биробиджан, ул. Пионерская, 62-Ф) (0+)",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://livebir.ru/stante-uchastnikom-besplatnoi-ekskursii-po-vystavke-khraniteli-drevnostei-birarii"
+    "region": "Общие новости",
+    "date": "2026-12-18",
+    "source": "RUTUBE",
+    "title": "Как Эвенки Гнали ЛОСЯ Три Дня по Насту БЕЗ РУЖЬЯ И СОБАК - RUTUBE",
+    "desc": "Как Эвенки Гнали ЛОСЯ Три Дня по Насту БЕЗ РУЖЬЯ И СОБАК RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83VkF1Rk1UcmFGdjYyOEZKalRnNE00bk5WRUYxUUFwbnBQdVd2dTVMVU9JRWR5MUxzdTZVd0I3RFFlSnFRWndPRkItaVpBbktpQkROcEhpbjltNmZ0d0RVeGJfb2I4Yl9X?oc=5"
   },
   {
     "region": "Общие новости",
@@ -5273,34 +5353,24 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYndLVXFQUGNWMjNfU3U3UTVBa00ySzZVdERLNmlHMTZwZlRkeDhoTXgtbzZtVmo5R3k5LTlWaDA2M3d1Y19qLXFDR19RaVNZWEN1d1VjZFdvNjdVMC1yLXk0RTZsMWVyZ0JnOWo2ME9Hb3VxSkNuNGFNOHQzbEZQbjNKYkgxNU16aFVwa2NJMGVTREZCc3lJdFZVX1JCR2NPRWlCSTA0d0Z4cEZVdlJoZU9n?oc=5"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-16",
-    "source": "RUTUBE",
-    "title": "Как живут Эвенки - RUTUBE",
-    "desc": "Как живут Эвенки RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ycXAtTHVvUDltZ0FuM0g1WXc2bS16MG1Tbm5WX0RJQUVDV1dmOTljb0UtYWg3cVY3SDJuaG9HMUFYdHBNSE9LcEN5UGt4djl3VWdDaDhIVUVtNmtlQUFQTEwzeHJiQUZt?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-12-02",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Фестиваль имени В.С. Гончикова собрал в Бурятии аншлаг",
-    "desc": "Желающих попасть на финальный гала-концерт оказалось больше, чем мест в зале Бурдрама",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/festival-imeni-v.s.-gonchikova-sobral-v-buryatii-anshlag.html"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-11-18",
+    "region": "Красноярский край",
+    "date": "2026-11-20",
     "source": "news.kmnsoyuz.ru",
-    "title": "В Комсомольске-на-Амуре открылась уличная экспозиция о культуре коренных народов Приамурья",
-    "desc": "Выставка рассказывает о наследии восьми народов Хабаровского края: нанайцев, негидальцев, ульчей, удэгейцев, орочей, нивхов, эвенов и эвенков. Основу экспозиции составили репродукции знаковых произведений и предметов декоративно-прикладного искусства. The post В Комсомольске-на-Амуре открылась уличная экспозиция о культуре коренных народов Приамурья appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "title": "В Красноярском крае продолжается поддержка оленеводов и промысловиков",
+    "desc": "Мера поддержки распространяется на представителей коренных малочисленных народов Таймыра, Эвенкии и Туруханского округа, которые занимаются оленеводством, промысловой охотой или рыболовством, нуждаются в улучшении жилищных условий и имеют земельный участок. The post В Красноярском крае продолжается поддержка оленеводов и промысловиков appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.kmnsoyuz.ru/news/54548"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-05",
+    "source": "Одноклассники",
+    "title": "Смотрите видео \"Последние племена. Эвенки\" в ОК. Плеер Видео - Одноклассники",
+    "desc": "Смотрите видео \"Последние племена. Эвенки\" в ОК. Плеер Видео Одноклассники",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54498"
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrQVVWQS1LOW83M3JHRmFjRUlNaUdZakptRjVZazEzajRKYVY5VE1Xa1NEYzhlcWpWaV85eEdKUDRXUm81eHJuY3RrX2Q4RTA?oc=5"
   },
   {
     "region": "Якутия",
@@ -5311,16 +5381,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://yakutia-daily.ru/obnovlenie-konstituczii-otvechaet-sovremennym-pravovym-realiyam-mnenie-ombudsmena-yakutii"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-27",
-    "source": "Таймырский телеграф",
-    "title": "Оленеводы и промысловики получат новые балки - Таймырский телеграф",
-    "desc": "Оленеводы и промысловики получат новые балки Таймырский телеграф",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONHItNTlkd0VNSERodWZSS1FyUFpuTFdFMDBkUlFmWkJiRzBWQm9qSUtWaGpMVlhQNDhJX04ydWdJZ3BDcXJXZTdSSVVWcEJQckFteU5CRE1lV0psMDRnLTZvZkRyTzdyWXJOTGY5ak1fb1JMdDJRcFhZUk5XTEhoYWF3?oc=5"
   },
   {
     "region": "Красноярский край",
@@ -5363,16 +5423,6 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vY18zb3gzVG1Db2RXWmU3RFI0c2RIendXVDhFZ2FIVURZZlh1eU9FUTNLdlVKOXFkRlRwTWJJSktxd3lIXy1Z?oc=5"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-02",
-    "source": "Одноклассники",
-    "title": "Эвенки, оленеводы из Юктэ, великий таежный народ. Фильм Дмитрия Кремнёва - Одноклассники",
-    "desc": "Эвенки, оленеводы из Юктэ, великий таежный народ. Фильм Дмитрия Кремнёва Одноклассники",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CZWpNT1VnNzNRZ2IzS1BlWDEzUmlueG94b0VWd2VibVpyMHJWSE80M19YLVVxUmdJVS1FR01ETHg0T0J0SkdDSXdIR2xpb2c?oc=5"
-  },
-  {
     "region": "Якутия",
     "date": "2026-10-25",
     "source": "gtrksakha.ru",
@@ -5383,15 +5433,66 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/25/uchenye-inzhenery-i-gejmery-yakutii-mogut-stat-uchastnikami-mezhdunarodnogo-simpoziuma-sozdavaya-budushee"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-21",
+    "region": "Красноярский край",
+    "date": "2026-12-23",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Ветхое жилье в северных поселках требует новых решений На заседании комитета по развитию Арктики и делам КМН краевого парламента депутаты рассмотрели вопрос о состоянии аварийного",
-    "desc": "Ветхое жилье в северных поселках требует новых решений На заседании комитета по развитию Арктики и делам КМН краевого парламента депутаты рассмотрели вопрос о состоянии аварийного и ветхого жилья в труднодоступных поселках Арктической зоны. Основное жилье в арктических поселках представлено постройками полувековой давности с большим процентом износа. Зачастую они не соответствуют санитарно-техническим нормам, коммуна",
+    "title": "Жителей Эвенкии просят не пропустить срок подачи сведений о традиционном рыболовстве Енисейское территориальное управление Росрыболовства напоминает представителям коренных малочис",
+    "desc": "Жителей Эвенкии просят не пропустить срок подачи сведений о традиционном рыболовстве Енисейское территориальное управление Росрыболовства напоминает представителям коренных малочисленных народов Севера, Сибири и Дальнего Востока и их общинам: нужно сдать сведения о добыче рыбы за 2026 год. Сделать это надо не позднее 30 января 2027 года. Документы можно подать тремя способами: —лично; — по почте; — на электронную поч",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13775",
-    "image": "https://cdn4.telesco.pe/file/ff5qhrQJeRtJmoJlyvooJtUd-CpaZQqTeTmOyNvMq22x-5XNtqeRWxkcburbP0JA6p0HUda83YY4QUH_QklYtr--81CauBgHSMp76_YOQtcEBImiO2KgsS2inJogZp6g18FrSJNE7RzN8Ni_WWDKKd0WGUmWkfIXhsKTMEHN0eRiKXQtyDk7vbl4ZTfLeCJ-4LvP1J6xnvgC3b9T9X1O08Sw92vF-Bg7OHzfZnnp7gCrarfk-1fPdmTH_jZZo748jFLIDWKv81G51j_ay4x_Gsl98mD4bJ2bv-U6aUOx5bJHybDac6LnvfWLTBJrB-xPpjBnTzvcqezIPlV9wPYSIA.jpg"
+    "link": "https://t.me/evenkya_life/13801",
+    "image": "https://cdn4.telesco.pe/file/KvOwQihUCkkIsdYB2tysxpUi2LTe_BQV7P8_F7BsodFDaMPkQ9K1iYhaz_EaVOsEoH_HvezdLhSi7Rh1jpvNfmvBo7NlNCK4ajfBNujN0QRCsvKSPxI1ED6b9CSpVx9023YGMcpLvKlKbiNCt5WXQYnIeI4oPhJL7CIlVcMawu2Zo2iqa_OzSCzupjL3rxzL4ptS2sk-mli9rquNDLNYieEUlpCE-oUiKBs0kl-qCe-7f8Nq4Po0EPPgIZJd8er88xYI3IJ1Ghrg3aRjPFKrSiZaLKKi0gLRBHcZI2hJkoMPNPtgfrdPbt289U5hoYa2ets0fHrLEte4KNrCc2R8cQ.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-27",
+    "source": "amurmedia.ru",
+    "title": "Лимиты на охоту на бурого медведя отменили",
+    "desc": "С 27 ноября Минприроды пересматривает квоты на добычу бурого хищника",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2695168"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-20",
+    "source": "Бирария · Telegram",
+    "title": "Сильнейшие выпускники «МедиаАкселератора ЕАО» получили призы от «Бирарии» В биробиджанском центре «МОСТ» состоялась торжественная церемония закрытия образовательного молодёжного пр",
+    "desc": "Сильнейшие выпускники «МедиаАкселератора ЕАО» получили призы от «Бирарии» В биробиджанском центре «МОСТ» состоялась торжественная церемония закрытия образовательного молодёжного проекта для юных журналистов «МедиаАкселератор ЕАО» (0+). Проект длился почти полгода: школьники работали с наставниками, выполняли домашние задания и учились у экспертов в сфере медиа на творческой смене в лагере «Алые паруса», показав отлич",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4518",
+    "image": "https://cdn4.telesco.pe/file/nS8fjFZmXdLhOhrftn-pFGpqdjl1A8SYdlYR_-NITl81O-64t8eyNfeFoY9dY8pfB_WsXptINJnRrogXd7BqQTR68JZ-JGwADwleSmWvjtyjPUYiKbJHsg5GdaunZzwfy_J-zzHlSeJzHQr-ocMBTUhsH1IXwalRSF3piP3qVw3eYVFMzPDjGSD_PK_x6THNS6MWDTYbGMpumTJLdpcUKAH6gGHSVQmAWW3g4rmnNpOh0fzQ1WsTzfxbUDpPNStP3hGC8l0zd-cpH8B_X_t8f7M4GB_S_1pzNzMUudfjyMDMsJynBrMInlGuxrbPJUTWEHzVFSwVJCEc8iVrdhLH6A.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-10-23",
+    "source": "livebir.ru",
+    "title": "Станьте участником бесплатной экскурсии по выставке «Хранители древностей Бирарии»",
+    "desc": "Запущено бронирование мест на бесплатную экскурсию по постоянной экспозиции «Хранители древностей Бирарии» в культурно-туристическом центре «Бирария» (г. Биробиджан, ул. Пионерская, 62-Ф) (0+)",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://livebir.ru/stante-uchastnikom-besplatnoi-ekskursii-po-vystavke-khraniteli-drevnostei-birarii"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-12-05",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Член Общественной палаты Бурятии - о фестивале имени Гончикова - 2026",
+    "desc": "Дарья Берелтуева делится впечатлениями о мероприятии",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/chlen-obshhestvennoj-palatyi-buryatii-o-festivale-imeni-gonchikova-2026.html"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-27",
+    "source": "Таймырский телеграф",
+    "title": "Оленеводы и промысловики получат новые балки - Таймырский телеграф",
+    "desc": "Оленеводы и промысловики получат новые балки Таймырский телеграф",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONHItNTlkd0VNSERodWZSS1FyUFpuTFdFMDBkUlFmWkJiRzBWQm9qSUtWaGpMVlhQNDhJX04ydWdJZ3BDcXJXZTdSSVVWcEJQckFteU5CRE1lV0psMDRnLTZvZkRyTzdyWXJOTGY5ak1fb1JMdDJRcFhZUk5XTEhoYWF3?oc=5"
   },
   {
     "region": "Красноярский край",
@@ -5415,27 +5516,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Хабаровский край",
-    "date": "2026-11-14",
-    "source": "amurmedia.ru",
-    "title": "Итоги дня: золотой дубль, выброс газов, ИИ в школах, Могилевский дворик, рыбалка по-новому",
-    "desc": "Самые читаемые новости нашего информагентства за 14 ноября",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2681876"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-19",
-    "source": "Бирария · Telegram",
-    "title": "В Биробиджане открылась новая минералогическая выставка В гимназии №1 Биробиджана открылось демонстрационное пространство, посвящённое истории освоения и добычи полезных ископаемых",
-    "desc": "В Биробиджане открылась новая минералогическая выставка В гимназии №1 Биробиджана открылось демонстрационное пространство, посвящённое истории освоения и добычи полезных ископаемых в ЕАО. Реализация проекта стала возможна благодаря команде единомышленников: представителям регионального отделения Русского географического общества в ЕАО, энтузиастам, местным организациям и неравнодушным жителям. Геологическая экспозици",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4513",
-    "image": "https://cdn4.telesco.pe/file/DGZlXmHIjGl3EED8oHQ6j0mY_vSAjP02KKg0ZPQf_QhaWSAfiA8FVb92WbzDuFTlC_9x4R0vbdK3KV-bfgwQobD6UTNjpcr4F2F_ivMWoyMhedbc3wvfBfWIiV52qkn5tghB01J-rYBh3rAfmafM9rVf_8QsCLkyJioPNAA-7e0lWRXZpzl3FYFwqerobJwmPV8QHSE5FkHl3pJSSpWVxMLRqPl_0CEijK1bWcy4WC23RHeMmwCopYbw0gaKCU0jtYnXKVAEQf0ljLIM7mWKs-N0Y5OAr88bqEenW1MkmmUppK8HniS7S6JYTQnAE8JBgOKFmYzW-ZS0uiFEsX2Ibw.jpg"
-  },
-  {
     "region": "Зарубежные источники",
     "date": "2026-12-15",
     "source": "网易新闻客户端",
@@ -5455,6 +5535,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/etnodajdzhest-ot-dnya-kultury-saha-v-yakutii-do-mezhdunarodnogo-festivalya-kukol-vo-vetname-glavnoe-na-26-noyabrya-2026-goda"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-16",
+    "source": "RUTUBE",
+    "title": "Как живут Эвенки - RUTUBE",
+    "desc": "Как живут Эвенки RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ycXAtTHVvUDltZ0FuM0g1WXc2bS16MG1Tbm5WX0RJQUVDV1dmOTljb0UtYWg3cVY3SDJuaG9HMUFYdHBNSE9LcEN5UGt4djl3VWdDaDhIVUVtNmtlQUFQTEwzeHJiQUZt?oc=5"
   },
   {
     "region": "Якутия",
@@ -5508,34 +5598,24 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRE5vT0xZdUJUdWJzdmVsWWtQUy1QSFVranJheDZBM1FpYnVyRE1YQmVrTW1Gb200NEpZRG5KTVZVbFZ5NEhSd203VmVKU1pLdkpGSFA5MjBSTVNGdzR4bUF0eEdIU0VRUW5raXZVd254NVJuTFZqdHNWck1ZSVg0anRPV0ZkX2xLa1JrOFNZalVVYXRMd2NuOUlHMA?oc=5"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-13",
-    "source": "RUTUBE",
-    "title": "ЭВЕНКИЙСКИЙ НАСЛЕГ | КАК ЭВЕНКИ РОДИНУ ОБРЕЛИ | ДОКУМЕНТАЛЬНЫЙ ФИЛЬМ - RUTUBE",
-    "desc": "ЭВЕНКИЙСКИЙ НАСЛЕГ | КАК ЭВЕНКИ РОДИНУ ОБРЕЛИ | ДОКУМЕНТАЛЬНЫЙ ФИЛЬМ RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44bWpaRHVyamJjZnFTdy1tbko1cWZrM2g2dFJUVC1tNDlwSHJjWEJvblB2RVFacG9XSGh0TU1taEw5c0tQOFN6OWJlUVNWVHZabXhhaEItRU4zQ3FzU0lOcVA5WlN3Sjlh?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-11-30",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "В Бурятии прошёл первый день фестиваля имени Виктора Гончикова",
-    "desc": "В Бурдраме состоялся конкурсный просмотр, после которого провели круглый стол по вопросам продвижения эвенкийской культуры на современном этапе.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/v-buryatii-proshyol-pervyij-den-festivalya-imeni-viktora-gonchikova.html"
-  },
-  {
-    "region": "Общие новости",
+    "region": "Хабаровский край",
     "date": "2026-11-18",
     "source": "news.kmnsoyuz.ru",
-    "title": "В Таймырском колледже прошли отборочные соревнования по компетенции «Оленеводство»",
-    "desc": "Таймырский колледж стал площадкой для проведения внутреннего отборочного этапа чемпионата «Профессионалы» по компетенции «Оленеводство». Мероприятие прошло в условиях суровой арктической погоды: участникам пришлось демонстрировать свое мастерство во время сильной метели. The post В Таймырском колледже прошли отборочные соревнования по компетенции «Оленеводство» appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/54491"
+    "title": "В Комсомольске-на-Амуре открылась уличная экспозиция о культуре коренных народов Приамурья",
+    "desc": "Выставка рассказывает о наследии восьми народов Хабаровского края: нанайцев, негидальцев, ульчей, удэгейцев, орочей, нивхов, эвенов и эвенков. Основу экспозиции составили репродукции знаковых произведений и предметов декоративно-прикладного искусства. The post В Комсомольске-на-Амуре открылась уличная экспозиция о культуре коренных народов Приамурья appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.kmnsoyuz.ru/news/54498"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-02",
+    "source": "Одноклассники",
+    "title": "Эвенки, оленеводы из Юктэ, великий таежный народ. Фильм Дмитрия Кремнёва - Одноклассники",
+    "desc": "Эвенки, оленеводы из Юктэ, великий таежный народ. Фильм Дмитрия Кремнёва Одноклассники",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CZWpNT1VnNzNRZ2IzS1BlWDEzUmlueG94b0VWd2VibVpyMHJWSE80M19YLVVxUmdJVS1FR01ETHg0T0J0SkdDSXdIR2xpb2c?oc=5"
   },
   {
     "region": "Якутия",
@@ -5546,15 +5626,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://yakutia-daily.ru/okolo-poloviny-rashodov-byudzheta-yakutii-na-2027-god-planiruyut-napravit-na-soczialnuyu-sferu"
-  },
-  {
-    "region": "Красноярский край",
-    "date": "2026-09-11",
-    "source": "Таймырский телеграф",
-    "title": "На Таймыре отметили День языков народов России",
-    "desc": "В праздничной программе звучали стихи на языках коренных народов, в том числе на эвенкийском; открылась выставка книг и словарей.",
-    "tags": "таймыр эвенкийский язык культура",
-    "link": "https://www.ttelegraf.ru/news/na-tajmyre-otmetili-den-yazykov-narodov-rossii/"
   },
   {
     "region": "Красноярский край",
@@ -5607,15 +5678,55 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/23/associaciya-evenkov-yakutii-priglashaet-na-prazdnik-pervogo-snega-siilgen"
   },
   {
-    "region": "Красноярский край",
+    "region": "Общие новости",
     "date": "2026-12-21",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Эвенкийцев приглашают присоединиться к прямому эфиру с Антоном Нарчугановым 23 декабря в 17:00 в сообществе агентства по развитию северных территорий и поддержке коренных малочисле",
-    "desc": "Эвенкийцев приглашают присоединиться к прямому эфиру с Антоном Нарчугановым 23 декабря в 17:00 в сообществе агентства по развитию северных территорий и поддержке коренных малочисленных народов Красноярского края во ВКонтакте состоится прямой эфир с руководителем ведомства Антоном Нарчугановым. Он подведет итоги работы агентства за 2026 год, расскажет о реализации мер государственной поддержки коренных малочисленных н",
+    "title": "Ветхое жилье в северных поселках требует новых решений На заседании комитета по развитию Арктики и делам КМН краевого парламента депутаты рассмотрели вопрос о состоянии аварийного",
+    "desc": "Ветхое жилье в северных поселках требует новых решений На заседании комитета по развитию Арктики и делам КМН краевого парламента депутаты рассмотрели вопрос о состоянии аварийного и ветхого жилья в труднодоступных поселках Арктической зоны. Основное жилье в арктических поселках представлено постройками полувековой давности с большим процентом износа. Зачастую они не соответствуют санитарно-техническим нормам, коммуна",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/evenkya_life/13775",
+    "image": "https://cdn4.telesco.pe/file/ff5qhrQJeRtJmoJlyvooJtUd-CpaZQqTeTmOyNvMq22x-5XNtqeRWxkcburbP0JA6p0HUda83YY4QUH_QklYtr--81CauBgHSMp76_YOQtcEBImiO2KgsS2inJogZp6g18FrSJNE7RzN8Ni_WWDKKd0WGUmWkfIXhsKTMEHN0eRiKXQtyDk7vbl4ZTfLeCJ-4LvP1J6xnvgC3b9T9X1O08Sw92vF-Bg7OHzfZnnp7gCrarfk-1fPdmTH_jZZo748jFLIDWKv81G51j_ay4x_Gsl98mD4bJ2bv-U6aUOx5bJHybDac6LnvfWLTBJrB-xPpjBnTzvcqezIPlV9wPYSIA.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-11-14",
+    "source": "amurmedia.ru",
+    "title": "Итоги дня: золотой дубль, выброс газов, ИИ в школах, Могилевский дворик, рыбалка по-новому",
+    "desc": "Самые читаемые новости нашего информагентства за 14 ноября",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2681876"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-19",
+    "source": "Бирария · Telegram",
+    "title": "В Биробиджане открылась новая минералогическая выставка В гимназии №1 Биробиджана открылось демонстрационное пространство, посвящённое истории освоения и добычи полезных ископаемых",
+    "desc": "В Биробиджане открылась новая минералогическая выставка В гимназии №1 Биробиджана открылось демонстрационное пространство, посвящённое истории освоения и добычи полезных ископаемых в ЕАО. Реализация проекта стала возможна благодаря команде единомышленников: представителям регионального отделения Русского географического общества в ЕАО, энтузиастам, местным организациям и неравнодушным жителям. Геологическая экспозици",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4513",
+    "image": "https://cdn4.telesco.pe/file/DGZlXmHIjGl3EED8oHQ6j0mY_vSAjP02KKg0ZPQf_QhaWSAfiA8FVb92WbzDuFTlC_9x4R0vbdK3KV-bfgwQobD6UTNjpcr4F2F_ivMWoyMhedbc3wvfBfWIiV52qkn5tghB01J-rYBh3rAfmafM9rVf_8QsCLkyJioPNAA-7e0lWRXZpzl3FYFwqerobJwmPV8QHSE5FkHl3pJSSpWVxMLRqPl_0CEijK1bWcy4WC23RHeMmwCopYbw0gaKCU0jtYnXKVAEQf0ljLIM7mWKs-N0Y5OAr88bqEenW1MkmmUppK8HniS7S6JYTQnAE8JBgOKFmYzW-ZS0uiFEsX2Ibw.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-04",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Певец Ян Соловьёв - о фестивале эвенкийской культуры имени Гончикова",
+    "desc": "Один из победителей фестиваля - сольный певец, участник ансамбля \"Гулувун\" и лидер проекта \"Янгукан\" делится впечатлениями",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://t.me/evenkya_life/13773",
-    "image": "https://cdn4.telesco.pe/file/ff5qhrQJeRtJmoJlyvooJtUd-CpaZQqTeTmOyNvMq22x-5XNtqeRWxkcburbP0JA6p0HUda83YY4QUH_QklYtr--81CauBgHSMp76_YOQtcEBImiO2KgsS2inJogZp6g18FrSJNE7RzN8Ni_WWDKKd0WGUmWkfIXhsKTMEHN0eRiKXQtyDk7vbl4ZTfLeCJ-4LvP1J6xnvgC3b9T9X1O08Sw92vF-Bg7OHzfZnnp7gCrarfk-1fPdmTH_jZZo748jFLIDWKv81G51j_ay4x_Gsl98mD4bJ2bv-U6aUOx5bJHybDac6LnvfWLTBJrB-xPpjBnTzvcqezIPlV9wPYSIA.jpg"
+    "link": "https://arun-rb.ru/pevecz-yan-solovyov-o-festivale-evenkijskoj-kulturyi-imeni-gonchikova.html"
+  },
+  {
+    "region": "Красноярский край",
+    "date": "2026-09-11",
+    "source": "Таймырский телеграф",
+    "title": "На Таймыре отметили День языков народов России",
+    "desc": "В праздничной программе звучали стихи на языках коренных народов, в том числе на эвенкийском; открылась выставка книг и словарей.",
+    "tags": "таймыр эвенкийский язык культура",
+    "link": "https://www.ttelegraf.ru/news/na-tajmyre-otmetili-den-yazykov-narodov-rossii/"
   },
   {
     "region": "Якутия",
@@ -5639,27 +5750,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-13",
-    "source": "amurmedia.ru",
-    "title": "Специалистов охотнадзора обучили особенностям анестезиологии крупных кошачьих",
-    "desc": "Ветеринары показали как безопасно проводить манипуляции с тиграми, леопардами и другими крупными хищниками",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2680590"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-19",
-    "source": "Бирария · Telegram",
-    "title": "Самый волшебный подарок на Новый год — книга, в которой оживает Дальний Восток До Нового года остались считанные дни, а вы всё ещё выбираете, чем порадовать детей, внуков и близких",
-    "desc": "Самый волшебный подарок на Новый год — книга, в которой оживает Дальний Восток До Нового года остались считанные дни, а вы всё ещё выбираете, чем порадовать детей, внуков и близких? В сувенирной лавке «Бирария» уже ждёт подборка книг, которые не просто развлекут, а перенесут читателя в мир древних преданий, северного сияния и таёжных троп. Для юных читателей: «Дальневосточные сказки» (0+) — с историей про украденную ",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4504",
-    "image": "https://cdn4.telesco.pe/file/DGZlXmHIjGl3EED8oHQ6j0mY_vSAjP02KKg0ZPQf_QhaWSAfiA8FVb92WbzDuFTlC_9x4R0vbdK3KV-bfgwQobD6UTNjpcr4F2F_ivMWoyMhedbc3wvfBfWIiV52qkn5tghB01J-rYBh3rAfmafM9rVf_8QsCLkyJioPNAA-7e0lWRXZpzl3FYFwqerobJwmPV8QHSE5FkHl3pJSSpWVxMLRqPl_0CEijK1bWcy4WC23RHeMmwCopYbw0gaKCU0jtYnXKVAEQf0ljLIM7mWKs-N0Y5OAr88bqEenW1MkmmUppK8HniS7S6JYTQnAE8JBgOKFmYzW-ZS0uiFEsX2Ibw.jpg"
-  },
-  {
     "region": "Зарубежные источники",
     "date": "2026-12-08",
     "source": "央视网",
@@ -5679,6 +5769,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/saamy-narod-kotoryj-ne-vpisalsya-v-graniczu"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-13",
+    "source": "RUTUBE",
+    "title": "ЭВЕНКИЙСКИЙ НАСЛЕГ | КАК ЭВЕНКИ РОДИНУ ОБРЕЛИ | ДОКУМЕНТАЛЬНЫЙ ФИЛЬМ - RUTUBE",
+    "desc": "ЭВЕНКИЙСКИЙ НАСЛЕГ | КАК ЭВЕНКИ РОДИНУ ОБРЕЛИ | ДОКУМЕНТАЛЬНЫЙ ФИЛЬМ RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44bWpaRHVyamJjZnFTdy1tbko1cWZrM2g2dFJUVC1tNDlwSHJjWEJvblB2RVFacG9XSGh0TU1taEw5c0tQOFN6OWJlUVNWVHZabXhhaEItRU4zQ3FzU0lOcVA5WlN3Sjlh?oc=5"
   },
   {
     "region": "Якутия",
@@ -5733,33 +5833,13 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
-    "date": "2026-12-11",
-    "source": "RUTUBE",
-    "title": "Эвенки - дети тайги, хранители северного огня! - RUTUBE",
-    "desc": "Эвенки - дети тайги, хранители северного огня! RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OWFlHcGQtbTh1SjlvMVc4eGlMcHB1UDlBdVVmeXV0ZjVkVUVnNTdDOU14aEhIMFpJSVNfczZQWlo2S21TQjVKdU01Q2xjbjE0aHB0S0pPUFNIRUt6OTl6ZVV4SjNaVUh5?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-11-29",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "От Уды на Уду: в Бурятию приехали эвенки Хабаровского края",
-    "desc": "А вы знали что на севере Хабаровского края протекает полноводная река Уда? Это Тугуро-Чумиканский район, где живут эвенки",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/ot-udyi-na-udu-v-buryatiyu-priexali-evenki-xabarovskogo-kraya.html"
-  },
-  {
-    "region": "Красноярский край",
-    "date": "2026-11-16",
+    "date": "2026-11-18",
     "source": "news.kmnsoyuz.ru",
-    "title": "На Таймыре оленеводческое хозяйство, созданное при поддержке края, получит субсидию",
-    "desc": "В Красноярском крае подвели итоги отбора на предоставление субсидий оленеводческим хозяйствам. Государственную поддержку получит хозяйство «Нерня» («Вперед»), созданное в прошлом году на Таймыре. The post На Таймыре оленеводческое хозяйство, созданное при поддержке края, получит субсидию appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "title": "В Таймырском колледже прошли отборочные соревнования по компетенции «Оленеводство»",
+    "desc": "Таймырский колледж стал площадкой для проведения внутреннего отборочного этапа чемпионата «Профессионалы» по компетенции «Оленеводство». Мероприятие прошло в условиях суровой арктической погоды: участникам пришлось демонстрировать свое мастерство во время сильной метели. The post В Таймырском колледже прошли отборочные соревнования по компетенции «Оленеводство» appeared first on Новостной портал КМНСОЮЗ-NEWS .",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/54435"
+    "link": "https://news.kmnsoyuz.ru/news/54491"
   },
   {
     "region": "Общие новости",
@@ -5813,14 +5893,45 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В рубрике «Ретро-фото» ночевка в лесу. Охотники эвенки Афанасий Иванович Панкагир и Пашай Егорович Панкагир. Снято ночью с помощью магниевой вспышки. Эвенкийский национальный округ",
-    "desc": "В рубрике «Ретро-фото» ночевка в лесу. Охотники эвенки Афанасий Иванович Панкагир и Пашай Егорович Панкагир. Снято ночью с помощью магниевой вспышки. Эвенкийский национальный округ, 1939 г. Автор: И. И. Балуев. Из фонда стеклянных негативов Красноярского краеведческого музея. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "title": "Эвенкийцев приглашают присоединиться к прямому эфиру с Антоном Нарчугановым 23 декабря в 17:00 в сообществе агентства по развитию северных территорий и поддержке коренных малочисле",
+    "desc": "Эвенкийцев приглашают присоединиться к прямому эфиру с Антоном Нарчугановым 23 декабря в 17:00 в сообществе агентства по развитию северных территорий и поддержке коренных малочисленных народов Красноярского края во ВКонтакте состоится прямой эфир с руководителем ведомства Антоном Нарчугановым. Он подведет итоги работы агентства за 2026 год, расскажет о реализации мер государственной поддержки коренных малочисленных н",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://t.me/evenkya_life/13768",
-    "image": "https://cdn4.telesco.pe/file/jaz6MSU2jOAgkrOy_buREZuIgIxrw9ES-95DOf9t6Ux13JY1qmtLWwFPMF2qZVy9xLY2iu5rbzBwmRVEyQUPqG9BAmAwNeEH1Uuu1JsOehjvoXHuTkXvEztFoivXczn98jSNTusBJL6lQhYB98Eo1E3LpZJe5XEfcWnkDcS6TdORb2NLQ5BK7CcTr4YXT5jWpEZp2UHiFPI1DvOOIYoFVXCxXfUt7CCOm1CKVkKH-esisw_jKRs-p_Jb1yHLeuSDacUaEyrhr3e5QXhGr_fgCp0DlcGUoaWgoN_Rf5B7JgADOq9KRddTbY0maraUl3isx7_Z2i3zK5CfkuPKlZKPSg.jpg"
+    "link": "https://t.me/evenkya_life/13773",
+    "image": "https://cdn4.telesco.pe/file/ff5qhrQJeRtJmoJlyvooJtUd-CpaZQqTeTmOyNvMq22x-5XNtqeRWxkcburbP0JA6p0HUda83YY4QUH_QklYtr--81CauBgHSMp76_YOQtcEBImiO2KgsS2inJogZp6g18FrSJNE7RzN8Ni_WWDKKd0WGUmWkfIXhsKTMEHN0eRiKXQtyDk7vbl4ZTfLeCJ-4LvP1J6xnvgC3b9T9X1O08Sw92vF-Bg7OHzfZnnp7gCrarfk-1fPdmTH_jZZo748jFLIDWKv81G51j_ay4x_Gsl98mD4bJ2bv-U6aUOx5bJHybDac6LnvfWLTBJrB-xPpjBnTzvcqezIPlV9wPYSIA.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-13",
+    "source": "amurmedia.ru",
+    "title": "Специалистов охотнадзора обучили особенностям анестезиологии крупных кошачьих",
+    "desc": "Ветеринары показали как безопасно проводить манипуляции с тиграми, леопардами и другими крупными хищниками",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2680590"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-19",
+    "source": "Бирария · Telegram",
+    "title": "Самый волшебный подарок на Новый год — книга, в которой оживает Дальний Восток До Нового года остались считанные дни, а вы всё ещё выбираете, чем порадовать детей, внуков и близких",
+    "desc": "Самый волшебный подарок на Новый год — книга, в которой оживает Дальний Восток До Нового года остались считанные дни, а вы всё ещё выбираете, чем порадовать детей, внуков и близких? В сувенирной лавке «Бирария» уже ждёт подборка книг, которые не просто развлекут, а перенесут читателя в мир древних преданий, северного сияния и таёжных троп. Для юных читателей: «Дальневосточные сказки» (0+) — с историей про украденную ",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4504",
+    "image": "https://cdn4.telesco.pe/file/DGZlXmHIjGl3EED8oHQ6j0mY_vSAjP02KKg0ZPQf_QhaWSAfiA8FVb92WbzDuFTlC_9x4R0vbdK3KV-bfgwQobD6UTNjpcr4F2F_ivMWoyMhedbc3wvfBfWIiV52qkn5tghB01J-rYBh3rAfmafM9rVf_8QsCLkyJioPNAA-7e0lWRXZpzl3FYFwqerobJwmPV8QHSE5FkHl3pJSSpWVxMLRqPl_0CEijK1bWcy4WC23RHeMmwCopYbw0gaKCU0jtYnXKVAEQf0ljLIM7mWKs-N0Y5OAr88bqEenW1MkmmUppK8HniS7S6JYTQnAE8JBgOKFmYzW-ZS0uiFEsX2Ibw.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-12-04",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Сюжет телеканала БГТРК о XII фестивале эвенкийской культуры имени Виктора Гончикова",
+    "desc": "Зрителям представили национальные танцы, песни и декоративно-прикладное искусство артистов и мастеров из Бурятии и других регионов",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/syuzhet-telekanala-bgtrk-o-xii-festivale-evenkijskoj-kulturyi-imeni-viktora-gonchikova.html"
   },
   {
     "region": "Приморский край",
@@ -5844,27 +5955,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Хабаровский край",
-    "date": "2026-11-09",
-    "source": "amurmedia.ru",
-    "title": "В Хабаровском крае в пункте пропуска Покровка отмечен рост грузооборота на 71%",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2675597"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-18",
-    "source": "Бирария · Telegram",
-    "title": "Авторская керамика, в которой живёт душа мастера В сувенирной лавке «Бирария» можно найти уникальные авторские керамические сувениры от мастера Татьяны Фоменко — и это именно тот п",
-    "desc": "Авторская керамика, в которой живёт душа мастера В сувенирной лавке «Бирария» можно найти уникальные авторские керамические сувениры от мастера Татьяны Фоменко — и это именно тот подарок, который невозможно повторить. Каждое изделие создано вручную, поэтому ни одно не похоже на другое. Своя форма, свой рисунок, свой характер — в каждой фигурке чувствуется тепло рук мастера, внимание к деталям и любовь к своему делу. ",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4495",
-    "image": "https://cdn4.telesco.pe/file/RRDKGM4jtIY_A7QQzjRthj-NnM54fvS0GB6uk1_ZaZCt6lt6kNs2C4LHesIO_V4L31Xox4NSoATeR8Bvafybw5LBgbB_ZtmXeHdnols881jBYCCVYkYXfPnn9GrhnY3ANegwO3_qjbuJ4dlyeMwoCgsvFYqBGSjM2CQbG2DSnIpbE_gu60PoBKpaskekWiZADkP7b1FR5Zyp6D_WCKnWFf-j29z-q_UBn0lxYZ76xJDlAifpWPbTqt6-VZGRDT0Flc2gZ_LgdxHDrkOeDskbtr_FftNQwAafD08Rx2LhwWdGqyAgB55UDV0VS6zJEkBT5_jStGACOxsiw0oItag5HQ.jpg"
-  },
-  {
     "region": "Зарубежные источники",
     "date": "2026-12-07",
     "source": "直播吧",
@@ -5884,6 +5974,16 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ethnoinfo.ru/ohota-kak-pravilo-promyslovye-tradiczii-narodov-urala-i-sibiri"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-11",
+    "source": "RUTUBE",
+    "title": "Эвенки - дети тайги, хранители северного огня! - RUTUBE",
+    "desc": "Эвенки - дети тайги, хранители северного огня! RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OWFlHcGQtbTh1SjlvMVc4eGlMcHB1UDlBdVVmeXV0ZjVkVUVnNTdDOU14aEhIMFpJSVNfczZQWlo2S21TQjVKdU01Q2xjbjE0aHB0S0pPUFNIRUt6OTl6ZVV4SjNaVUh5?oc=5"
   },
   {
     "region": "Якутия",
@@ -5937,34 +6037,14 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWEZOc1pseU9PWmdMRmJnRnltUGthTGIyUTFaWFlXNU0yLTNPTEFDOXZqT3VUcEdTSngtYmtxMk0xdl9VNkdKQUJGR3RDZTVWRzhSTldsc29KVzdrUVlrc1VpYzlyc2lSXy1MUHdMQ1VFaTdNTUtxV004UnRMMXE0eF9zejVWU0J3ZGg4?oc=5"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-10",
-    "source": "RUTUBE",
-    "title": "В 1871 ГОДУ ЗАПИСАЛИ РАССКАЗ СТАРОГО ЭВЕНКА О ТУНГУСКЕ. Он видел железных птиц - RUTUBE",
-    "desc": "В 1871 ГОДУ ЗАПИСАЛИ РАССКАЗ СТАРОГО ЭВЕНКА О ТУНГУСКЕ. Он видел железных птиц RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BazFvVUVvM1VPRm9IRklmakg1OU9NamFSS2dWdVBBWDUzZTF2WXprbkZDNlhTazhaZlE5S0MxX3hDU24yejNGQWgzc2h6d1ZFX05RNWJXZ243VHJ6MGxSV1hyV0E3YVNu?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-11-20",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "На фестивале им. В.С. Гончикова представят изделия эвенкийских мастериц",
-    "desc": "Экспозиция откроется 1 декабря в 17:30 в Бурятском театре драмы",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/na-festivale-im-vs-gonchikova-predstavyat-izdeliya-evenkijskix-mastericz.html"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-13",
+    "region": "Красноярский край",
+    "date": "2026-11-16",
     "source": "news.kmnsoyuz.ru",
-    "title": "Фильм «Маут» об истории семьи эвенкийских оленеводов отправится на шесть фестивалей",
-    "desc": "«Маут» повествует об истории эвенкийской семьи оленеводов. По сюжету молодой человек вопреки желанию отца передать семейное дело – разведение оленей – решает уехать работать в город, что становится личной и семейной трагедией. The post Фильм «Маут» об истории семьи эвенкийских оленеводов отправится на шесть фестивалей appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54386"
+    "title": "На Таймыре оленеводческое хозяйство, созданное при поддержке края, получит субсидию",
+    "desc": "В Красноярском крае подвели итоги отбора на предоставление субсидий оленеводческим хозяйствам. Государственную поддержку получит хозяйство «Нерня» («Вперед»), созданное в прошлом году на Таймыре. The post На Таймыре оленеводческое хозяйство, созданное при поддержке края, получит субсидию appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.kmnsoyuz.ru/news/54435"
   },
   {
     "region": "Якутия",
@@ -6020,12 +6100,43 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-12-20",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Козочка с новогодним характером! Ефрем, 10 лет, из посёлка Ессей подготовил особенную участницу нашего конкурса — симпатичную козочку, символ наступающего года. Получилась настояща",
-    "desc": "Козочка с новогодним характером! Ефрем, 10 лет, из посёлка Ессей подготовил особенную участницу нашего конкурса — симпатичную козочку, символ наступающего года. Получилась настоящая новогодняя красавица! Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "title": "В рубрике «Ретро-фото» ночевка в лесу. Охотники эвенки Афанасий Иванович Панкагир и Пашай Егорович Панкагир. Снято ночью с помощью магниевой вспышки. Эвенкийский национальный округ",
+    "desc": "В рубрике «Ретро-фото» ночевка в лесу. Охотники эвенки Афанасий Иванович Панкагир и Пашай Егорович Панкагир. Снято ночью с помощью магниевой вспышки. Эвенкийский национальный округ, 1939 г. Автор: И. И. Балуев. Из фонда стеклянных негативов Красноярского краеведческого музея. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/evenkya_life/13768",
+    "image": "https://cdn4.telesco.pe/file/jaz6MSU2jOAgkrOy_buREZuIgIxrw9ES-95DOf9t6Ux13JY1qmtLWwFPMF2qZVy9xLY2iu5rbzBwmRVEyQUPqG9BAmAwNeEH1Uuu1JsOehjvoXHuTkXvEztFoivXczn98jSNTusBJL6lQhYB98Eo1E3LpZJe5XEfcWnkDcS6TdORb2NLQ5BK7CcTr4YXT5jWpEZp2UHiFPI1DvOOIYoFVXCxXfUt7CCOm1CKVkKH-esisw_jKRs-p_Jb1yHLeuSDacUaEyrhr3e5QXhGr_fgCp0DlcGUoaWgoN_Rf5B7JgADOq9KRddTbY0maraUl3isx7_Z2i3zK5CfkuPKlZKPSg.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-11-09",
+    "source": "amurmedia.ru",
+    "title": "В Хабаровском крае в пункте пропуска Покровка отмечен рост грузооборота на 71%",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13771",
-    "image": "https://cdn4.telesco.pe/file/jaz6MSU2jOAgkrOy_buREZuIgIxrw9ES-95DOf9t6Ux13JY1qmtLWwFPMF2qZVy9xLY2iu5rbzBwmRVEyQUPqG9BAmAwNeEH1Uuu1JsOehjvoXHuTkXvEztFoivXczn98jSNTusBJL6lQhYB98Eo1E3LpZJe5XEfcWnkDcS6TdORb2NLQ5BK7CcTr4YXT5jWpEZp2UHiFPI1DvOOIYoFVXCxXfUt7CCOm1CKVkKH-esisw_jKRs-p_Jb1yHLeuSDacUaEyrhr3e5QXhGr_fgCp0DlcGUoaWgoN_Rf5B7JgADOq9KRddTbY0maraUl3isx7_Z2i3zK5CfkuPKlZKPSg.jpg"
+    "link": "https://amurmedia.ru/news/2675597"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-18",
+    "source": "Бирария · Telegram",
+    "title": "Авторская керамика, в которой живёт душа мастера В сувенирной лавке «Бирария» можно найти уникальные авторские керамические сувениры от мастера Татьяны Фоменко — и это именно тот п",
+    "desc": "Авторская керамика, в которой живёт душа мастера В сувенирной лавке «Бирария» можно найти уникальные авторские керамические сувениры от мастера Татьяны Фоменко — и это именно тот подарок, который невозможно повторить. Каждое изделие создано вручную, поэтому ни одно не похоже на другое. Своя форма, свой рисунок, свой характер — в каждой фигурке чувствуется тепло рук мастера, внимание к деталям и любовь к своему делу. ",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4495",
+    "image": "https://cdn4.telesco.pe/file/RRDKGM4jtIY_A7QQzjRthj-NnM54fvS0GB6uk1_ZaZCt6lt6kNs2C4LHesIO_V4L31Xox4NSoATeR8Bvafybw5LBgbB_ZtmXeHdnols881jBYCCVYkYXfPnn9GrhnY3ANegwO3_qjbuJ4dlyeMwoCgsvFYqBGSjM2CQbG2DSnIpbE_gu60PoBKpaskekWiZADkP7b1FR5Zyp6D_WCKnWFf-j29z-q_UBn0lxYZ76xJDlAifpWPbTqt6-VZGRDT0Flc2gZ_LgdxHDrkOeDskbtr_FftNQwAafD08Rx2LhwWdGqyAgB55UDV0VS6zJEkBT5_jStGACOxsiw0oItag5HQ.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-12-02",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Фестиваль имени В.С. Гончикова собрал в Бурятии аншлаг",
+    "desc": "Желающих попасть на финальный гала-концерт оказалось больше, чем мест в зале Бурдрама",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/festival-imeni-v.s.-gonchikova-sobral-v-buryatii-anshlag.html"
   },
   {
     "region": "Якутия",
@@ -6049,27 +6160,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Хабаровский край",
-    "date": "2026-11-02",
-    "source": "amurmedia.ru",
-    "title": "Кухня школы №24 Комсомольска-на-Амуре стала одной из лучших в стране",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2669412"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-17",
-    "source": "Бирария · Telegram",
-    "title": "Маска-оберег «Хранитель рода» с ВЭФ-2026 стала частью культурного кода ЕАО Проект «Хранители древностей Бирарии» (6+) продолжает рассказывать о живой связи времён. Сегодня наш геро",
-    "desc": "Маска-оберег «Хранитель рода» с ВЭФ-2026 стала частью культурного кода ЕАО Проект «Хранители древностей Бирарии» (6+) продолжает рассказывать о живой связи времён. Сегодня наш герой — произведение современного мастера, которое уже получило признание на федеральном уровне. Речь о маске-обереге «Хранитель рода», созданной мастером по дереву Андреем Киле. В культуре нанайцев-бирани, которые веками жили в Смидовичском ра",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4484",
-    "image": "https://cdn4.telesco.pe/file/oo1iEUZP3uhQFIGKW7lTOF07w0ycKpxY7UfWTvlE15N9W2u7tsboZqXXMEV5eMl7hnVyrs9FZnsMzhNDs81eNITTy5mqMa0S1s3AS4PLSfy7oWRywdGfkRTi86kSJpLGsNixcmfTm64Ty6G1EK2Yw3ublt5bTA7yEYkESE_UTxZWB36rA2PELjdovbDmWmSTVzSHO5fXf5OdvRptdT_gOwZ7TogYG8zAkK9ALscMY24XX1AbCoKorFs1DNMWF_4Uv1mkZwrHqWPoPpi7RJHfIPvgb0MoPGkzQpEFOAtYJ6MsPxaH2M2VxBo5GVz5S4ryLXGE4F2eGt26nVMyc9c8cA.jpg"
-  },
-  {
     "region": "Зарубежные источники",
     "date": "2026-12-07",
     "source": "微博",
@@ -6089,6 +6179,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/tri-zakona-o-malochislennyh-narodah-perechni-sovety-i-ohota-chto-reshaet-duma"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-10",
+    "source": "RUTUBE",
+    "title": "В 1871 ГОДУ ЗАПИСАЛИ РАССКАЗ СТАРОГО ЭВЕНКА О ТУНГУСКЕ. Он видел железных птиц - RUTUBE",
+    "desc": "В 1871 ГОДУ ЗАПИСАЛИ РАССКАЗ СТАРОГО ЭВЕНКА О ТУНГУСКЕ. Он видел железных птиц RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BazFvVUVvM1VPRm9IRklmakg1OU9NamFSS2dWdVBBWDUzZTF2WXprbkZDNlhTazhaZlE5S0MxX3hDU24yejNGQWgzc2h6d1ZFX05RNWJXZ243VHJ6MGxSV1hyV0E3YVNu?oc=5"
   },
   {
     "region": "Якутия",
@@ -6133,33 +6233,13 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
-    "date": "2026-12-09",
-    "source": "RUTUBE",
-    "title": "#малочисленныенароды #эвенки - RUTUBE",
-    "desc": "#малочисленныенароды #эвенки RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSdzN3SEhJSzd0S3JvNXNPbEs5QnNsYW9vT2VPM0xVaGFuWlhxT3FheU1SRkdTbWkzdjVvVkozZUV0RG5HbE0yTG1JOGduZjAxaWUzaEtRMkhIVktaY2Q5azRZWWFBS0Yz?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-11-18",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "На фестиваль Гончикова в Бурятии соберутся эвенки со всей России",
-    "desc": "Будут представлены эвенкийские этноартисты из Якутии, Иркутской области, Хабаровского и Красноярского краев.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/na-festival-gonchikova-v-buryatii-soberutsya-evenki-so-vsej-rossii.html"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-11-12",
+    "date": "2026-11-13",
     "source": "news.kmnsoyuz.ru",
-    "title": "В Якутии презентовали авторскую игру «Хокто» для изучения эвенкийского языка",
-    "desc": "Автором игры стала учитель эвенкийского языка школы №26 Диана Мартынова, получившая грантовую поддержку Росмолодёжи. В игровой базе собрано 700 эвенкийских слов, разбитых по уровням сложности. Они размещены на 140 карточках – по пять слов на каждой, от простых к сложным. The post В Якутии презентовали авторскую игру «Хокто» для изучения эвенкийского языка appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "title": "Фильм «Маут» об истории семьи эвенкийских оленеводов отправится на шесть фестивалей",
+    "desc": "«Маут» повествует об истории эвенкийской семьи оленеводов. По сюжету молодой человек вопреки желанию отца передать семейное дело – разведение оленей – решает уехать работать в город, что становится личной и семейной трагедией. The post Фильм «Маут» об истории семьи эвенкийских оленеводов отправится на шесть фестивалей appeared first on Новостной портал КМНСОЮЗ-NEWS .",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54351"
+    "link": "https://news.kmnsoyuz.ru/news/54386"
   },
   {
     "region": "Общие новости",
@@ -6203,14 +6283,45 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Шарик, в котором живёт праздник! Ангелина, 13 лет, из посёлка Ессей тоже присоединилась к нашему новогоднему конкурсу. Она сделала нарядный ёлочный шарик, украшение, без которого т",
-    "desc": "Шарик, в котором живёт праздник! Ангелина, 13 лет, из посёлка Ессей тоже присоединилась к нашему новогоднему конкурсу. Она сделала нарядный ёлочный шарик, украшение, без которого трудно представить новогоднюю ёлку. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "title": "Козочка с новогодним характером! Ефрем, 10 лет, из посёлка Ессей подготовил особенную участницу нашего конкурса — симпатичную козочку, символ наступающего года. Получилась настояща",
+    "desc": "Козочка с новогодним характером! Ефрем, 10 лет, из посёлка Ессей подготовил особенную участницу нашего конкурса — симпатичную козочку, символ наступающего года. Получилась настоящая новогодняя красавица! Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13765",
-    "image": "https://cdn4.telesco.pe/file/Ab4oO5A0vAwdpm35R3EGQ81_uNAHPtjw12xorNYzdmgAfrh7V99f9aO3r40o_eVVP6kjvPFyIJoQj52A1JhRrFyUcIvxcm2fdqmuv5P2SREQsp2jxeXrD1QOQbaMetFVtCFMqcFDgOSv-kKMdultqT9Zl-qRsNUNm5MjAEk4Qwa81uewJ36YhK42GgxRqiCA_IAYZtuOP16es1NryqC2wXz9l3CJOMMgLqThCs2uaEmhWAsfGQCfR2CksC4h0bLRH6fKMxh0Ls0xy2E2LdEsNfjpGxQcHgJ_JWqTmP6nHEuPnqIlHWCWNgwTy7woBgUExYsD0FhqZx4KV7UY5VYuDw.jpg"
+    "link": "https://t.me/evenkya_life/13771",
+    "image": "https://cdn4.telesco.pe/file/jaz6MSU2jOAgkrOy_buREZuIgIxrw9ES-95DOf9t6Ux13JY1qmtLWwFPMF2qZVy9xLY2iu5rbzBwmRVEyQUPqG9BAmAwNeEH1Uuu1JsOehjvoXHuTkXvEztFoivXczn98jSNTusBJL6lQhYB98Eo1E3LpZJe5XEfcWnkDcS6TdORb2NLQ5BK7CcTr4YXT5jWpEZp2UHiFPI1DvOOIYoFVXCxXfUt7CCOm1CKVkKH-esisw_jKRs-p_Jb1yHLeuSDacUaEyrhr3e5QXhGr_fgCp0DlcGUoaWgoN_Rf5B7JgADOq9KRddTbY0maraUl3isx7_Z2i3zK5CfkuPKlZKPSg.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-11-02",
+    "source": "amurmedia.ru",
+    "title": "Кухня школы №24 Комсомольска-на-Амуре стала одной из лучших в стране",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2669412"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-17",
+    "source": "Бирария · Telegram",
+    "title": "Маска-оберег «Хранитель рода» с ВЭФ-2026 стала частью культурного кода ЕАО Проект «Хранители древностей Бирарии» (6+) продолжает рассказывать о живой связи времён. Сегодня наш геро",
+    "desc": "Маска-оберег «Хранитель рода» с ВЭФ-2026 стала частью культурного кода ЕАО Проект «Хранители древностей Бирарии» (6+) продолжает рассказывать о живой связи времён. Сегодня наш герой — произведение современного мастера, которое уже получило признание на федеральном уровне. Речь о маске-обереге «Хранитель рода», созданной мастером по дереву Андреем Киле. В культуре нанайцев-бирани, которые веками жили в Смидовичском ра",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4484",
+    "image": "https://cdn4.telesco.pe/file/oo1iEUZP3uhQFIGKW7lTOF07w0ycKpxY7UfWTvlE15N9W2u7tsboZqXXMEV5eMl7hnVyrs9FZnsMzhNDs81eNITTy5mqMa0S1s3AS4PLSfy7oWRywdGfkRTi86kSJpLGsNixcmfTm64Ty6G1EK2Yw3ublt5bTA7yEYkESE_UTxZWB36rA2PELjdovbDmWmSTVzSHO5fXf5OdvRptdT_gOwZ7TogYG8zAkK9ALscMY24XX1AbCoKorFs1DNMWF_4Uv1mkZwrHqWPoPpi7RJHfIPvgb0MoPGkzQpEFOAtYJ6MsPxaH2M2VxBo5GVz5S4ryLXGE4F2eGt26nVMyc9c8cA.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-11-30",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "В Бурятии прошёл первый день фестиваля имени Виктора Гончикова",
+    "desc": "В Бурдраме состоялся конкурсный просмотр, после которого провели круглый стол по вопросам продвижения эвенкийской культуры на современном этапе.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/v-buryatii-proshyol-pervyij-den-festivalya-imeni-viktora-gonchikova.html"
   },
   {
     "region": "Якутия",
@@ -6233,27 +6344,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Хабаровский край",
-    "date": "2026-11-01",
-    "source": "amurmedia.ru",
-    "title": "Итоги дня: эксперт дал оценку Хабаровскому краю, экспорт икры, гибель рыбаков",
-    "desc": "Самые читаемые новости нашего информагентства за 1 ноября",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2668933"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-17",
-    "source": "Бирария · Telegram",
-    "title": "С днем рождения, Ольга Валерьевна! Сегодня празднует день рождения замечательный художник, педагог и талантливый мастер «Бирарии» — Ольга Доманова. Ольга Валерьевна — живописец и г",
-    "desc": "С днем рождения, Ольга Валерьевна! Сегодня празднует день рождения замечательный художник, педагог и талантливый мастер «Бирарии» — Ольга Доманова. Ольга Валерьевна — живописец и график-акварелист, член Союза художников России, преподаватель с более чем 25-летним стажем. Она учила рисовать детей в Детской художественной школе Биробиджана, преподавала в Биробиджанском колледже культуры и университете им. Шолом-Алейхем",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4483",
-    "image": "https://cdn4.telesco.pe/file/oo1iEUZP3uhQFIGKW7lTOF07w0ycKpxY7UfWTvlE15N9W2u7tsboZqXXMEV5eMl7hnVyrs9FZnsMzhNDs81eNITTy5mqMa0S1s3AS4PLSfy7oWRywdGfkRTi86kSJpLGsNixcmfTm64Ty6G1EK2Yw3ublt5bTA7yEYkESE_UTxZWB36rA2PELjdovbDmWmSTVzSHO5fXf5OdvRptdT_gOwZ7TogYG8zAkK9ALscMY24XX1AbCoKorFs1DNMWF_4Uv1mkZwrHqWPoPpi7RJHfIPvgb0MoPGkzQpEFOAtYJ6MsPxaH2M2VxBo5GVz5S4ryLXGE4F2eGt26nVMyc9c8cA.jpg"
-  },
-  {
     "region": "Зарубежные источники",
     "date": "2026-12-06",
     "source": "微博",
@@ -6273,6 +6363,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/vstrecha-na-opushke-zachem-nekontaktnye-narody-vyhodyat-iz-lesa"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-09",
+    "source": "RUTUBE",
+    "title": "#малочисленныенароды #эвенки - RUTUBE",
+    "desc": "#малочисленныенароды #эвенки RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSdzN3SEhJSzd0S3JvNXNPbEs5QnNsYW9vT2VPM0xVaGFuWlhxT3FheU1SRkdTbWkzdjVvVkozZUV0RG5HbE0yTG1JOGduZjAxaWUzaEtRMkhIVktaY2Q5azRZWWFBS0Yz?oc=5"
   },
   {
     "region": "Якутия",
@@ -6316,34 +6416,14 @@ window.newsStories=[
     "link": "https://ysia.ru/ajsen-nikolaev-nazval-zapusk-yuzhno-yakutskoj-tes-moshhnym-impulsom-dlya-razvitiya-yakutii"
   },
   {
-    "region": "Амурская область",
-    "date": "2026-12-09",
-    "source": "RUTUBE",
-    "title": "#малочисленныенародыроссии #эвенки #амурскаяобласть - RUTUBE",
-    "desc": "#малочисленныенародыроссии #эвенки #амурскаяобласть RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xQVYtV3hWT2cxUE5PNUx4d3BzUW0wMHByblRxQ3poR1ZKUVh3YnFMcUZpT2xDRzJ2SXRGcF9QTExOLUV3YldFdWc4NUVZVl9PZkxPT0dkZl9hWmE3SmdtM3lQRXBUdUhj?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-15",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "На фестивале имени Гончикова выступят эвенки Якутии и Иркутской области",
-    "desc": "Напомним, гала-концерт состоится 1 декабря в 18:00 на сцене Бурдрама",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/na-festivale-imeni-gonchikova-vyistupyat-evenki-yakutii-i-irkutskoj-oblasti.html"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-11",
+    "region": "Якутия",
+    "date": "2026-11-12",
     "source": "news.kmnsoyuz.ru",
-    "title": "Подведены итоги конкурса переводов художественных произведений на языки коренных народов",
-    "desc": "Более 70 художественных переводов на восемь языков народов России представили на конкурсе Федерального института родных языков. Участники из разных регионов страны представили переводы прозы и поэзии на вепсский, долганский, нганасанский, ненецкий, тоджинский, чукотский, эвенский и эвенкийский языки. The post Подведены итоги конкурса переводов художественных произведений на языки коренных народов appeared first on Но",
+    "title": "В Якутии презентовали авторскую игру «Хокто» для изучения эвенкийского языка",
+    "desc": "Автором игры стала учитель эвенкийского языка школы №26 Диана Мартынова, получившая грантовую поддержку Росмолодёжи. В игровой базе собрано 700 эвенкийских слов, разбитых по уровням сложности. Они размещены на 140 карточках – по пять слов на каждой, от простых к сложным. The post В Якутии презентовали авторскую игру «Хокто» для изучения эвенкийского языка appeared first on Новостной портал КМНСОЮЗ-NEWS .",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54298"
+    "link": "https://news.kmnsoyuz.ru/news/54351"
   },
   {
     "region": "Общие новости",
@@ -6389,12 +6469,43 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-12-19",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В рубрике «Наша Эвенкия» сегодня Тура Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
-    "desc": "В рубрике «Наша Эвенкия» сегодня Тура Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "title": "Шарик, в котором живёт праздник! Ангелина, 13 лет, из посёлка Ессей тоже присоединилась к нашему новогоднему конкурсу. Она сделала нарядный ёлочный шарик, украшение, без которого т",
+    "desc": "Шарик, в котором живёт праздник! Ангелина, 13 лет, из посёлка Ессей тоже присоединилась к нашему новогоднему конкурсу. Она сделала нарядный ёлочный шарик, украшение, без которого трудно представить новогоднюю ёлку. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13766",
+    "link": "https://t.me/evenkya_life/13765",
     "image": "https://cdn4.telesco.pe/file/Ab4oO5A0vAwdpm35R3EGQ81_uNAHPtjw12xorNYzdmgAfrh7V99f9aO3r40o_eVVP6kjvPFyIJoQj52A1JhRrFyUcIvxcm2fdqmuv5P2SREQsp2jxeXrD1QOQbaMetFVtCFMqcFDgOSv-kKMdultqT9Zl-qRsNUNm5MjAEk4Qwa81uewJ36YhK42GgxRqiCA_IAYZtuOP16es1NryqC2wXz9l3CJOMMgLqThCs2uaEmhWAsfGQCfR2CksC4h0bLRH6fKMxh0Ls0xy2E2LdEsNfjpGxQcHgJ_JWqTmP6nHEuPnqIlHWCWNgwTy7woBgUExYsD0FhqZx4KV7UY5VYuDw.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-11-01",
+    "source": "amurmedia.ru",
+    "title": "Итоги дня: эксперт дал оценку Хабаровскому краю, экспорт икры, гибель рыбаков",
+    "desc": "Самые читаемые новости нашего информагентства за 1 ноября",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2668933"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-17",
+    "source": "Бирария · Telegram",
+    "title": "С днем рождения, Ольга Валерьевна! Сегодня празднует день рождения замечательный художник, педагог и талантливый мастер «Бирарии» — Ольга Доманова. Ольга Валерьевна — живописец и г",
+    "desc": "С днем рождения, Ольга Валерьевна! Сегодня празднует день рождения замечательный художник, педагог и талантливый мастер «Бирарии» — Ольга Доманова. Ольга Валерьевна — живописец и график-акварелист, член Союза художников России, преподаватель с более чем 25-летним стажем. Она учила рисовать детей в Детской художественной школе Биробиджана, преподавала в Биробиджанском колледже культуры и университете им. Шолом-Алейхем",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4483",
+    "image": "https://cdn4.telesco.pe/file/oo1iEUZP3uhQFIGKW7lTOF07w0ycKpxY7UfWTvlE15N9W2u7tsboZqXXMEV5eMl7hnVyrs9FZnsMzhNDs81eNITTy5mqMa0S1s3AS4PLSfy7oWRywdGfkRTi86kSJpLGsNixcmfTm64Ty6G1EK2Yw3ublt5bTA7yEYkESE_UTxZWB36rA2PELjdovbDmWmSTVzSHO5fXf5OdvRptdT_gOwZ7TogYG8zAkK9ALscMY24XX1AbCoKorFs1DNMWF_4Uv1mkZwrHqWPoPpi7RJHfIPvgb0MoPGkzQpEFOAtYJ6MsPxaH2M2VxBo5GVz5S4ryLXGE4F2eGt26nVMyc9c8cA.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-11-29",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "От Уды на Уду: в Бурятию приехали эвенки Хабаровского края",
+    "desc": "А вы знали что на севере Хабаровского края протекает полноводная река Уда? Это Тугуро-Чумиканский район, где живут эвенки",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/ot-udyi-na-udu-v-buryatiyu-priexali-evenki-xabarovskogo-kraya.html"
   },
   {
     "region": "Якутия",
@@ -6406,27 +6517,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/93183",
     "image": "https://cdn4.telesco.pe/file/GAuLqSy5B5i41S4fY014uuPQ3W_sbB2mnE1XLx5FLqO-RSf0bS13zvCuu3nuCXdCpGZGlE9eOA_F4JdJWVuaHjOmBx5p2720FaPtug4LHQ1lAYOO0PhmSLATvrwug2Df0NHo6QQw1vap3L8r09F-ZMT_p_s5lwB46W76zVB58MkxrrlE3HIjnG6NrUpo2QI9G45tFFSAbh6_TblS8R9PXJakj1bChNNPDD-KMgAXiUFBSlb1lIyR4HuS_qmLHlYwR4c12RRCvXMEgTLiHKDRU56_HoiIRFB-UoBsi81jxEyxjVRZbJ4gXZWz6v8nMEersOCjQiGL4Tvf6Ei14vkezQ.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-31",
-    "source": "amurmedia.ru",
-    "title": "Итоги дня: выборы глав муниципальных округов, северный завоз, госизмена",
-    "desc": "Самые читаемые новости информагентства за 31 октября",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2668395"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-16",
-    "source": "Бирария · Telegram",
-    "title": "«Биробиджан Молодой» официально стал межрегиональным Региональная молодежная общественная организация «Биробиджан Молодой» в Еврейской автономной области официально сменила названи",
-    "desc": "«Биробиджан Молодой» официально стал межрегиональным Региональная молодежная общественная организация «Биробиджан Молодой» в Еврейской автономной области официально сменила название и статус. Теперь мы — Дальневосточная межрегиональная культурно-просветительская общественная организация «Биробиджан молодой» (сокращенно — ОО «БМ»). Все изменения утверждены Министерством юстиции и внесены в Единый государственный реест",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4478",
-    "image": "https://cdn4.telesco.pe/file/FiQzEt8hSXHXGLtKRb4zwilIr4SR3aQiDX_ic6IR1xUHpIBg9JObUTq0UzRNTuHchBhYDbw_GkY_hSqzDC1XiINKdhraIyKYZAEdc8ojgBPkQDDLB60LquX4hHibWAMouQDbugqHj3y2BQR3_RgoYr7Vk_cHZhWzZP5qLdjRNI_vVy7TIUJ9ZcAHr-v3n9vM0wQiu0LVCjgmWSdndwdbbyOMPC816iW8I9gjkQ01aVlS0EdA5O6BgEgsoYbAw2JsvLpIdRNEAfqEIn09CvUBqJ8nDlxwuX8zWZG3O-VqwKASo5MNAmVTEDHtyz96rZtCf6JZQbc3BZuGID-BrJxVkw.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -6448,6 +6538,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/etnodajdzhest-ot-kazachej-pesni-v-kizlyare-do-nedeli-kultury-v-daklake-glavnoe-na-17-noyabrya-2026-goda"
+  },
+  {
+    "region": "Амурская область",
+    "date": "2026-12-09",
+    "source": "RUTUBE",
+    "title": "#малочисленныенародыроссии #эвенки #амурскаяобласть - RUTUBE",
+    "desc": "#малочисленныенародыроссии #эвенки #амурскаяобласть RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xQVYtV3hWT2cxUE5PNUx4d3BzUW0wMHByblRxQ3poR1ZKUVh3YnFMcUZpT2xDRzJ2SXRGcF9QTExOLUV3YldFdWc4NUVZVl9PZkxPT0dkZl9hWmE3SmdtM3lQRXBUdUhj?oc=5"
   },
   {
     "region": "Якутия",
@@ -6482,33 +6582,13 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
-    "date": "2026-12-09",
-    "source": "RUTUBE",
-    "title": "#малочисленныенароды #эвенки - RUTUBE",
-    "desc": "#малочисленныенароды #эвенки RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsZTJvSTNtSkRRcUxpSXJsc1h5UFdYVVBfM0QyQVBacm9RZDIxMzFTdjU5MUpqUmR4Tmx6LUVBZVIxZ081VlJvR29odlZwZ2lLQlVmeUZGVVF0bER3cUJyc2I4YWp2Mldu?oc=5"
-  },
-  {
-    "region": "Красноярский край",
     "date": "2026-11-11",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Эвенкийская этнопевица Ayaa примет участие в фестивале имени В.С. Гончикова",
-    "desc": "«Ayaa» - творческий псевдоним певицы из Красноярского края Галины Веретновой, это слово переводится как «добро, свет, путь».",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/evenkijskaya-etnopevicza-ayaa-primet-uchastie-v-festivale-imeni-v.s.-gonchikova.html"
-  },
-  {
-    "region": "Красноярский край",
-    "date": "2026-11-09",
     "source": "news.kmnsoyuz.ru",
-    "title": "Куда ведёт «Большой Аргиш»: культура народов Севера в центре внимания",
-    "desc": "В Красноярском крае 6 и 7 ноября Дудинка и Норильск вновь стали центром северной культуры: этнический фестиваль «Большой Аргиш» объединил традиции долган, ненцев, энцев, эвенков и нганасан. The post Куда ведёт «Большой Аргиш»: культура народов Севера в центре внимания appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "title": "Подведены итоги конкурса переводов художественных произведений на языки коренных народов",
+    "desc": "Более 70 художественных переводов на восемь языков народов России представили на конкурсе Федерального института родных языков. Участники из разных регионов страны представили переводы прозы и поэзии на вепсский, долганский, нганасанский, ненецкий, тоджинский, чукотский, эвенский и эвенкийский языки. The post Подведены итоги конкурса переводов художественных произведений на языки коренных народов appeared first on Но",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54231"
+    "link": "https://news.kmnsoyuz.ru/news/54298"
   },
   {
     "region": "Якутия",
@@ -6542,14 +6622,45 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Совет представителей КМН при правительстве края внес предложение по повышению эффективности грантовой поддержки На заседании Совета представителей коренных малочисленных народов РФ",
-    "desc": "Совет представителей КМН при правительстве края внес предложение по повышению эффективности грантовой поддержки На заседании Совета представителей коренных малочисленных народов РФ при правительстве Красноярского края председатель Совета Григорий Дюкарев предложил уже на этапе отбора проектов оценивать, смогут ли предприятия КМН, созданные при поддержке грантов, продолжать работу и сохранять рабочие места после завер",
+    "title": "В рубрике «Наша Эвенкия» сегодня Тура Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "desc": "В рубрике «Наша Эвенкия» сегодня Тура Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13756",
-    "image": "https://cdn4.telesco.pe/file/ZPMWN6Em4XQgyBP_XrCEwUS5vXCYIktyAdllbROBLBzEHKauw0OnO-mh_3HH5fJj4z2a5z9sL41FLBfnBx9OZjDvV5w2jgMWn-FIvuqy55zwu9SHn9R7C8yD69ZvLT0WzhB6cf0100pWbtXmBHrngPNLau1Vodb-dq0szETpaxsrJ71uuQ1dmGQZZ4plapSFtWC50C0YaJQe0-8ZtXUrKSm42OBQHsBne_4NWyvAsmTdkQ8G41Fzz_soQ9i3soJ75zeOsHqoIsMtRpXuHr4ZF7ZaTTHJuIHfG2BiqMfAJP2IrYVDl_jpKIelcBdw8WHxvO0aTUjKW-SjGHVNAUZ1jg.jpg"
+    "link": "https://t.me/evenkya_life/13766",
+    "image": "https://cdn4.telesco.pe/file/Ab4oO5A0vAwdpm35R3EGQ81_uNAHPtjw12xorNYzdmgAfrh7V99f9aO3r40o_eVVP6kjvPFyIJoQj52A1JhRrFyUcIvxcm2fdqmuv5P2SREQsp2jxeXrD1QOQbaMetFVtCFMqcFDgOSv-kKMdultqT9Zl-qRsNUNm5MjAEk4Qwa81uewJ36YhK42GgxRqiCA_IAYZtuOP16es1NryqC2wXz9l3CJOMMgLqThCs2uaEmhWAsfGQCfR2CksC4h0bLRH6fKMxh0Ls0xy2E2LdEsNfjpGxQcHgJ_JWqTmP6nHEuPnqIlHWCWNgwTy7woBgUExYsD0FhqZx4KV7UY5VYuDw.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-31",
+    "source": "amurmedia.ru",
+    "title": "Итоги дня: выборы глав муниципальных округов, северный завоз, госизмена",
+    "desc": "Самые читаемые новости информагентства за 31 октября",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2668395"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-16",
+    "source": "Бирария · Telegram",
+    "title": "«Биробиджан Молодой» официально стал межрегиональным Региональная молодежная общественная организация «Биробиджан Молодой» в Еврейской автономной области официально сменила названи",
+    "desc": "«Биробиджан Молодой» официально стал межрегиональным Региональная молодежная общественная организация «Биробиджан Молодой» в Еврейской автономной области официально сменила название и статус. Теперь мы — Дальневосточная межрегиональная культурно-просветительская общественная организация «Биробиджан молодой» (сокращенно — ОО «БМ»). Все изменения утверждены Министерством юстиции и внесены в Единый государственный реест",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4478",
+    "image": "https://cdn4.telesco.pe/file/FiQzEt8hSXHXGLtKRb4zwilIr4SR3aQiDX_ic6IR1xUHpIBg9JObUTq0UzRNTuHchBhYDbw_GkY_hSqzDC1XiINKdhraIyKYZAEdc8ojgBPkQDDLB60LquX4hHibWAMouQDbugqHj3y2BQR3_RgoYr7Vk_cHZhWzZP5qLdjRNI_vVy7TIUJ9ZcAHr-v3n9vM0wQiu0LVCjgmWSdndwdbbyOMPC816iW8I9gjkQ01aVlS0EdA5O6BgEgsoYbAw2JsvLpIdRNEAfqEIn09CvUBqJ8nDlxwuX8zWZG3O-VqwKASo5MNAmVTEDHtyz96rZtCf6JZQbc3BZuGID-BrJxVkw.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-11-20",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "На фестивале им. В.С. Гончикова представят изделия эвенкийских мастериц",
+    "desc": "Экспозиция откроется 1 декабря в 17:30 в Бурятском театре драмы",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/na-festivale-im-vs-gonchikova-predstavyat-izdeliya-evenkijskix-mastericz.html"
   },
   {
     "region": "Якутия",
@@ -6561,27 +6672,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/92904",
     "image": "https://cdn4.telesco.pe/file/QeAeugQKveTipXh7bF38sJSLPEeBq15ubtVTseSLbNtnn0Ksy6ka63VyJ_RT8MpwWAEjxsP8BMce7Tv5MF85vY5b_zovuI0Cyt-Y1x8aT4MVll-5HhlChGzOX6dnkL2u5mKAOWpBBJdP6hrvYBBDNpFDjkAf-pZ7az0fQgtfFl5Ql1jmq7RP68iy8AiArwfcSVfOb0X6WOzOZXttIJZCL6srPjmlxxZPkWG6BBQ7EPF9w7beLe-vhHgsy4HV4ISWumVqVfcJ6b_gU8P3U9z3uRwBOcmGVYQEqumlwGTSK__0cdazE6Xx1i0OC179seX_UKbq85FtDgTPoeQWPQB6GA.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-10-31",
-    "source": "amurmedia.ru",
-    "title": "Северный завоз в Хабаровском крае на 2027 год начали готовить заранее",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2668370"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-15",
-    "source": "Бирария · Telegram",
-    "title": "Как украшение нанайского халата стало музейной ценностью В рамках проекта «Хранители древностей Бирарии» (6+) продолжаем рассказывать о предметах, которые стали частью публичной эк",
-    "desc": "Как украшение нанайского халата стало музейной ценностью В рамках проекта «Хранители древностей Бирарии» (6+) продолжаем рассказывать о предметах, которые стали частью публичной экспозиции, посвящённой культуре коренных народов Приамурья. Сегодняшний герой — комплекс традиционных нанайских бус. Экспертиза, проведенная при поддержке Фонда президентских грантов, подтвердила их подлинность предметов — пастовых и каменны",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4474",
-    "image": "https://cdn4.telesco.pe/file/FiQzEt8hSXHXGLtKRb4zwilIr4SR3aQiDX_ic6IR1xUHpIBg9JObUTq0UzRNTuHchBhYDbw_GkY_hSqzDC1XiINKdhraIyKYZAEdc8ojgBPkQDDLB60LquX4hHibWAMouQDbugqHj3y2BQR3_RgoYr7Vk_cHZhWzZP5qLdjRNI_vVy7TIUJ9ZcAHr-v3n9vM0wQiu0LVCjgmWSdndwdbbyOMPC816iW8I9gjkQ01aVlS0EdA5O6BgEgsoYbAw2JsvLpIdRNEAfqEIn09CvUBqJ8nDlxwuX8zWZG3O-VqwKASo5MNAmVTEDHtyz96rZtCf6JZQbc3BZuGID-BrJxVkw.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -6603,6 +6693,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/slova-kotorye-est-tolko-v-derevne-chto-govoryat-dialekty-o-tom-kak-lyudi-zhili"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-09",
+    "source": "RUTUBE",
+    "title": "#малочисленныенароды #эвенки - RUTUBE",
+    "desc": "#малочисленныенароды #эвенки RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsZTJvSTNtSkRRcUxpSXJsc1h5UFdYVVBfM0QyQVBacm9RZDIxMzFTdjU5MUpqUmR4Tmx6LUVBZVIxZ081VlJvR29odlZwZ2lLQlVmeUZGVVF0bER3cUJyc2I4YWp2Mldu?oc=5"
   },
   {
     "region": "Общие новости",
@@ -6636,34 +6736,14 @@ window.newsStories=[
     "link": "https://ysia.ru/yakutiya-stala-odnim-iz-liderov-po-ispolzovaniyu-ii-v-meditsine"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-09",
-    "source": "RUTUBE",
-    "title": "Виртуальная выставка \"Эвенки - аристократы Сибири\" - RUTUBE",
-    "desc": "Виртуальная выставка \"Эвенки - аристократы Сибири\" RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9paEVXNElpbVlQalZSeVlrNXRaWTNKb0FNOThVNU01bjJyQzZwaEdzblNvd2dHUHZ3ak9QY3B5OGFVRnRlNWRuVHBiWXhPSUg3amM0UUhvVk1RamZxaU94Qm1rR3VpTGlL?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-07",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "На фестивале имени В.С. Гончикова выступит этно-певица AINA",
-    "desc": "Она впервые участвует в этом межрегиональном этнокультурном мероприятии.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/na-festivale-imeni-v.s.-gonchikova-vyistupit-etno-pevicza-aina.html"
-  },
-  {
-    "region": "Якутия",
+    "region": "Красноярский край",
     "date": "2026-11-09",
     "source": "news.kmnsoyuz.ru",
-    "title": "В Якутии открыли пять центров чтения на родных языках коренных малочисленных народов",
-    "desc": "Пять центров, ориентированных на сохранение и развитие эвенского и эвенкийского языков, открыты в Алданском, Оймяконском, Булунском и Кобяйском улусах. Центры чтения организованы на базе сельских библиотек. The post В Якутии открыли пять центров чтения на родных языках коренных малочисленных народов appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "title": "Куда ведёт «Большой Аргиш»: культура народов Севера в центре внимания",
+    "desc": "В Красноярском крае 6 и 7 ноября Дудинка и Норильск вновь стали центром северной культуры: этнический фестиваль «Большой Аргиш» объединил традиции долган, ненцев, энцев, эвенков и нганасан. The post Куда ведёт «Большой Аргиш»: культура народов Севера в центре внимания appeared first on Новостной портал КМНСОЮЗ-NEWS .",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54250"
+    "link": "https://news.kmnsoyuz.ru/news/54231"
   },
   {
     "region": "Якутия",
@@ -6697,14 +6777,45 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Ванаварской библиотеке 90 лет Праздничный концерт в честь юбилея провели в Доме культуры. Для гостей праздника совместно с коллективом ДК подготовили яркую концертную программу. В",
-    "desc": "Ванаварской библиотеке 90 лет Праздничный концерт в честь юбилея провели в Доме культуры. Для гостей праздника совместно с коллективом ДК подготовили яркую концертную программу. В холле организовали архивную фотовыставку и книжную выставку \"От сердца к сердцу: дарственные подписи и автографы\". Не обошлось без торжественного блока. Коллеги из Туры и Байкита передали поздравления онлайн, а друзья из Ванавары пришли на ",
+    "title": "Совет представителей КМН при правительстве края внес предложение по повышению эффективности грантовой поддержки На заседании Совета представителей коренных малочисленных народов РФ",
+    "desc": "Совет представителей КМН при правительстве края внес предложение по повышению эффективности грантовой поддержки На заседании Совета представителей коренных малочисленных народов РФ при правительстве Красноярского края председатель Совета Григорий Дюкарев предложил уже на этапе отбора проектов оценивать, смогут ли предприятия КМН, созданные при поддержке грантов, продолжать работу и сохранять рабочие места после завер",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13746",
-    "image": "https://cdn4.telesco.pe/file/nIizZvN52YbSsB55Gg2QaJ_C5SJmmD2m9PuJpNhqOAkz77ByLUMMVnjbKGM03WGK7tKT-EhRUUJeIeB0agCIFZCzBM6rfAdGDgP3pmJ5XTQoCG7UFNvp6SWwhGgAWd_PavH-bXHnBINHB0eIMiKbCbueP74T-c7D-BEvnT5h73gfvNZfCiirRBh8elcFaK-V4iMGR3m6mFqvMWzx3rAVV8NyYa5KHbTEYCKeTWCDeQgh7Pru3V9oivVgnocLyvHbDQC8ZzGevX46d3XguGWIGSqcLbX7aPaCuszaY_EaLJMwdKLoKP_CgWDhEhfGMZaiXjD5b8cnUyt_vRKulGe5uw.jpg"
+    "link": "https://t.me/evenkya_life/13756",
+    "image": "https://cdn4.telesco.pe/file/ZPMWN6Em4XQgyBP_XrCEwUS5vXCYIktyAdllbROBLBzEHKauw0OnO-mh_3HH5fJj4z2a5z9sL41FLBfnBx9OZjDvV5w2jgMWn-FIvuqy55zwu9SHn9R7C8yD69ZvLT0WzhB6cf0100pWbtXmBHrngPNLau1Vodb-dq0szETpaxsrJ71uuQ1dmGQZZ4plapSFtWC50C0YaJQe0-8ZtXUrKSm42OBQHsBne_4NWyvAsmTdkQ8G41Fzz_soQ9i3soJ75zeOsHqoIsMtRpXuHr4ZF7ZaTTHJuIHfG2BiqMfAJP2IrYVDl_jpKIelcBdw8WHxvO0aTUjKW-SjGHVNAUZ1jg.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-10-31",
+    "source": "amurmedia.ru",
+    "title": "Северный завоз в Хабаровском крае на 2027 год начали готовить заранее",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2668370"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-15",
+    "source": "Бирария · Telegram",
+    "title": "Как украшение нанайского халата стало музейной ценностью В рамках проекта «Хранители древностей Бирарии» (6+) продолжаем рассказывать о предметах, которые стали частью публичной эк",
+    "desc": "Как украшение нанайского халата стало музейной ценностью В рамках проекта «Хранители древностей Бирарии» (6+) продолжаем рассказывать о предметах, которые стали частью публичной экспозиции, посвящённой культуре коренных народов Приамурья. Сегодняшний герой — комплекс традиционных нанайских бус. Экспертиза, проведенная при поддержке Фонда президентских грантов, подтвердила их подлинность предметов — пастовых и каменны",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4474",
+    "image": "https://cdn4.telesco.pe/file/FiQzEt8hSXHXGLtKRb4zwilIr4SR3aQiDX_ic6IR1xUHpIBg9JObUTq0UzRNTuHchBhYDbw_GkY_hSqzDC1XiINKdhraIyKYZAEdc8ojgBPkQDDLB60LquX4hHibWAMouQDbugqHj3y2BQR3_RgoYr7Vk_cHZhWzZP5qLdjRNI_vVy7TIUJ9ZcAHr-v3n9vM0wQiu0LVCjgmWSdndwdbbyOMPC816iW8I9gjkQ01aVlS0EdA5O6BgEgsoYbAw2JsvLpIdRNEAfqEIn09CvUBqJ8nDlxwuX8zWZG3O-VqwKASo5MNAmVTEDHtyz96rZtCf6JZQbc3BZuGID-BrJxVkw.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-11-18",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "На фестиваль Гончикова в Бурятии соберутся эвенки со всей России",
+    "desc": "Будут представлены эвенкийские этноартисты из Якутии, Иркутской области, Хабаровского и Красноярского краев.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/na-festival-gonchikova-v-buryatii-soberutsya-evenki-so-vsej-rossii.html"
   },
   {
     "region": "Якутия",
@@ -6716,27 +6827,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/92824",
     "image": "https://cdn4.telesco.pe/file/O5E0rR7a-MBIYAolptiOYUa-0jrZ1lrLjVCTMB3bCFi684BB4pJEPv0kiaBVBYUnH6Zqqc3iBXXnbsYWW63RA5g2pgYvadztg3dVFKlSAXRiDuUywfMZHe5t9jQvu8rnNj-92rGNTKpFk9lwWWHY1Ou1Nj5iXyLGTlZ5kI4mppTKaOCMwGigOCwciPjB762vTN6IGS3Z3kSykVzrIFh2QU6E0P6wA27unoSr8Y2UOYHrDkw8-MnGATKEQFqqJ3eKY8eca0jTZOo6XWktqIQlInhP1VIWWMtqMom3dvvbaS5aKyhBcs-55krwzXj-WG8Si_DjpXVSPrB73--iCkPSyQ.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-10-30",
-    "source": "amurmedia.ru",
-    "title": "В Хабаровске после реконструкции открыли стадион школы № 1",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2667447"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-14",
-    "source": "Бирария · Telegram",
-    "title": "Новогодний маскарадный слёт волонтёров «Бирарии» На горнолыжной базе отдыха «Фома» прошёл новогодний костюмированный корпоратив для волонтёров этнофестов «Бирария». И это был по-на",
-    "desc": "Новогодний маскарадный слёт волонтёров «Бирарии» На горнолыжной базе отдыха «Фома» прошёл новогодний костюмированный корпоратив для волонтёров этнофестов «Бирария». И это был по-настоящему тёплый и яркий праздник! Все пришли в карнавальных костюмах и ярких образах, поэтому волшебное настроение создалось с первых минут. Развлекательная программа, конкурсы, интерактивы, флешмоб и, конечно, встреча с Дедом Морозом и Сне",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4464",
-    "image": "https://cdn4.telesco.pe/file/B_sQhBsdW7x_AMW5qC0_bUlgVlgTafqh3i1JX33ugAlgdAyYRrnRlBxbyjo2VRC8Jor2BfM1an_lXSy7N3u422aj4V6vUUeWi4nND7SLDJcxiGG-dRwFAvJn5nbRDhDRTPBSgpws6ueAkKXWnvyPeBAEG4RDs5E5GRBeA6p_GjkP-Leliht7exUe5-o8Jg6kM7EfGbP_NG8Y--QFXc3D1mqTeuhNKRyY5V9_XQAb_Gi7oOc03Vrn1SRH1cqBld_S7ghpNCPxCTDTWAkSK1VfFrjrAMfu0o_Br1vYu33ygziByTEik_6D0tmvMUc67e3zcXcT6yBuvxMTJ9FPOzdeEw.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -6758,6 +6848,16 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ethnoinfo.ru/etnoafisha-kuda-pojti-7-8-noyabrya-2026-goda"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-09",
+    "source": "RUTUBE",
+    "title": "Виртуальная выставка \"Эвенки - аристократы Сибири\" - RUTUBE",
+    "desc": "Виртуальная выставка \"Эвенки - аристократы Сибири\" RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9paEVXNElpbVlQalZSeVlrNXRaWTNKb0FNOThVNU01bjJyQzZwaEdzblNvd2dHUHZ3ak9QY3B5OGFVRnRlNWRuVHBiWXhPSUg3amM0UUhvVk1RamZxaU94Qm1rR3VpTGlL?oc=5"
   },
   {
     "region": "Якутия",
@@ -6791,34 +6891,14 @@ window.newsStories=[
     "link": "https://ysia.ru/yakutiya-budet-glubzhe-vnedryat-bespilotnye-sistemy-v-ekonomiku"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-08",
-    "source": "RUTUBE",
-    "title": "Новый Бубен Шаманизм эвенков- орочонов - RUTUBE",
-    "desc": "Новый Бубен Шаманизм эвенков- орочонов RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0VVNxaGI3OVM2UmhDS0xxUWgzcmNZX241UmtDT1Uzcmd2QlhHWGpmdTl5M1hHZEhnY2NZb2lFcTBBNGVBLXJhbThlbUVJYjdSV05SamNKMXMzb3BSbmpucEt5ci1QV0Vu?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-11-05",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Валентина Матвиенко посетила экспозицию Центра «Арун»",
-    "desc": "Председатель Совета Федерации похвалила деятельность организации по сохранению культуры эвенков Бурятии",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/valentina-matvienko-posetila-ekspozicziyu-czentra-arun.html"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-04",
+    "region": "Якутия",
+    "date": "2026-11-09",
     "source": "news.kmnsoyuz.ru",
-    "title": "Из шести племенных хозяйств северного оленеводства России три находятся в НАО",
-    "desc": "Губернатор НАО Ирина Гехт вместе с руководителями племенных хозяйств региона встретились с заместителем министра сельского хозяйства России Романом Некрасовым, чтобы поднять вопрос о необходимой для отрасли поддержке. The post Из шести племенных хозяйств северного оленеводства России три находятся в НАО appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/54186"
+    "title": "В Якутии открыли пять центров чтения на родных языках коренных малочисленных народов",
+    "desc": "Пять центров, ориентированных на сохранение и развитие эвенского и эвенкийского языков, открыты в Алданском, Оймяконском, Булунском и Кобяйском улусах. Центры чтения организованы на базе сельских библиотек. The post В Якутии открыли пять центров чтения на родных языках коренных малочисленных народов appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.kmnsoyuz.ru/news/54250"
   },
   {
     "region": "Общие новости",
@@ -6851,15 +6931,46 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/19/mostovoj-perehod-cherez-lenu-v-yakutii-vstupil-v-klyuchevuyu-fazu-stroitelstva"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-16",
+    "region": "Красноярский край",
+    "date": "2026-12-17",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Вот такой пассажир готовится к посадке на рейс Тура – Тутончаны Незадолго до этого его спасли, выходили, а теперь отправляют к месту будущей службы - охотником и сторожем. На север",
-    "desc": "Вот такой пассажир готовится к посадке на рейс Тура – Тутончаны Незадолго до этого его спасли, выходили, а теперь отправляют к месту будущей службы - охотником и сторожем. На севере без собачки никак. Собственно и аэродром Тура-МВЛ украшен собаками. Фото Фёдора Борисова. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "title": "Ванаварской библиотеке 90 лет Праздничный концерт в честь юбилея провели в Доме культуры. Для гостей праздника совместно с коллективом ДК подготовили яркую концертную программу. В",
+    "desc": "Ванаварской библиотеке 90 лет Праздничный концерт в честь юбилея провели в Доме культуры. Для гостей праздника совместно с коллективом ДК подготовили яркую концертную программу. В холле организовали архивную фотовыставку и книжную выставку \"От сердца к сердцу: дарственные подписи и автографы\". Не обошлось без торжественного блока. Коллеги из Туры и Байкита передали поздравления онлайн, а друзья из Ванавары пришли на ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13725",
-    "image": "https://cdn4.telesco.pe/file/rFSJWqLc7ELqm00cKrdgbi_lxusAtE09RWGaCI8tHh9u8hFnct0FzsS09H5kH_livMnBb0la0wsdyo1yRnomm91ok8Fw5bfce_YyXd1XEx9oOPWS_9auo1WDKugJ7nRpOBmTUh0itOwrEJXljV7t_cwR4HYj_c2dAphUk9Krn_h3VpMommfN1xmMtsCD59xAS66DdJEovU8b9v3flpRa7qDahI9-dk2TbkjBCzc1C-xpS7fMbbSIQgf3bR1KWVLjdPtcljiNqtfZQm6vg6zbEe0zacJPuHkyNv7K6WBfItoWSeavtSWU6hLCfuOywbcPUQ4aiMwxC9opy5KuqIJ9tw.jpg"
+    "link": "https://t.me/evenkya_life/13746",
+    "image": "https://cdn4.telesco.pe/file/nIizZvN52YbSsB55Gg2QaJ_C5SJmmD2m9PuJpNhqOAkz77ByLUMMVnjbKGM03WGK7tKT-EhRUUJeIeB0agCIFZCzBM6rfAdGDgP3pmJ5XTQoCG7UFNvp6SWwhGgAWd_PavH-bXHnBINHB0eIMiKbCbueP74T-c7D-BEvnT5h73gfvNZfCiirRBh8elcFaK-V4iMGR3m6mFqvMWzx3rAVV8NyYa5KHbTEYCKeTWCDeQgh7Pru3V9oivVgnocLyvHbDQC8ZzGevX46d3XguGWIGSqcLbX7aPaCuszaY_EaLJMwdKLoKP_CgWDhEhfGMZaiXjD5b8cnUyt_vRKulGe5uw.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-10-30",
+    "source": "amurmedia.ru",
+    "title": "В Хабаровске после реконструкции открыли стадион школы № 1",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2667447"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-14",
+    "source": "Бирария · Telegram",
+    "title": "Новогодний маскарадный слёт волонтёров «Бирарии» На горнолыжной базе отдыха «Фома» прошёл новогодний костюмированный корпоратив для волонтёров этнофестов «Бирария». И это был по-на",
+    "desc": "Новогодний маскарадный слёт волонтёров «Бирарии» На горнолыжной базе отдыха «Фома» прошёл новогодний костюмированный корпоратив для волонтёров этнофестов «Бирария». И это был по-настоящему тёплый и яркий праздник! Все пришли в карнавальных костюмах и ярких образах, поэтому волшебное настроение создалось с первых минут. Развлекательная программа, конкурсы, интерактивы, флешмоб и, конечно, встреча с Дедом Морозом и Сне",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4464",
+    "image": "https://cdn4.telesco.pe/file/B_sQhBsdW7x_AMW5qC0_bUlgVlgTafqh3i1JX33ugAlgdAyYRrnRlBxbyjo2VRC8Jor2BfM1an_lXSy7N3u422aj4V6vUUeWi4nND7SLDJcxiGG-dRwFAvJn5nbRDhDRTPBSgpws6ueAkKXWnvyPeBAEG4RDs5E5GRBeA6p_GjkP-Leliht7exUe5-o8Jg6kM7EfGbP_NG8Y--QFXc3D1mqTeuhNKRyY5V9_XQAb_Gi7oOc03Vrn1SRH1cqBld_S7ghpNCPxCTDTWAkSK1VfFrjrAMfu0o_Br1vYu33ygziByTEik_6D0tmvMUc67e3zcXcT6yBuvxMTJ9FPOzdeEw.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-15",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "На фестивале имени Гончикова выступят эвенки Якутии и Иркутской области",
+    "desc": "Напомним, гала-концерт состоится 1 декабря в 18:00 на сцене Бурдрама",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/na-festivale-imeni-gonchikova-vyistupyat-evenki-yakutii-i-irkutskoj-oblasti.html"
   },
   {
     "region": "Якутия",
@@ -6871,27 +6982,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/92735",
     "image": "https://cdn4.telesco.pe/file/fatH_0A7_s56PUM8YFt71SZ4gTo8V8rIEOp8fSEQpEYHqSzwxvnYZhHm9AjC2bGstq7SiUxCQWjCAZV2iS55WlwRDnFTyA9RsmQGKHknl9rLj9PfyV8lqwVTEy7skhSJgNjDoKWTL0VAzUmBPIwcVdBneVrNuTAAUjpdD0-LpqXiQDmdcBXWBOs6kbhl_HI6IKvX85AhPuvhyyMoY8sbHgBfwrk8ayP7jPkP3UsZf_nfwZGUMUQMELgTe3BlqcoswEEsDxgvwM0KxCTuwZwHZKxgrhWbO_w1eDUXL2OL9dLc9qFuxU1BfkGyZw7IEU_gczeeQTlTLBa5P0abuVN0Ag.jpg"
-  },
-  {
-    "region": "Амурская область",
-    "date": "2026-10-30",
-    "source": "amurmedia.ru",
-    "title": "Амурский тигр и \"Школьное телевидение\": соглашение о просветительских материалах для школ",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2667306"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-11",
-    "source": "Бирария · Telegram",
-    "title": "⏳ Уникальные артефакты можно увидеть в КТЦ «Бирария» Экспозиция «Хранители древностей Бирарии» (6+) созданная при поддержке Фонда президентских грантов познакомит вас с удивительны",
-    "desc": "⏳ Уникальные артефакты можно увидеть в КТЦ «Бирария» Экспозиция «Хранители древностей Бирарии» (6+) созданная при поддержке Фонда президентских грантов познакомит вас с удивительными артефактами из Еврейской АО. Сегодня наш герой — комплекс из четырёх предметов, прошедший культурную экспертизу и признанный подлинной культурной ценностью. Перед нами настоящие сэвэны — ритуальные скульптуры, игравшие ключевую роль в ду",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4463",
-    "image": "https://cdn4.telesco.pe/file/bech-5iSe_scviKwbPoxuPoCjGkUrUWTHW_fJg-UxKUyW2GfR50IT9j9NmWjWr29axjRAFDb9BbIzeqbZelP_77mUR5rXdhFDbnj8XgeNi07NT60JIY4dDIJx4F434wTEhKJb24O44_OHAsVu4Up_mwDuO-5s9gjnc4o41_MCrG0cCShxcgx32V_8RFGhqTo8xExGrboXsvYyGYGkrI8pD84lXtsmgWL3Dc9-fi8tBkzi_RYxD8-c0_zORblnHZFNdvlgLxz1jp1iWTwuiWi6pz7eXntE2i1emls6WJyKfZ0J7PLh25Pei1X2cC91cDlReedq8klwSWRsHysF8eMsw.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -6913,6 +7003,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/kogda-my-vmeste-my-silnee-v-detskom-sadu-olimp-den-narodnogo-edinstva-stal-prazdnikom-druzhby"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-08",
+    "source": "RUTUBE",
+    "title": "Новый Бубен Шаманизм эвенков- орочонов - RUTUBE",
+    "desc": "Новый Бубен Шаманизм эвенков- орочонов RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0VVNxaGI3OVM2UmhDS0xxUWgzcmNZX241UmtDT1Uzcmd2QlhHWGpmdTl5M1hHZEhnY2NZb2lFcTBBNGVBLXJhbThlbUVJYjdSV05SamNKMXMzb3BSbmpucEt5ci1QV0Vu?oc=5"
   },
   {
     "region": "Якутия",
@@ -6947,33 +7047,13 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
-    "date": "2026-12-07",
-    "source": "RUTUBE",
-    "title": "Эвенкийский традиционный праздник Бакалдын - RUTUBE",
-    "desc": "Эвенкийский традиционный праздник Бакалдын RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96STgtQ0s1VjZlZTU3T25OLUEtV0lMdkZuTUl3QVowNG8yZHhqNlVTd2dtYVJlTWRJSWJTOEhBTU1KWE00MnlEWjNfUnlVb1ZKTU9fOTBmMnQ2anFUbG1nTjFWVHY1M2l0?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-10-29",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Центр «Арун» поддержал семинар «Игры народов России»",
-    "desc": "Мероприятие филиала Центра \"ВОИН\" в Бурятии было приурочено ко Дню народного единства",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/czentr-arun-podderzhal-seminar-igryi-narodov-rossii.html"
-  },
-  {
-    "region": "Забайкальский край",
-    "date": "2026-11-03",
+    "date": "2026-11-04",
     "source": "news.kmnsoyuz.ru",
-    "title": "В Забайкалье провели первый международный фестиваль эвенкийского языка и культуры «Эвэды дуннэ»",
-    "desc": "2 и 3 ноября 2026 года в Чите работал первый в Забайкалье международный фестиваль эвенкийского языка и культуры «Эвэды дуннэ» – «Земля эвенков». Он объединил носителей языка, мастеров, педагогов, исследователей, школьников и студентов из России и Китая. The post В Забайкалье провели первый международный фестиваль эвенкийского языка и культуры «Эвэды дуннэ» appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54167"
+    "title": "Из шести племенных хозяйств северного оленеводства России три находятся в НАО",
+    "desc": "Губернатор НАО Ирина Гехт вместе с руководителями племенных хозяйств региона встретились с заместителем министра сельского хозяйства России Романом Некрасовым, чтобы поднять вопрос о необходимой для отрасли поддержке. The post Из шести племенных хозяйств северного оленеводства России три находятся в НАО appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.kmnsoyuz.ru/news/54186"
   },
   {
     "region": "Якутия",
@@ -6996,15 +7076,46 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/13/yakutiya-vystupila-za-sovershenstvovanie-mehanizmov-federalnoj-podderzhki-severnogo-zavoza"
   },
   {
-    "region": "Красноярский край",
+    "region": "Общие новости",
     "date": "2026-12-16",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Студенты СФУ создали интерактивный проект о северном завозе на Енисее Студенты Сибирского федерального университета подготовили мультимедийный проект о том, как речной флот обеспеч",
-    "desc": "Студенты СФУ создали интерактивный проект о северном завозе на Енисее Студенты Сибирского федерального университета подготовили мультимедийный проект о том, как речной флот обеспечивает доставку грузов в отдалённые населённые пункты Красноярского края. Его героями стали речники и жители северных территорий края. Авторы рассказывают, какой путь проходят продукты, топливо, строительные материалы и оборудование, прежде ",
+    "title": "Вот такой пассажир готовится к посадке на рейс Тура – Тутончаны Незадолго до этого его спасли, выходили, а теперь отправляют к месту будущей службы - охотником и сторожем. На север",
+    "desc": "Вот такой пассажир готовится к посадке на рейс Тура – Тутончаны Незадолго до этого его спасли, выходили, а теперь отправляют к месту будущей службы - охотником и сторожем. На севере без собачки никак. Собственно и аэродром Тура-МВЛ украшен собаками. Фото Фёдора Борисова. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13724",
+    "link": "https://t.me/evenkya_life/13725",
     "image": "https://cdn4.telesco.pe/file/rFSJWqLc7ELqm00cKrdgbi_lxusAtE09RWGaCI8tHh9u8hFnct0FzsS09H5kH_livMnBb0la0wsdyo1yRnomm91ok8Fw5bfce_YyXd1XEx9oOPWS_9auo1WDKugJ7nRpOBmTUh0itOwrEJXljV7t_cwR4HYj_c2dAphUk9Krn_h3VpMommfN1xmMtsCD59xAS66DdJEovU8b9v3flpRa7qDahI9-dk2TbkjBCzc1C-xpS7fMbbSIQgf3bR1KWVLjdPtcljiNqtfZQm6vg6zbEe0zacJPuHkyNv7K6WBfItoWSeavtSWU6hLCfuOywbcPUQ4aiMwxC9opy5KuqIJ9tw.jpg"
+  },
+  {
+    "region": "Амурская область",
+    "date": "2026-10-30",
+    "source": "amurmedia.ru",
+    "title": "Амурский тигр и \"Школьное телевидение\": соглашение о просветительских материалах для школ",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2667306"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-11",
+    "source": "Бирария · Telegram",
+    "title": "⏳ Уникальные артефакты можно увидеть в КТЦ «Бирария» Экспозиция «Хранители древностей Бирарии» (6+) созданная при поддержке Фонда президентских грантов познакомит вас с удивительны",
+    "desc": "⏳ Уникальные артефакты можно увидеть в КТЦ «Бирария» Экспозиция «Хранители древностей Бирарии» (6+) созданная при поддержке Фонда президентских грантов познакомит вас с удивительными артефактами из Еврейской АО. Сегодня наш герой — комплекс из четырёх предметов, прошедший культурную экспертизу и признанный подлинной культурной ценностью. Перед нами настоящие сэвэны — ритуальные скульптуры, игравшие ключевую роль в ду",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4463",
+    "image": "https://cdn4.telesco.pe/file/bech-5iSe_scviKwbPoxuPoCjGkUrUWTHW_fJg-UxKUyW2GfR50IT9j9NmWjWr29axjRAFDb9BbIzeqbZelP_77mUR5rXdhFDbnj8XgeNi07NT60JIY4dDIJx4F434wTEhKJb24O44_OHAsVu4Up_mwDuO-5s9gjnc4o41_MCrG0cCShxcgx32V_8RFGhqTo8xExGrboXsvYyGYGkrI8pD84lXtsmgWL3Dc9-fi8tBkzi_RYxD8-c0_zORblnHZFNdvlgLxz1jp1iWTwuiWi6pz7eXntE2i1emls6WJyKfZ0J7PLh25Pei1X2cC91cDlReedq8klwSWRsHysF8eMsw.jpg"
+  },
+  {
+    "region": "Красноярский край",
+    "date": "2026-11-11",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Эвенкийская этнопевица Ayaa примет участие в фестивале имени В.С. Гончикова",
+    "desc": "«Ayaa» - творческий псевдоним певицы из Красноярского края Галины Веретновой, это слово переводится как «добро, свет, путь».",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/evenkijskaya-etnopevicza-ayaa-primet-uchastie-v-festivale-imeni-v.s.-gonchikova.html"
   },
   {
     "region": "Якутия",
@@ -7016,27 +7127,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/92619",
     "image": "https://cdn4.telesco.pe/file/r1s0nu2XttSlsOWMuHPEtmdbBpNyPTMmEiC6hlhWF-zhidpk-_QL5xyST0fmXmyXUdIQwDI8fML62fXOV_VNxTKcidMMM6OnGxOARAk5hBsvOJ6hrqQY_nPHlb-sfTBTildS_apHTON83X3Y15lCvi3C9KuwuLRPIO0xp8Zcdc_MDcvQ0MPN9_X3TqmK5ohXrnnaM2ZCEvP4VF1eNJGueaTAEeP1sHTXY3ogo2jP0EQzQIxuTXBjWtuDsyGjaLEOynMpqCYMhllRBUVtjdmvNa6COkckfKyPTgK-RoTGwktJxlXq7CcRi2V4oS7NF36D-c5JSNYv7aaQKIN5bYJIbA.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-29",
-    "source": "amurmedia.ru",
-    "title": "Итоги дня: олениха отправляется домой, кошка фараона и морские гады кусаются",
-    "desc": "Самые читаемые новости нашего информагентства за 29 октября",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2666607"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-06",
-    "source": "Бирария · Telegram",
-    "title": "С днем рождения, Артур! Сегодня принимает поздравления замечательный биробиджанский ремесленник, мастер работы по дереву и участник Союза мастеров и ремесленников Приамурья – Артур",
-    "desc": "С днем рождения, Артур! Сегодня принимает поздравления замечательный биробиджанский ремесленник, мастер работы по дереву и участник Союза мастеров и ремесленников Приамурья – Артур Воробьёв. Когда-то Артур начинал дома с базового набора инструментов, а сегодня у него собственная уютная мастерская, где оживает массив благородного дерева. Его кулоны, фибулы, таежные сувениры и авторские броши в виде краснокнижных дальн",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4432",
-    "image": "https://cdn4.telesco.pe/file/UH_W7Z6TY37e3QoWht2qau7UXwYewB1wilw0Shs9JFwKWa6_SrakOrBukMzimZ9G3kR27vNxqKUDwJNdlojBfT7auDXfAnxvqvJM6-gDyLuG51FDWKK95jTAB6OA4-f_DugPqiAx26dtR1wx8cWbGOE9xrUxwiDjtxhUu6Di-Ati6i9sYCoKU9OLbVbVITueacDlAIpVhiUYVsUN4mJpFr9HKVt4hl-affvvfh2zkFAxmCg4LB9sk5bq1zEI5BpEh9cpYDTvzYcXa0TJlNOuw5qpox8qvjZvv2neRy1MUnj_hFQKVDobADvFzgF1ut22QF_2BNxicIj8ngnJnrKXJg.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -7058,6 +7148,16 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ethnoinfo.ru/etnodajdzhest-ot-evedy-dunne-v-chite-do-vsemirnogo-festivalya-kultury-v-karachi-glavnoe-na-3-noyabrya-2026-goda"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-07",
+    "source": "RUTUBE",
+    "title": "Эвенкийский традиционный праздник Бакалдын - RUTUBE",
+    "desc": "Эвенкийский традиционный праздник Бакалдын RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96STgtQ0s1VjZlZTU3T25OLUEtV0lMdkZuTUl3QVowNG8yZHhqNlVTd2dtYVJlTWRJSWJTOEhBTU1KWE00MnlEWjNfUnlVb1ZKTU9fOTBmMnQ2anFUbG1nTjFWVHY1M2l0?oc=5"
   },
   {
     "region": "Якутия",
@@ -7091,34 +7191,14 @@ window.newsStories=[
     "link": "https://ysia.ru/aeroflot-nachal-prodazhu-subsidirovannyh-biletov-na-2027-god"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-06",
-    "source": "RUTUBE",
-    "title": "Обучающее видео. Эвенки - RUTUBE",
-    "desc": "Обучающее видео. Эвенки RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMzFTRV8weGwzdkdtNXd3cVFGNk9zWmdadUZyXzM5VU9ESUhNWmRZNWtzaUNjYUJaVERncUYwcGhLVGpDWVZMZnlETjdVZF9fQjNFYWZxbE1qX1dzdWZpbzZ0cjBUSDNT?oc=5"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-10-27",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "В Улан-Удэ пройдет фестиваль эвенкийской культуры им. В.С. Гончикова",
-    "desc": "Гала-концерт межрегионального мероприятия будет проходить 1 декабря на сцене Бурдрама",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/v-ulan-ude-projdet-festival-evenkijskoj-kulturyi-im.-v.s.-gonchikova.html"
-  },
-  {
-    "region": "Красноярский край",
-    "date": "2026-10-30",
+    "region": "Забайкальский край",
+    "date": "2026-11-03",
     "source": "news.kmnsoyuz.ru",
-    "title": "Проект «Аюкан» помогает детям Ванавары приобщиться к эвенкийской культуре",
-    "desc": "В селе Ванавара реализуют грантовый проект «Аюкан», направленный на приобщение детей и подростков к культуре эвенкийского народа. Инициатива получила поддержку агентства по развитию северных территорий Красноярского края. The post Проект «Аюкан» помогает детям Ванавары приобщиться к эвенкийской культуре appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "title": "В Забайкалье провели первый международный фестиваль эвенкийского языка и культуры «Эвэды дуннэ»",
+    "desc": "2 и 3 ноября 2026 года в Чите работал первый в Забайкалье международный фестиваль эвенкийского языка и культуры «Эвэды дуннэ» – «Земля эвенков». Он объединил носителей языка, мастеров, педагогов, исследователей, школьников и студентов из России и Китая. The post В Забайкалье провели первый международный фестиваль эвенкийского языка и культуры «Эвэды дуннэ» appeared first on Новостной портал КМНСОЮЗ-NEWS .",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54111"
+    "link": "https://news.kmnsoyuz.ru/news/54167"
   },
   {
     "region": "Якутия",
@@ -7132,14 +7212,45 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Жители окружного центра могут лично задать вопрос депутату Депутат Законодательного Собрания Красноярского края Александр Зарубин проведет прием граждан в Туре, который пройдет 17",
-    "desc": "Жители окружного центра могут лично задать вопрос депутату Депутат Законодательного Собрания Красноярского края Александр Зарубин проведет прием граждан в Туре, который пройдет 17 декабря с 15:30 до 18:00 часов в общественной приемной по адресу п. Тура, ул. Советская, д. 2, каб. 201. Предварительной записи не требуется. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "title": "Студенты СФУ создали интерактивный проект о северном завозе на Енисее Студенты Сибирского федерального университета подготовили мультимедийный проект о том, как речной флот обеспеч",
+    "desc": "Студенты СФУ создали интерактивный проект о северном завозе на Енисее Студенты Сибирского федерального университета подготовили мультимедийный проект о том, как речной флот обеспечивает доставку грузов в отдалённые населённые пункты Красноярского края. Его героями стали речники и жители северных территорий края. Авторы рассказывают, какой путь проходят продукты, топливо, строительные материалы и оборудование, прежде ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13705",
-    "image": "https://cdn4.telesco.pe/file/nXMX6aWkiUR4Es-ugHFmB__Ds_aRc8NZCDi2E8UIuAqZ9x5KJLuajB_Je-kFrrTpGgbkrxCNHQlo2_s04USDHLyrf1YGm8dsMBxgaHFVAmUx75xBHOHpcrZu9XhV7_arnk9ZFblh-iiAKwle3gSZYFPCFr0XslVtieVO4Ck-EyOg1gm0AWawGxfpcfZFNaJ44AOFYI9MBQJ3omTBMghzV4xzxkRr7x2XGs8e_8Yzdpvr_x7Dy-x4Nkoa9Jo8TlSeNQb0c6d7iBsYVj2U89xji9vRTmLs_ROvz2fj-TWtjLKOoVZMd0TGP9KVVglou2OebSyDoswXVI5wOSnYu0FFiw.jpg"
+    "link": "https://t.me/evenkya_life/13724",
+    "image": "https://cdn4.telesco.pe/file/rFSJWqLc7ELqm00cKrdgbi_lxusAtE09RWGaCI8tHh9u8hFnct0FzsS09H5kH_livMnBb0la0wsdyo1yRnomm91ok8Fw5bfce_YyXd1XEx9oOPWS_9auo1WDKugJ7nRpOBmTUh0itOwrEJXljV7t_cwR4HYj_c2dAphUk9Krn_h3VpMommfN1xmMtsCD59xAS66DdJEovU8b9v3flpRa7qDahI9-dk2TbkjBCzc1C-xpS7fMbbSIQgf3bR1KWVLjdPtcljiNqtfZQm6vg6zbEe0zacJPuHkyNv7K6WBfItoWSeavtSWU6hLCfuOywbcPUQ4aiMwxC9opy5KuqIJ9tw.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-29",
+    "source": "amurmedia.ru",
+    "title": "Итоги дня: олениха отправляется домой, кошка фараона и морские гады кусаются",
+    "desc": "Самые читаемые новости нашего информагентства за 29 октября",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2666607"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-06",
+    "source": "Бирария · Telegram",
+    "title": "С днем рождения, Артур! Сегодня принимает поздравления замечательный биробиджанский ремесленник, мастер работы по дереву и участник Союза мастеров и ремесленников Приамурья – Артур",
+    "desc": "С днем рождения, Артур! Сегодня принимает поздравления замечательный биробиджанский ремесленник, мастер работы по дереву и участник Союза мастеров и ремесленников Приамурья – Артур Воробьёв. Когда-то Артур начинал дома с базового набора инструментов, а сегодня у него собственная уютная мастерская, где оживает массив благородного дерева. Его кулоны, фибулы, таежные сувениры и авторские броши в виде краснокнижных дальн",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4432",
+    "image": "https://cdn4.telesco.pe/file/UH_W7Z6TY37e3QoWht2qau7UXwYewB1wilw0Shs9JFwKWa6_SrakOrBukMzimZ9G3kR27vNxqKUDwJNdlojBfT7auDXfAnxvqvJM6-gDyLuG51FDWKK95jTAB6OA4-f_DugPqiAx26dtR1wx8cWbGOE9xrUxwiDjtxhUu6Di-Ati6i9sYCoKU9OLbVbVITueacDlAIpVhiUYVsUN4mJpFr9HKVt4hl-affvvfh2zkFAxmCg4LB9sk5bq1zEI5BpEh9cpYDTvzYcXa0TJlNOuw5qpox8qvjZvv2neRy1MUnj_hFQKVDobADvFzgF1ut22QF_2BNxicIj8ngnJnrKXJg.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-07",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "На фестивале имени В.С. Гончикова выступит этно-певица AINA",
+    "desc": "Она впервые участвует в этом межрегиональном этнокультурном мероприятии.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/na-festivale-imeni-v.s.-gonchikova-vyistupit-etno-pevicza-aina.html"
   },
   {
     "region": "Якутия",
@@ -7151,27 +7262,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://t.me/yk24ru/92578",
     "image": "https://cdn4.telesco.pe/file/hUbmxYdro2nw7KYkUgGY0jODfQTMVty3yUBNNZWSyo4uCHivevMrPQ0S7ogV4QbMJwDu1YxzJvceBSK-9TrcWs9n2XH6p59JFWQhqxskrVl2B7x57xEJYYj-XgiM2Ie2xI7LGc9_4MAN_yVyA8pOaHWlG8QFHmUWFFfuCXV9IdlNg1iduRLyBuQPa_yyIl_g5bPR4Kjcys31gTDg9j19Fe9WlCiTWrWKSjtGuQKrZ96gmcSF4UxKBkLn0lLTyKhTdQsWTWndaa1N3w9fwa9hQth0DW1pHnipVzLaF0-yi3lQ7MiviPLJ3q8ABFFjt4j_S15NxK2UrSK0Zgad4jpn7Q.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-10-15",
-    "source": "amurmedia.ru",
-    "title": "Отопительный сезон начался во всех районах Хабаровского края: запущены все 318 котельных",
-    "desc": "В первую очередь тепло получили социальные объекты: больницы, детские сады и школы, затем его подали в жилые дома",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2652209"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-03",
-    "source": "Бирария · Telegram",
-    "title": "Сооснователь «Бирарии» Александр Музыка отмечен наградой Российского общества «Знание» В Биробиджане состоялся яркий и объединяющий Молодежный межнациональный фестиваль языков и ку",
-    "desc": "Сооснователь «Бирарии» Александр Музыка отмечен наградой Российского общества «Знание» В Биробиджане состоялся яркий и объединяющий Молодежный межнациональный фестиваль языков и культур, собравший более ста активных молодых людей региона. Событие прошло в рамках нацпроекта «Молодежь и дети» и программы «Регион для молодых». На открытии министр молодежной политики ЕАО Людмила Князькова отметила важность межнационально",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4422",
-    "image": "https://cdn4.telesco.pe/file/OOPtDXBRUsOBfIQyt1oGumXN4IaOoAekt1LY5FHDRumAwjiv2SO9TRLxIGmnmwgJVsMKE4P9N5DyFz73g2EQLbuldt82DRlPsQfw06fGtGoYFizUFNN4HmpLApxbHDMss30q5I9zedpzFHLu4qcj_JfuHV8zi5n5QtTmTIa5fTKzofZSRNM6iC45JKbNjT7a-Hq2dclyOI1IOcdcZsBbBuMjVrkB5Y2gnE9YQIfTRaCGptS1NAobHnxfD9Ssot7TD9hW5LFOsBueHhf0soh5hq_Tiqh2-Sf_DkhreVLF0Kyh-SRGl4EMUITZpBZPevq0M0qtDMlRinadeVFiaaWzaw.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -7192,6 +7282,16 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ethnoinfo.ru/dialog-kultur-v-yakutii-razvorachivaetsya-masshtabnaya-programma-ko-dnyu-narodnogo-edinstva"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-06",
+    "source": "RUTUBE",
+    "title": "Обучающее видео. Эвенки - RUTUBE",
+    "desc": "Обучающее видео. Эвенки RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMzFTRV8weGwzdkdtNXd3cVFGNk9zWmdadUZyXzM5VU9ESUhNWmRZNWtzaUNjYUJaVERncUYwcGhLVGpDWVZMZnlETjdVZF9fQjNFYWZxbE1qX1dzdWZpbzZ0cjBUSDNT?oc=5"
   },
   {
     "region": "Общие новости",
@@ -7224,34 +7324,14 @@ window.newsStories=[
     "link": "https://ysia.ru/prazdnik-bakaldyn-v-yakutii-priznali-luchshim-turisticheskim-sobytiem-strany"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-06",
-    "source": "RUTUBE",
-    "title": "Видео для детей. Эвенки - RUTUBE",
-    "desc": "Видео для детей. Эвенки RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSUlZlSGRyc0JjZkN1TkZKOFpyLUNKanZ3cUNlN2JicWRaWFN0eWtwWE5CM0VwWkVEWFVLNkt5X3FUSG93OW94YTN2akVlSWZCZDJ6MnNsSnEtX3k0WEFqb1pBalBNYllH?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-24",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Музыкальные композиции эвенкийского певца и композитора Максима Дженкоуля",
-    "desc": "Все выложенные композиции доступны для скачивания.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/pesni-evenkijskogo-pevcza-i-kompozitora-maksima-dzhenkoulya.html"
-  },
-  {
-    "region": "Бурятия",
-    "date": "2026-10-29",
+    "region": "Красноярский край",
+    "date": "2026-10-30",
     "source": "news.kmnsoyuz.ru",
-    "title": "В Бурятии состоится межрегиональный фестиваль эвенкийской культуры",
-    "desc": "В этом году фестиваль вновь соберет творческие коллективы и исполнителей из разных регионов страны: Якутии, Красноярского и Хабаровского края, Амурской и Иркутской областей, Забайкальского края, и, конечно, северных районов Бурятии. The post В Бурятии состоится межрегиональный фестиваль эвенкийской культуры appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "title": "Проект «Аюкан» помогает детям Ванавары приобщиться к эвенкийской культуре",
+    "desc": "В селе Ванавара реализуют грантовый проект «Аюкан», направленный на приобщение детей и подростков к культуре эвенкийского народа. Инициатива получила поддержку агентства по развитию северных территорий Красноярского края. The post Проект «Аюкан» помогает детям Ванавары приобщиться к эвенкийской культуре appeared first on Новостной портал КМНСОЮЗ-NEWS .",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54048"
+    "link": "https://news.kmnsoyuz.ru/news/54111"
   },
   {
     "region": "Якутия",
@@ -7265,14 +7345,45 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Награда за верность профессии Заместитель директора по библиотечной работе Эвенкийской ЦБС Наталья Яковлева стала одним из победителей краевого конкурса среди творческих работников",
-    "desc": "Награда за верность профессии Заместитель директора по библиотечной работе Эвенкийской ЦБС Наталья Яковлева стала одним из победителей краевого конкурса среди творческих работников, работников организаций культуры и образовательных организаций в области культуры, талантливой молодёжи в сфере культуры и искусства в номинации «За личный вклад в сохранение и развитие культуры Красноярского края». Конкурс проводит минист",
+    "title": "Жители окружного центра могут лично задать вопрос депутату Депутат Законодательного Собрания Красноярского края Александр Зарубин проведет прием граждан в Туре, который пройдет 17",
+    "desc": "Жители окружного центра могут лично задать вопрос депутату Депутат Законодательного Собрания Красноярского края Александр Зарубин проведет прием граждан в Туре, который пройдет 17 декабря с 15:30 до 18:00 часов в общественной приемной по адресу п. Тура, ул. Советская, д. 2, каб. 201. Предварительной записи не требуется. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13692",
-    "image": "https://cdn4.telesco.pe/file/Gc-dL2qtwN6mMfdUfQX4sn1VdwfmWnNTYUGg_IYIDsTefM3gGN08P2zp-hwdId8xpsxOTnOPnQ93XSzUCGWTF__uVA1m_R6q9cX7sfnOGk5mLXJl2ayWVqzxOoGH5X87wB_M8M7wIjX1EZzzzvnbpuXNqugLKHzHFSLAvjp_xckUt9TaUM2MjlvNQhjUU2-LuLbuR_rbKwdAIcSK5-HuKdJBVG_EYF5MiHVwMLSS1YcrAS_I_myB4kG13t7b_Xqzumv0KAe0nyV5fKXnuEhMpxohihlbyzLCuzgE0nlbcuWQd1FSLunvhdSGHbpcRzDt8cJ-j9Z6hMN6YEl8jdN3Fg.jpg"
+    "link": "https://t.me/evenkya_life/13705",
+    "image": "https://cdn4.telesco.pe/file/nXMX6aWkiUR4Es-ugHFmB__Ds_aRc8NZCDi2E8UIuAqZ9x5KJLuajB_Je-kFrrTpGgbkrxCNHQlo2_s04USDHLyrf1YGm8dsMBxgaHFVAmUx75xBHOHpcrZu9XhV7_arnk9ZFblh-iiAKwle3gSZYFPCFr0XslVtieVO4Ck-EyOg1gm0AWawGxfpcfZFNaJ44AOFYI9MBQJ3omTBMghzV4xzxkRr7x2XGs8e_8Yzdpvr_x7Dy-x4Nkoa9Jo8TlSeNQb0c6d7iBsYVj2U89xji9vRTmLs_ROvz2fj-TWtjLKOoVZMd0TGP9KVVglou2OebSyDoswXVI5wOSnYu0FFiw.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-10-15",
+    "source": "amurmedia.ru",
+    "title": "Отопительный сезон начался во всех районах Хабаровского края: запущены все 318 котельных",
+    "desc": "В первую очередь тепло получили социальные объекты: больницы, детские сады и школы, затем его подали в жилые дома",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2652209"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-03",
+    "source": "Бирария · Telegram",
+    "title": "Сооснователь «Бирарии» Александр Музыка отмечен наградой Российского общества «Знание» В Биробиджане состоялся яркий и объединяющий Молодежный межнациональный фестиваль языков и ку",
+    "desc": "Сооснователь «Бирарии» Александр Музыка отмечен наградой Российского общества «Знание» В Биробиджане состоялся яркий и объединяющий Молодежный межнациональный фестиваль языков и культур, собравший более ста активных молодых людей региона. Событие прошло в рамках нацпроекта «Молодежь и дети» и программы «Регион для молодых». На открытии министр молодежной политики ЕАО Людмила Князькова отметила важность межнационально",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4422",
+    "image": "https://cdn4.telesco.pe/file/OOPtDXBRUsOBfIQyt1oGumXN4IaOoAekt1LY5FHDRumAwjiv2SO9TRLxIGmnmwgJVsMKE4P9N5DyFz73g2EQLbuldt82DRlPsQfw06fGtGoYFizUFNN4HmpLApxbHDMss30q5I9zedpzFHLu4qcj_JfuHV8zi5n5QtTmTIa5fTKzofZSRNM6iC45JKbNjT7a-Hq2dclyOI1IOcdcZsBbBuMjVrkB5Y2gnE9YQIfTRaCGptS1NAobHnxfD9Ssot7TD9hW5LFOsBueHhf0soh5hq_Tiqh2-Sf_DkhreVLF0Kyh-SRGl4EMUITZpBZPevq0M0qtDMlRinadeVFiaaWzaw.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-11-05",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Валентина Матвиенко посетила экспозицию Центра «Арун»",
+    "desc": "Председатель Совета Федерации похвалила деятельность организации по сохранению культуры эвенков Бурятии",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/valentina-matvienko-posetila-ekspozicziyu-czentra-arun.html"
   },
   {
     "region": "Якутия",
@@ -7286,27 +7397,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/iRbciDEcFlQVOWEWSLvrN6xzPQVc7tOTI6RtwifU3dZtmwDzz9s4twq2sK9hZ9DMnQxWYy6LLfj0PMrM63c7FG1aG1j7yHdV1Mvd1jVYZ1ZlxZO7Xc5B8xasAb7psbRFSbJ89exrvFIRVIROXFOedTN9-8FJM3tHgKEaeBMrkdBwdzmMohYD1mw1wlG4vvMfKcXYY0YqO9AvocDyfMKL6A_eTrNW5V-1pV6lG4rP1B8pO3yh3xG4fA3Fen8J35rWit14SGNCIqw0PdOwAv937RGBzjLF14eTCtFsNq4EXlwzc5gaDQb7sAp_EqY1Cqf-3GwSzw-zM--Ak83g5VuvKg.jpg"
   },
   {
-    "region": "Хабаровский край",
-    "date": "2026-10-15",
-    "source": "amurmedia.ru",
-    "title": "В Хабаровском крае открыли охоту на пушных животных",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2652036"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-03",
-    "source": "Бирария · Telegram",
-    "title": "⏳ У тебя еще есть шанс увидеть бесплатно первую экспозицию артефактов, найденных в ЕАО Приходите в гости к хранителям древностей! По субботам с 11:00 до 17:00 культурно-туристическ",
-    "desc": "⏳ У тебя еще есть шанс увидеть бесплатно первую экспозицию артефактов, найденных в ЕАО Приходите в гости к хранителям древностей! По субботам с 11:00 до 17:00 культурно-туристический центр «Бирария» открывает двери для всех, кто любит истории, тайны и настоящие артефакты. Что вас ждёт: Экспозиция артефактов «Хранители древностей Бирарии» (6+), созданная при поддержке Фонда президентских грантов. Здесь можно рассмотре",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4423",
-    "image": "https://cdn4.telesco.pe/file/PB3nj3ITuFJGLehZbc7EzackPnhDIeBgV9pWR9BoNXHOhPu64R3SfNNB9c0mVzgE57tDvr6SSx2glZzBwU0xVrLDM0xpHytkj4--ODqv545j5Ayi1MYjR-HOWS_uTnTK7PzPfcnQNF_uLjLd7LYcxdNe4CTaOaJ5OUBOEpctdnyqHEX87eVmbvC4yEh2Epj3r9x77I4v4WB5RAllxJMR6WsZwnFTdSEHg7c6mjqty0NoMe2Rf4fhDjmFx4_3kXTJCA3-Mks-mxygQoR1w3e_L6rmY9h1OofuIg5phUz-XWw6EdCa8M4xhiAeVCbBO4LGq68W8gB1Pkg0HnhHhYKKHQ.jpg"
-  },
-  {
     "region": "Зарубежные источники",
     "date": "2026-11-16",
     "source": "凤凰网",
@@ -7315,6 +7405,16 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvLWJCWjFsbGo3aGtockZPME1XYzFHOUFlaUdaekxMdDB2SW9pbEk0VktIOTFNOU1oYUtUeXNjRmpZeERDWmNDcGpZZ1g?oc=5"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-06",
+    "source": "RUTUBE",
+    "title": "Видео для детей. Эвенки - RUTUBE",
+    "desc": "Видео для детей. Эвенки RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSUlZlSGRyc0JjZkN1TkZKOFpyLUNKanZ3cUNlN2JicWRaWFN0eWtwWE5CM0VwWkVEWFVLNkt5X3FUSG93OW94YTN2akVlSWZCZDJ6MnNsSnEtX3k0WEFqb1pBalBNYllH?oc=5"
   },
   {
     "region": "Якутия",
@@ -7347,34 +7447,14 @@ window.newsStories=[
     "link": "https://ysia.ru/umerla-narodnaya-artistka-rsfsr-lidiya-fedoseeva-shukshina"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-17",
-    "source": "RUTUBE",
-    "title": "Бакалдын, что значит встреча - RUTUBE",
-    "desc": "Бакалдын, что значит встреча RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tWm1rVUJaLUNxX0x6VThuU0ZhZEx4UHdEVERrckxTLVpYUmdnVFBvWGh4SGtjYmZJWHFMSDI0RG4ycEVTVThMQy03X3BZZzR4TVFwRjlCY25YcVJfYmdjWXZKV1ppdWRr?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-21",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "В первый день зимы вас ждёт фестиваль эвенкийской культуры",
-    "desc": "Публикация о жизни, языке или культуре эвенков. Читайте оригинал в СМИ.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/v-pervyij-den-zimyi-vas-zhdyot-festival-evenkijskoj-kulturyi.html"
-  },
-  {
     "region": "Бурятия",
-    "date": "2026-10-27",
+    "date": "2026-10-29",
     "source": "news.kmnsoyuz.ru",
-    "title": "В Бурятии снимут фильм «Глаз коршуна» о снайпере-эвенке Семёне Номоконове",
-    "desc": "В Бурятии снимут фильм «Глаз коршуна» о снайперах Великой Отечественной, которые были родом из Сибири. В их числе легендарный забайкальский эвенк Семён Данилович Номоконов. Один из самых результативных снайперов Великой Отечественной, он уничтожил 368 немецких солдат и офицеров, а также до 70 японских солдат в ходе Маньчжурской наступательной операции. The post В Бурятии снимут фильм «Глаз коршуна» о снайпере-эвенке ",
+    "title": "В Бурятии состоится межрегиональный фестиваль эвенкийской культуры",
+    "desc": "В этом году фестиваль вновь соберет творческие коллективы и исполнителей из разных регионов страны: Якутии, Красноярского и Хабаровского края, Амурской и Иркутской областей, Забайкальского края, и, конечно, северных районов Бурятии. The post В Бурятии состоится межрегиональный фестиваль эвенкийской культуры appeared first on Новостной портал КМНСОЮЗ-NEWS .",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/54014"
+    "link": "https://news.kmnsoyuz.ru/news/54048"
   },
   {
     "region": "Якутия",
@@ -7387,15 +7467,46 @@ window.newsStories=[
     "link": "https://yakutia-daily.ru/v-yakutii-otremontiruyut-95-km-dorog-v-2026-godu"
   },
   {
-    "region": "Общие новости",
+    "region": "Красноярский край",
     "date": "2026-12-14",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Туре прошел фестиваль дошкольных образовательных организаций «Поющий оленёнок» Мероприятие объединило юных артистов, педагогов и гостей праздника. Главные цели фестиваля - повыше",
-    "desc": "В Туре прошел фестиваль дошкольных образовательных организаций «Поющий оленёнок» Мероприятие объединило юных артистов, педагогов и гостей праздника. Главные цели фестиваля - повышение качества художественного творчества детей на уровне дошкольного образования, а также сохранение культурного наследия жителей района через передачу детям семейных обычаев, обрядов, традиций песенного и танцевального искусства народов, пр",
+    "title": "Награда за верность профессии Заместитель директора по библиотечной работе Эвенкийской ЦБС Наталья Яковлева стала одним из победителей краевого конкурса среди творческих работников",
+    "desc": "Награда за верность профессии Заместитель директора по библиотечной работе Эвенкийской ЦБС Наталья Яковлева стала одним из победителей краевого конкурса среди творческих работников, работников организаций культуры и образовательных организаций в области культуры, талантливой молодёжи в сфере культуры и искусства в номинации «За личный вклад в сохранение и развитие культуры Красноярского края». Конкурс проводит минист",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13684",
+    "link": "https://t.me/evenkya_life/13692",
     "image": "https://cdn4.telesco.pe/file/Gc-dL2qtwN6mMfdUfQX4sn1VdwfmWnNTYUGg_IYIDsTefM3gGN08P2zp-hwdId8xpsxOTnOPnQ93XSzUCGWTF__uVA1m_R6q9cX7sfnOGk5mLXJl2ayWVqzxOoGH5X87wB_M8M7wIjX1EZzzzvnbpuXNqugLKHzHFSLAvjp_xckUt9TaUM2MjlvNQhjUU2-LuLbuR_rbKwdAIcSK5-HuKdJBVG_EYF5MiHVwMLSS1YcrAS_I_myB4kG13t7b_Xqzumv0KAe0nyV5fKXnuEhMpxohihlbyzLCuzgE0nlbcuWQd1FSLunvhdSGHbpcRzDt8cJ-j9Z6hMN6YEl8jdN3Fg.jpg"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-10-15",
+    "source": "amurmedia.ru",
+    "title": "В Хабаровском крае открыли охоту на пушных животных",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2652036"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-03",
+    "source": "Бирария · Telegram",
+    "title": "⏳ У тебя еще есть шанс увидеть бесплатно первую экспозицию артефактов, найденных в ЕАО Приходите в гости к хранителям древностей! По субботам с 11:00 до 17:00 культурно-туристическ",
+    "desc": "⏳ У тебя еще есть шанс увидеть бесплатно первую экспозицию артефактов, найденных в ЕАО Приходите в гости к хранителям древностей! По субботам с 11:00 до 17:00 культурно-туристический центр «Бирария» открывает двери для всех, кто любит истории, тайны и настоящие артефакты. Что вас ждёт: Экспозиция артефактов «Хранители древностей Бирарии» (6+), созданная при поддержке Фонда президентских грантов. Здесь можно рассмотре",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4423",
+    "image": "https://cdn4.telesco.pe/file/PB3nj3ITuFJGLehZbc7EzackPnhDIeBgV9pWR9BoNXHOhPu64R3SfNNB9c0mVzgE57tDvr6SSx2glZzBwU0xVrLDM0xpHytkj4--ODqv545j5Ayi1MYjR-HOWS_uTnTK7PzPfcnQNF_uLjLd7LYcxdNe4CTaOaJ5OUBOEpctdnyqHEX87eVmbvC4yEh2Epj3r9x77I4v4WB5RAllxJMR6WsZwnFTdSEHg7c6mjqty0NoMe2Rf4fhDjmFx4_3kXTJCA3-Mks-mxygQoR1w3e_L6rmY9h1OofuIg5phUz-XWw6EdCa8M4xhiAeVCbBO4LGq68W8gB1Pkg0HnhHhYKKHQ.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-10-29",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Центр «Арун» поддержал семинар «Игры народов России»",
+    "desc": "Мероприятие филиала Центра \"ВОИН\" в Бурятии было приурочено ко Дню народного единства",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/czentr-arun-podderzhal-seminar-igryi-narodov-rossii.html"
   },
   {
     "region": "Якутия",
@@ -7409,17 +7520,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/iRbciDEcFlQVOWEWSLvrN6xzPQVc7tOTI6RtwifU3dZtmwDzz9s4twq2sK9hZ9DMnQxWYy6LLfj0PMrM63c7FG1aG1j7yHdV1Mvd1jVYZ1ZlxZO7Xc5B8xasAb7psbRFSbJ89exrvFIRVIROXFOedTN9-8FJM3tHgKEaeBMrkdBwdzmMohYD1mw1wlG4vvMfKcXYY0YqO9AvocDyfMKL6A_eTrNW5V-1pV6lG4rP1B8pO3yh3xG4fA3Fen8J35rWit14SGNCIqw0PdOwAv937RGBzjLF14eTCtFsNq4EXlwzc5gaDQb7sAp_EqY1Cqf-3GwSzw-zM--Ak83g5VuvKg.jpg"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-26",
-    "source": "Бирария · Telegram",
-    "title": "Туризм в ЕАО набирает обороты: Губернатор Мария Костюк отметила вклад «Бирарии» На прямой линии губернатор ЕАО Мария Костюк ответила на несколько десятков вопросов, и одна из актуа",
-    "desc": "Туризм в ЕАО набирает обороты: Губернатор Мария Костюк отметила вклад «Бирарии» На прямой линии губернатор ЕАО Мария Костюк ответила на несколько десятков вопросов, и одна из актуальных тем – развитие туризма в регионе. Нам особенно приятно, что в своем выступлении глава региона отметила наш проект. Цитата губернатора: «Есть наш туристический центр \"Бирария\", Саша Музыка (и Михаил Задорожный — прим. ред.), который ув",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4414",
-    "image": "https://cdn4.telesco.pe/file/eV7mnBlxzUng23JNEys8p8W8piZMR61tkD-0FbkBlZ2tcEKVtqEsd10I6avQKOu_RFwwbPqKVbBmKpdncBnV7m6rNmfYbD2s9OWfCtJTdgKAHhCD9qZXdLpD7Onf1BdiGuOGYkYZ69thfJMc_tZwux_JifOu3nBGVx1KI2ZV_mCgqX2y1D46lHZ8WSvYJfbWZTz0brDF41OxeHRSYDhSyt5yczKXSSLbPRfI-S9NOt775AzyK-q_Gpd1Mz3WeQuH6rDsl13kYnh95XFF3cEadF2Rir9DUDOJezqAAx_fCrTJ0zXeh1rweqIJs3AAl8tkUT_kjduFIDKN_QR3_J9XNQ.jpg"
-  },
-  {
     "region": "Зарубежные источники",
     "date": "2026-11-15",
     "source": "潮新闻客户端",
@@ -7428,6 +7528,16 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmNUZ3Q2Q3SWk1dnV3dEluMkpTWF9ST2ZlWTZtc1U4Q0Y1cWNkMjA0dmtQN01DZkVabGY3WENnQ19qV05nbVRHS21JcnFOQ3B1bHZhN3pTX0JkOEZUYU1aZHZzX1UwYjBlZjJBWWphTmZFUHlnYXk0?oc=5"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-17",
+    "source": "RUTUBE",
+    "title": "Бакалдын, что значит встреча - RUTUBE",
+    "desc": "Бакалдын, что значит встреча RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tWm1rVUJaLUNxX0x6VThuU0ZhZEx4UHdEVERrckxTLVpYUmdnVFBvWGh4SGtjYmZJWHFMSDI0RG4ycEVTVThMQy03X3BZZzR4TVFwRjlCY25YcVJfYmdjWXZKV1ppdWRr?oc=5"
   },
   {
     "region": "Якутия",
@@ -7461,34 +7571,14 @@ window.newsStories=[
     "link": "https://ysia.ru/v-yakutii-proveli-rok-lektsiyu-ko-dnyu-gosudarstvennogo-flaga-respubliki"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-17",
-    "source": "RUTUBE",
-    "title": "Мы живем в России - Эвенки (Видеоэнциклопедия нашей страны) - RUTUBE",
-    "desc": "Мы живем в России - Эвенки (Видеоэнциклопедия нашей страны) RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45cFZHZnBhM2tFc2thZFFJbmtydzdjRXhyaEFwMGl5ZllHbjhabnpvRU5sTGxHd3dlUDVWZXFfRXVjQlhlSVY1YTdmT1dHbm5ac0d3Qm1VS0RoRFNsSWQwSlZsekZOTm1l?oc=5"
-  },
-  {
     "region": "Бурятия",
-    "date": "2026-10-16",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "В Бурятии снимут фильм о снайпере-эвенке Семёне Номоконове",
-    "desc": "Режиссёр Юрий Ботоев готовит проект кинокартины о снайперах Великой Отечественной из Бурятии, Иркутской области и Забайкальского края",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/v-buryatii-snimut-film-o-snajpere-evenke-semyone-nomokonove.html"
-  },
-  {
-    "region": "Забайкальский край",
     "date": "2026-10-27",
     "source": "news.kmnsoyuz.ru",
-    "title": "Чита соберет эвенков на праздник родного языка и культуры «Эвэды дуннэ»",
-    "desc": "Международный фестиваль эвенкийского языка и культуры «Эвэды дуннэ» объединит представителей эвенкийского народа из России, Китая и Монголии и станет площадкой для сохранения родного языка, традиций и укрепления межкультурного диалога. The post Чита соберет эвенков на праздник родного языка и культуры «Эвэды дуннэ» appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "title": "В Бурятии снимут фильм «Глаз коршуна» о снайпере-эвенке Семёне Номоконове",
+    "desc": "В Бурятии снимут фильм «Глаз коршуна» о снайперах Великой Отечественной, которые были родом из Сибири. В их числе легендарный забайкальский эвенк Семён Данилович Номоконов. Один из самых результативных снайперов Великой Отечественной, он уничтожил 368 немецких солдат и офицеров, а также до 70 японских солдат в ходе Маньчжурской наступательной операции. The post В Бурятии снимут фильм «Глаз коршуна» о снайпере-эвенке ",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.kmnsoyuz.ru/news/53990"
+    "link": "https://news.kmnsoyuz.ru/news/54014"
   },
   {
     "region": "Общие новости",
@@ -7504,12 +7594,33 @@ window.newsStories=[
     "region": "Общие новости",
     "date": "2026-12-14",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Гуманитарном институте СФУ прошла конференция «Этнокультурные знания коренных народов» Исследователи из Красноярска, Якутска, Иркутска и других городов обсудили, как климат и укл",
-    "desc": "В Гуманитарном институте СФУ прошла конференция «Этнокультурные знания коренных народов» Исследователи из Красноярска, Якутска, Иркутска и других городов обсудили, как климат и уклад жизни повлияли на кухню северных народов. Одни участники привели примеры ресторанов, где подают северные блюда, другие поделились полевыми наблюдениями о том, что в наши дни готовят, как носят одежду из оленьего меха. Отдельный проект уч",
+    "title": "В Туре прошел фестиваль дошкольных образовательных организаций «Поющий оленёнок» Мероприятие объединило юных артистов, педагогов и гостей праздника. Главные цели фестиваля - повыше",
+    "desc": "В Туре прошел фестиваль дошкольных образовательных организаций «Поющий оленёнок» Мероприятие объединило юных артистов, педагогов и гостей праздника. Главные цели фестиваля - повышение качества художественного творчества детей на уровне дошкольного образования, а также сохранение культурного наследия жителей района через передачу детям семейных обычаев, обрядов, традиций песенного и танцевального искусства народов, пр",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13681",
+    "link": "https://t.me/evenkya_life/13684",
     "image": "https://cdn4.telesco.pe/file/Gc-dL2qtwN6mMfdUfQX4sn1VdwfmWnNTYUGg_IYIDsTefM3gGN08P2zp-hwdId8xpsxOTnOPnQ93XSzUCGWTF__uVA1m_R6q9cX7sfnOGk5mLXJl2ayWVqzxOoGH5X87wB_M8M7wIjX1EZzzzvnbpuXNqugLKHzHFSLAvjp_xckUt9TaUM2MjlvNQhjUU2-LuLbuR_rbKwdAIcSK5-HuKdJBVG_EYF5MiHVwMLSS1YcrAS_I_myB4kG13t7b_Xqzumv0KAe0nyV5fKXnuEhMpxohihlbyzLCuzgE0nlbcuWQd1FSLunvhdSGHbpcRzDt8cJ-j9Z6hMN6YEl8jdN3Fg.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-26",
+    "source": "Бирария · Telegram",
+    "title": "Туризм в ЕАО набирает обороты: Губернатор Мария Костюк отметила вклад «Бирарии» На прямой линии губернатор ЕАО Мария Костюк ответила на несколько десятков вопросов, и одна из актуа",
+    "desc": "Туризм в ЕАО набирает обороты: Губернатор Мария Костюк отметила вклад «Бирарии» На прямой линии губернатор ЕАО Мария Костюк ответила на несколько десятков вопросов, и одна из актуальных тем – развитие туризма в регионе. Нам особенно приятно, что в своем выступлении глава региона отметила наш проект. Цитата губернатора: «Есть наш туристический центр \"Бирария\", Саша Музыка (и Михаил Задорожный — прим. ред.), который ув",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4414",
+    "image": "https://cdn4.telesco.pe/file/eV7mnBlxzUng23JNEys8p8W8piZMR61tkD-0FbkBlZ2tcEKVtqEsd10I6avQKOu_RFwwbPqKVbBmKpdncBnV7m6rNmfYbD2s9OWfCtJTdgKAHhCD9qZXdLpD7Onf1BdiGuOGYkYZ69thfJMc_tZwux_JifOu3nBGVx1KI2ZV_mCgqX2y1D46lHZ8WSvYJfbWZTz0brDF41OxeHRSYDhSyt5yczKXSSLbPRfI-S9NOt775AzyK-q_Gpd1Mz3WeQuH6rDsl13kYnh95XFF3cEadF2Rir9DUDOJezqAAx_fCrTJ0zXeh1rweqIJs3AAl8tkUT_kjduFIDKN_QR3_J9XNQ.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-10-27",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "В Улан-Удэ пройдет фестиваль эвенкийской культуры им. В.С. Гончикова",
+    "desc": "Гала-концерт межрегионального мероприятия будет проходить 1 декабря на сцене Бурдрама",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/v-ulan-ude-projdet-festival-evenkijskoj-kulturyi-im.-v.s.-gonchikova.html"
   },
   {
     "region": "Якутия",
@@ -7523,17 +7634,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/aAZTQJtqWIJH9UX5fKqdL3_SVRuEQPfSlgJCkTvcX0vhAQjXO_NYrTLNWpFR3-eD5F0GMGukTl1IcEfm4X2FkKiRGs4gTgbwEhsU1CWU1rL-kwJMfblPrM99sja48tlEC0QfEkYuEn-BaT9qwdA7s01xHNsxKeZ7WrSZP6-YmnL2XXAPMv8D5yzY9xq3uttImXv4fo_HEa8EEf758VA3AzK1farGZXfs609TkuCT_mUvU3CS4ePBBWiuYTySzPHh5b5fgShGj1vWkgSNhATHDcBGOwRKSTlTyeXYSYircQCWsGv4_4FV9EWxg-Rzhf70_rf_uYvi7fiGHfqLS9rvag.jpg"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-26",
-    "source": "Бирария · Telegram",
-    "title": "Опыт «Бирарии» – для креативного бизнеса Забайкалья! В Чите прошел первый образовательный интенсив для креативных предпринимателей «КОД 75». Экспертом площадки выступил соосновател",
-    "desc": "Опыт «Бирарии» – для креативного бизнеса Забайкалья! В Чите прошел первый образовательный интенсив для креативных предпринимателей «КОД 75». Экспертом площадки выступил сооснователь бренда «Бирария» и руководитель «БМ Холдинга» Александр Музыка. Интерес к событию превзошел ожидания: более 200 регистраций собрали участников в главном корпусе ЗабГУ. С открытием гостей поздравили министр экономразвития Забайкалья Жаргал",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4407",
-    "image": "https://cdn4.telesco.pe/file/eV7mnBlxzUng23JNEys8p8W8piZMR61tkD-0FbkBlZ2tcEKVtqEsd10I6avQKOu_RFwwbPqKVbBmKpdncBnV7m6rNmfYbD2s9OWfCtJTdgKAHhCD9qZXdLpD7Onf1BdiGuOGYkYZ69thfJMc_tZwux_JifOu3nBGVx1KI2ZV_mCgqX2y1D46lHZ8WSvYJfbWZTz0brDF41OxeHRSYDhSyt5yczKXSSLbPRfI-S9NOt775AzyK-q_Gpd1Mz3WeQuH6rDsl13kYnh95XFF3cEadF2Rir9DUDOJezqAAx_fCrTJ0zXeh1rweqIJs3AAl8tkUT_kjduFIDKN_QR3_J9XNQ.jpg"
-  },
-  {
     "region": "Зарубежные источники",
     "date": "2026-11-15",
     "source": "凤凰网",
@@ -7542,6 +7642,16 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ubXlDY1JUNGczT1gtcnNPYW1JUnhWUWN1UFdCMHNZdlAtZ2F6a0h2MlItU0h1TWU4V1o0MjBPZzF2VmVnMHhKNHQ5WHA?oc=5"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-17",
+    "source": "RUTUBE",
+    "title": "Мы живем в России - Эвенки (Видеоэнциклопедия нашей страны) - RUTUBE",
+    "desc": "Мы живем в России - Эвенки (Видеоэнциклопедия нашей страны) RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45cFZHZnBhM2tFc2thZFFJbmtydzdjRXhyaEFwMGl5ZllHbjhabnpvRU5sTGxHd3dlUDVWZXFfRXVjQlhlSVY1YTdmT1dHbm5ac0d3Qm1VS0RoRFNsSWQwSlZsekZOTm1l?oc=5"
   },
   {
     "region": "Якутия",
@@ -7565,24 +7675,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/O9iCPcbW1gCfvlsDlwZu0K4iDQsdAQUY55bQsX6mzE1d9mNMW1jsxq4N1hQfwfM_qVT_QR6h4DMokABQPsdNlir0uF85XE2Rdc6gPkrTC90PX7a_sd6uefVPuF6vDqETIP6ArmahDvxhBDZYGyYCrDd5QVpEKaTRvSHr2PcfqQ06mMlyrE5sBNoLzG2aF36EXj7ha0dWgEg5Tgtji2Sik82lb42Yw9WvnWfpmGtdPuTws8A6R-yWnhE2XOrtNrWPoD_jgzMDUSlZo7SrpBdqothqK6rX8wic8YarMWU0wBZim7d1C1IKgg8ENNT_zNk8gJ7ybfg4grKXnhY2QHqWAQ.jpg"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-10-09",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Продолжается приём заявок на конкурс «Дальний Восток — Земля приключений»",
-    "desc": "Центр «Арун» сообщает о приёме фильмов о путешествиях по Дальнему Востоку и Арктике. Заявки на конкурс принимают до 15 января 2027 года.",
-    "tags": "региональный контекст север традиционные промыслы",
-    "relevance": "context",
-    "link": "https://arun-rb.ru/prodolzhaetsya-priem-zayavok-na-konkurs-dalnij-vostok-zemlya-priklyuchenij.html"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-19",
+    "region": "Забайкальский край",
+    "date": "2026-10-27",
     "source": "news.kmnsoyuz.ru",
-    "title": "Оленеводы и промысловики Таймыра получат новые балки",
-    "desc": "Управление по делам коренных малочисленных народов Таймыра и вопросам сельского и промыслового хозяйства сообщило, что 14 оленеводов и 8 промысловиков до конца 2026 года будут обеспечены кочевым жильем в виде балка. The post Оленеводы и промысловики Таймыра получат новые балки appeared first on Новостной портал КМНСОЮЗ-NEWS .",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/53864"
+    "title": "Чита соберет эвенков на праздник родного языка и культуры «Эвэды дуннэ»",
+    "desc": "Международный фестиваль эвенкийского языка и культуры «Эвэды дуннэ» объединит представителей эвенкийского народа из России, Китая и Монголии и станет площадкой для сохранения родного языка, традиций и укрепления межкультурного диалога. The post Чита соберет эвенков на праздник родного языка и культуры «Эвэды дуннэ» appeared first on Новостной портал КМНСОЮЗ-NEWS .",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.kmnsoyuz.ru/news/53990"
   },
   {
     "region": "Общие новости",
@@ -7595,15 +7695,36 @@ window.newsStories=[
     "link": "https://yakutia-daily.ru/matkapital-na-vtorogo-rebenka-v-2027-godu-mozhet-dostignut-1029-mln-rublej"
   },
   {
-    "region": "Красноярский край",
+    "region": "Общие новости",
     "date": "2026-12-14",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Эвенкийской районной детской школе искусств прошел концерт ко Дню Эвенкии 11 декабря в Эвенкийской районной детской школе искусств состоялся концерт, посвященный Дню Эвенкии. Пра",
-    "desc": "В Эвенкийской районной детской школе искусств прошел концерт ко Дню Эвенкии 11 декабря в Эвенкийской районной детской школе искусств состоялся концерт, посвященный Дню Эвенкии. Праздничное мероприятие собрало юных артистов, педагогов и гостей, чтобы вместе отметить важную дату для родного края. В программе вечера нашлось место и творчеству, и познанию. Ведущие рассказали зрителям об эвенкийских традициях, а затем все",
+    "title": "В Гуманитарном институте СФУ прошла конференция «Этнокультурные знания коренных народов» Исследователи из Красноярска, Якутска, Иркутска и других городов обсудили, как климат и укл",
+    "desc": "В Гуманитарном институте СФУ прошла конференция «Этнокультурные знания коренных народов» Исследователи из Красноярска, Якутска, Иркутска и других городов обсудили, как климат и уклад жизни повлияли на кухню северных народов. Одни участники привели примеры ресторанов, где подают северные блюда, другие поделились полевыми наблюдениями о том, что в наши дни готовят, как носят одежду из оленьего меха. Отдельный проект уч",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/evenkya_life/13681",
+    "image": "https://cdn4.telesco.pe/file/Gc-dL2qtwN6mMfdUfQX4sn1VdwfmWnNTYUGg_IYIDsTefM3gGN08P2zp-hwdId8xpsxOTnOPnQ93XSzUCGWTF__uVA1m_R6q9cX7sfnOGk5mLXJl2ayWVqzxOoGH5X87wB_M8M7wIjX1EZzzzvnbpuXNqugLKHzHFSLAvjp_xckUt9TaUM2MjlvNQhjUU2-LuLbuR_rbKwdAIcSK5-HuKdJBVG_EYF5MiHVwMLSS1YcrAS_I_myB4kG13t7b_Xqzumv0KAe0nyV5fKXnuEhMpxohihlbyzLCuzgE0nlbcuWQd1FSLunvhdSGHbpcRzDt8cJ-j9Z6hMN6YEl8jdN3Fg.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-26",
+    "source": "Бирария · Telegram",
+    "title": "Опыт «Бирарии» – для креативного бизнеса Забайкалья! В Чите прошел первый образовательный интенсив для креативных предпринимателей «КОД 75». Экспертом площадки выступил соосновател",
+    "desc": "Опыт «Бирарии» – для креативного бизнеса Забайкалья! В Чите прошел первый образовательный интенсив для креативных предпринимателей «КОД 75». Экспертом площадки выступил сооснователь бренда «Бирария» и руководитель «БМ Холдинга» Александр Музыка. Интерес к событию превзошел ожидания: более 200 регистраций собрали участников в главном корпусе ЗабГУ. С открытием гостей поздравили министр экономразвития Забайкалья Жаргал",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4407",
+    "image": "https://cdn4.telesco.pe/file/eV7mnBlxzUng23JNEys8p8W8piZMR61tkD-0FbkBlZ2tcEKVtqEsd10I6avQKOu_RFwwbPqKVbBmKpdncBnV7m6rNmfYbD2s9OWfCtJTdgKAHhCD9qZXdLpD7Onf1BdiGuOGYkYZ69thfJMc_tZwux_JifOu3nBGVx1KI2ZV_mCgqX2y1D46lHZ8WSvYJfbWZTz0brDF41OxeHRSYDhSyt5yczKXSSLbPRfI-S9NOt775AzyK-q_Gpd1Mz3WeQuH6rDsl13kYnh95XFF3cEadF2Rir9DUDOJezqAAx_fCrTJ0zXeh1rweqIJs3AAl8tkUT_kjduFIDKN_QR3_J9XNQ.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-24",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Музыкальные композиции эвенкийского певца и композитора Максима Дженкоуля",
+    "desc": "Все выложенные композиции доступны для скачивания.",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://t.me/evenkya_life/13674",
-    "image": "https://cdn4.telesco.pe/file/Gc-dL2qtwN6mMfdUfQX4sn1VdwfmWnNTYUGg_IYIDsTefM3gGN08P2zp-hwdId8xpsxOTnOPnQ93XSzUCGWTF__uVA1m_R6q9cX7sfnOGk5mLXJl2ayWVqzxOoGH5X87wB_M8M7wIjX1EZzzzvnbpuXNqugLKHzHFSLAvjp_xckUt9TaUM2MjlvNQhjUU2-LuLbuR_rbKwdAIcSK5-HuKdJBVG_EYF5MiHVwMLSS1YcrAS_I_myB4kG13t7b_Xqzumv0KAe0nyV5fKXnuEhMpxohihlbyzLCuzgE0nlbcuWQd1FSLunvhdSGHbpcRzDt8cJ-j9Z6hMN6YEl8jdN3Fg.jpg"
+    "link": "https://arun-rb.ru/pesni-evenkijskogo-pevcza-i-kompozitora-maksima-dzhenkoulya.html"
   },
   {
     "region": "Якутия",
@@ -7615,17 +7736,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/92158",
     "image": "https://cdn4.telesco.pe/file/HTvBlLXmhPUx7bYx60I0T69Zcen9e9UlYvtqjhJOwR2py0bOLWkhWY8FWPhiQt31QPB1qkXjfH3wHFSRlccvEk-kTDzP_NTFzKA91y0D6lAU-9IWPgpjkjFiatpvPhlKShYbtTHXdZX-B5DoeM6mXhQSVfVgHG776K3dgTqVaDmhg_Br-SFUPyHmyrywasxhfwsjC4TmhqHIx4cMAocWiX6LXLqYpyvBV_SDYBm9BrpzcaXQsz2j-AdSkFuFFRAGg3qYSgbzxQIqx64l3TOy3MDWnZOHj_rzozKMnHiP3R0T83fijNkCN_dy3ryouT_8x0ZP_OJUJ0Wxhbs279KiHw.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-25",
-    "source": "Бирария · Telegram",
-    "title": "С Днем рождения, Надежда! Сегодня праздник у человека, чьи чуткие и умелые руки оживляют древнее ремесло нашей земли. Надежда Ионенко – мастер по лозоплетению из города Облучье, пе",
-    "desc": "С Днем рождения, Надежда! Сегодня праздник у человека, чьи чуткие и умелые руки оживляют древнее ремесло нашей земли. Надежда Ионенко – мастер по лозоплетению из города Облучье, педагог дополнительного образования и один из самых верных и активных мастеров сообщества «Бирария» с самых первых дней проекта! Каждый её мастер-класс – это настоящее таинство: гибкая лоза в руках Надежды превращается то в изящные цветы и ко",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4406",
-    "image": "https://cdn4.telesco.pe/file/rUauoxTvf2tAq0eM8-t5xZSKB1Otd7ZOD_eiQEJtSHH_vN1tqKPj6y86Vc1eDIu61FxSdWGvulwES1Gk4L6hnkRH0tT3vfkt28u6rdEqstAwn1NTIOXTQSU0cBP7KGxADtTJ8lZLEpgE5Sm65S9ORIBBeIOVbghxKcwf1Lr0EXFNGwPqkp-dXQat_w3cMkir4q7P4Dl_3pe6OeJgnxxxHVvgVf5B78pgmqjkySaWx7QeTaQx-Nvp68vV_JPBCvhpua8uxEudlwBh1m_TuKEOD8qn_QBoJE4M8TEhb0Inbn7zqeMNifFr1F3oxbiVMXkj1ONQ2g8zklU1XXI0ugfW6w.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -7649,24 +7759,14 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/12/s-prazdnikom-vas-dorogie-sorodichi-s-dnyom-assocziaczii/"
   },
   {
-    "region": "Забайкальский край",
-    "date": "2026-10-08",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Видео выставки на II культурном форуме коренных народов в Чите",
-    "desc": "Центр «Арун» опубликовал видео выставки, подготовленное дизайнером Натальей Макаровой. Выставка проходила во время II Всероссийского культурного форума коренных малочисленных народов в Чите в августе 2026 года.",
-    "tags": "эвенки культура коренные народы",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/vyistavka-na-vserossijskom-kulturnom-forum-korennyix-malochislennyix-narodov-rossii.html"
-  },
-  {
     "region": "Общие новости",
-    "date": "2026-10-15",
+    "date": "2026-10-19",
     "source": "news.kmnsoyuz.ru",
-    "title": "Как оленеводство обеспечивает продовольственный суверенитет России?",
-    "desc": "В РУДН им. Патриса Лумумбы состоялся круглый стол «Продовольственные системы коренных народов: знания, практики и перспективы развития», организованный отделением ФАО в России. Среди участников – представители ФАДН России, международных организаций, коренных малочисленных народов, научного сообщества, эксперты. The post Как оленеводство обеспечивает продовольственный суверенитет России? appeared first on Новостной по",
+    "title": "Оленеводы и промысловики Таймыра получат новые балки",
+    "desc": "Управление по делам коренных малочисленных народов Таймыра и вопросам сельского и промыслового хозяйства сообщило, что 14 оленеводов и 8 промысловиков до конца 2026 года будут обеспечены кочевым жильем в виде балка. The post Оленеводы и промысловики Таймыра получат новые балки appeared first on Новостной портал КМНСОЮЗ-NEWS .",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/53787"
+    "link": "https://news.kmnsoyuz.ru/news/53864"
   },
   {
     "region": "Якутия",
@@ -7680,14 +7780,35 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Перед новогодними праздниками жителям Эвенкии напоминают о профилактике гриппа и ОРВИ По данным территориального отдела Роспотребнадзора, эпидемиологическая обстановка в поселке Ту",
-    "desc": "Перед новогодними праздниками жителям Эвенкии напоминают о профилактике гриппа и ОРВИ По данным территориального отдела Роспотребнадзора, эпидемиологическая обстановка в поселке Тура остается стабильной: уровень заболеваемости не превышает установленного порога. Зимой риск распространения респираторных инфекций традиционно возрастает. Дополнительным фактором становятся массовые мероприятия, встречи и детские утренник",
+    "title": "В Эвенкийской районной детской школе искусств прошел концерт ко Дню Эвенкии 11 декабря в Эвенкийской районной детской школе искусств состоялся концерт, посвященный Дню Эвенкии. Пра",
+    "desc": "В Эвенкийской районной детской школе искусств прошел концерт ко Дню Эвенкии 11 декабря в Эвенкийской районной детской школе искусств состоялся концерт, посвященный Дню Эвенкии. Праздничное мероприятие собрало юных артистов, педагогов и гостей, чтобы вместе отметить важную дату для родного края. В программе вечера нашлось место и творчеству, и познанию. Ведущие рассказали зрителям об эвенкийских традициях, а затем все",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/evenkya_life/13674",
+    "image": "https://cdn4.telesco.pe/file/Gc-dL2qtwN6mMfdUfQX4sn1VdwfmWnNTYUGg_IYIDsTefM3gGN08P2zp-hwdId8xpsxOTnOPnQ93XSzUCGWTF__uVA1m_R6q9cX7sfnOGk5mLXJl2ayWVqzxOoGH5X87wB_M8M7wIjX1EZzzzvnbpuXNqugLKHzHFSLAvjp_xckUt9TaUM2MjlvNQhjUU2-LuLbuR_rbKwdAIcSK5-HuKdJBVG_EYF5MiHVwMLSS1YcrAS_I_myB4kG13t7b_Xqzumv0KAe0nyV5fKXnuEhMpxohihlbyzLCuzgE0nlbcuWQd1FSLunvhdSGHbpcRzDt8cJ-j9Z6hMN6YEl8jdN3Fg.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-25",
+    "source": "Бирария · Telegram",
+    "title": "С Днем рождения, Надежда! Сегодня праздник у человека, чьи чуткие и умелые руки оживляют древнее ремесло нашей земли. Надежда Ионенко – мастер по лозоплетению из города Облучье, пе",
+    "desc": "С Днем рождения, Надежда! Сегодня праздник у человека, чьи чуткие и умелые руки оживляют древнее ремесло нашей земли. Надежда Ионенко – мастер по лозоплетению из города Облучье, педагог дополнительного образования и один из самых верных и активных мастеров сообщества «Бирария» с самых первых дней проекта! Каждый её мастер-класс – это настоящее таинство: гибкая лоза в руках Надежды превращается то в изящные цветы и ко",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13670",
-    "image": "https://cdn4.telesco.pe/file/uSXWFqMKAeQZUK2WBSNv5bYqWMyHyVb1JcEMhFrAv9AwkP-06UWH15xgh3l00jVAMGMUscbY1i4o9E0LNw7MxaprqVWhWieGAQrqKL2w7cqp5KUyZYQJIs7m-UOWAy-OuLSKqVSdRuULjkrhpsOIKiuIjPFC_VdkBO606__LBh4TM_1YXr_5y8uP5pvrKC7p24aOuueTzrLvma12tMHVuy-HN_ki7BbdpYHue7wVu3vnXEIzjM9jyjo8SW9-rB3DrSBDKUO_iw4K0Tj7CGcyUp1l6MaWONE_5NqqmwChQuEz5IsOJILoSobg_0kUPPCJHF3aU2yvvUJOEZXpY_phrA.jpg"
+    "link": "https://t.me/biraria/4406",
+    "image": "https://cdn4.telesco.pe/file/rUauoxTvf2tAq0eM8-t5xZSKB1Otd7ZOD_eiQEJtSHH_vN1tqKPj6y86Vc1eDIu61FxSdWGvulwES1Gk4L6hnkRH0tT3vfkt28u6rdEqstAwn1NTIOXTQSU0cBP7KGxADtTJ8lZLEpgE5Sm65S9ORIBBeIOVbghxKcwf1Lr0EXFNGwPqkp-dXQat_w3cMkir4q7P4Dl_3pe6OeJgnxxxHVvgVf5B78pgmqjkySaWx7QeTaQx-Nvp68vV_JPBCvhpua8uxEudlwBh1m_TuKEOD8qn_QBoJE4M8TEhb0Inbn7zqeMNifFr1F3oxbiVMXkj1ONQ2g8zklU1XXI0ugfW6w.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-21",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "В первый день зимы вас ждёт фестиваль эвенкийской культуры",
+    "desc": "Публикация о жизни, языке или культуре эвенков. Читайте оригинал в СМИ.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/v-pervyij-den-zimyi-vas-zhdyot-festival-evenkijskoj-kulturyi.html"
   },
   {
     "region": "Якутия",
@@ -7699,17 +7820,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://t.me/yk24ru/91964",
     "image": "https://cdn4.telesco.pe/file/uaZJJ1S0rD-Fs8cAWkw2hDTQbYUJKP_P2yI4lq_HexMUoT7NLfRZegugGhIoFYLFBnwB6Ld2Z8VFsiEjSUbXK_q9tKEjWUlxqxQC1ov7KDHnZ69DIoORUMDf4WZdEtsr_o0MhRW56GdAT9m64hdzNELNB2n78S3LPNUTEVnaTDFAw5A0O0lx1k07fn4xD_RwMFPD-jw72ugdrqbrb-_kR7qv0KTiNhN8stlLHsHbauhBIZdy_DA5cNgdC3KGPqfeOZmB3LpWw_YZOPSNeiMxaYN-tSuOoHCy3qN0Rgor4aQbOUOJI2mBE_RE4X4q1pznW5x589neSjmmEsXROYV6Sw.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-23",
-    "source": "Бирария · Telegram",
-    "title": "«Бирария» – снова в полуфинале главной креативной премии страны! Стал известен лонг-лист номинантов Российской национальной премии в сфере креативных индустрий 2026 года. Наш культ",
-    "desc": "«Бирария» – снова в полуфинале главной креативной премии страны! Стал известен лонг-лист номинантов Российской национальной премии в сфере креативных индустрий 2026 года. Наш культурно-туристический бренд вошел в число полуфиналистов специальной номинации «Креативный код наследия» (при поддержке ПАО «Газпром»). Второй год подряд мы подтверждаем статус одного из сильнейших проектов России по работе с идентичностью и т",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4405",
-    "image": "https://cdn4.telesco.pe/file/sjLUyL5MagkAdkwfHI1lDOFo2x62f_zlcJPmIL8M8UfN-aXtiev9LGBvCk-MJrYwRlaa4OUOGV7QYVwAzPC1h375uGOM015MyFdEvheWFz0MbD16cNvIong4TS4U8rFRmjoUEb5HaVOzqWQYC-3vGHkFkVZpgrhzUNbA1oyALY68GlukU-ecEp-FfUV72jtbHFhycjzIJFoOyAEycOfKJT0BW48PHv88MlUZeHv18bfbJQhKx0sk4Kkbb4x97y9lNyCrNZfzN0rLrb-DWTjMOFcizGO_5uomtF6j0aiVFgnLDTFNfcQoP-F7qHrJglTMz4C57HGbCjlwDEe_ZcxM7A.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -7734,34 +7844,46 @@ window.newsStories=[
     "languageNews": true
   },
   {
-    "region": "Красноярский край",
-    "date": "2026-10-07",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Фотографии Максима Дженкоуля с этнофестиваля «Сокровища Севера-2026» в Красноярске",
-    "desc": "Эвенкийский композитор и певец Максим Дженкоуль из Красноярского края выложил в своём max-калане видео с подборкой фотографий, сделанных на международной выставке-ярмарке",
-    "tags": "эвенки эвенкийский язык новости",
-    "link": "https://arun-rb.ru/fotografii-maksima-dzhenkoulya-s-etnofestivalya-sokrovishha-severa-2026-v-krasnoyarske.html"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-10-14",
+    "region": "Общие новости",
+    "date": "2026-10-15",
     "source": "news.kmnsoyuz.ru",
-    "title": "Якутия рассматривает вопрос экспорта северных оленей в Китай",
-    "desc": "В Якутске состоялась рабочая встреча с делегацией КНР, посвящённая вопросам сотрудничества в сфере северного домашнего оленеводства. Помимо организации экспорта северных оленей на встрече обсуждались поставки продукции оленеводства, развитие культурного обмена и сохранение культурного наследия эвенкийского народа. The post Якутия рассматривает вопрос экспорта северных оленей в Китай appeared first on Новостной портал",
+    "title": "Как оленеводство обеспечивает продовольственный суверенитет России?",
+    "desc": "В РУДН им. Патриса Лумумбы состоялся круглый стол «Продовольственные системы коренных народов: знания, практики и перспективы развития», организованный отделением ФАО в России. Среди участников – представители ФАДН России, международных организаций, коренных малочисленных народов, научного сообщества, эксперты. The post Как оленеводство обеспечивает продовольственный суверенитет России? appeared first on Новостной по",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/53775"
+    "link": "https://news.kmnsoyuz.ru/news/53787"
   },
   {
     "region": "Красноярский край",
     "date": "2026-12-13",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В рубрике «Ретро-фото» сегодня сельсовет и контора совхоза Котуйский в посёлке Ессей, 1983 г. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
-    "desc": "В рубрике «Ретро-фото» сегодня сельсовет и контора совхоза Котуйский в посёлке Ессей, 1983 г. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "title": "Перед новогодними праздниками жителям Эвенкии напоминают о профилактике гриппа и ОРВИ По данным территориального отдела Роспотребнадзора, эпидемиологическая обстановка в поселке Ту",
+    "desc": "Перед новогодними праздниками жителям Эвенкии напоминают о профилактике гриппа и ОРВИ По данным территориального отдела Роспотребнадзора, эпидемиологическая обстановка в поселке Тура остается стабильной: уровень заболеваемости не превышает установленного порога. Зимой риск распространения респираторных инфекций традиционно возрастает. Дополнительным фактором становятся массовые мероприятия, встречи и детские утренник",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13669",
+    "link": "https://t.me/evenkya_life/13670",
     "image": "https://cdn4.telesco.pe/file/uSXWFqMKAeQZUK2WBSNv5bYqWMyHyVb1JcEMhFrAv9AwkP-06UWH15xgh3l00jVAMGMUscbY1i4o9E0LNw7MxaprqVWhWieGAQrqKL2w7cqp5KUyZYQJIs7m-UOWAy-OuLSKqVSdRuULjkrhpsOIKiuIjPFC_VdkBO606__LBh4TM_1YXr_5y8uP5pvrKC7p24aOuueTzrLvma12tMHVuy-HN_ki7BbdpYHue7wVu3vnXEIzjM9jyjo8SW9-rB3DrSBDKUO_iw4K0Tj7CGcyUp1l6MaWONE_5NqqmwChQuEz5IsOJILoSobg_0kUPPCJHF3aU2yvvUJOEZXpY_phrA.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-23",
+    "source": "Бирария · Telegram",
+    "title": "«Бирария» – снова в полуфинале главной креативной премии страны! Стал известен лонг-лист номинантов Российской национальной премии в сфере креативных индустрий 2026 года. Наш культ",
+    "desc": "«Бирария» – снова в полуфинале главной креативной премии страны! Стал известен лонг-лист номинантов Российской национальной премии в сфере креативных индустрий 2026 года. Наш культурно-туристический бренд вошел в число полуфиналистов специальной номинации «Креативный код наследия» (при поддержке ПАО «Газпром»). Второй год подряд мы подтверждаем статус одного из сильнейших проектов России по работе с идентичностью и т",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4405",
+    "image": "https://cdn4.telesco.pe/file/sjLUyL5MagkAdkwfHI1lDOFo2x62f_zlcJPmIL8M8UfN-aXtiev9LGBvCk-MJrYwRlaa4OUOGV7QYVwAzPC1h375uGOM015MyFdEvheWFz0MbD16cNvIong4TS4U8rFRmjoUEb5HaVOzqWQYC-3vGHkFkVZpgrhzUNbA1oyALY68GlukU-ecEp-FfUV72jtbHFhycjzIJFoOyAEycOfKJT0BW48PHv88MlUZeHv18bfbJQhKx0sk4Kkbb4x97y9lNyCrNZfzN0rLrb-DWTjMOFcizGO_5uomtF6j0aiVFgnLDTFNfcQoP-F7qHrJglTMz4C57HGbCjlwDEe_ZcxM7A.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-10-16",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "В Бурятии снимут фильм о снайпере-эвенке Семёне Номоконове",
+    "desc": "Режиссёр Юрий Ботоев готовит проект кинокартины о снайперах Великой Отечественной из Бурятии, Иркутской области и Забайкальского края",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/v-buryatii-snimut-film-o-snajpere-evenke-semyone-nomokonove.html"
   },
   {
     "region": "Якутия",
@@ -7773,17 +7895,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://t.me/yk24ru/91949",
     "image": "https://cdn4.telesco.pe/file/uaZJJ1S0rD-Fs8cAWkw2hDTQbYUJKP_P2yI4lq_HexMUoT7NLfRZegugGhIoFYLFBnwB6Ld2Z8VFsiEjSUbXK_q9tKEjWUlxqxQC1ov7KDHnZ69DIoORUMDf4WZdEtsr_o0MhRW56GdAT9m64hdzNELNB2n78S3LPNUTEVnaTDFAw5A0O0lx1k07fn4xD_RwMFPD-jw72ugdrqbrb-_kR7qv0KTiNhN8stlLHsHbauhBIZdy_DA5cNgdC3KGPqfeOZmB3LpWw_YZOPSNeiMxaYN-tSuOoHCy3qN0Rgor4aQbOUOJI2mBE_RE4X4q1pznW5x589neSjmmEsXROYV6Sw.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-16",
-    "source": "Бирария · Telegram",
-    "title": "Подарки с душой: покупайте изделия «Сделано в ЕАО» в КТЦ «Бирария» Ищете особенный подарок для близких? Хотите поддержать местных мастеров и привезти друзьям в другой город частичк",
-    "desc": "Подарки с душой: покупайте изделия «Сделано в ЕАО» в КТЦ «Бирария» Ищете особенный подарок для близких? Хотите поддержать местных мастеров и привезти друзьям в другой город частичку Еврейской автономной области? Тогда вам точно в наш Культурно-туристический центр «Бирария». В сувенирной лавке центра представлены уникальные изделия ручной работы от мастеров Еврейской автономной области: ▪ керамика и резьба по кости; ▪",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4384",
-    "image": "https://cdn4.telesco.pe/file/NFyToIUXap8N0ubrYEpD8BrYAtrBhW4Ivzr3yadR3YIBYGYQqoCl-QXtlqRvOzFisxvMgAqz1iq6fe_S6UUtgzDwazw3us7uhgvqKUBKw9O9_6E_FjIM9QClUYQTvOIrITVe5xYGf-xFRxUEyqONJX6dtxDq3eMBfwp51QSiZarw4HQFoH7YMjthPR0zHrf8gXD-9pdhMWWjGlVEo6Xn1BYXwu2BviWuOxM5-0DSNek7SXLyKNwhLAcFdnX2OpvwO3SYW7Jyhyrce0loC3nln8CHvWmcSPp42U374wyrElrdavs3JB36bLg80mBzut-ZllWwQ4eiN7Pb5nxf6Hrc9Q.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -7808,34 +7919,46 @@ window.newsStories=[
     "languageNews": true
   },
   {
-    "region": "Бурятия",
-    "date": "2026-09-29",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Центр «Арун» продолжает конкурс «Моя родословная. Миӈни дюган, миӈни дялан»",
-    "desc": "Начался второй этап конкурса семейных исследований эвенкийских родов. Участникам предлагают дополнить истории рода, семейных реликвий и генеалогические древа; материалы принимаются до 5 декабря 2026 года.",
-    "tags": "эвенки Бурятия Арун родословная генеалогия семья история конкурс Миӈни дюган Миӈни дялан",
-    "link": "https://arun-rb.ru/czentr-arun-prodolzhaet-konkurs-moya-rodoslovnaya-mi%D3%88ni-dyugan-mi%D3%88ni-dyalan.html"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-12",
+    "region": "Якутия",
+    "date": "2026-10-14",
     "source": "news.kmnsoyuz.ru",
-    "title": "Полным ходом идет подготовка к Всероссийскому форуму оленеводов",
-    "desc": "В Москве предварительно согласована архитектура программы и состав участников I Всероссийского форума оленеводов, который состоится в 2027 году в столице страны. Обсуждены организационные вопросы и тематические направления форума, среди которых реальное состояние отрасли, пастбища, ветеринария, генетика, кадры, логистика. The post Полным ходом идет подготовка к Всероссийскому форуму оленеводов appeared first on Новос",
+    "title": "Якутия рассматривает вопрос экспорта северных оленей в Китай",
+    "desc": "В Якутске состоялась рабочая встреча с делегацией КНР, посвящённая вопросам сотрудничества в сфере северного домашнего оленеводства. Помимо организации экспорта северных оленей на встрече обсуждались поставки продукции оленеводства, развитие культурного обмена и сохранение культурного наследия эвенкийского народа. The post Якутия рассматривает вопрос экспорта северных оленей в Китай appeared first on Новостной портал",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/53765"
+    "link": "https://news.kmnsoyuz.ru/news/53775"
   },
   {
     "region": "Красноярский край",
     "date": "2026-12-13",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Доброе утро из Байкита! После настоящих морозов под −50 °C наконец-то потеплело до −25 °C. Мой родной Байкит» рассказывает наша постоянная читательница Мария Ермоленко. Спасибо за",
-    "desc": "Доброе утро из Байкита! После настоящих морозов под −50 °C наконец-то потеплело до −25 °C. Мой родной Байкит» рассказывает наша постоянная читательница Мария Ермоленко. Спасибо за теплый привет из родной Эвенкии! Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "title": "В рубрике «Ретро-фото» сегодня сельсовет и контора совхоза Котуйский в посёлке Ессей, 1983 г. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "desc": "В рубрике «Ретро-фото» сегодня сельсовет и контора совхоза Котуйский в посёлке Ессей, 1983 г. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13664",
+    "link": "https://t.me/evenkya_life/13669",
     "image": "https://cdn4.telesco.pe/file/uSXWFqMKAeQZUK2WBSNv5bYqWMyHyVb1JcEMhFrAv9AwkP-06UWH15xgh3l00jVAMGMUscbY1i4o9E0LNw7MxaprqVWhWieGAQrqKL2w7cqp5KUyZYQJIs7m-UOWAy-OuLSKqVSdRuULjkrhpsOIKiuIjPFC_VdkBO606__LBh4TM_1YXr_5y8uP5pvrKC7p24aOuueTzrLvma12tMHVuy-HN_ki7BbdpYHue7wVu3vnXEIzjM9jyjo8SW9-rB3DrSBDKUO_iw4K0Tj7CGcyUp1l6MaWONE_5NqqmwChQuEz5IsOJILoSobg_0kUPPCJHF3aU2yvvUJOEZXpY_phrA.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-16",
+    "source": "Бирария · Telegram",
+    "title": "Подарки с душой: покупайте изделия «Сделано в ЕАО» в КТЦ «Бирария» Ищете особенный подарок для близких? Хотите поддержать местных мастеров и привезти друзьям в другой город частичк",
+    "desc": "Подарки с душой: покупайте изделия «Сделано в ЕАО» в КТЦ «Бирария» Ищете особенный подарок для близких? Хотите поддержать местных мастеров и привезти друзьям в другой город частичку Еврейской автономной области? Тогда вам точно в наш Культурно-туристический центр «Бирария». В сувенирной лавке центра представлены уникальные изделия ручной работы от мастеров Еврейской автономной области: ▪ керамика и резьба по кости; ▪",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4384",
+    "image": "https://cdn4.telesco.pe/file/NFyToIUXap8N0ubrYEpD8BrYAtrBhW4Ivzr3yadR3YIBYGYQqoCl-QXtlqRvOzFisxvMgAqz1iq6fe_S6UUtgzDwazw3us7uhgvqKUBKw9O9_6E_FjIM9QClUYQTvOIrITVe5xYGf-xFRxUEyqONJX6dtxDq3eMBfwp51QSiZarw4HQFoH7YMjthPR0zHrf8gXD-9pdhMWWjGlVEo6Xn1BYXwu2BviWuOxM5-0DSNek7SXLyKNwhLAcFdnX2OpvwO3SYW7Jyhyrce0loC3nln8CHvWmcSPp42U374wyrElrdavs3JB36bLg80mBzut-ZllWwQ4eiN7Pb5nxf6Hrc9Q.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-09",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Продолжается приём заявок на конкурс «Дальний Восток — Земля приключений»",
+    "desc": "Центр «Арун» сообщает о приёме фильмов о путешествиях по Дальнему Востоку и Арктике. Заявки на конкурс принимают до 15 января 2027 года.",
+    "tags": "региональный контекст север традиционные промыслы",
+    "relevance": "context",
+    "link": "https://arun-rb.ru/prodolzhaetsya-priem-zayavok-na-konkurs-dalnij-vostok-zemlya-priklyuchenij.html"
   },
   {
     "region": "Якутия",
@@ -7847,17 +7970,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91941",
     "image": "https://cdn4.telesco.pe/file/ny7ZV-CCLqnRZ6MCoh9DaJng7ZEnptjZgIImhnlxo8ltdd_8uwFLQQzt1xmXhHPUWF4ArnRgjxgnwmmvjnFwa6Q2ZVLZPwFUVfSaQeh7VlDucKsHYiwXjNtrDAvJfGPKSVnc_n5PamvWTyjMT384FV3YMiPRqkY0GjVw_XqWH8pFQS_iujMYkQhAddmDRKIX_jYS5ewfc50dKkVOM50c3I9bTsOs-SUweiicaXz3ueZ6bNZ6lgwuFUrXapYUJX3Gqfbw8V_kcGHyed6KC1WiMfNI8Wh8DquLVO3jZ-H6iPQazH-mBFISRYj85-suXynmxQffM_mzv8b-2GrddrZMpQ.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-15",
-    "source": "Бирария · Telegram",
-    "title": "Наконец-то добрался до граффити в центре Биробиджана, у скейт-парка и городской набережной. Его мы создали к 10-летию нашей организации «Биробиджан Молодой». На нём изображены амур",
-    "desc": "Наконец-то добрался до граффити в центре Биробиджана, у скейт-парка и городской набережной. Его мы создали к 10-летию нашей организации «Биробиджан Молодой». На нём изображены амурские тигры – сильные и бесстрашные. Как члены нашего движения. А ведь всё начиналось в 2015 году. Перед глазами тот момент: я, Роман Колупаев и Егор Мерингер принимаем решение о создании организации. Перед этим я побывал на Алтае, и мне оче",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4374",
-    "image": "https://cdn4.telesco.pe/file/fl8VtA1ytzyq4pMZDeavSAkug9lPadAJYoTUPiBpBjOcNF2QOb-BLOt7BhIHusS33vJ3tBGM3g7I8K5Vn7jj2ygAlKkXnKVKiNhnSo9x_c4ImOTfh15pkE7UiqTwwYqzOiE8We6LMYun0DvRNd9xP19w6qseFoHuVjxmyrSn-vRCu2k3615MiJNkI_RF9vWnj0OqgZ5k7aoL2dnZtskWpqa3DZ-a7tWUC0Wd6B9GYBlHzDxNJw2-AtJlpJc3AKAQJS-D_ojrrFBbjDqKahxl_0gwlbuxkk9PgjIYxZBYg0lfywBZmDcX5gI5N148VKRt-rP_1xp9PCsKNwRaK7J2BQ.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -7881,34 +7993,46 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/11/dunneduv-lyubov-k-rodnoj-zemle-v-izdeliyah-severnyh-masterov/"
   },
   {
-    "region": "Бурятия",
-    "date": "2026-09-24",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Культуру эвенков Бурятии показали представителю Минобороны РФ",
-    "desc": "Вице-адмирал Владимир Цимлянский во время визита в Бурятию посетил эвенкийский комплекс Этнографического музея народов Забайкалья",
-    "tags": "эвенки эвенкийский язык новости",
-    "link": "https://arun-rb.ru/kulturu-evenkov-buryatii-pokazali-predstavitelyu-minoboronyi-rf.html"
-  },
-  {
-    "region": "Якутия",
+    "region": "Общие новости",
     "date": "2026-10-12",
     "source": "news.kmnsoyuz.ru",
-    "title": "Якутия по поголовью оленей поднялась с третьего на второе место среди регионов страны",
-    "desc": "Якутия укрепила свои позиции в оленеводстве: по итогам прошлого года республика поднялась с третьего на второе место среди регионов России по поголовью северных домашних оленей, опередив Ненецкий автономный округ. На сегодня в 118 хозяйствах всех форм собственности насчитывается 177 047 оленей. В отрасли трудятся 1022 человека. The post Якутия по поголовью оленей поднялась с третьего на второе место среди регионов ст",
+    "title": "Полным ходом идет подготовка к Всероссийскому форуму оленеводов",
+    "desc": "В Москве предварительно согласована архитектура программы и состав участников I Всероссийского форума оленеводов, который состоится в 2027 году в столице страны. Обсуждены организационные вопросы и тематические направления форума, среди которых реальное состояние отрасли, пастбища, ветеринария, генетика, кадры, логистика. The post Полным ходом идет подготовка к Всероссийскому форуму оленеводов appeared first on Новос",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/53738"
+    "link": "https://news.kmnsoyuz.ru/news/53765"
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "«Край. Общая история»: культурное наследие Севера глазами молодого поколения К 20-летию объединения Красноярского края, Таймыра и Эвенкии студенты четвертого курса Института филоло",
-    "desc": "«Край. Общая история»: культурное наследие Севера глазами молодого поколения К 20-летию объединения Красноярского края, Таймыра и Эвенкии студенты четвертого курса Института филологии и языковой коммуникации Сибирского федерального университета создали мультимедийный проект «Край. Общая история». Будущие журналисты посвятили его культуре коренных малочисленных народов Севера. На интерактивном сайте проекта собраны об",
+    "title": "Доброе утро из Байкита! После настоящих морозов под −50 °C наконец-то потеплело до −25 °C. Мой родной Байкит» рассказывает наша постоянная читательница Мария Ермоленко. Спасибо за",
+    "desc": "Доброе утро из Байкита! После настоящих морозов под −50 °C наконец-то потеплело до −25 °C. Мой родной Байкит» рассказывает наша постоянная читательница Мария Ермоленко. Спасибо за теплый привет из родной Эвенкии! Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13659",
-    "image": "https://cdn4.telesco.pe/file/NGh5fKgAKNgPcca-O_WtcvMZr14B2-A5yKR-bROUGSFfKtkvD8KY8Pcs_ZtYSKCH2X_FnnpsFhvEh3G-JqMnPN_Agi6ZM75B1n64qdKy-bF_1G73SCccI4Yx5zsujGnAxeGD_Qoqv5jPN1J5d8PENWoK5yXLyh3AAfHcSRVp-dB5xywI87pDIpi_4Od0fe117M0vSKGkUfd_C90XjpMUwEJ6sBzVfGHI85coqcd0k1SiJu6xIcXoJM8jVq3kntX1ibgj9Xco2A-8_cqFcveXt42AZ4Xc8uQrI8xTSeF3CIDWKTgmWV6ry1nkeh4Ouom8dFSiV3rHY0E89LEmXdpJoA.jpg"
+    "link": "https://t.me/evenkya_life/13664",
+    "image": "https://cdn4.telesco.pe/file/uSXWFqMKAeQZUK2WBSNv5bYqWMyHyVb1JcEMhFrAv9AwkP-06UWH15xgh3l00jVAMGMUscbY1i4o9E0LNw7MxaprqVWhWieGAQrqKL2w7cqp5KUyZYQJIs7m-UOWAy-OuLSKqVSdRuULjkrhpsOIKiuIjPFC_VdkBO606__LBh4TM_1YXr_5y8uP5pvrKC7p24aOuueTzrLvma12tMHVuy-HN_ki7BbdpYHue7wVu3vnXEIzjM9jyjo8SW9-rB3DrSBDKUO_iw4K0Tj7CGcyUp1l6MaWONE_5NqqmwChQuEz5IsOJILoSobg_0kUPPCJHF3aU2yvvUJOEZXpY_phrA.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-15",
+    "source": "Бирария · Telegram",
+    "title": "Наконец-то добрался до граффити в центре Биробиджана, у скейт-парка и городской набережной. Его мы создали к 10-летию нашей организации «Биробиджан Молодой». На нём изображены амур",
+    "desc": "Наконец-то добрался до граффити в центре Биробиджана, у скейт-парка и городской набережной. Его мы создали к 10-летию нашей организации «Биробиджан Молодой». На нём изображены амурские тигры – сильные и бесстрашные. Как члены нашего движения. А ведь всё начиналось в 2015 году. Перед глазами тот момент: я, Роман Колупаев и Егор Мерингер принимаем решение о создании организации. Перед этим я побывал на Алтае, и мне оче",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4374",
+    "image": "https://cdn4.telesco.pe/file/fl8VtA1ytzyq4pMZDeavSAkug9lPadAJYoTUPiBpBjOcNF2QOb-BLOt7BhIHusS33vJ3tBGM3g7I8K5Vn7jj2ygAlKkXnKVKiNhnSo9x_c4ImOTfh15pkE7UiqTwwYqzOiE8We6LMYun0DvRNd9xP19w6qseFoHuVjxmyrSn-vRCu2k3615MiJNkI_RF9vWnj0OqgZ5k7aoL2dnZtskWpqa3DZ-a7tWUC0Wd6B9GYBlHzDxNJw2-AtJlpJc3AKAQJS-D_ojrrFBbjDqKahxl_0gwlbuxkk9PgjIYxZBYg0lfywBZmDcX5gI5N148VKRt-rP_1xp9PCsKNwRaK7J2BQ.jpg"
+  },
+  {
+    "region": "Забайкальский край",
+    "date": "2026-10-08",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Видео выставки на II культурном форуме коренных народов в Чите",
+    "desc": "Центр «Арун» опубликовал видео выставки, подготовленное дизайнером Натальей Макаровой. Выставка проходила во время II Всероссийского культурного форума коренных малочисленных народов в Чите в августе 2026 года.",
+    "tags": "эвенки культура коренные народы",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/vyistavka-na-vserossijskom-kulturnom-forum-korennyix-malochislennyix-narodov-rossii.html"
   },
   {
     "region": "Якутия",
@@ -7920,17 +8044,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91936",
     "image": "https://cdn4.telesco.pe/file/ny7ZV-CCLqnRZ6MCoh9DaJng7ZEnptjZgIImhnlxo8ltdd_8uwFLQQzt1xmXhHPUWF4ArnRgjxgnwmmvjnFwa6Q2ZVLZPwFUVfSaQeh7VlDucKsHYiwXjNtrDAvJfGPKSVnc_n5PamvWTyjMT384FV3YMiPRqkY0GjVw_XqWH8pFQS_iujMYkQhAddmDRKIX_jYS5ewfc50dKkVOM50c3I9bTsOs-SUweiicaXz3ueZ6bNZ6lgwuFUrXapYUJX3Gqfbw8V_kcGHyed6KC1WiMfNI8Wh8DquLVO3jZ-H6iPQazH-mBFISRYj85-suXynmxQffM_mzv8b-2GrddrZMpQ.jpg"
-  },
-  {
-    "region": "Амурская область",
-    "date": "2026-11-14",
-    "source": "Бирария · Telegram",
-    "title": "С днем рождения! Сегодня свой день рождения отмечает Виктория Коркина – талантливый мастер-костерез из Амурской области, чья душа и творчество верны эвенкийской культуре. Она – важ",
-    "desc": "С днем рождения! Сегодня свой день рождения отмечает Виктория Коркина – талантливый мастер-костерез из Амурской области, чья душа и творчество верны эвенкийской культуре. Она – важная часть сообщества «Бирарии» и настоящая хранительница традиций. Работы Виктории из кости и рога – это удивительное сочетание древности и современности. Она – Отличник культуры Республики Саха (Якутия). Её изделия покорили Арктику, получи",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4373",
-    "image": "https://cdn4.telesco.pe/file/sjhL5CPBVusmbA2Cp14wySlg_M2SQrH3FJRGRrKRLhvM-9DnYHP5Y_4f_U1HPkN1IZx0l87sEMMEALAiOAWsQB-ehb7kkp1FmFB3v1F5TN5QSscnEgOaNIyC4l_LJ1koJmQiUdmGlqpBCmrJFkRnq5lpscsDvF1jJxfw5sY8zm8e0m1O4x0Lse8KogC920rzTnsW4aPcEwUqQIHHWoScRqrvnDTcBVD-sHS5bm0FxbckR7ZSDTaMmIX8vVmYtzMcwJsFiTrRiqpxAHrZoTzwaAtNP4mdPDC8pmCagyNhMP17fuj8YV6tX-m1wco72ZlS_5jjlSaccjyGP7R8fuoW8Q.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -7954,35 +8067,45 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/10/mir-glazami-evy-borisovoj-v-yakutske-otkrylas-vystavka-yunoj-hudozhniczy/"
   },
   {
-    "region": "Забайкальский край",
-    "date": "2026-09-20",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Эвенкийские работы на выставке II Всероссийского форума коренных народов",
-    "desc": "Центр «Арун» показал экспонаты выставки в Чите: куклы, украшения и сувениры различных этнокультурных организаций, включая работы эвенкийских мастеров Бурятии. Материал опубликован 20 сентября.",
-    "tags": "эвенки культура коренные народы",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/eksponatyi-vyistavki-na-vserossijskom-forume-korennyix-narodov.html"
-  },
-  {
     "region": "Якутия",
-    "date": "2026-10-09",
+    "date": "2026-10-12",
     "source": "news.kmnsoyuz.ru",
-    "title": "Оленеводы Якутии бьют тревогу: из-за правовой коллизии они могут остаться без земли",
-    "desc": "Суть проблемы: на основании представления прокуратуры Булунского района муниципальным районом было принято решение о прекращении права постоянного (бессрочного) пользования землями сельскохозяйственного значения, которые в период с 2020 по 2022 годы муниципальным районом были предоставлены на постоянное (бессрочное) пользование. The post Оленеводы Якутии бьют тревогу: из-за правовой коллизии они могут остаться без зе",
+    "title": "Якутия по поголовью оленей поднялась с третьего на второе место среди регионов страны",
+    "desc": "Якутия укрепила свои позиции в оленеводстве: по итогам прошлого года республика поднялась с третьего на второе место среди регионов России по поголовью северных домашних оленей, опередив Ненецкий автономный округ. На сегодня в 118 хозяйствах всех форм собственности насчитывается 177 047 оленей. В отрасли трудятся 1022 человека. The post Якутия по поголовью оленей поднялась с третьего на второе место среди регионов ст",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://news.kmnsoyuz.ru/news/53729"
+    "link": "https://news.kmnsoyuz.ru/news/53738"
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Байките прошёл праздничный концерт, посвящённый Дню Эвенкии. Зал заполнили жители всех возрастов — от старейшин, помнящих ещё кочевые тропы, до школьников, которые впервые вышли",
-    "desc": "В Байките прошёл праздничный концерт, посвящённый Дню Эвенкии. Зал заполнили жители всех возрастов — от старейшин, помнящих ещё кочевые тропы, до школьников, которые впервые вышли на эту сцену с песней на эвенкийском языке. Центральным событием вечера стало награждение. Со сцены жителей села поздравил глава села Артур Шмыгов. Золотыми и серебряными знаками Эвенкии были награждены те, кто живет и работает на Эвенкийск",
+    "title": "«Край. Общая история»: культурное наследие Севера глазами молодого поколения К 20-летию объединения Красноярского края, Таймыра и Эвенкии студенты четвертого курса Института филоло",
+    "desc": "«Край. Общая история»: культурное наследие Севера глазами молодого поколения К 20-летию объединения Красноярского края, Таймыра и Эвенкии студенты четвертого курса Института филологии и языковой коммуникации Сибирского федерального университета создали мультимедийный проект «Край. Общая история». Будущие журналисты посвятили его культуре коренных малочисленных народов Севера. На интерактивном сайте проекта собраны об",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/evenkya_life/13659",
+    "image": "https://cdn4.telesco.pe/file/NGh5fKgAKNgPcca-O_WtcvMZr14B2-A5yKR-bROUGSFfKtkvD8KY8Pcs_ZtYSKCH2X_FnnpsFhvEh3G-JqMnPN_Agi6ZM75B1n64qdKy-bF_1G73SCccI4Yx5zsujGnAxeGD_Qoqv5jPN1J5d8PENWoK5yXLyh3AAfHcSRVp-dB5xywI87pDIpi_4Od0fe117M0vSKGkUfd_C90XjpMUwEJ6sBzVfGHI85coqcd0k1SiJu6xIcXoJM8jVq3kntX1ibgj9Xco2A-8_cqFcveXt42AZ4Xc8uQrI8xTSeF3CIDWKTgmWV6ry1nkeh4Ouom8dFSiV3rHY0E89LEmXdpJoA.jpg"
+  },
+  {
+    "region": "Амурская область",
+    "date": "2026-11-14",
+    "source": "Бирария · Telegram",
+    "title": "С днем рождения! Сегодня свой день рождения отмечает Виктория Коркина – талантливый мастер-костерез из Амурской области, чья душа и творчество верны эвенкийской культуре. Она – важ",
+    "desc": "С днем рождения! Сегодня свой день рождения отмечает Виктория Коркина – талантливый мастер-костерез из Амурской области, чья душа и творчество верны эвенкийской культуре. Она – важная часть сообщества «Бирарии» и настоящая хранительница традиций. Работы Виктории из кости и рога – это удивительное сочетание древности и современности. Она – Отличник культуры Республики Саха (Якутия). Её изделия покорили Арктику, получи",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://t.me/evenkya_life/13644",
-    "image": "https://cdn4.telesco.pe/file/bcqImLRgiIPY9pB7IIgrgvO-BVEsDpmcDSc2eGvqyVcruzWZYp8rVJcwacuuN-gG8Yxil7GlsTK7kEPR-3X94GVBmF6ZPwEbEFlszs4SQorHKlKhFVTy6tne7WnXrtzncZh8sydms4K6S0L8KCdMRtIwyozv-urEvtZCHGEZ0CMFycOLxjc6g-aTvQhv3Q6m2GdaGOvLm9JZF7vUqnlMrmtz5we88ezx9iv7gMFOtwGrDHsPDPUX8VZMuMW7Whh1P3F3fxfTwBf2p6_GaoGJyOQoNBlyktXhBgyXC5IsjzgSVQ5LrThGyNBjZCSgO33bjtCyWuP-C7xP-ZvfvcsRcw.jpg"
+    "link": "https://t.me/biraria/4373",
+    "image": "https://cdn4.telesco.pe/file/sjhL5CPBVusmbA2Cp14wySlg_M2SQrH3FJRGRrKRLhvM-9DnYHP5Y_4f_U1HPkN1IZx0l87sEMMEALAiOAWsQB-ehb7kkp1FmFB3v1F5TN5QSscnEgOaNIyC4l_LJ1koJmQiUdmGlqpBCmrJFkRnq5lpscsDvF1jJxfw5sY8zm8e0m1O4x0Lse8KogC920rzTnsW4aPcEwUqQIHHWoScRqrvnDTcBVD-sHS5bm0FxbckR7ZSDTaMmIX8vVmYtzMcwJsFiTrRiqpxAHrZoTzwaAtNP4mdPDC8pmCagyNhMP17fuj8YV6tX-m1wco72ZlS_5jjlSaccjyGP7R8fuoW8Q.jpg"
+  },
+  {
+    "region": "Красноярский край",
+    "date": "2026-10-07",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Фотографии Максима Дженкоуля с этнофестиваля «Сокровища Севера-2026» в Красноярске",
+    "desc": "Эвенкийский композитор и певец Максим Дженкоуль из Красноярского края выложил в своём max-калане видео с подборкой фотографий, сделанных на международной выставке-ярмарке",
+    "tags": "эвенки эвенкийский язык новости",
+    "link": "https://arun-rb.ru/fotografii-maksima-dzhenkoulya-s-etnofestivalya-sokrovishha-severa-2026-v-krasnoyarske.html"
   },
   {
     "region": "Якутия",
@@ -7994,17 +8117,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91943",
     "image": "https://cdn4.telesco.pe/file/uaZJJ1S0rD-Fs8cAWkw2hDTQbYUJKP_P2yI4lq_HexMUoT7NLfRZegugGhIoFYLFBnwB6Ld2Z8VFsiEjSUbXK_q9tKEjWUlxqxQC1ov7KDHnZ69DIoORUMDf4WZdEtsr_o0MhRW56GdAT9m64hdzNELNB2n78S3LPNUTEVnaTDFAw5A0O0lx1k07fn4xD_RwMFPD-jw72ugdrqbrb-_kR7qv0KTiNhN8stlLHsHbauhBIZdy_DA5cNgdC3KGPqfeOZmB3LpWw_YZOPSNeiMxaYN-tSuOoHCy3qN0Rgor4aQbOUOJI2mBE_RE4X4q1pznW5x589neSjmmEsXROYV6Sw.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-13",
-    "source": "Бирария · Telegram",
-    "title": "Сегодня проснулся в 7:00. Несмотря на пять часов сна, чувствовал себя бодрым. Собрался и поехал к нашему дорогому другу Леониду Сунгоркину. В 9:00 нас ждала швея Виктория — почти ф",
-    "desc": "Сегодня проснулся в 7:00. Несмотря на пять часов сна, чувствовал себя бодрым. Собрался и поехал к нашему дорогому другу Леониду Сунгоркину. В 9:00 нас ждала швея Виктория — почти финальная примерка костюма Деда Мэргэна, самого восточного Деда Мороза России. Решили заодно снять видеопоздравление для Всероссийского Деда Мороза из Великого Устюга (оно 18 ноября). Видео получилось и уже улетело в резиденцию. Я примерил ш",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4364",
-    "image": "https://cdn4.telesco.pe/file/TtzM9C9jxWkJKqI_krOISCDhW1GpBiRhxn_EJHq-WZ2iK4wmfpqsSqxW3U7y-BMzINF-x5eMbiJJ2zfrSoO82mpkK8W3zdNjh5WBQQY1-BTD7wj6ACOPKHtkuT-Y75xdD0TeAWF2mb5sAIhuf-eEY-MTiqwzD5KL-syH1UEkXRj0bid3B326eBeW9eQo9Ynfn77YoOFsxW2pMC0rj4G7YO2WS5h_fXNF9oQh4AGVo4jf_rMhcXp61Wzsr6sTvffb6CPvUmNk-0szwngys9bV4rSXA6lCrYRi5dBraDOAfZEq62iO2KFMx0RUqxMaxMu8If51baJSSSOXz5mDQXcfmA.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8028,25 +8140,45 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/09/v-yakutii-nagradili-pobeditelej-konkursa-kalendar-predkov/"
   },
   {
-    "region": "Бурятия",
-    "date": "2026-09-17",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "«Арун» представил эвенкийскую культуру на фестивале «День Бурятии в кругу Первых»",
-    "desc": "На фестивале в Улан-Удэ 16 сентября центр показал эвенкийские костюмы и предметы быта, провёл лекции, игры и мастер-классы. Хореографическая группа ансамбля «Гулувун» исполнила танцевальные композиции.",
-    "tags": "эвенки культура коренные народы",
-    "relevance": "direct",
-    "link": "https://arun-rb.ru/czentr-arun-uchastvoval-v-festivale-den-buryatii-v-krugu-pervyix.html"
+    "region": "Якутия",
+    "date": "2026-10-09",
+    "source": "news.kmnsoyuz.ru",
+    "title": "Оленеводы Якутии бьют тревогу: из-за правовой коллизии они могут остаться без земли",
+    "desc": "Суть проблемы: на основании представления прокуратуры Булунского района муниципальным районом было принято решение о прекращении права постоянного (бессрочного) пользования землями сельскохозяйственного значения, которые в период с 2020 по 2022 годы муниципальным районом были предоставлены на постоянное (бессрочное) пользование. The post Оленеводы Якутии бьют тревогу: из-за правовой коллизии они могут остаться без зе",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.kmnsoyuz.ru/news/53729"
   },
   {
     "region": "Красноярский край",
     "date": "2026-12-11",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Туре в Эвенкийском районном культурно-досуговом центре прошел праздничный концерт, посвященный 96-летию со дня образования Эвенкийского национального округа. Вечер собрал жителей",
-    "desc": "В Туре в Эвенкийском районном культурно-досуговом центре прошел праздничный концерт, посвященный 96-летию со дня образования Эвенкийского национального округа. Вечер собрал жителей и гостей поселка, для которых день Эвенкии - не только официальная дата, но и повод почувствовать общую причастность к истории и культуре родного края. Праздничную программу открыла торжественная церемония: в этот вечер чествовали тех, чей",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/evenkya_life/13640",
+    "title": "В Байките прошёл праздничный концерт, посвящённый Дню Эвенкии. Зал заполнили жители всех возрастов — от старейшин, помнящих ещё кочевые тропы, до школьников, которые впервые вышли",
+    "desc": "В Байките прошёл праздничный концерт, посвящённый Дню Эвенкии. Зал заполнили жители всех возрастов — от старейшин, помнящих ещё кочевые тропы, до школьников, которые впервые вышли на эту сцену с песней на эвенкийском языке. Центральным событием вечера стало награждение. Со сцены жителей села поздравил глава села Артур Шмыгов. Золотыми и серебряными знаками Эвенкии были награждены те, кто живет и работает на Эвенкийск",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/evenkya_life/13644",
     "image": "https://cdn4.telesco.pe/file/bcqImLRgiIPY9pB7IIgrgvO-BVEsDpmcDSc2eGvqyVcruzWZYp8rVJcwacuuN-gG8Yxil7GlsTK7kEPR-3X94GVBmF6ZPwEbEFlszs4SQorHKlKhFVTy6tne7WnXrtzncZh8sydms4K6S0L8KCdMRtIwyozv-urEvtZCHGEZ0CMFycOLxjc6g-aTvQhv3Q6m2GdaGOvLm9JZF7vUqnlMrmtz5we88ezx9iv7gMFOtwGrDHsPDPUX8VZMuMW7Whh1P3F3fxfTwBf2p6_GaoGJyOQoNBlyktXhBgyXC5IsjzgSVQ5LrThGyNBjZCSgO33bjtCyWuP-C7xP-ZvfvcsRcw.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-13",
+    "source": "Бирария · Telegram",
+    "title": "Сегодня проснулся в 7:00. Несмотря на пять часов сна, чувствовал себя бодрым. Собрался и поехал к нашему дорогому другу Леониду Сунгоркину. В 9:00 нас ждала швея Виктория — почти ф",
+    "desc": "Сегодня проснулся в 7:00. Несмотря на пять часов сна, чувствовал себя бодрым. Собрался и поехал к нашему дорогому другу Леониду Сунгоркину. В 9:00 нас ждала швея Виктория — почти финальная примерка костюма Деда Мэргэна, самого восточного Деда Мороза России. Решили заодно снять видеопоздравление для Всероссийского Деда Мороза из Великого Устюга (оно 18 ноября). Видео получилось и уже улетело в резиденцию. Я примерил ш",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4364",
+    "image": "https://cdn4.telesco.pe/file/TtzM9C9jxWkJKqI_krOISCDhW1GpBiRhxn_EJHq-WZ2iK4wmfpqsSqxW3U7y-BMzINF-x5eMbiJJ2zfrSoO82mpkK8W3zdNjh5WBQQY1-BTD7wj6ACOPKHtkuT-Y75xdD0TeAWF2mb5sAIhuf-eEY-MTiqwzD5KL-syH1UEkXRj0bid3B326eBeW9eQo9Ynfn77YoOFsxW2pMC0rj4G7YO2WS5h_fXNF9oQh4AGVo4jf_rMhcXp61Wzsr6sTvffb6CPvUmNk-0szwngys9bV4rSXA6lCrYRi5dBraDOAfZEq62iO2KFMx0RUqxMaxMu8If51baJSSSOXz5mDQXcfmA.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-09-29",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Центр «Арун» продолжает конкурс «Моя родословная. Миӈни дюган, миӈни дялан»",
+    "desc": "Начался второй этап конкурса семейных исследований эвенкийских родов. Участникам предлагают дополнить истории рода, семейных реликвий и генеалогические древа; материалы принимаются до 5 декабря 2026 года.",
+    "tags": "эвенки Бурятия Арун родословная генеалогия семья история конкурс Миӈни дюган Миӈни дялан",
+    "link": "https://arun-rb.ru/czentr-arun-prodolzhaet-konkurs-moya-rodoslovnaya-mi%D3%88ni-dyugan-mi%D3%88ni-dyalan.html"
   },
   {
     "region": "Общие новости",
@@ -8058,17 +8190,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91786",
     "image": "https://cdn4.telesco.pe/file/mi116DjE_0gFbQC3vld8XgJkWPCggjZ1SYeV7dhp9kHLzffFPvbHtsW6Y8do6cmmZNd17nUa5MTq71K2Z8-QsDkT5pkz0gsAXlhQl4rJ91qptxFDJw3Gr_p4klqm8sAbCzc3c06R06jFbRoRNovjWGGMISmfMuwsFVsMTsyIXWDBP_g0-L0pOOoE5SkGAMcPVx8uCT1WPHPzrHZe4OyajWkLoNv6hnaRH5-C5i-XH2m2V9FuGbk4fzN5ZXtNY8849Bk2QIubT5CGQpoWBmuWnNLDggwEVB9e4R0is114lbLPkjRmuQfsSXg_sZdiEId96axq9xIuL08ucR8AM5EoaQ.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-13",
-    "source": "Бирария · Telegram",
-    "title": "Скребок для выделки шкур: орудие, которое кормило и одевало В экспозиции «Хранители древностей Бирарии» в КТЦ «Бирария» представлен кованый металлический скребок для обработки шкур",
-    "desc": "Скребок для выделки шкур: орудие, которое кормило и одевало В экспозиции «Хранители древностей Бирарии» в КТЦ «Бирария» представлен кованый металлический скребок для обработки шкур. Этот простой на первый взгляд инструмент был жизненно необходим в традиционном хозяйстве коренных народов Приамурья. Этот скребок (его ещё называют скребком для мездрения) представляет собой узкую металлическую пластину с двусторонней зат",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4363",
-    "image": "https://cdn4.telesco.pe/file/TtzM9C9jxWkJKqI_krOISCDhW1GpBiRhxn_EJHq-WZ2iK4wmfpqsSqxW3U7y-BMzINF-x5eMbiJJ2zfrSoO82mpkK8W3zdNjh5WBQQY1-BTD7wj6ACOPKHtkuT-Y75xdD0TeAWF2mb5sAIhuf-eEY-MTiqwzD5KL-syH1UEkXRj0bid3B326eBeW9eQo9Ynfn77YoOFsxW2pMC0rj4G7YO2WS5h_fXNF9oQh4AGVo4jf_rMhcXp61Wzsr6sTvffb6CPvUmNk-0szwngys9bV4rSXA6lCrYRi5dBraDOAfZEq62iO2KFMx0RUqxMaxMu8If51baJSSSOXz5mDQXcfmA.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8091,24 +8212,35 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/09/nasha-mariya-sredi-stipendiatov-minobrnauki-rossii/"
   },
   {
-    "region": "Бурятия",
-    "date": "2026-09-15",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Эпизоды фестиваля \"Байкальский аргиш-2026\"",
-    "desc": "Видеоклип подготовил эвенкийский певец и композитор из Красноярского края Максим Дженкоуль",
-    "tags": "эвенки эвенкийский язык новости",
-    "link": "https://arun-rb.ru/epizodyi-festivalya-bajkalskij-argish-2026.html"
-  },
-  {
     "region": "Красноярский край",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Сегодня мы отмечаем день Эвенкии! 10 декабря 1930 года постановлением ВЦИК «Об организации национальных объединений в районах расселения малых народностей Севера» были созданы восе",
-    "desc": "Сегодня мы отмечаем день Эвенкии! 10 декабря 1930 года постановлением ВЦИК «Об организации национальных объединений в районах расселения малых народностей Севера» были созданы восемь национальных округов. Среди них — Эвенкийский национальный округ. Для жителей нашей территории эта дата — не просто страница в истории. Это день единства, день уважения к традициям своего народа и северной земле, которая объединяет тех, ",
+    "title": "В Туре в Эвенкийском районном культурно-досуговом центре прошел праздничный концерт, посвященный 96-летию со дня образования Эвенкийского национального округа. Вечер собрал жителей",
+    "desc": "В Туре в Эвенкийском районном культурно-досуговом центре прошел праздничный концерт, посвященный 96-летию со дня образования Эвенкийского национального округа. Вечер собрал жителей и гостей поселка, для которых день Эвенкии - не только официальная дата, но и повод почувствовать общую причастность к истории и культуре родного края. Праздничную программу открыла торжественная церемония: в этот вечер чествовали тех, чей",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13626",
-    "image": "https://cdn4.telesco.pe/file/i1HUaReMudBilWhh66tF2djWG242viyLhsTy-_Xf7dl2W5Zlcs11A1qYcI_LOsj2Frstfef5gpLTRmX-88rdueGEm34SkVoL-pJPTRlV-uoN0jAh_Wzs4Rov201HSLtpa1S631mUGVMT8IiNjIRBG4Kg6fhCoLxID5yiLHzCoXz7oz8pdXMC9RWjjX3xgZDj6SKfk9accRxQEWILQJXOAEHpMVAouhFCfJ05u2nKxi94MXcGybEZpLl-kXr1y5iFEzpfFFfbFAG9bXQueb8DwdR1sZvHe5yrIf4Y0XpvcuvbZReFLEs1dKsfnaoozppQ5UkEsmHfYwChAB3_wlquNQ.jpg"
+    "link": "https://t.me/evenkya_life/13640",
+    "image": "https://cdn4.telesco.pe/file/bcqImLRgiIPY9pB7IIgrgvO-BVEsDpmcDSc2eGvqyVcruzWZYp8rVJcwacuuN-gG8Yxil7GlsTK7kEPR-3X94GVBmF6ZPwEbEFlszs4SQorHKlKhFVTy6tne7WnXrtzncZh8sydms4K6S0L8KCdMRtIwyozv-urEvtZCHGEZ0CMFycOLxjc6g-aTvQhv3Q6m2GdaGOvLm9JZF7vUqnlMrmtz5we88ezx9iv7gMFOtwGrDHsPDPUX8VZMuMW7Whh1P3F3fxfTwBf2p6_GaoGJyOQoNBlyktXhBgyXC5IsjzgSVQ5LrThGyNBjZCSgO33bjtCyWuP-C7xP-ZvfvcsRcw.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-13",
+    "source": "Бирария · Telegram",
+    "title": "Скребок для выделки шкур: орудие, которое кормило и одевало В экспозиции «Хранители древностей Бирарии» в КТЦ «Бирария» представлен кованый металлический скребок для обработки шкур",
+    "desc": "Скребок для выделки шкур: орудие, которое кормило и одевало В экспозиции «Хранители древностей Бирарии» в КТЦ «Бирария» представлен кованый металлический скребок для обработки шкур. Этот простой на первый взгляд инструмент был жизненно необходим в традиционном хозяйстве коренных народов Приамурья. Этот скребок (его ещё называют скребком для мездрения) представляет собой узкую металлическую пластину с двусторонней зат",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4363",
+    "image": "https://cdn4.telesco.pe/file/TtzM9C9jxWkJKqI_krOISCDhW1GpBiRhxn_EJHq-WZ2iK4wmfpqsSqxW3U7y-BMzINF-x5eMbiJJ2zfrSoO82mpkK8W3zdNjh5WBQQY1-BTD7wj6ACOPKHtkuT-Y75xdD0TeAWF2mb5sAIhuf-eEY-MTiqwzD5KL-syH1UEkXRj0bid3B326eBeW9eQo9Ynfn77YoOFsxW2pMC0rj4G7YO2WS5h_fXNF9oQh4AGVo4jf_rMhcXp61Wzsr6sTvffb6CPvUmNk-0szwngys9bV4rSXA6lCrYRi5dBraDOAfZEq62iO2KFMx0RUqxMaxMu8If51baJSSSOXz5mDQXcfmA.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-09-24",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Культуру эвенков Бурятии показали представителю Минобороны РФ",
+    "desc": "Вице-адмирал Владимир Цимлянский во время визита в Бурятию посетил эвенкийский комплекс Этнографического музея народов Забайкалья",
+    "tags": "эвенки эвенкийский язык новости",
+    "link": "https://arun-rb.ru/kulturu-evenkov-buryatii-pokazali-predstavitelyu-minoboronyi-rf.html"
   },
   {
     "region": "Якутия",
@@ -8120,17 +8252,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91675",
     "image": "https://cdn4.telesco.pe/file/o_z_bVoDjBR_XelqBq1C7fA5qnNkDif8OD7Jrj5clu_0Ij7Ukg1mkcFJacLIso7IPyvnm1Q8nxVq7wW1ithwxPS3bYJcza0-1Xx6wg_6FthejS1yrwPYEklps2TjMxhPTQTAJD2nDUuVE7ZVTpizjPO2HtksGCM1Z_ZDa9N2hcump049rDfqCL5nd3YolhmKng0_a6XPTIiIjBRnr-7RQMOmVu7nJu9p1YYmKUPGxAd5yi0hKxkTeLmY0SZT4y23Ug_spQlYjxy5RJBsBlgSIpSvVZ-SG3LJAHaLTejzjcs9MLTc6t6Xj79ZeJvBDEYrVYpjGIEDxF4ylV3eY5BobQ.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-12",
-    "source": "Бирария · Telegram",
-    "title": "Мы разработали отличительный знак для продукции, сделанной в ЕАО! Друзья, мы часто слышим от гостей: «А где купить что-то настоящее, сделанное здесь, в Еврейской автономной области",
-    "desc": "Мы разработали отличительный знак для продукции, сделанной в ЕАО! Друзья, мы часто слышим от гостей: «А где купить что-то настоящее, сделанное здесь, в Еврейской автономной области?» В наш культурно-туристический центр (Пионерская, 62Ф) приходят туристы за локальными товарами – мёдом, чаем, изделиями мастеров. Но до сих пор не было единого символа, который бы объединял эту продукцию и говорил: «Это сделано у нас, в Е",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4352",
-    "image": "https://cdn4.telesco.pe/file/pFnnNtcw5L1DfsWy58X2WUxM4UDHpa_JBgGGToPirjFYcRg1tluAp_fBxELH8ofdEAayZwrQQJrw22X-Zkkthx6I6Q8k2Gzj8fhy03VaXhpUAvXSRopm-yewhej8EDxJHeNvmP097y8ZCJUbIi4pLMuk77SxQnVf4g0Tu0wt-NNYsRs7fbKFopz3laSQ3yvdAIZDRcBMM2HXyg2DrE6wM1DNZwZPyCGOUcEQirBEISvi5E06dqQW8JrqLP6WcPIo2STkzeJDMxMGyBUAZZ9oaDF43Jzh7U4kgoAqRXC5X19CSjIM1xMM-7WDzLAwRfSGcX_LPc7l3FlhGbJQMoHqHw.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8154,24 +8275,36 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/09/festival-konkurs-tala-stroganina-2026-vstrechaemsya-12-dekabrya/"
   },
   {
-    "region": "Бурятия",
-    "date": "2026-09-11",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Центр «Арун» открывает набор в ансамбль «Гулувун»",
-    "desc": "Приглашаются юноши и девушки от 14 до 18 лет, желающих ждём в четверг 17 сентября, в 18:00 в Доме дружбы народов",
-    "tags": "эвенки эвенкийский язык новости",
-    "link": "https://arun-rb.ru/czentr-arun-otkryivaet-nabor-v-ansambl-guluvun.html"
-  },
-  {
     "region": "Красноярский край",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Северян приглашают на празднование Дня Эвенкии и Таймыра в Красноярске Песни северных народов, национальные танцы, изделия народных мастеров и встречи с представителями коренных ма",
-    "desc": "Северян приглашают на празднование Дня Эвенкии и Таймыра в Красноярске Песни северных народов, национальные танцы, изделия народных мастеров и встречи с представителями коренных малочисленных народов Севера – 13 декабря в Красноярске отметят 96-летие со дня образования Эвенкийского и Таймырского Долгано-Ненецкого округов. Праздничные мероприятия пройдут во Дворце Труда и Согласия имени А.Н. Кузнецова (пр. Металлургов",
+    "title": "Сегодня мы отмечаем день Эвенкии! 10 декабря 1930 года постановлением ВЦИК «Об организации национальных объединений в районах расселения малых народностей Севера» были созданы восе",
+    "desc": "Сегодня мы отмечаем день Эвенкии! 10 декабря 1930 года постановлением ВЦИК «Об организации национальных объединений в районах расселения малых народностей Севера» были созданы восемь национальных округов. Среди них — Эвенкийский национальный округ. Для жителей нашей территории эта дата — не просто страница в истории. Это день единства, день уважения к традициям своего народа и северной земле, которая объединяет тех, ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13622",
-    "image": "https://cdn4.telesco.pe/file/SZccqroQhrrB9gfVU9jY719Yk5IjkouDlDjK9TH_MOOvfyxwNfqTQ4aA_eiuLHPEF8y1YPZcIetqZvMbMYb0I17PuvDHk4PFOR4M_K1_Gh9wiKMqoJPzIBHfqrE16_teL5bzH4Gc1socKDrzhG2pXmOqDUYdeEhjhr6pWtm80aubQ0VSlkMIcV4rEgtiXCWjCYc-L_NZR18qkjd21D59G1caeRzPNLQKCXwehpAynF8z_UTFPjORX-ZfQ6ZdGYkiZ499rA323cLd_cTbYY3qumVFKF0HaLg1gaiUlN0Mi433tvCYardkSyZ3rE7rE82qQ-oTxE7tTqxkrIQv6Zyc-A.jpg"
+    "link": "https://t.me/evenkya_life/13626",
+    "image": "https://cdn4.telesco.pe/file/i1HUaReMudBilWhh66tF2djWG242viyLhsTy-_Xf7dl2W5Zlcs11A1qYcI_LOsj2Frstfef5gpLTRmX-88rdueGEm34SkVoL-pJPTRlV-uoN0jAh_Wzs4Rov201HSLtpa1S631mUGVMT8IiNjIRBG4Kg6fhCoLxID5yiLHzCoXz7oz8pdXMC9RWjjX3xgZDj6SKfk9accRxQEWILQJXOAEHpMVAouhFCfJ05u2nKxi94MXcGybEZpLl-kXr1y5iFEzpfFFfbFAG9bXQueb8DwdR1sZvHe5yrIf4Y0XpvcuvbZReFLEs1dKsfnaoozppQ5UkEsmHfYwChAB3_wlquNQ.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-12",
+    "source": "Бирария · Telegram",
+    "title": "Мы разработали отличительный знак для продукции, сделанной в ЕАО! Друзья, мы часто слышим от гостей: «А где купить что-то настоящее, сделанное здесь, в Еврейской автономной области",
+    "desc": "Мы разработали отличительный знак для продукции, сделанной в ЕАО! Друзья, мы часто слышим от гостей: «А где купить что-то настоящее, сделанное здесь, в Еврейской автономной области?» В наш культурно-туристический центр (Пионерская, 62Ф) приходят туристы за локальными товарами – мёдом, чаем, изделиями мастеров. Но до сих пор не было единого символа, который бы объединял эту продукцию и говорил: «Это сделано у нас, в Е",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4352",
+    "image": "https://cdn4.telesco.pe/file/pFnnNtcw5L1DfsWy58X2WUxM4UDHpa_JBgGGToPirjFYcRg1tluAp_fBxELH8ofdEAayZwrQQJrw22X-Zkkthx6I6Q8k2Gzj8fhy03VaXhpUAvXSRopm-yewhej8EDxJHeNvmP097y8ZCJUbIi4pLMuk77SxQnVf4g0Tu0wt-NNYsRs7fbKFopz3laSQ3yvdAIZDRcBMM2HXyg2DrE6wM1DNZwZPyCGOUcEQirBEISvi5E06dqQW8JrqLP6WcPIo2STkzeJDMxMGyBUAZZ9oaDF43Jzh7U4kgoAqRXC5X19CSjIM1xMM-7WDzLAwRfSGcX_LPc7l3FlhGbJQMoHqHw.jpg"
+  },
+  {
+    "region": "Забайкальский край",
+    "date": "2026-09-20",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Эвенкийские работы на выставке II Всероссийского форума коренных народов",
+    "desc": "Центр «Арун» показал экспонаты выставки в Чите: куклы, украшения и сувениры различных этнокультурных организаций, включая работы эвенкийских мастеров Бурятии. Материал опубликован 20 сентября.",
+    "tags": "эвенки культура коренные народы",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/eksponatyi-vyistavki-na-vserossijskom-forume-korennyix-narodov.html"
   },
   {
     "region": "Якутия",
@@ -8183,17 +8316,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91712",
     "image": "https://cdn4.telesco.pe/file/NBlWku-koDUPEIkH1V5dXAoiYYRD65L4oIz_U41UnNoe5rMC3mR9nD7cGkaetolE8nHOYdZ49y_CjAybBBaRRal1QOOwSNgtvBU1pEeAgmMz_gjvrlFi6lNfGx-dHQGtist8obM-9Gmg8MLAERT8RJpg3vO33-fxoemFI91j2kQxySZNV69OYFpSFH9ADRj-3CjpiRjltSow2Yyw3390zvHUsDX1m0CdfnJoaN-3qAOf6zewDI5JBIL7HLsefspVuR7pw7cvgTlriG6mhuQHgy_pLJYgQXmWTS7vkuAJWGZgiP3UIEUvUuc86_lh2Hz_iNMUOcggyj8NeTAgG5PpFA.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-09",
-    "source": "Бирария · Telegram",
-    "title": "Керамические грузила: как ловили рыбу в древности на Амуре В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлены 4 керамических грузила для рыболовных сетей",
-    "desc": "Керамические грузила: как ловили рыбу в древности на Амуре В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлены 4 керамических грузила для рыболовных сетей, возраст которых охватывает период с VI по XX век. Эти простые, но незаменимые предметы рассказывают о том, как жили и промышляли древние народы Приамурья. Грузила имеют форму параллелепипеда с врезными параллельными бороздками с обеих сто",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4349",
-    "image": "https://cdn4.telesco.pe/file/bYCxlRjR6MSpCxmWU0rHOqQxf-QdeYmM7BvMNOzGbj8_8jcBVE-OZxD51x4tukOolWG9fk1Ss2dfVQx_FEjB4H2oveih1WUZz16JpURJy89RTMZvxc4LcjEK2X1RgK123aIS7h3wDI9C7Fjza2o6qAJcx3a4frdNsvp3VPovb13Os7eZMvUNVa4jTsh0Mb8TG31dksicXWUwcbGGA8RHnBDTBXsWdG4bSLCGsrQN1e5KY3BPyvJ_PJfqn5A0d5RShmq1ncnsD5jBKC2pD6BTjxsV407074RBx0zXZvNM-RhkHBBoTpA6kgGeJ9sUl4Q6TE7Svj7KRudyJnUelRtp2A.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8216,24 +8338,36 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/07/ne-krasna-izba-uglami-a-krasna-pirogami/"
   },
   {
-    "region": "Бурятия",
-    "date": "2026-09-09",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Центр «Арун» провел Всероссийский диктант на эвенкийском языке",
-    "desc": "Мероприятие состоялось в честь Дня языков коренных народов России 8 сентября, совместно с БГУ",
-    "tags": "эвенки эвенкийский язык новости",
-    "link": "https://arun-rb.ru/czentr-arun-provel-vserossijskij-diktant-na-evenkijskom-yazyike.html"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-08",
+    "region": "Красноярский край",
+    "date": "2026-12-09",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "К 400‑летию Ессея готовят книгу и пособие по якутскому языку В 2028 году заполярный посёлок Ессей отметит 400‑летие — его историю ведут с 1628 года, когда на берегу озера был залож",
-    "desc": "К 400‑летию Ессея готовят книгу и пособие по якутскому языку В 2028 году заполярный посёлок Ессей отметит 400‑летие — его историю ведут с 1628 года, когда на берегу озера был заложен острог. К юбилею готовят книгу об истории посёлка и его жителей. Над изданием работают исследователи из Якутска — Анетта Егорова и Евдокия Ботулу. Они собирают архивные документы, фотографии и воспоминания: уже побывали в Красноярске, Ту",
+    "title": "Северян приглашают на празднование Дня Эвенкии и Таймыра в Красноярске Песни северных народов, национальные танцы, изделия народных мастеров и встречи с представителями коренных ма",
+    "desc": "Северян приглашают на празднование Дня Эвенкии и Таймыра в Красноярске Песни северных народов, национальные танцы, изделия народных мастеров и встречи с представителями коренных малочисленных народов Севера – 13 декабря в Красноярске отметят 96-летие со дня образования Эвенкийского и Таймырского Долгано-Ненецкого округов. Праздничные мероприятия пройдут во Дворце Труда и Согласия имени А.Н. Кузнецова (пр. Металлургов",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13574",
-    "image": "https://cdn4.telesco.pe/file/tTBYXfGqWeojtljkWQjyF2bHgg7UMPIOircD91MsqRVNpL1vPqxYIrz3MflynRmgXk-CnR7J7b4PrJ5V6CV7_938ecGnkEX8J_P44BinVBFGRAwAu8Jvtf1QKkZDM30xcyZ1ZI6ahKiIPHgEhfAJYkcqa4HhyOmAlEVrwDg7NcPCXh67RjFarH0yQ3081vA-Tlp4SG9mkiHYrp54k-l6eW4yxzfF3sRcK5p0d_gXDZ5q3i8_1LangWR2VYFVEjuEfIjFmKwgH3VOnzXaWB_HdbHi6ysdRc0dtA9NflpoHhTmi6LJosiul1c7Td6A-0dTZO55nPRl1Vul7JAMspaxBg.jpg"
+    "link": "https://t.me/evenkya_life/13622",
+    "image": "https://cdn4.telesco.pe/file/SZccqroQhrrB9gfVU9jY719Yk5IjkouDlDjK9TH_MOOvfyxwNfqTQ4aA_eiuLHPEF8y1YPZcIetqZvMbMYb0I17PuvDHk4PFOR4M_K1_Gh9wiKMqoJPzIBHfqrE16_teL5bzH4Gc1socKDrzhG2pXmOqDUYdeEhjhr6pWtm80aubQ0VSlkMIcV4rEgtiXCWjCYc-L_NZR18qkjd21D59G1caeRzPNLQKCXwehpAynF8z_UTFPjORX-ZfQ6ZdGYkiZ499rA323cLd_cTbYY3qumVFKF0HaLg1gaiUlN0Mi433tvCYardkSyZ3rE7rE82qQ-oTxE7tTqxkrIQv6Zyc-A.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-09",
+    "source": "Бирария · Telegram",
+    "title": "Керамические грузила: как ловили рыбу в древности на Амуре В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлены 4 керамических грузила для рыболовных сетей",
+    "desc": "Керамические грузила: как ловили рыбу в древности на Амуре В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлены 4 керамических грузила для рыболовных сетей, возраст которых охватывает период с VI по XX век. Эти простые, но незаменимые предметы рассказывают о том, как жили и промышляли древние народы Приамурья. Грузила имеют форму параллелепипеда с врезными параллельными бороздками с обеих сто",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4349",
+    "image": "https://cdn4.telesco.pe/file/bYCxlRjR6MSpCxmWU0rHOqQxf-QdeYmM7BvMNOzGbj8_8jcBVE-OZxD51x4tukOolWG9fk1Ss2dfVQx_FEjB4H2oveih1WUZz16JpURJy89RTMZvxc4LcjEK2X1RgK123aIS7h3wDI9C7Fjza2o6qAJcx3a4frdNsvp3VPovb13Os7eZMvUNVa4jTsh0Mb8TG31dksicXWUwcbGGA8RHnBDTBXsWdG4bSLCGsrQN1e5KY3BPyvJ_PJfqn5A0d5RShmq1ncnsD5jBKC2pD6BTjxsV407074RBx0zXZvNM-RhkHBBoTpA6kgGeJ9sUl4Q6TE7Svj7KRudyJnUelRtp2A.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-09-17",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "«Арун» представил эвенкийскую культуру на фестивале «День Бурятии в кругу Первых»",
+    "desc": "На фестивале в Улан-Удэ 16 сентября центр показал эвенкийские костюмы и предметы быта, провёл лекции, игры и мастер-классы. Хореографическая группа ансамбля «Гулувун» исполнила танцевальные композиции.",
+    "tags": "эвенки культура коренные народы",
+    "relevance": "direct",
+    "link": "https://arun-rb.ru/czentr-arun-uchastvoval-v-festivale-den-buryatii-v-krugu-pervyix.html"
   },
   {
     "region": "Якутия",
@@ -8245,17 +8379,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91634",
     "image": "https://cdn4.telesco.pe/file/CJg64nIIN9jNsDz18Xnm475LEFD6ehVsyHrqkRFQBNQTP79liQzKqMpmqWCrmJ0B83l47LHl6gvZgJ26TmnHktQuw73wDiVU6OeSDUJid4RdLKNshbD2W_EEzl92GTn_tCsrAw_QDeBM9V_ZhTforN-cFgIxSwOkba5IjS-aRVoIBZ3wqbD4KSWUvMq8YffdnPdhs05xvBAQERmDH6z4RUAjIurpyczl4oZgYtHrC-Yu1r9I_fiMoSv1sh75MPhMnMJZBNa2DVCe8lx53ts3KCKLJYJdL59Utm9R0MAjwWYxRIU2QVBH4cp6jnoVD6Z78bhZlCzmFactyZ-vHx1jcA.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-06",
-    "source": "Бирария · Telegram",
-    "title": "Фарфоровая тарелка с карпом: китайский фарфор в быту нанайцев В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена изящная фарфоровая тарелка второй полови",
-    "desc": "Фарфоровая тарелка с карпом: китайский фарфор в быту нанайцев В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена изящная фарфоровая тарелка второй половины XIX века с подглазурной росписью. На внутренней стороне изображена рыба (карп), плывущая в стилизованных волнах, а на внешней — тонкий орнамент из синих черточек. Эта тарелка — семейная реликвия, переданная в дар КТЦ «Бирария». Для нанай",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4347",
-    "image": "https://cdn4.telesco.pe/file/T6JpDByVOM2vciudsamq3qTb0chkoF1yN_yPgGg2gymg9-Asv3z3bdMJi5LyBZHN1xbASyg4TQgSC5H9DUO919HzZwXYTfYDpfANCeSWzHNBbrTYPHWRza-eDRynw7V26skRMe2gwuelSiLhr1xzVdquNRpKANlpVOdsgF5reujiHV1tq5mCApuCWUlON4iVdJrMS8AXBJe4oZoOO05VCop0fYzVovs8nSTRqvKcYxltJX1WC_BBPzh69V_ovRVYSZnkNNYRZK5MS4sLvHqzbk2DiF0Y-KImkrac6e8Te2c_ef2wRsOXbIdG38mPnxwqBwXU3WP-twkEKklsu3cPLg.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8279,24 +8402,35 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/07/ajsen-nikolaev-pozdravil-yakutyan-s-dnem-naczionalnyh-kultur-narodov-respubliki/"
   },
   {
-    "region": "Забайкальский край",
-    "date": "2026-09-08",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Эвeнки Бypятии пpиняли yчacтиe вo Bcepoccийcкoм фopyмe",
-    "desc": "Сюжет телеканала \"Ариг Ус\" о поездке Центра \"Арун\" на II Всероссийский культурный форум коренных народов в Чите",
-    "tags": "эвенки эвенкийский язык новости",
-    "link": "https://arun-rb.ru/evenki-bypyatii-ppinyali-ychactie-vo-bcepoccijckom-fopyme.html"
-  },
-  {
-    "region": "Красноярский край",
+    "region": "Общие новости",
     "date": "2026-12-08",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Эвенкии снят режим повышенной готовности В Эвенкийском муниципальном округе отменили режим повышенной готовности. Решение приняла окружная комиссия по предупреждению и ликвидации",
-    "desc": "В Эвенкии снят режим повышенной готовности В Эвенкийском муниципальном округе отменили режим повышенной готовности. Решение приняла окружная комиссия по предупреждению и ликвидации чрезвычайных ситуаций и обеспечению пожарной безопасности. Напомним, режим ввели 12 сентября, когда из-за отсутствия навигации на Нижней Тунгуске потребовалось организовать доставку продовольствия в северные поселки округа по воздуху. При ",
+    "title": "К 400‑летию Ессея готовят книгу и пособие по якутскому языку В 2028 году заполярный посёлок Ессей отметит 400‑летие — его историю ведут с 1628 года, когда на берегу озера был залож",
+    "desc": "К 400‑летию Ессея готовят книгу и пособие по якутскому языку В 2028 году заполярный посёлок Ессей отметит 400‑летие — его историю ведут с 1628 года, когда на берегу озера был заложен острог. К юбилею готовят книгу об истории посёлка и его жителей. Над изданием работают исследователи из Якутска — Анетта Егорова и Евдокия Ботулу. Они собирают архивные документы, фотографии и воспоминания: уже побывали в Красноярске, Ту",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13571",
+    "link": "https://t.me/evenkya_life/13574",
     "image": "https://cdn4.telesco.pe/file/tTBYXfGqWeojtljkWQjyF2bHgg7UMPIOircD91MsqRVNpL1vPqxYIrz3MflynRmgXk-CnR7J7b4PrJ5V6CV7_938ecGnkEX8J_P44BinVBFGRAwAu8Jvtf1QKkZDM30xcyZ1ZI6ahKiIPHgEhfAJYkcqa4HhyOmAlEVrwDg7NcPCXh67RjFarH0yQ3081vA-Tlp4SG9mkiHYrp54k-l6eW4yxzfF3sRcK5p0d_gXDZ5q3i8_1LangWR2VYFVEjuEfIjFmKwgH3VOnzXaWB_HdbHi6ysdRc0dtA9NflpoHhTmi6LJosiul1c7Td6A-0dTZO55nPRl1Vul7JAMspaxBg.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-06",
+    "source": "Бирария · Telegram",
+    "title": "Фарфоровая тарелка с карпом: китайский фарфор в быту нанайцев В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена изящная фарфоровая тарелка второй полови",
+    "desc": "Фарфоровая тарелка с карпом: китайский фарфор в быту нанайцев В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена изящная фарфоровая тарелка второй половины XIX века с подглазурной росписью. На внутренней стороне изображена рыба (карп), плывущая в стилизованных волнах, а на внешней — тонкий орнамент из синих черточек. Эта тарелка — семейная реликвия, переданная в дар КТЦ «Бирария». Для нанай",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4347",
+    "image": "https://cdn4.telesco.pe/file/T6JpDByVOM2vciudsamq3qTb0chkoF1yN_yPgGg2gymg9-Asv3z3bdMJi5LyBZHN1xbASyg4TQgSC5H9DUO919HzZwXYTfYDpfANCeSWzHNBbrTYPHWRza-eDRynw7V26skRMe2gwuelSiLhr1xzVdquNRpKANlpVOdsgF5reujiHV1tq5mCApuCWUlON4iVdJrMS8AXBJe4oZoOO05VCop0fYzVovs8nSTRqvKcYxltJX1WC_BBPzh69V_ovRVYSZnkNNYRZK5MS4sLvHqzbk2DiF0Y-KImkrac6e8Te2c_ef2wRsOXbIdG38mPnxwqBwXU3WP-twkEKklsu3cPLg.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-09-15",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Эпизоды фестиваля \"Байкальский аргиш-2026\"",
+    "desc": "Видеоклип подготовил эвенкийский певец и композитор из Красноярского края Максим Дженкоуль",
+    "tags": "эвенки эвенкийский язык новости",
+    "link": "https://arun-rb.ru/epizodyi-festivalya-bajkalskij-argish-2026.html"
   },
   {
     "region": "Общие новости",
@@ -8308,17 +8442,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91611",
     "image": "https://cdn4.telesco.pe/file/g9wdpJl_988I4CtxUZok1tMftPcM28issCVmGRur28HmppJlAZoKssflDjfW_sYxfd0rMsABep-U-56g3uTGgeKkqogEm6WWMq4GmPiE5JwM2Rzeh18FiqK9MPynb14hQJEnvToeGNi_Vv0bNRTIc0ODpWwQFZ4PGHx8vEbm9PqICRJLw-znWZW-eZ85AJrb2-RW7lG-0UhtACAR2Z37hft80q35P68frQ6NDtCbwOphljUnnbx5lkwLGi0bmEEaFRdRj8ot_8z0Vz83dl5wtVbp911CTfeUWbRFfnjPacbg8CYccbj_tHhE39l8iFRweUCHAzJMDolB_M8nv-6Rgw.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-04",
-    "source": "Бирария · Telegram",
-    "title": "Древние нашивки: что носили на одежде жители средневекового Приамурья В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена удивительная коллекция из 10 бро",
-    "desc": "Древние нашивки: что носили на одежде жители средневекового Приамурья В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена удивительная коллекция из 10 бронзовых нашивок и подвесок, датируемых VI–XVII веками. Эти изящные изделия когда-то украшали одежду и пояса, а сегодня рассказывают о моде, верованиях и культурных связях народов Дальнего Востока. Проект реализуется при поддержке Фонда прези",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4338",
-    "image": "https://cdn4.telesco.pe/file/NW4I_K-Bo3-7pV1BK8LbROAKjBFHHYOIUpgspHTDqCVPfzvFufaFyt9UN6jt_cH7-G5sag0YCeAzTrfNvImFjGrGa5sUsOkh599GAEB_LoDKlWMT-39oCylHPMHffEVxqNJzesWr-CiSBNd5QalaMKni1yp25TCEnnaFWG1CJZJuTBq84D5BIPe6zmQ5dZtx73WawqmyvBnADFdyhBdNwRitFN1CK23VuzwOZ4aBY6z7WPK0okI8Q70_Rf7DE7syp4YQB6YGrFn9JG684UKKzLldNmfC1HOJuq_FYAKaQKo2yhWzaM7Zhe_rt7LGXC8mrOeoXs4PEiFJ1km_el2V4w.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8342,24 +8465,35 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/04/dekada-invalidov-s-zabotoj-teplom-i-vnimaniem/"
   },
   {
-    "region": "Бурятия",
-    "date": "2026-09-03",
-    "source": "Центр эвенкийской культуры «Арун»",
-    "title": "Стрелки-эвенки против самураев. Кадетам рассказали, как разгромили милитаристскую Японию",
-    "desc": "Центр \"Арун\" совместно с Центром \"ВОИН\" прочитал школьникам лекцию об эвенках-героях и зверствах японских оккупантов",
-    "tags": "эвенки эвенкийский язык новости",
-    "link": "https://arun-rb.ru/strelki-evenki-protiv-samuraev.-kadetam-rasskazali%2C-kak-razgromili-militaristskuyu-yaponiyu.html"
+    "region": "Красноярский край",
+    "date": "2026-12-08",
+    "source": "Эвенкийская жизнь · Telegram",
+    "title": "В Эвенкии снят режим повышенной готовности В Эвенкийском муниципальном округе отменили режим повышенной готовности. Решение приняла окружная комиссия по предупреждению и ликвидации",
+    "desc": "В Эвенкии снят режим повышенной готовности В Эвенкийском муниципальном округе отменили режим повышенной готовности. Решение приняла окружная комиссия по предупреждению и ликвидации чрезвычайных ситуаций и обеспечению пожарной безопасности. Напомним, режим ввели 12 сентября, когда из-за отсутствия навигации на Нижней Тунгуске потребовалось организовать доставку продовольствия в северные поселки округа по воздуху. При ",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/evenkya_life/13571",
+    "image": "https://cdn4.telesco.pe/file/tTBYXfGqWeojtljkWQjyF2bHgg7UMPIOircD91MsqRVNpL1vPqxYIrz3MflynRmgXk-CnR7J7b4PrJ5V6CV7_938ecGnkEX8J_P44BinVBFGRAwAu8Jvtf1QKkZDM30xcyZ1ZI6ahKiIPHgEhfAJYkcqa4HhyOmAlEVrwDg7NcPCXh67RjFarH0yQ3081vA-Tlp4SG9mkiHYrp54k-l6eW4yxzfF3sRcK5p0d_gXDZ5q3i8_1LangWR2VYFVEjuEfIjFmKwgH3VOnzXaWB_HdbHi6ysdRc0dtA9NflpoHhTmi6LJosiul1c7Td6A-0dTZO55nPRl1Vul7JAMspaxBg.jpg"
   },
   {
-    "region": "Красноярский край",
-    "date": "2026-12-07",
-    "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Ванаваре прошел фестиваль народного творчества «Хэгды Бакалдын» (Большая встреча) В мероприятии приняли участие творческие коллективы Дома культуры, детского дома, средней школы",
-    "desc": "В Ванаваре прошел фестиваль народного творчества «Хэгды Бакалдын» (Большая встреча) В мероприятии приняли участие творческие коллективы Дома культуры, детского дома, средней школы и школы искусств. Зрители увидели 25 ярких номеров в номинациях: вокально-инструментальное исполнение, художественное слово, вокал и хореография. Кроме того, на фестивале работала выставка декоративно-прикладного искусства. Мастера и художн",
+    "region": "Еврейская автономная область",
+    "date": "2026-11-04",
+    "source": "Бирария · Telegram",
+    "title": "Древние нашивки: что носили на одежде жители средневекового Приамурья В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена удивительная коллекция из 10 бро",
+    "desc": "Древние нашивки: что носили на одежде жители средневекового Приамурья В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена удивительная коллекция из 10 бронзовых нашивок и подвесок, датируемых VI–XVII веками. Эти изящные изделия когда-то украшали одежду и пояса, а сегодня рассказывают о моде, верованиях и культурных связях народов Дальнего Востока. Проект реализуется при поддержке Фонда прези",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4338",
+    "image": "https://cdn4.telesco.pe/file/NW4I_K-Bo3-7pV1BK8LbROAKjBFHHYOIUpgspHTDqCVPfzvFufaFyt9UN6jt_cH7-G5sag0YCeAzTrfNvImFjGrGa5sUsOkh599GAEB_LoDKlWMT-39oCylHPMHffEVxqNJzesWr-CiSBNd5QalaMKni1yp25TCEnnaFWG1CJZJuTBq84D5BIPe6zmQ5dZtx73WawqmyvBnADFdyhBdNwRitFN1CK23VuzwOZ4aBY6z7WPK0okI8Q70_Rf7DE7syp4YQB6YGrFn9JG684UKKzLldNmfC1HOJuq_FYAKaQKo2yhWzaM7Zhe_rt7LGXC8mrOeoXs4PEiFJ1km_el2V4w.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-09-11",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Центр «Арун» открывает набор в ансамбль «Гулувун»",
+    "desc": "Приглашаются юноши и девушки от 14 до 18 лет, желающих ждём в четверг 17 сентября, в 18:00 в Доме дружбы народов",
     "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/evenkya_life/13562",
-    "image": "https://cdn4.telesco.pe/file/mqREqRnUkilXCs0Qm5xqPHjzzuoa9sz05P41AcPrgGVgEhlTxAFNIsyvyOf1RSHbiRLYHibLNsuv9c4z29IblkL6sZFLxufTFwiQ5KCkl7W1pmc16IBn7KpKrjI92oy9gTbtj6esB03NmAwPXv5FQs_rX0mZNPQJg0dTpPQF-8VP19Oq0I7apxpzW-4Qt4uFmZMsDuhQXruE1W3WzqHjuLYZrAM_mvPJ_cdFVQ-2ptIuhdgr4__xrLx758ol2kLikx-4LsNgjuVFHBVXcsJ0MzzRi1GPT2WYtXe1KgDXKEqAMoO-4mQZ3Yvz7CCA-evZi3UXNs9uSgVHy2c1msiPCQ.jpg"
+    "link": "https://arun-rb.ru/czentr-arun-otkryivaet-nabor-v-ansambl-guluvun.html"
   },
   {
     "region": "Якутия",
@@ -8371,17 +8505,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91453",
     "image": "https://cdn4.telesco.pe/file/N3cJNSF2EI2hIAoS1bmio_l7k32YpINLozJA-5MqMWKoZxpszA0mi6jbPzv1yT-Dd1KP5PUR7A01Ux3N_doC3VOsv13SVBMufOO0DnY9A_sfx3H3chlCXEQmDvbE6ygiUSQmkZjoRtrHfbB06WkJnk9IEo12p5xoCzotb3Oho8k4gGBNJ1t2PlffE6UbSDIkYnDGRikRfmzwLb3qxYFa8imfPWy3qtbmJNilck4N5feSdpdHE3eRPsZSq7YF4hMbMiBFNBoEPw67pnn3-yQrtXRcozpbIZ0wvN9Hbe0VMNDOvvT36AmESq-Fyqmr68JfN1gnmU6UP86jk6qtampInA.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-03",
-    "source": "Бирария · Telegram",
-    "title": "Креативная команда из ЕАО представила проект «Биручены» на Сахалине В Южно-Сахалинске завершился финальный модуль программы «Управление креативной экономикой». Организатором выступ",
-    "desc": "Креативная команда из ЕАО представила проект «Биручены» на Сахалине В Южно-Сахалинске завершился финальный модуль программы «Управление креативной экономикой». Организатором выступила Корпорация развития Дальнего Востока и Арктики. Участники защищали проекты, команда бренда «Бирария» и партнеры представили идею семейной этнодеревни «Биручены». Проект предусматривает создание туристического кластера на дальневосточном",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4331",
-    "image": "https://cdn4.telesco.pe/file/Gq7l-c4mL7ED8QmKSz96N0kbJ8G053NoaMZelR2FbKAWHb_uL9g2a2zeyhBo4P_qfdFw7HH0KOI8JQfjXkpJNWDPqWthBHKMlZZrrAIaWhqzJsSQmOJCf6a988XGWKrYtkodALQIcnzmMmkTNKuopV23Sy5BeF7B3Jl9Oay-HDxLxZnQezvNweIGKULoQFiJHDE0o4M8ZRTICBWAwg8044OS87CxGiK2J4VmJg-r80sRdDD8lP8jRCm3wOM6orgXlzMuDtQ6fM_WPmzJKiD-GOnVFUcph0QZZI6yLjdRELNampUw9LhmJ0X9n1ERbURZPVXd35NZRiamtr3BT9_8rQ.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8406,14 +8529,34 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Ванаваре детям рассказали о жизни эвенков и показали семейные реликвии В филиале Ванаварского музея прошла встреча для ребят, представители семейной общины «Уркэ» Нэля и Валерий",
-    "desc": "В Ванаваре детям рассказали о жизни эвенков и показали семейные реликвии В филиале Ванаварского музея прошла встреча для ребят, представители семейной общины «Уркэ» Нэля и Валерий Ёлкины поделились историями о жизни в тайге. Гости принесли старые фотографии и предметы из семейного архива. Школьники с интересом рассматривали снимки, расспрашивали, кто на них изображён, а ещё смогли подержать в руках настоящие реликвии",
+    "title": "В Ванаваре прошел фестиваль народного творчества «Хэгды Бакалдын» (Большая встреча) В мероприятии приняли участие творческие коллективы Дома культуры, детского дома, средней школы",
+    "desc": "В Ванаваре прошел фестиваль народного творчества «Хэгды Бакалдын» (Большая встреча) В мероприятии приняли участие творческие коллективы Дома культуры, детского дома, средней школы и школы искусств. Зрители увидели 25 ярких номеров в номинациях: вокально-инструментальное исполнение, художественное слово, вокал и хореография. Кроме того, на фестивале работала выставка декоративно-прикладного искусства. Мастера и художн",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://t.me/evenkya_life/13547",
-    "image": "https://cdn4.telesco.pe/file/UVPmhDgRnCEegiwM7GHovzJu-d6zG6gDHCXR11nQm5FaL25FfVCsYueqcyHyxTr6T-oQOXLuKti25On50zBywA7yDoi2dlu332uqwaPXJ7SjtFqHzuOIXxVtlUAv8PrKq1NVvZ_nyQypVXjZnNqNLpteDvdYKnfGbjUUBc9LkHnQYaqWNcCsBZzpQ2V65jewA-bcE6gF_JDDQIa07aXGckxRc7yGA0C2OYex_LvqnBqpUjFNUW5qYqGIECAlLKXQ8WJzFuVVzQhEQgjchxju32pD6QaIsvVS5ukVxB7TGTcjZFPogz_5-xVRl7JigzRF8ZB67sqqOBmvgBuNiE88Xw.jpg"
+    "link": "https://t.me/evenkya_life/13562",
+    "image": "https://cdn4.telesco.pe/file/mqREqRnUkilXCs0Qm5xqPHjzzuoa9sz05P41AcPrgGVgEhlTxAFNIsyvyOf1RSHbiRLYHibLNsuv9c4z29IblkL6sZFLxufTFwiQ5KCkl7W1pmc16IBn7KpKrjI92oy9gTbtj6esB03NmAwPXv5FQs_rX0mZNPQJg0dTpPQF-8VP19Oq0I7apxpzW-4Qt4uFmZMsDuhQXruE1W3WzqHjuLYZrAM_mvPJ_cdFVQ-2ptIuhdgr4__xrLx758ol2kLikx-4LsNgjuVFHBVXcsJ0MzzRi1GPT2WYtXe1KgDXKEqAMoO-4mQZ3Yvz7CCA-evZi3UXNs9uSgVHy2c1msiPCQ.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-03",
+    "source": "Бирария · Telegram",
+    "title": "Креативная команда из ЕАО представила проект «Биручены» на Сахалине В Южно-Сахалинске завершился финальный модуль программы «Управление креативной экономикой». Организатором выступ",
+    "desc": "Креативная команда из ЕАО представила проект «Биручены» на Сахалине В Южно-Сахалинске завершился финальный модуль программы «Управление креативной экономикой». Организатором выступила Корпорация развития Дальнего Востока и Арктики. Участники защищали проекты, команда бренда «Бирария» и партнеры представили идею семейной этнодеревни «Биручены». Проект предусматривает создание туристического кластера на дальневосточном",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4331",
+    "image": "https://cdn4.telesco.pe/file/Gq7l-c4mL7ED8QmKSz96N0kbJ8G053NoaMZelR2FbKAWHb_uL9g2a2zeyhBo4P_qfdFw7HH0KOI8JQfjXkpJNWDPqWthBHKMlZZrrAIaWhqzJsSQmOJCf6a988XGWKrYtkodALQIcnzmMmkTNKuopV23Sy5BeF7B3Jl9Oay-HDxLxZnQezvNweIGKULoQFiJHDE0o4M8ZRTICBWAwg8044OS87CxGiK2J4VmJg-r80sRdDD8lP8jRCm3wOM6orgXlzMuDtQ6fM_WPmzJKiD-GOnVFUcph0QZZI6yLjdRELNampUw9LhmJ0X9n1ERbURZPVXd35NZRiamtr3BT9_8rQ.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-09-09",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Центр «Арун» провел Всероссийский диктант на эвенкийском языке",
+    "desc": "Мероприятие состоялось в честь Дня языков коренных народов России 8 сентября, совместно с БГУ",
+    "tags": "эвенки эвенкийский язык новости",
+    "link": "https://arun-rb.ru/czentr-arun-provel-vserossijskij-diktant-na-evenkijskom-yazyike.html"
   },
   {
     "region": "Якутия",
@@ -8425,17 +8568,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91402",
     "image": "https://cdn4.telesco.pe/file/bzTQlGZB5gP4Xg0rOpkVK_IRR10W51-A-xHgHiK2N9pfLtgXIYGIDcpXfzDmMdOWshtSnv61cREgMEqgceTwLTdf5jXxs03Zx1rFeAjnr61H0v1DkRuCELwUnYsOXvjceiUACsey93qlZoPVUD_3Q8NZiy_xKKIH-oFdot9y5z0nT9fSHxBdT53MOBI6FymZQjRDTzb78GCVTaZhxW0owLE9iLt6VMUoui9QO6gMndwJsOcJ7lyFuWTTPqJ0_a9gY0ZRvbz66TjK58ICfrzadUgoQpvflKqRfteUmyQoEefh3Le8QK0QGjZRbYG2MSY7ZsQTzBWu8Xyj90BpRxQe0A.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-03",
-    "source": "Бирария · Telegram",
-    "title": "С днём рождения, Андрей! Есть люди, без которых проект — просто идея на бумаге. Для «Бирарии» таким человеком стал Андрей Лесничук — тот, кто подарил нашему сообществу цифровое дых",
-    "desc": "С днём рождения, Андрей! Есть люди, без которых проект — просто идея на бумаге. Для «Бирарии» таким человеком стал Андрей Лесничук — тот, кто подарил нашему сообществу цифровое дыхание. История началась в сентябре 2019 года на чужой свадьбе в Биробиджане. Случайный разговор с Алексеем Мазуровым (еще один друг Бирарии) превратился в обсуждение того, как сделать общественные инициативы видимыми. Андрей, к тому моменту ",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4330",
-    "image": "https://cdn4.telesco.pe/file/Gq7l-c4mL7ED8QmKSz96N0kbJ8G053NoaMZelR2FbKAWHb_uL9g2a2zeyhBo4P_qfdFw7HH0KOI8JQfjXkpJNWDPqWthBHKMlZZrrAIaWhqzJsSQmOJCf6a988XGWKrYtkodALQIcnzmMmkTNKuopV23Sy5BeF7B3Jl9Oay-HDxLxZnQezvNweIGKULoQFiJHDE0o4M8ZRTICBWAwg8044OS87CxGiK2J4VmJg-r80sRdDD8lP8jRCm3wOM6orgXlzMuDtQ6fM_WPmzJKiD-GOnVFUcph0QZZI6yLjdRELNampUw9LhmJ0X9n1ERbURZPVXd35NZRiamtr3BT9_8rQ.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8459,15 +8591,35 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/02/ushla-epoha-hranitelya-nivhskogo-slova-s-glubokoj-skorbyu-soobshhaem-o-konchine-vladimira-mihajlovicha-sangi/"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-04",
+    "region": "Красноярский край",
+    "date": "2026-12-05",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Этнопевица AINA стала звездой гала‑концерта на фестивале эвенкийской культуры в Улан‑Удэ Она открыла и закрыла шоу вместе с молодёжным ансамблем «Гулувун». Зрители встретили её теп",
-    "desc": "Этнопевица AINA стала звездой гала‑концерта на фестивале эвенкийской культуры в Улан‑Удэ Она открыла и закрыла шоу вместе с молодёжным ансамблем «Гулувун». Зрители встретили её тепло — концерт прошёл при полном зале. Среди ярких побед фестиваля — первое место артистки AYAA (Галины Веретновой) из Ванавары в своей категории, а гран‑при забрал ансамбль «Эннэкэн» из Якутии. В знак признания таланта AINA — Ксения Кручинин",
+    "title": "В Ванаваре детям рассказали о жизни эвенков и показали семейные реликвии В филиале Ванаварского музея прошла встреча для ребят, представители семейной общины «Уркэ» Нэля и Валерий",
+    "desc": "В Ванаваре детям рассказали о жизни эвенков и показали семейные реликвии В филиале Ванаварского музея прошла встреча для ребят, представители семейной общины «Уркэ» Нэля и Валерий Ёлкины поделились историями о жизни в тайге. Гости принесли старые фотографии и предметы из семейного архива. Школьники с интересом рассматривали снимки, расспрашивали, кто на них изображён, а ещё смогли подержать в руках настоящие реликвии",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://t.me/evenkya_life/13531",
-    "image": "https://cdn4.telesco.pe/file/G5K4UCJ0yi6WJ9TAdUi8JLY8aIjh2KWdeZW4H-AzcVtlTcnPkVIvU-8QQ6Zdd8iybrNrEJ_9twVFe3tW1FIC_hpYR0S5TPbyO5FbhM1Sbo7GsrF_h9wiO9xNh5mz8WpxzN5sB0HAMCp5v5BIXeLyVzsFmqsEaFVURlxLrDkZcR0_7v0K2Mbd0ni5Ne-enkDBuMK5PSgoEmrPzZTbnx41Nbi8sK7z6DA2x5fEJcI9UBas8CJQJaxoRcEluTWFuV21UeB0CZ6tcT6uy62bPmUfKEslIASe1GWWCG371djYXuW-BMpOG8FALyUg9Oy1Sv8Ir6q24LiOu-emnX-eB3ZueQ.jpg"
+    "link": "https://t.me/evenkya_life/13547",
+    "image": "https://cdn4.telesco.pe/file/UVPmhDgRnCEegiwM7GHovzJu-d6zG6gDHCXR11nQm5FaL25FfVCsYueqcyHyxTr6T-oQOXLuKti25On50zBywA7yDoi2dlu332uqwaPXJ7SjtFqHzuOIXxVtlUAv8PrKq1NVvZ_nyQypVXjZnNqNLpteDvdYKnfGbjUUBc9LkHnQYaqWNcCsBZzpQ2V65jewA-bcE6gF_JDDQIa07aXGckxRc7yGA0C2OYex_LvqnBqpUjFNUW5qYqGIECAlLKXQ8WJzFuVVzQhEQgjchxju32pD6QaIsvVS5ukVxB7TGTcjZFPogz_5-xVRl7JigzRF8ZB67sqqOBmvgBuNiE88Xw.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-03",
+    "source": "Бирария · Telegram",
+    "title": "С днём рождения, Андрей! Есть люди, без которых проект — просто идея на бумаге. Для «Бирарии» таким человеком стал Андрей Лесничук — тот, кто подарил нашему сообществу цифровое дых",
+    "desc": "С днём рождения, Андрей! Есть люди, без которых проект — просто идея на бумаге. Для «Бирарии» таким человеком стал Андрей Лесничук — тот, кто подарил нашему сообществу цифровое дыхание. История началась в сентябре 2019 года на чужой свадьбе в Биробиджане. Случайный разговор с Алексеем Мазуровым (еще один друг Бирарии) превратился в обсуждение того, как сделать общественные инициативы видимыми. Андрей, к тому моменту ",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4330",
+    "image": "https://cdn4.telesco.pe/file/Gq7l-c4mL7ED8QmKSz96N0kbJ8G053NoaMZelR2FbKAWHb_uL9g2a2zeyhBo4P_qfdFw7HH0KOI8JQfjXkpJNWDPqWthBHKMlZZrrAIaWhqzJsSQmOJCf6a988XGWKrYtkodALQIcnzmMmkTNKuopV23Sy5BeF7B3Jl9Oay-HDxLxZnQezvNweIGKULoQFiJHDE0o4M8ZRTICBWAwg8044OS87CxGiK2J4VmJg-r80sRdDD8lP8jRCm3wOM6orgXlzMuDtQ6fM_WPmzJKiD-GOnVFUcph0QZZI6yLjdRELNampUw9LhmJ0X9n1ERbURZPVXd35NZRiamtr3BT9_8rQ.jpg"
+  },
+  {
+    "region": "Забайкальский край",
+    "date": "2026-09-08",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Эвeнки Бypятии пpиняли yчacтиe вo Bcepoccийcкoм фopyмe",
+    "desc": "Сюжет телеканала \"Ариг Ус\" о поездке Центра \"Арун\" на II Всероссийский культурный форум коренных народов в Чите",
+    "tags": "эвенки эвенкийский язык новости",
+    "link": "https://arun-rb.ru/evenki-bypyatii-ppinyali-ychactie-vo-bcepoccijckom-fopyme.html"
   },
   {
     "region": "Якутия",
@@ -8479,17 +8631,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91287",
     "image": "https://cdn4.telesco.pe/file/S0JIN07DTLZ33oVdgMjNR8o5dMjeUnxZ3kpakQAQ4bvr_5L67kv6UykBVbmQ1tyUs__K8722DgyOUnH3vVCZt1ju2KSyZ1z7pC7STvHK2ZGz_QDOQb0QvyvwDTnBF_o_04wi19zyTd8ZCuxax1ZSH4KEYYtBihFEDL2u7nv1wvU8h48YZKP1_X8mQ1bRpSI0_yFouFzbnoUI97h3QdB-MTltjb6IXGstu0G9cTI6ynXlNbA0_33R3FAtLbc0rBWCnJmWCg6ejqDdSEgxoD9pcnAlXsqhTqw92sHBlhD-iaP2i9lbUQybUUmgB0FvT_N2G-Cr7zfd3y8Rm9i_nsfNjw.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-10-30",
-    "source": "Бирария · Telegram",
-    "title": "Поясной набор тюркского типа: что носили знатные люди Приамурья в Средневековье В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлен уникальный комплекс из",
-    "desc": "Поясной набор тюркского типа: что носили знатные люди Приамурья в Средневековье В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлен уникальный комплекс из 11 элементов поясного набора тюркского типа, датируемый XII–XIII веками. Это бронзовые и железные пряжки, накладки и пронизки, которые когда-то украшали пояс знатного человека. Экспозиция создана при поддержке Фонда президентских грантов. П",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4328",
-    "image": "https://cdn4.telesco.pe/file/U3PG8k3H7LlW0UmSldclCJoTRS3tusRdSqB96GdkwIRnm-HzuSCTqF5dW-stpfQWJX3Qunh7NqToWsxi-3W1NDC6wzkvQQZVFohwOZ4KHAdkI1sbS26LPyzt8DBztHYC0_FJoWD0ExoF56qnBb__fBIevrv0AnQJ2K9cmiEIIK6qLFtILvvm5vUYTXdQZOOGuxuxwIV7gHFOVDkSQsl13qn-BUza7htGgAzWnhsYtiVqgesSAhcwKykgGP62dq9oWVN5wxmsonioyUY3eJxyv_adafuQUMSkhvdPKkJglW8C31ULnXRn1-dMfK0e6WlNxs5oLDOaINnajLwB1LLUKg.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8516,12 +8657,32 @@ window.newsStories=[
     "region": "Общие новости",
     "date": "2026-12-04",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Новый выпуск ЭЖ! Главные прошедшие события, актуальные новости, материалы на эвенкийском языке и детская страничка. Оформить подписку на газету можно по подписному индексу П7691. П",
-    "desc": "Новый выпуск ЭЖ! Главные прошедшие события, актуальные новости, материалы на эвенкийском языке и детская страничка. Оформить подписку на газету можно по подписному индексу П7691. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "title": "Этнопевица AINA стала звездой гала‑концерта на фестивале эвенкийской культуры в Улан‑Удэ Она открыла и закрыла шоу вместе с молодёжным ансамблем «Гулувун». Зрители встретили её теп",
+    "desc": "Этнопевица AINA стала звездой гала‑концерта на фестивале эвенкийской культуры в Улан‑Удэ Она открыла и закрыла шоу вместе с молодёжным ансамблем «Гулувун». Зрители встретили её тепло — концерт прошёл при полном зале. Среди ярких побед фестиваля — первое место артистки AYAA (Галины Веретновой) из Ванавары в своей категории, а гран‑при забрал ансамбль «Эннэкэн» из Якутии. В знак признания таланта AINA — Ксения Кручинин",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://t.me/evenkya_life/13536",
-    "image": "https://cdn4.telesco.pe/file/jfWZvIHffL3ElgDonQw7wOpXqeIevHNaH_ePq5ZmaVpfoty7hkj5VdrmGw2c69xFKnH0K9Psta98PJA3nwxCFxSZ7vMKhlKYokN-hDLRWH99XgUEPXNZZpEy4a8qNr64tObRL5ie9vjV_al1cFVJTlNlzRoG4qkhuo39-HBde0ds5w6Nt2feZodu1DctTcCAUqDBKhBqzz4ri2kBds4Rw9kAGqv_-jGkufzeBNVJbG2r3Jj-00pDsVLi8iRQ9C3Gs-Hq0eZ8gJoFhN4w0jtSFMJuA5HYqQrcGIThpVwAhzka_J2aT_Pq0-nHjyjXEKNP-pGqGYEFy8721zkbws4C8w.jpg"
+    "link": "https://t.me/evenkya_life/13531",
+    "image": "https://cdn4.telesco.pe/file/G5K4UCJ0yi6WJ9TAdUi8JLY8aIjh2KWdeZW4H-AzcVtlTcnPkVIvU-8QQ6Zdd8iybrNrEJ_9twVFe3tW1FIC_hpYR0S5TPbyO5FbhM1Sbo7GsrF_h9wiO9xNh5mz8WpxzN5sB0HAMCp5v5BIXeLyVzsFmqsEaFVURlxLrDkZcR0_7v0K2Mbd0ni5Ne-enkDBuMK5PSgoEmrPzZTbnx41Nbi8sK7z6DA2x5fEJcI9UBas8CJQJaxoRcEluTWFuV21UeB0CZ6tcT6uy62bPmUfKEslIASe1GWWCG371djYXuW-BMpOG8FALyUg9Oy1Sv8Ir6q24LiOu-emnX-eB3ZueQ.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-10-30",
+    "source": "Бирария · Telegram",
+    "title": "Поясной набор тюркского типа: что носили знатные люди Приамурья в Средневековье В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлен уникальный комплекс из",
+    "desc": "Поясной набор тюркского типа: что носили знатные люди Приамурья в Средневековье В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлен уникальный комплекс из 11 элементов поясного набора тюркского типа, датируемый XII–XIII веками. Это бронзовые и железные пряжки, накладки и пронизки, которые когда-то украшали пояс знатного человека. Экспозиция создана при поддержке Фонда президентских грантов. П",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4328",
+    "image": "https://cdn4.telesco.pe/file/U3PG8k3H7LlW0UmSldclCJoTRS3tusRdSqB96GdkwIRnm-HzuSCTqF5dW-stpfQWJX3Qunh7NqToWsxi-3W1NDC6wzkvQQZVFohwOZ4KHAdkI1sbS26LPyzt8DBztHYC0_FJoWD0ExoF56qnBb__fBIevrv0AnQJ2K9cmiEIIK6qLFtILvvm5vUYTXdQZOOGuxuxwIV7gHFOVDkSQsl13qn-BUza7htGgAzWnhsYtiVqgesSAhcwKykgGP62dq9oWVN5wxmsonioyUY3eJxyv_adafuQUMSkhvdPKkJglW8C31ULnXRn1-dMfK0e6WlNxs5oLDOaINnajLwB1LLUKg.jpg"
+  },
+  {
+    "region": "Бурятия",
+    "date": "2026-09-03",
+    "source": "Центр эвенкийской культуры «Арун»",
+    "title": "Стрелки-эвенки против самураев. Кадетам рассказали, как разгромили милитаристскую Японию",
+    "desc": "Центр \"Арун\" совместно с Центром \"ВОИН\" прочитал школьникам лекцию об эвенках-героях и зверствах японских оккупантов",
+    "tags": "эвенки эвенкийский язык новости",
+    "link": "https://arun-rb.ru/strelki-evenki-protiv-samuraev.-kadetam-rasskazali%2C-kak-razgromili-militaristskuyu-yaponiyu.html"
   },
   {
     "region": "Якутия",
@@ -8533,17 +8694,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91300",
     "image": "https://cdn4.telesco.pe/file/S0JIN07DTLZ33oVdgMjNR8o5dMjeUnxZ3kpakQAQ4bvr_5L67kv6UykBVbmQ1tyUs__K8722DgyOUnH3vVCZt1ju2KSyZ1z7pC7STvHK2ZGz_QDOQb0QvyvwDTnBF_o_04wi19zyTd8ZCuxax1ZSH4KEYYtBihFEDL2u7nv1wvU8h48YZKP1_X8mQ1bRpSI0_yFouFzbnoUI97h3QdB-MTltjb6IXGstu0G9cTI6ynXlNbA0_33R3FAtLbc0rBWCnJmWCg6ejqDdSEgxoD9pcnAlXsqhTqw92sHBlhD-iaP2i9lbUQybUUmgB0FvT_N2G-Cr7zfd3y8Rm9i_nsfNjw.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-29",
-    "source": "Бирария · Telegram",
-    "title": "Легенда места «Биручены»: Там, где спит Чёрный Дракон Давным-давно, когда мир был моложе, а реки текли иначе, на Дальнем Востоке возвышалась Золотая империя Чжурчжэней — Цзинь. Это",
-    "desc": "Легенда места «Биручены»: Там, где спит Чёрный Дракон Давным-давно, когда мир был моложе, а реки текли иначе, на Дальнем Востоке возвышалась Золотая империя Чжурчжэней — Цзинь. Это было государство, чья слава гремела от Жёлтого моря до берегов Амура. Чжурчжэни были непревзойдёнными воинами и мудрыми правителями, но их век закончился, когда с юга пришла несокрушимая конница Чингисхана . Монголы разрушили Цзинь, но лег",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4327",
-    "image": "https://cdn4.telesco.pe/file/T6eBdOVxhkhWBxEgu4YfjYAWjRYb9RRjYk-_s6m0lK7jvYzRo5kJxu9y_P7v2g2Erw8emGB53pEQT2l7lJpz-fNf-AIYUnOjk-le5qEYqHhvsrB1J6oFbQaSvNe08hLIeU7idemlZSduWKIp3xlrUtT1uzB_XoWoq9UVqbHTUbgHA1CkInfbytk1M1EXXwJjwssQM4Nrny5UIAanJHyzCL6b1-hs9qwPeh3Pm1gpk5CGJq2R4OH4nFaE-SmHesA7-zyKzQZeWd0trsD8m6Po9CTi4GJ0tqMy6b9rPVa1Jand9vtQL367lbFI0dK-HdVjXbmfa-gdgjGgnotOBwB61Q.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8567,15 +8717,26 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/02/yakutskie-oleni-otpravyatsya-spasat-kitajskih-sobratev/"
   },
   {
-    "region": "Красноярский край",
-    "date": "2026-12-03",
+    "region": "Общие новости",
+    "date": "2026-12-04",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "30 семей оленеводов и промысловиков получат мобильные солнечные электроустановки В Красноярском крае завершился приём заявлений на мобильные солнечные электроустановки. За поддержк",
-    "desc": "30 семей оленеводов и промысловиков получат мобильные солнечные электроустановки В Красноярском крае завершился приём заявлений на мобильные солнечные электроустановки. За поддержкой обратились 38 представителей коренных малочисленных народов Севера, которые ведут кочевой или полукочевой образ жизни на Таймыре, в Эвенкии и Туруханском округе. В этом году закупят 30 солнечных батарей — по одной на семью. Получателей о",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/evenkya_life/13525",
-    "image": "https://cdn4.telesco.pe/file/cc4s_tCVXrIl-e7yAsSCsU24EDsjyX1ZXjLo4rIcCTGubdVY0H_VbqYGTDi_M5gXOxWvS3inX9ujlhEZ8_iHqVNOMk-PPPm7BGwFu8LyRzdCEpNKsW40qtCla8R10cg0c4q-GjZ-qjDvH7QEuR9SkiFrr-f1NRj1-rl7BvdMHnjsUnT_EUz953Y1IDt9pmTT4QyYY1wCBo1K_H9Io2084gTNaLGP_L9uP34U2QXBG-SR4zFvkk3Zjju47KnHbjuz-s4lMlXe3E8t8rjHuZrVnKJUtEslECR6i8_869OgMUYQoKjzyy0cDOcIsfs6SnTW1oCylmN2IJ2RHYksbO0lww.jpg"
+    "title": "Новый выпуск ЭЖ! Главные прошедшие события, актуальные новости, материалы на эвенкийском языке и детская страничка. Оформить подписку на газету можно по подписному индексу П7691. П",
+    "desc": "Новый выпуск ЭЖ! Главные прошедшие события, актуальные новости, материалы на эвенкийском языке и детская страничка. Оформить подписку на газету можно по подписному индексу П7691. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/evenkya_life/13536",
+    "image": "https://cdn4.telesco.pe/file/jfWZvIHffL3ElgDonQw7wOpXqeIevHNaH_ePq5ZmaVpfoty7hkj5VdrmGw2c69xFKnH0K9Psta98PJA3nwxCFxSZ7vMKhlKYokN-hDLRWH99XgUEPXNZZpEy4a8qNr64tObRL5ie9vjV_al1cFVJTlNlzRoG4qkhuo39-HBde0ds5w6Nt2feZodu1DctTcCAUqDBKhBqzz4ri2kBds4Rw9kAGqv_-jGkufzeBNVJbG2r3Jj-00pDsVLi8iRQ9C3Gs-Hq0eZ8gJoFhN4w0jtSFMJuA5HYqQrcGIThpVwAhzka_J2aT_Pq0-nHjyjXEKNP-pGqGYEFy8721zkbws4C8w.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-29",
+    "source": "Бирария · Telegram",
+    "title": "Легенда места «Биручены»: Там, где спит Чёрный Дракон Давным-давно, когда мир был моложе, а реки текли иначе, на Дальнем Востоке возвышалась Золотая империя Чжурчжэней — Цзинь. Это",
+    "desc": "Легенда места «Биручены»: Там, где спит Чёрный Дракон Давным-давно, когда мир был моложе, а реки текли иначе, на Дальнем Востоке возвышалась Золотая империя Чжурчжэней — Цзинь. Это было государство, чья слава гремела от Жёлтого моря до берегов Амура. Чжурчжэни были непревзойдёнными воинами и мудрыми правителями, но их век закончился, когда с юга пришла несокрушимая конница Чингисхана . Монголы разрушили Цзинь, но лег",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4327",
+    "image": "https://cdn4.telesco.pe/file/T6eBdOVxhkhWBxEgu4YfjYAWjRYb9RRjYk-_s6m0lK7jvYzRo5kJxu9y_P7v2g2Erw8emGB53pEQT2l7lJpz-fNf-AIYUnOjk-le5qEYqHhvsrB1J6oFbQaSvNe08hLIeU7idemlZSduWKIp3xlrUtT1uzB_XoWoq9UVqbHTUbgHA1CkInfbytk1M1EXXwJjwssQM4Nrny5UIAanJHyzCL6b1-hs9qwPeh3Pm1gpk5CGJq2R4OH4nFaE-SmHesA7-zyKzQZeWd0trsD8m6Po9CTi4GJ0tqMy6b9rPVa1Jand9vtQL367lbFI0dK-HdVjXbmfa-gdgjGgnotOBwB61Q.jpg"
   },
   {
     "region": "Якутия",
@@ -8587,17 +8748,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91206",
     "image": "https://cdn4.telesco.pe/file/etOcX2xSPK1B2xQ74-8_6COtH94_81UV6BrhK0Vd0oxojE8pljOHt30LGK0YQM6U2fcoq8gnWMoERb69tbb8AYKofN9Zso5XWCtLCbilz6A3jtVbwHcqjljktnzLrdiNvoYDDur5baOkWvPamIrpuJnfXmtdIj8wSMiNT5yoFdKAou-0N8hewLVvgw6tq_SLC4wAzyY2jbx_dazqBBLvhr3PAIkIIMqtOEI4n50DQ_qQZd4Tcqhd4u0uvYSuTwYF-vKgyeMVMuX3edoJ-UKvH061qInSUrRD3RkmwHno49ARKpFohwFGjooS4_2kj5blikzEFxLRs83Obm636lRSJA.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-28",
-    "source": "Бирария · Telegram",
-    "title": "«Бирария» и Колледж креативных индустрий Хабаровского края: начало большого сотрудничества Сооснователь бренда Александр Музыка презентовал наш проект студентам и преподавателям Ко",
-    "desc": "«Бирария» и Колледж креативных индустрий Хабаровского края: начало большого сотрудничества Сооснователь бренда Александр Музыка презентовал наш проект студентам и преподавателям Колледжа креативных индустрий Хабаровского края. Встреча получилась по-настоящему продуктивной. В колледже сейчас создаётся уникальный этноцентр. И мы с радостью откликнулись на предложение подключиться к его созданию. Александр дал несколько",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4324",
-    "image": "https://cdn4.telesco.pe/file/f-3fDYfeVktXoV_Z269pmcLm7Jj9O9FJyDle3r2s4_O3zn40CVUAkfR2N8A5SfTAfcYXADFxLBUPiDWQRc07ZbEMA-ky3ruuMZ_6wFbxgi8tn5sacg0U6QBug6lIDcfGSwtB-5MI9KieYKJmIcbt3cmjF5GvrZL2ZnItVU1p4nhWqW_puQx2X2LRAUcVHjehPEsdmspe3XlnYjAuBa2fXvnEMhDTnvnB3JQZGkxTGgHA5RsBaJRea5CRhb_uduGcakF-yJNpsgBoR4jDPdSuqoplLXPuC5tZRnEWagdiPg68YGS-EuC4GQpGew5CYB6boL4bWApWXkDzUyzmwJch4g.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8625,12 +8775,23 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-12-03",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В главной библиотеке Эвенкии подвели итоги профессионального конкурса сценариев. В центральной библиотеке им. Ж. П. Трошева назвали победителя конкурса «Крепкая семья — сильная Рос",
-    "desc": "В главной библиотеке Эвенкии подвели итоги профессионального конкурса сценариев. В центральной библиотеке им. Ж. П. Трошева назвали победителя конкурса «Крепкая семья — сильная Россия», посвященного Году единства народов России. Им стала Ирина Чепеленко, заведующая сектором обслуживания посетителей Центральной (межпоселенческой) библиотеки с. Ванавара, которая предоставила на суд жюри сценарий праздничной программы «",
+    "title": "30 семей оленеводов и промысловиков получат мобильные солнечные электроустановки В Красноярском крае завершился приём заявлений на мобильные солнечные электроустановки. За поддержк",
+    "desc": "30 семей оленеводов и промысловиков получат мобильные солнечные электроустановки В Красноярском крае завершился приём заявлений на мобильные солнечные электроустановки. За поддержкой обратились 38 представителей коренных малочисленных народов Севера, которые ведут кочевой или полукочевой образ жизни на Таймыре, в Эвенкии и Туруханском округе. В этом году закупят 30 солнечных батарей — по одной на семью. Получателей о",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13530",
-    "image": "https://cdn4.telesco.pe/file/G5K4UCJ0yi6WJ9TAdUi8JLY8aIjh2KWdeZW4H-AzcVtlTcnPkVIvU-8QQ6Zdd8iybrNrEJ_9twVFe3tW1FIC_hpYR0S5TPbyO5FbhM1Sbo7GsrF_h9wiO9xNh5mz8WpxzN5sB0HAMCp5v5BIXeLyVzsFmqsEaFVURlxLrDkZcR0_7v0K2Mbd0ni5Ne-enkDBuMK5PSgoEmrPzZTbnx41Nbi8sK7z6DA2x5fEJcI9UBas8CJQJaxoRcEluTWFuV21UeB0CZ6tcT6uy62bPmUfKEslIASe1GWWCG371djYXuW-BMpOG8FALyUg9Oy1Sv8Ir6q24LiOu-emnX-eB3ZueQ.jpg"
+    "link": "https://t.me/evenkya_life/13525",
+    "image": "https://cdn4.telesco.pe/file/cc4s_tCVXrIl-e7yAsSCsU24EDsjyX1ZXjLo4rIcCTGubdVY0H_VbqYGTDi_M5gXOxWvS3inX9ujlhEZ8_iHqVNOMk-PPPm7BGwFu8LyRzdCEpNKsW40qtCla8R10cg0c4q-GjZ-qjDvH7QEuR9SkiFrr-f1NRj1-rl7BvdMHnjsUnT_EUz953Y1IDt9pmTT4QyYY1wCBo1K_H9Io2084gTNaLGP_L9uP34U2QXBG-SR4zFvkk3Zjju47KnHbjuz-s4lMlXe3E8t8rjHuZrVnKJUtEslECR6i8_869OgMUYQoKjzyy0cDOcIsfs6SnTW1oCylmN2IJ2RHYksbO0lww.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-28",
+    "source": "Бирария · Telegram",
+    "title": "«Бирария» и Колледж креативных индустрий Хабаровского края: начало большого сотрудничества Сооснователь бренда Александр Музыка презентовал наш проект студентам и преподавателям Ко",
+    "desc": "«Бирария» и Колледж креативных индустрий Хабаровского края: начало большого сотрудничества Сооснователь бренда Александр Музыка презентовал наш проект студентам и преподавателям Колледжа креативных индустрий Хабаровского края. Встреча получилась по-настоящему продуктивной. В колледже сейчас создаётся уникальный этноцентр. И мы с радостью откликнулись на предложение подключиться к его созданию. Александр дал несколько",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4324",
+    "image": "https://cdn4.telesco.pe/file/f-3fDYfeVktXoV_Z269pmcLm7Jj9O9FJyDle3r2s4_O3zn40CVUAkfR2N8A5SfTAfcYXADFxLBUPiDWQRc07ZbEMA-ky3ruuMZ_6wFbxgi8tn5sacg0U6QBug6lIDcfGSwtB-5MI9KieYKJmIcbt3cmjF5GvrZL2ZnItVU1p4nhWqW_puQx2X2LRAUcVHjehPEsdmspe3XlnYjAuBa2fXvnEMhDTnvnB3JQZGkxTGgHA5RsBaJRea5CRhb_uduGcakF-yJNpsgBoR4jDPdSuqoplLXPuC5tZRnEWagdiPg68YGS-EuC4GQpGew5CYB6boL4bWApWXkDzUyzmwJch4g.jpg"
   },
   {
     "region": "Якутия",
@@ -8642,17 +8803,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91190",
     "image": "https://cdn4.telesco.pe/file/etOcX2xSPK1B2xQ74-8_6COtH94_81UV6BrhK0Vd0oxojE8pljOHt30LGK0YQM6U2fcoq8gnWMoERb69tbb8AYKofN9Zso5XWCtLCbilz6A3jtVbwHcqjljktnzLrdiNvoYDDur5baOkWvPamIrpuJnfXmtdIj8wSMiNT5yoFdKAou-0N8hewLVvgw6tq_SLC4wAzyY2jbx_dazqBBLvhr3PAIkIIMqtOEI4n50DQ_qQZd4Tcqhd4u0uvYSuTwYF-vKgyeMVMuX3edoJ-UKvH061qInSUrRD3RkmwHno49ARKpFohwFGjooS4_2kj5blikzEFxLRs83Obm636lRSJA.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-28",
-    "source": "Бирария · Telegram",
-    "title": "Пряжки «амурского типа»: как выглядела мода чжурчжэней XII–XIII веков В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция из 11 бронз",
-    "desc": "Пряжки «амурского типа»: как выглядела мода чжурчжэней XII–XIII веков В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция из 11 бронзовых пряжек поясного набора амурского типа, датируемых XII–XIII веками. Это настоящий индикатор культуры амурских чжурчжэней! Пряжки имеют прямоугольную форму, нижний край оформлен в виде трапециевидных зубцов, а лицевая часть украшена изящ",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4323",
-    "image": "https://cdn4.telesco.pe/file/f-3fDYfeVktXoV_Z269pmcLm7Jj9O9FJyDle3r2s4_O3zn40CVUAkfR2N8A5SfTAfcYXADFxLBUPiDWQRc07ZbEMA-ky3ruuMZ_6wFbxgi8tn5sacg0U6QBug6lIDcfGSwtB-5MI9KieYKJmIcbt3cmjF5GvrZL2ZnItVU1p4nhWqW_puQx2X2LRAUcVHjehPEsdmspe3XlnYjAuBa2fXvnEMhDTnvnB3JQZGkxTGgHA5RsBaJRea5CRhb_uduGcakF-yJNpsgBoR4jDPdSuqoplLXPuC5tZRnEWagdiPg68YGS-EuC4GQpGew5CYB6boL4bWApWXkDzUyzmwJch4g.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8676,15 +8826,26 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/02/v-novuyu-strategiyu-razvitiya-arkticheskoj-zony-vklyuchena-povestka-ustojchivogo-razvitiya-korennyh-malochislennyh-narodov/"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-02",
+    "region": "Красноярский край",
+    "date": "2026-12-03",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Внимание: конкурс! Нужны игрушки! Наступил декабрь, и мы вновь предлагаем ребятам поделиться с нами своим творчеством и помочь украсить зеленую красавицу, которая будет установлена",
-    "desc": "Внимание: конкурс! Нужны игрушки! Наступил декабрь, и мы вновь предлагаем ребятам поделиться с нами своим творчеством и помочь украсить зеленую красавицу, которая будет установлена в эти дни в редакции. «Эвенкийская жизнь» объявляет детский конкурс «Елочные игрушки маленьких мастеров». К участию приглашаются дети в возрасте от 4 до 15 лет, самым юным могут помочь родители и педагоги. Номинации: «В гостях у редакции» ",
+    "title": "В главной библиотеке Эвенкии подвели итоги профессионального конкурса сценариев. В центральной библиотеке им. Ж. П. Трошева назвали победителя конкурса «Крепкая семья — сильная Рос",
+    "desc": "В главной библиотеке Эвенкии подвели итоги профессионального конкурса сценариев. В центральной библиотеке им. Ж. П. Трошева назвали победителя конкурса «Крепкая семья — сильная Россия», посвященного Году единства народов России. Им стала Ирина Чепеленко, заведующая сектором обслуживания посетителей Центральной (межпоселенческой) библиотеки с. Ванавара, которая предоставила на суд жюри сценарий праздничной программы «",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13522",
-    "image": "https://cdn4.telesco.pe/file/cc4s_tCVXrIl-e7yAsSCsU24EDsjyX1ZXjLo4rIcCTGubdVY0H_VbqYGTDi_M5gXOxWvS3inX9ujlhEZ8_iHqVNOMk-PPPm7BGwFu8LyRzdCEpNKsW40qtCla8R10cg0c4q-GjZ-qjDvH7QEuR9SkiFrr-f1NRj1-rl7BvdMHnjsUnT_EUz953Y1IDt9pmTT4QyYY1wCBo1K_H9Io2084gTNaLGP_L9uP34U2QXBG-SR4zFvkk3Zjju47KnHbjuz-s4lMlXe3E8t8rjHuZrVnKJUtEslECR6i8_869OgMUYQoKjzyy0cDOcIsfs6SnTW1oCylmN2IJ2RHYksbO0lww.jpg"
+    "link": "https://t.me/evenkya_life/13530",
+    "image": "https://cdn4.telesco.pe/file/G5K4UCJ0yi6WJ9TAdUi8JLY8aIjh2KWdeZW4H-AzcVtlTcnPkVIvU-8QQ6Zdd8iybrNrEJ_9twVFe3tW1FIC_hpYR0S5TPbyO5FbhM1Sbo7GsrF_h9wiO9xNh5mz8WpxzN5sB0HAMCp5v5BIXeLyVzsFmqsEaFVURlxLrDkZcR0_7v0K2Mbd0ni5Ne-enkDBuMK5PSgoEmrPzZTbnx41Nbi8sK7z6DA2x5fEJcI9UBas8CJQJaxoRcEluTWFuV21UeB0CZ6tcT6uy62bPmUfKEslIASe1GWWCG371djYXuW-BMpOG8FALyUg9Oy1Sv8Ir6q24LiOu-emnX-eB3ZueQ.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-28",
+    "source": "Бирария · Telegram",
+    "title": "Пряжки «амурского типа»: как выглядела мода чжурчжэней XII–XIII веков В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция из 11 бронз",
+    "desc": "Пряжки «амурского типа»: как выглядела мода чжурчжэней XII–XIII веков В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция из 11 бронзовых пряжек поясного набора амурского типа, датируемых XII–XIII веками. Это настоящий индикатор культуры амурских чжурчжэней! Пряжки имеют прямоугольную форму, нижний край оформлен в виде трапециевидных зубцов, а лицевая часть украшена изящ",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4323",
+    "image": "https://cdn4.telesco.pe/file/f-3fDYfeVktXoV_Z269pmcLm7Jj9O9FJyDle3r2s4_O3zn40CVUAkfR2N8A5SfTAfcYXADFxLBUPiDWQRc07ZbEMA-ky3ruuMZ_6wFbxgi8tn5sacg0U6QBug6lIDcfGSwtB-5MI9KieYKJmIcbt3cmjF5GvrZL2ZnItVU1p4nhWqW_puQx2X2LRAUcVHjehPEsdmspe3XlnYjAuBa2fXvnEMhDTnvnB3JQZGkxTGgHA5RsBaJRea5CRhb_uduGcakF-yJNpsgBoR4jDPdSuqoplLXPuC5tZRnEWagdiPg68YGS-EuC4GQpGew5CYB6boL4bWApWXkDzUyzmwJch4g.jpg"
   },
   {
     "region": "Якутия",
@@ -8695,17 +8856,6 @@ window.newsStories=[
     "tags": "региональный контекст север традиционные промыслы",
     "relevance": "context",
     "link": "https://t.me/yk24ru/91101"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-26",
-    "source": "Бирария · Telegram",
-    "title": "«Лёгкий» маршрут — не значит «простой». Давайте честно поговорим о нагрузке Мы часто пишем: «уровень сложности — средний, можно с детьми от 10 лет». Но что это значит лично для вас",
-    "desc": "«Лёгкий» маршрут — не значит «простой». Давайте честно поговорим о нагрузке Мы часто пишем: «уровень сложности — средний, можно с детьми от 10 лет». Но что это значит лично для вас? Категория сложности — вещь объективная: рельеф, километраж, переправы. Но для каждого из нас важнее субъективная трудность — как именно вы переносите нагрузку. Вот простой пример. 10 км по ровной дороге и 10 км по осыпи с набором 600 метр",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4320",
-    "image": "https://cdn4.telesco.pe/file/LUyMzeDHGm0g1bG_Ksq5ITMONjWNWNUXaWXODhzDVHS2q3xZcNQGXjtQHZBSc024D0PMrYmmPCOd3-2tqKvRmgEwRh29bOgbm8Em1y_2iNTpKQsJXTQTCjbvgWuAXXFbD29PT4xVCwMGID8eRLAjfgEAWAvqiR-Ern_ZuELtPJw3g1pjJhzfWiWAHGpbBPwk5apoNvUXwrSBR1quKJMeNRYtb9V1tKaepFxOQPHmlvhcnnZTzZgAkFO1M2VWbTmtdz8b5mgTveKEITWSHrM76BjrM5xJn81DvGeQElOn2e3vAiu37SKTuWbHc_R5KLZrNwSKa7mnlDzjU31E9099kQ.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8729,15 +8879,26 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/01/nastolnaya-igra-hokto-obedinila-shkolnikov-i-starejshin-v-iengre/"
   },
   {
-    "region": "Красноярский край",
+    "region": "Общие новости",
     "date": "2026-12-02",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Редакция газеты «Эвенкийская жизнь» подвела итоги творческого конкурса для детей и подростков «Тепло Севера: из Эвенкии с любовью» Мы получили большое количество прекрасных работ о",
-    "desc": "Редакция газеты «Эвенкийская жизнь» подвела итоги творческого конкурса для детей и подростков «Тепло Севера: из Эвенкии с любовью» Мы получили большое количество прекрасных работ от юных земляков. И увидели детское тепло и старание в каждом рисунке, поделке и рассказе – маленькие северяне действительно любят свой родной край. Дорогие друзья! Искренне благодарим вас за ваш труд и талант! Итак, объявляем победителей. Н",
+    "title": "Внимание: конкурс! Нужны игрушки! Наступил декабрь, и мы вновь предлагаем ребятам поделиться с нами своим творчеством и помочь украсить зеленую красавицу, которая будет установлена",
+    "desc": "Внимание: конкурс! Нужны игрушки! Наступил декабрь, и мы вновь предлагаем ребятам поделиться с нами своим творчеством и помочь украсить зеленую красавицу, которая будет установлена в эти дни в редакции. «Эвенкийская жизнь» объявляет детский конкурс «Елочные игрушки маленьких мастеров». К участию приглашаются дети в возрасте от 4 до 15 лет, самым юным могут помочь родители и педагоги. Номинации: «В гостях у редакции» ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13513",
+    "link": "https://t.me/evenkya_life/13522",
     "image": "https://cdn4.telesco.pe/file/cc4s_tCVXrIl-e7yAsSCsU24EDsjyX1ZXjLo4rIcCTGubdVY0H_VbqYGTDi_M5gXOxWvS3inX9ujlhEZ8_iHqVNOMk-PPPm7BGwFu8LyRzdCEpNKsW40qtCla8R10cg0c4q-GjZ-qjDvH7QEuR9SkiFrr-f1NRj1-rl7BvdMHnjsUnT_EUz953Y1IDt9pmTT4QyYY1wCBo1K_H9Io2084gTNaLGP_L9uP34U2QXBG-SR4zFvkk3Zjju47KnHbjuz-s4lMlXe3E8t8rjHuZrVnKJUtEslECR6i8_869OgMUYQoKjzyy0cDOcIsfs6SnTW1oCylmN2IJ2RHYksbO0lww.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-26",
+    "source": "Бирария · Telegram",
+    "title": "«Лёгкий» маршрут — не значит «простой». Давайте честно поговорим о нагрузке Мы часто пишем: «уровень сложности — средний, можно с детьми от 10 лет». Но что это значит лично для вас",
+    "desc": "«Лёгкий» маршрут — не значит «простой». Давайте честно поговорим о нагрузке Мы часто пишем: «уровень сложности — средний, можно с детьми от 10 лет». Но что это значит лично для вас? Категория сложности — вещь объективная: рельеф, километраж, переправы. Но для каждого из нас важнее субъективная трудность — как именно вы переносите нагрузку. Вот простой пример. 10 км по ровной дороге и 10 км по осыпи с набором 600 метр",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4320",
+    "image": "https://cdn4.telesco.pe/file/LUyMzeDHGm0g1bG_Ksq5ITMONjWNWNUXaWXODhzDVHS2q3xZcNQGXjtQHZBSc024D0PMrYmmPCOd3-2tqKvRmgEwRh29bOgbm8Em1y_2iNTpKQsJXTQTCjbvgWuAXXFbD29PT4xVCwMGID8eRLAjfgEAWAvqiR-Ern_ZuELtPJw3g1pjJhzfWiWAHGpbBPwk5apoNvUXwrSBR1quKJMeNRYtb9V1tKaepFxOQPHmlvhcnnZTzZgAkFO1M2VWbTmtdz8b5mgTveKEITWSHrM76BjrM5xJn81DvGeQElOn2e3vAiu37SKTuWbHc_R5KLZrNwSKa7mnlDzjU31E9099kQ.jpg"
   },
   {
     "region": "Якутия",
@@ -8749,17 +8910,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91138",
     "image": "https://cdn4.telesco.pe/file/etOcX2xSPK1B2xQ74-8_6COtH94_81UV6BrhK0Vd0oxojE8pljOHt30LGK0YQM6U2fcoq8gnWMoERb69tbb8AYKofN9Zso5XWCtLCbilz6A3jtVbwHcqjljktnzLrdiNvoYDDur5baOkWvPamIrpuJnfXmtdIj8wSMiNT5yoFdKAou-0N8hewLVvgw6tq_SLC4wAzyY2jbx_dazqBBLvhr3PAIkIIMqtOEI4n50DQ_qQZd4Tcqhd4u0uvYSuTwYF-vKgyeMVMuX3edoJ-UKvH061qInSUrRD3RkmwHno49ARKpFohwFGjooS4_2kj5blikzEFxLRs83Obm636lRSJA.jpg"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-10-26",
-    "source": "Бирария · Telegram",
-    "title": "Тайны древних бубенчиков: что звенело над просторами Приамурья? В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция металлических буб",
-    "desc": "Тайны древних бубенчиков: что звенело над просторами Приамурья? В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция металлических бубенчиков — 14 изделий, которые перенесут вас в эпоху средневековья. Проект реализуется при поддержке Фонда президентских грантов. Представленные бубенчики (VII в. до н.э. — XVII в. н.э.) имеют прямые аналогии с бохайскими бубенчиками и широк",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4319",
-    "image": "https://cdn4.telesco.pe/file/LUyMzeDHGm0g1bG_Ksq5ITMONjWNWNUXaWXODhzDVHS2q3xZcNQGXjtQHZBSc024D0PMrYmmPCOd3-2tqKvRmgEwRh29bOgbm8Em1y_2iNTpKQsJXTQTCjbvgWuAXXFbD29PT4xVCwMGID8eRLAjfgEAWAvqiR-Ern_ZuELtPJw3g1pjJhzfWiWAHGpbBPwk5apoNvUXwrSBR1quKJMeNRYtb9V1tKaepFxOQPHmlvhcnnZTzZgAkFO1M2VWbTmtdz8b5mgTveKEITWSHrM76BjrM5xJn81DvGeQElOn2e3vAiu37SKTuWbHc_R5KLZrNwSKa7mnlDzjU31E9099kQ.jpg"
   },
   {
     "region": "Зарубежные источники",
@@ -8781,6 +8931,49 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ilken.ru/2026/11/30/shkolnik-iz-severnogo-sela-yakutii-razrabotal-programmu-na-osnove-ii-dlya-poiska-propavshih-lyudej/"
+  },
+  {
+    "region": "Красноярский край",
+    "date": "2026-12-02",
+    "source": "Эвенкийская жизнь · Telegram",
+    "title": "Редакция газеты «Эвенкийская жизнь» подвела итоги творческого конкурса для детей и подростков «Тепло Севера: из Эвенкии с любовью» Мы получили большое количество прекрасных работ о",
+    "desc": "Редакция газеты «Эвенкийская жизнь» подвела итоги творческого конкурса для детей и подростков «Тепло Севера: из Эвенкии с любовью» Мы получили большое количество прекрасных работ от юных земляков. И увидели детское тепло и старание в каждом рисунке, поделке и рассказе – маленькие северяне действительно любят свой родной край. Дорогие друзья! Искренне благодарим вас за ваш труд и талант! Итак, объявляем победителей. Н",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/evenkya_life/13513",
+    "image": "https://cdn4.telesco.pe/file/cc4s_tCVXrIl-e7yAsSCsU24EDsjyX1ZXjLo4rIcCTGubdVY0H_VbqYGTDi_M5gXOxWvS3inX9ujlhEZ8_iHqVNOMk-PPPm7BGwFu8LyRzdCEpNKsW40qtCla8R10cg0c4q-GjZ-qjDvH7QEuR9SkiFrr-f1NRj1-rl7BvdMHnjsUnT_EUz953Y1IDt9pmTT4QyYY1wCBo1K_H9Io2084gTNaLGP_L9uP34U2QXBG-SR4zFvkk3Zjju47KnHbjuz-s4lMlXe3E8t8rjHuZrVnKJUtEslECR6i8_869OgMUYQoKjzyy0cDOcIsfs6SnTW1oCylmN2IJ2RHYksbO0lww.jpg"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-10-26",
+    "source": "Бирария · Telegram",
+    "title": "Тайны древних бубенчиков: что звенело над просторами Приамурья? В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция металлических буб",
+    "desc": "Тайны древних бубенчиков: что звенело над просторами Приамурья? В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция металлических бубенчиков — 14 изделий, которые перенесут вас в эпоху средневековья. Проект реализуется при поддержке Фонда президентских грантов. Представленные бубенчики (VII в. до н.э. — XVII в. н.э.) имеют прямые аналогии с бохайскими бубенчиками и широк",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4319",
+    "image": "https://cdn4.telesco.pe/file/LUyMzeDHGm0g1bG_Ksq5ITMONjWNWNUXaWXODhzDVHS2q3xZcNQGXjtQHZBSc024D0PMrYmmPCOd3-2tqKvRmgEwRh29bOgbm8Em1y_2iNTpKQsJXTQTCjbvgWuAXXFbD29PT4xVCwMGID8eRLAjfgEAWAvqiR-Ern_ZuELtPJw3g1pjJhzfWiWAHGpbBPwk5apoNvUXwrSBR1quKJMeNRYtb9V1tKaepFxOQPHmlvhcnnZTzZgAkFO1M2VWbTmtdz8b5mgTveKEITWSHrM76BjrM5xJn81DvGeQElOn2e3vAiu37SKTuWbHc_R5KLZrNwSKa7mnlDzjU31E9099kQ.jpg"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-10-14",
+    "source": "新华网",
+    "title": "沟渠贯通、路网成型 鄂伦春烟囱石村2万亩高标准农田焕新颜 - 新华网",
+    "desc": "沟渠贯通、路网成型 鄂伦春烟囱石村2万亩高标准农田焕新颜 新华网",
+    "overviewRu": "В деревне Яньцаоши Орочонского автономного хошуна модернизируют сельскохозяйственную инфраструктуру: прокладывают водоотводные каналы и дороги для обработки и вывоза урожая. Проект охватывает 20 тысяч му сельхозземель; на момент публикации он был выполнен более чем на 97%. Статья рассказывает о сельском хозяйстве в Орочонском хошуне, а не об эвенках.",
+    "tags": "орочоны сельское хозяйство китай внутренняя монголия",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcDNDNkluYzU4Rll3WnpLYlhlektFTkEzZlMxQmlURDdNenREdkY5YkU4R2Y3NVNvaGRqQWVmaGNmb2JXZ2tfQktVaUhIdFZid3llR0drT1JVUkUyYVBsMF85dHo4NEJXOV92T0o3UHk3YXQyT2JnaFo4S0FXVE5VWTZkQQ?oc=5"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-11-30",
+    "source": "Илкэн · Улгур",
+    "title": "Эпосы народов Севера: результаты опроса к Декаде Олоҥхо",
+    "desc": "В рамках мероприятий, приуроченных к Декаде Олоҥхо, редакция «Илкэн» провела опрос среди молодежи Якутии, направленный",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ilken.ru/2026/11/30/eposy-narodov-severa-rezultaty-oprosa-k-dekade-olo%d2%a5ho/"
   },
   {
     "region": "Общие новости",
@@ -8805,25 +8998,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/vehmTMhT7xIWzNoJQB4QThfK2KGL3XfqaM1NuLRHmY2IGsMlIavidiBdvfD3_l388ytUWvkkSm50JJ1LPnlFBIJBmoak-maupzqMb0lbtP32KbW6uI4UyFeYUxroKM0IEX1LxMpCOGSpxb4RfR5s0UgJGa7gpoYVf-srv_8OZBoRWho9lRoWN9NUSy85cAUE52AlAikAKjWA0yd1O3DimJn12HBkOd46B1SidsD3tadb01YZyRjKIZ7IVLn6d53aO5uOwvG9SKNLvYkn2lUz8itSGFiReOClPtXGemF7ifXo22uRmM34a5oeSCm_geHXevJroz-6zAUVVmKBRpuNvg.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-10-14",
-    "source": "新华网",
-    "title": "沟渠贯通、路网成型 鄂伦春烟囱石村2万亩高标准农田焕新颜 - 新华网",
-    "desc": "沟渠贯通、路网成型 鄂伦春烟囱石村2万亩高标准农田焕新颜 新华网",
-    "overviewRu": "В деревне Яньцаоши Орочонского автономного хошуна модернизируют сельскохозяйственную инфраструктуру: прокладывают водоотводные каналы и дороги для обработки и вывоза урожая. Проект охватывает 20 тысяч му сельхозземель; на момент публикации он был выполнен более чем на 97%. Статья рассказывает о сельском хозяйстве в Орочонском хошуне, а не об эвенках.",
-    "tags": "орочоны сельское хозяйство китай внутренняя монголия",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcDNDNkluYzU4Rll3WnpLYlhlektFTkEzZlMxQmlURDdNenREdkY5YkU4R2Y3NVNvaGRqQWVmaGNmb2JXZ2tfQktVaUhIdFZid3llR0drT1JVUkUyYVBsMF85dHo4NEJXOV92T0o3UHk3YXQyT2JnaFo4S0FXVE5VWTZkQQ?oc=5"
-  },
-  {
     "region": "Якутия",
     "date": "2026-11-30",
     "source": "Илкэн · Улгур",
-    "title": "Эпосы народов Севера: результаты опроса к Декаде Олоҥхо",
-    "desc": "В рамках мероприятий, приуроченных к Декаде Олоҥхо, редакция «Илкэн» провела опрос среди молодежи Якутии, направленный",
+    "title": "Олонхо и нимнгаканы. Эстафета продолжается",
+    "desc": "Завершилась декада Олонхо, шедевра устного и нематериального культурного наследия ЮНЕСКО. Это признание получено в 2005",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/30/eposy-narodov-severa-rezultaty-oprosa-k-dekade-olo%d2%a5ho/"
+    "link": "https://ilken.ru/2026/11/30/olonho-i-nimngakany-estafeta-prodolzhaetsya/"
   },
   {
     "region": "Красноярский край",
@@ -8849,13 +9031,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-11-30",
+    "date": "2026-11-29",
     "source": "Илкэн · Улгур",
-    "title": "Олонхо и нимнгаканы. Эстафета продолжается",
-    "desc": "Завершилась декада Олонхо, шедевра устного и нематериального культурного наследия ЮНЕСКО. Это признание получено в 2005",
+    "title": "Юкагирский мелодист Илья Курилов провел творческий вечер",
+    "desc": "Первый юкагирский мелодист Илья Иванович Курилов собрал друзей на сольном вечере в Доме дружбы народов",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/30/olonho-i-nimngakany-estafeta-prodolzhaetsya/"
+    "link": "https://ilken.ru/2026/11/29/yukagirskij-melodist-ilya-kurilov-provel-tvorcheskij-vecher/"
   },
   {
     "region": "Красноярский край",
@@ -8880,14 +9062,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/GicKeKpgjebUIYt56gAiVEqHmhj5XgG6PB8N_s9rmfdw9NDDVAZkqpgbhp6w5VVtGE9UFc5T0OF49Fu7s5JBKA5BY8s88TWNBRQ9UtFgzklfc5d__iYqPlM1ejzsdQHZ3uOLNnn-3dEQvUqH75veZWE-aGw6fz_ZnHyPMkj4Sf-5arbBNsIB01nzY-gFIQ-LMxkNMLZT9mVrfWxLlGlIpPuRlW4nRhoHmLQ2D_S2sCuWxeNF2C1-ovrqMkI5OcC04C7uN2IFezBGx60ExADL614k701uBW0ccnCw-bZv-DTmvTC6iI0iILhRd8QFmQDx3LLY8u8ekhmsjNyTAK8bDA.jpg"
   },
   {
-    "region": "Якутия",
+    "region": "Общие новости",
     "date": "2026-11-29",
     "source": "Илкэн · Улгур",
-    "title": "Юкагирский мелодист Илья Курилов провел творческий вечер",
-    "desc": "Первый юкагирский мелодист Илья Иванович Курилов собрал друзей на сольном вечере в Доме дружбы народов",
+    "title": "На Таймыре запустили мобильный цех по переработке оленины, рыбы и дикоросов",
+    "desc": "На Таймыре начал работу мобильный заготовительно-перерабатывающий комплекс, созданный при государственной поддержке. Предприятие уже заготовило первую",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/29/yukagirskij-melodist-ilya-kurilov-provel-tvorcheskij-vecher/"
+    "link": "https://ilken.ru/2026/11/29/na-tajmyre-zapustili-mobilnyj-czeh-po-pererabotke-oleniny-ryby-i-dikorosov/"
   },
   {
     "region": "Красноярский край",
@@ -8912,14 +9094,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/GicKeKpgjebUIYt56gAiVEqHmhj5XgG6PB8N_s9rmfdw9NDDVAZkqpgbhp6w5VVtGE9UFc5T0OF49Fu7s5JBKA5BY8s88TWNBRQ9UtFgzklfc5d__iYqPlM1ejzsdQHZ3uOLNnn-3dEQvUqH75veZWE-aGw6fz_ZnHyPMkj4Sf-5arbBNsIB01nzY-gFIQ-LMxkNMLZT9mVrfWxLlGlIpPuRlW4nRhoHmLQ2D_S2sCuWxeNF2C1-ovrqMkI5OcC04C7uN2IFezBGx60ExADL614k701uBW0ccnCw-bZv-DTmvTC6iI0iILhRd8QFmQDx3LLY8u8ekhmsjNyTAK8bDA.jpg"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-29",
+    "region": "Якутия",
+    "date": "2026-11-28",
     "source": "Илкэн · Улгур",
-    "title": "На Таймыре запустили мобильный цех по переработке оленины, рыбы и дикоросов",
-    "desc": "На Таймыре начал работу мобильный заготовительно-перерабатывающий комплекс, созданный при государственной поддержке. Предприятие уже заготовило первую",
+    "title": "Экспедиция проекта «7 народов — 7 мастеров» прошла в Нерюнгринском районе",
+    "desc": "С 24 по 26 ноября Нерюнгринский район посетили специалисты Национального центра народного прикладного искусства и",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/29/na-tajmyre-zapustili-mobilnyj-czeh-po-pererabotke-oleniny-ryby-i-dikorosov/"
+    "link": "https://ilken.ru/2026/11/28/ekspedicziya-proekta-7-narodov-7-masterov-proshla-v-neryungrinskom-rajone/"
   },
   {
     "region": "Красноярский край",
@@ -8947,11 +9129,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-11-28",
     "source": "Илкэн · Улгур",
-    "title": "Экспедиция проекта «7 народов — 7 мастеров» прошла в Нерюнгринском районе",
-    "desc": "С 24 по 26 ноября Нерюнгринский район посетили специалисты Национального центра народного прикладного искусства и",
+    "title": "Курс «Обучение юкагирскому (вадульскому) языку»",
+    "desc": "Юкагиры (вадулы и одулы) с глубокой древности живут на суровых пространствах Северо–Востока Азии. Юкагиры представляют",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/28/ekspedicziya-proekta-7-narodov-7-masterov-proshla-v-neryungrinskom-rajone/"
+    "link": "https://ilken.ru/2026/11/28/kurs-obuchenie-yukagirskomu-vadulskomu-yazyku/"
   },
   {
     "region": "Красноярский край",
@@ -8976,14 +9158,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/Kj4pAWW_WfIa7DLa3yoOzvT9naovSpuGbtyyDXZv3h0QTFk3GdUqX7tnLUMqxzLSFWNhUSw7ZW2IBUiFnzbQUVb6RSOJuMiwJGpR_1TbpltaL2cK3_so8QtnC6j5BBVq25m3v9HKR0P2sYqsXBpDhlQ-SBIL7FVQyBDsRX_3qMBK5hLmqZkmPb6ZhjC79NFcWO9cCCb74scJeZBOPm3QgUEVOjH0OMB9solyiEpHPQhiBNNxC78lCfYJfZKOACHIs0RkNpWZL8kzy0m3Kt9tbaPKtl2OIYxOTBS6_2QCSBHp5-ISQ9xtzDgv9qRYimspTrkq5LQkiZoKecQSxRz2VA.jpg"
   },
   {
-    "region": "Якутия",
-    "date": "2026-11-28",
+    "region": "Общие новости",
+    "date": "2026-11-27",
     "source": "Илкэн · Улгур",
-    "title": "Курс «Обучение юкагирскому (вадульскому) языку»",
-    "desc": "Юкагиры (вадулы и одулы) с глубокой древности живут на суровых пространствах Северо–Востока Азии. Юкагиры представляют",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/28/kurs-obuchenie-yukagirskomu-vadulskomu-yazyku/"
+    "title": "Елена Голомарева: Анализ назначения пенсии оленеводам показывает, что из года в год количество назначенных пенсий сокращается",
+    "desc": "Гарантии работникам Крайнего Севера и Арктической зоны, пенсионные права граждан в северных районах, дифференциацию оплаты",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ilken.ru/2026/11/27/elena-golomareva-analiz-naznacheniya-pensii-olenevodam-pokazyvaet-chto-iz-goda-v-god-kolichestvo-naznachennyh-pensij-sokrashhaetsya/"
   },
   {
     "region": "Общие новости",
@@ -9008,14 +9190,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kuJs1aX2O3sUiatpnWsFHS92aZ7F_nr37UQf3xSz2fIyPLaUwYzjAIrN90t9Qh9kRSaPN8_5xK2vntrb2VdK_7oulrub_yn_kPk-vIA9xlvhMpnCYEVjReRDnRTuR24cXxN8RbrOnahzHhSOSn0f4TLgazyPr-mkAGMpA4YxR06CWcJORm2ao2XK3NClBzqnlTgvXCPNMCw5e5dxCcA4imk8r4hsJjcz-z_X3AtqDsjtZPbRkFKG8RZbCebiYgrrPq4yGpJH0Kkuo--YmOf3QwjGO1J7H1Z3gM5Wj46qI-QzEft8D5ZZAGyDWx-oyyoMmtr8NVKOyP4TvuHj2mAH0Q.jpg"
   },
   {
-    "region": "Общие новости",
+    "region": "Якутия",
     "date": "2026-11-27",
     "source": "Илкэн · Улгур",
-    "title": "Елена Голомарева: Анализ назначения пенсии оленеводам показывает, что из года в год количество назначенных пенсий сокращается",
-    "desc": "Гарантии работникам Крайнего Севера и Арктической зоны, пенсионные права граждан в северных районах, дифференциацию оплаты",
+    "title": "«О чём рассказывает арктическое село»: что показали социолингвисты о языках КМНС",
+    "desc": "26 ноября в конференц‑зале Института гуманитарных исследований и проблем малочисленных народов Севера СО РАН состоялась",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://ilken.ru/2026/11/27/elena-golomareva-analiz-naznacheniya-pensii-olenevodam-pokazyvaet-chto-iz-goda-v-god-kolichestvo-naznachennyh-pensij-sokrashhaetsya/"
+    "link": "https://ilken.ru/2026/11/27/o-chyom-rasskazyvaet-arkticheskoe-selo-chto-pokazali-socziolingvisty-o-yazykah-kmns/"
   },
   {
     "region": "Красноярский край",
@@ -9041,13 +9223,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-11-27",
+    "date": "2026-11-26",
     "source": "Илкэн · Улгур",
-    "title": "«О чём рассказывает арктическое село»: что показали социолингвисты о языках КМНС",
-    "desc": "26 ноября в конференц‑зале Института гуманитарных исследований и проблем малочисленных народов Севера СО РАН состоялась",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ilken.ru/2026/11/27/o-chyom-rasskazyvaet-arkticheskoe-selo-chto-pokazali-socziolingvisty-o-yazykah-kmns/"
+    "title": "Проектом закона предлагается закрепить механизм свободного осуществления традиционного рыболовства лицами из числа коренных народов",
+    "desc": "В рамках ХХI (очередного) пленарного заседания Государственного Собрания (Ил Тумэн) РС (Я) 25 ноября 2026",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ilken.ru/2026/11/26/proektom-zakona-predlagaetsya-zakrepit-mehanizm-svobodnogo-osushhestvleniya-tradiczionnogo-rybolovstva-liczami-iz-chisla-korennyh-narodov/"
   },
   {
     "region": "Красноярский край",
@@ -9072,14 +9254,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/IqBNH_ixmaCi3q-uo6FWKI14qhYtk9ixdm9WTJPeADnuW-XPeF0rkDcMkCYmus-dgtgFQ958_tU0trYpclc0_Qd3pPpFV-ks978DXEtTNwV5ucNuCUXd9j6MVsCAJmaatXGn-dBv2pBbQK3b6toCRcjmVK6DMplCJu1WakglZyo4DqGJ3HnrlanfX8RTCtlIARgcmROfzMHxczJJYrTQLvH___CYLtCiKxeDQpOdfu3p4fSyISaKfOqIsjCxkjKVyJq17lY-Np7Vkl2VcmkOE6J9aGIMHhLfF2uPlt2VMvOy0UWZoDyHIz9JuvBLXcuDmspPm7iCgUmjzvftth1MFw.jpg"
   },
   {
-    "region": "Якутия",
+    "region": "Общие новости",
     "date": "2026-11-26",
     "source": "Илкэн · Улгур",
-    "title": "Проектом закона предлагается закрепить механизм свободного осуществления традиционного рыболовства лицами из числа коренных народов",
-    "desc": "В рамках ХХI (очередного) пленарного заседания Государственного Собрания (Ил Тумэн) РС (Я) 25 ноября 2026",
+    "title": "Руслан Анисимов: «Каждый эпос – отдельное дерево, но растут они на одной земле»",
+    "desc": "В рамках Декады Олонхо в «Илкэн» мы беседуем с человеком, для которого эпос стал не",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/26/proektom-zakona-predlagaetsya-zakrepit-mehanizm-svobodnogo-osushhestvleniya-tradiczionnogo-rybolovstva-liczami-iz-chisla-korennyh-narodov/"
+    "link": "https://ilken.ru/2026/11/26/43253/"
   },
   {
     "region": "Общие новости",
@@ -9104,14 +9286,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/IqBNH_ixmaCi3q-uo6FWKI14qhYtk9ixdm9WTJPeADnuW-XPeF0rkDcMkCYmus-dgtgFQ958_tU0trYpclc0_Qd3pPpFV-ks978DXEtTNwV5ucNuCUXd9j6MVsCAJmaatXGn-dBv2pBbQK3b6toCRcjmVK6DMplCJu1WakglZyo4DqGJ3HnrlanfX8RTCtlIARgcmROfzMHxczJJYrTQLvH___CYLtCiKxeDQpOdfu3p4fSyISaKfOqIsjCxkjKVyJq17lY-Np7Vkl2VcmkOE6J9aGIMHhLfF2uPlt2VMvOy0UWZoDyHIz9JuvBLXcuDmspPm7iCgUmjzvftth1MFw.jpg"
   },
   {
-    "region": "Общие новости",
+    "region": "Якутия",
     "date": "2026-11-26",
     "source": "Илкэн · Улгур",
-    "title": "Руслан Анисимов: «Каждый эпос – отдельное дерево, но растут они на одной земле»",
-    "desc": "В рамках Декады Олонхо в «Илкэн» мы беседуем с человеком, для которого эпос стал не",
+    "title": "Мастер Олонхо Валентин Исаков—обладатель приза Главы Якутии",
+    "desc": "26 ноября в зале Республики (ДП№1) в рамках Декады Олонхо состоялось награждение финалистов Республиканского конкурса традиционного",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/26/43253/"
+    "link": "https://ilken.ru/2026/11/26/valentin-isakov-stipendiat-glavy-respubliki-saha-yakutiya-sredi-hranitelej-kulturnogo-naslediya/"
   },
   {
     "region": "Красноярский край",
@@ -9139,11 +9321,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-11-26",
     "source": "Илкэн · Улгур",
-    "title": "Мастер Олонхо Валентин Исаков—обладатель приза Главы Якутии",
-    "desc": "26 ноября в зале Республики (ДП№1) в рамках Декады Олонхо состоялось награждение финалистов Республиканского конкурса традиционного",
+    "title": "Олонхо за Полярным кругом",
+    "desc": "Жители далекого Анабара, как и все якутяне, активно включились в декаду Олонхо. Так, в модельной",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/26/valentin-isakov-stipendiat-glavy-respubliki-saha-yakutiya-sredi-hranitelej-kulturnogo-naslediya/"
+    "link": "https://ilken.ru/2026/11/26/olonho-za-polyarnym-krugom/"
   },
   {
     "region": "Красноярский край",
@@ -9168,14 +9350,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/cd2jx1wROpV3MO1EBxscWcxeJzsBU0AEDzNrTOQcWGWUJwBgK1hg7_NqVpSok4t_XYlUrEA0wtHJTf-JuWRfPhTiJH0L6pxzZuiIDLHVNDfAtQ8PO7BEbU9BE0Luc1zhew0sMgAnRAK3-DyimJKTPF7hYAzvhTJVLLstdoVtJzwEMKFJATO5vQbdCAeXEa59SaZcSNskq-m-RUWHsk1s7xxDwDeglYqvOKwGRIN2U14MoO5zP-UEToLKvfvHmLJn6bxZMh8c1B70Tv0jbgARwdQUQBI4QZmgT8T61ex063m01EqesmbZJG5-M4wGomUcJgCRsIJRiOIhP3XGtOgFGg.jpg"
   },
   {
-    "region": "Якутия",
-    "date": "2026-11-26",
+    "region": "Общие новости",
+    "date": "2026-11-25",
     "source": "Илкэн · Улгур",
-    "title": "Олонхо за Полярным кругом",
-    "desc": "Жители далекого Анабара, как и все якутяне, активно включились в декаду Олонхо. Так, в модельной",
+    "title": "Фольклор живёт: проект „Наследие предков“ получил поддержку Президентского фонда!",
+    "desc": "С огромной радостью и гордостью делимся новостью: наш проект “Школа фольклора “Наследие предков” стал победителем 1[2](https://ilken.ru/category/novosti/page/2/)…[256](https://ilken.ru/category/novosti/page/256/)[](https://ilken.ru/category/novosti/page/2/) ### Новое на сайте [![Image 33](https://ilken.ru/wp-content/uploads/2026/11/i-2026-11-27t204821.432-70x70.webp)](https://ilken.ru/2026/11/27/svyashhennyj-olen-ne-",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/26/olonho-za-polyarnym-krugom/"
+    "link": "https://ilken.ru/2026/11/25/folklor-zhivyot-proekt-nasledie-predkov-poluchil-podderzhku-prezidentskogo-fonda/"
   },
   {
     "region": "Красноярский край",
@@ -9201,13 +9383,13 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
-    "date": "2026-11-25",
+    "date": "2026-11-23",
     "source": "Илкэн · Улгур",
-    "title": "Фольклор живёт: проект „Наследие предков“ получил поддержку Президентского фонда!",
-    "desc": "С огромной радостью и гордостью делимся новостью: наш проект “Школа фольклора “Наследие предков” стал победителем 1[2](https://ilken.ru/category/novosti/page/2/)…[256](https://ilken.ru/category/novosti/page/256/)[](https://ilken.ru/category/novosti/page/2/) ### Новое на сайте [![Image 33](https://ilken.ru/wp-content/uploads/2026/11/i-2026-11-27t204821.432-70x70.webp)](https://ilken.ru/2026/11/27/svyashhennyj-olen-ne-",
+    "title": "Народный ансамбль «Гулун» завоевал Гран-при международного конкурса в Узбекистане",
+    "desc": "Народный ансамбль танца коренных малочисленных народов Севера «Гулун» одержал победу на Международном конкурсе «Kuz Fantaziyasi»",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/25/folklor-zhivyot-proekt-nasledie-predkov-poluchil-podderzhku-prezidentskogo-fonda/"
+    "link": "https://ilken.ru/2026/11/23/narodnyj-ansambl-gulun-zavoeval-gran-pri-mezhdunarodnogo-konkursa-v-uzbekistane/"
   },
   {
     "region": "Красноярский край",
@@ -9232,14 +9414,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/iRLlFDVgmZEqHlBRB7Ijr0g2MZvIlRJrbofssLjUIn103ha97EUkB9pg_Iu3Q8gW5VAI3bN_0vkxWdB9XNyvKvHby6iSarr4L8t9yHrKNRjQSxKK57s7pasyecdDGUZ7sk95RcTamSULaj45iJtTsnAmKVie5s_NNIC2-8sCtSbEJF08xuZ41SpuCtRP0fI94j6wsm-toRitAr8tyFKZP5Ve8IHbYD0RVGHHyGjF5OEuH3fM3kSQu6P6D0dq8FwYSikTMyUM6FfpwzebwyGNmVvecmcSa-TP8y38L1UHMxWlTIkAumLKwI1oiFP7T6ac5ychLyrJfKRawTl6Y1OTIw.jpg"
   },
   {
-    "region": "Общие новости",
+    "region": "Якутия",
     "date": "2026-11-23",
     "source": "Илкэн · Улгур",
-    "title": "Народный ансамбль «Гулун» завоевал Гран-при международного конкурса в Узбекистане",
-    "desc": "Народный ансамбль танца коренных малочисленных народов Севера «Гулун» одержал победу на Международном конкурсе «Kuz Fantaziyasi»",
+    "title": "Первый Международный Бакалдын в Иенгре признан лучшим туристическим событием года страны",
+    "desc": "Международный эвенкийский праздник встречи лета Бакалдын в год 100-летия уникального села Иенгры в Нерюнгринском районе",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/23/narodnyj-ansambl-gulun-zavoeval-gran-pri-mezhdunarodnogo-konkursa-v-uzbekistane/"
+    "link": "https://ilken.ru/2026/11/23/pervyj-mezhdunarodnyj-bakaldyn-v-iengre-priznan-luchshim-turisticheskim-sobytiem-goda-strany/"
   },
   {
     "region": "Красноярский край",
@@ -9267,11 +9449,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-11-23",
     "source": "Илкэн · Улгур",
-    "title": "Первый Международный Бакалдын в Иенгре признан лучшим туристическим событием года страны",
-    "desc": "Международный эвенкийский праздник встречи лета Бакалдын в год 100-летия уникального села Иенгры в Нерюнгринском районе",
+    "title": "Долганское олоҥко: эпическое наследие на краю света",
+    "desc": "Если ехать на северо-восток Таймыра, за Хатангский залив, туда, где лето умещается в один августовский 1[2](https://ilken.ru/category/novosti/page/2/)…[255](https://ilken.ru/category/novosti/page/255/)[](https://ilken.ru/category/novosti/page/2/) ### Новое на сайте [![Image 33](https://ilken.ru/wp-content/uploads/2026/11/i-2026-11-26t190025.548-70x70.webp)](https://ilken.ru/2026/11/26/lyudi-s-nartami-napodobie-kotlov",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/23/pervyj-mezhdunarodnyj-bakaldyn-v-iengre-priznan-luchshim-turisticheskim-sobytiem-goda-strany/"
+    "link": "https://ilken.ru/2026/11/23/dolganskoe-olo%d2%a5ko-epicheskoe-nasledie-na-krayu-sveta/"
   },
   {
     "region": "Общие новости",
@@ -9296,14 +9478,15 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/CHsJlhr7QUy2Ldn-hq_-2myqY5sTYG5KE8zObEAJ7Z44WrrWEuYT9i9GXTtyJX2uS28WXqLGthGTyxoZBZ13HjJ6uuhV7ckIAOSzGhVK4Qyd7upboeE4orYxy4lHcuWNq4dHHj8Hq0_Sb0vu2T6iBjD3n4RMD_AKXV-ojBHpGJ5TrdICLG3Kpb260uuZfx3GP4lXhVL7nj4uxH4NVDvGeLjx3pZDA1RRXsL64wx2jHOKk3qAI1_Hvee78jrhB6sDY9NDIoVJWxWmGHEy7zQZO9KahNx0KlSlHMCqpPxzAJR2OW58odYiMFAtEHqy4bMuUn1952wyHkzDOhoMOfO9zg.jpg"
   },
   {
-    "region": "Якутия",
+    "region": "Новости на эвенкийском",
     "date": "2026-11-23",
     "source": "Илкэн · Улгур",
-    "title": "Долганское олоҥко: эпическое наследие на краю света",
-    "desc": "Если ехать на северо-восток Таймыра, за Хатангский залив, туда, где лето умещается в один августовский 1[2](https://ilken.ru/category/novosti/page/2/)…[255](https://ilken.ru/category/novosti/page/255/)[](https://ilken.ru/category/novosti/page/2/) ### Новое на сайте [![Image 33](https://ilken.ru/wp-content/uploads/2026/11/i-2026-11-26t190025.548-70x70.webp)](https://ilken.ru/2026/11/26/lyudi-s-nartami-napodobie-kotlov",
+    "title": "Тэгэлни ансамбль «Гулун» Узбекистанду международнай хэкчэду Гран-прива гаран",
+    "desc": "Тэгэлни ансамбль «Гулун» бивкэ аԧакан Север тэгэлни Международнай хэкчэду «Kuz Fantaziyasi Ташкентаду (Узбекистанду) давдычал. Нуӈан",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/23/dolganskoe-olo%d2%a5ko-epicheskoe-nasledie-na-krayu-sveta/"
+    "link": "https://ilken.ru/evenki/2026/11/23/narodnyj-ansambl-gulun-zavoeval-gran-pri-mezhdunarodnogo-konkursa-v-uzbekistane/",
+    "languageNews": true
   },
   {
     "region": "Красноярский край",
@@ -9331,11 +9514,11 @@ window.newsStories=[
     "region": "Новости на эвенкийском",
     "date": "2026-11-23",
     "source": "Илкэн · Улгур",
-    "title": "Тэгэлни ансамбль «Гулун» Узбекистанду международнай хэкчэду Гран-прива гаран",
-    "desc": "Тэгэлни ансамбль «Гулун» бивкэ аԧакан Север тэгэлни Международнай хэкчэду «Kuz Fantaziyasi Ташкентаду (Узбекистанду) давдычал. Нуӈан",
+    "title": "Элэкэсипты Международнай Бакалдын Иеӈнэду со аяӈаԧа туристическай ори эр анӈаниду",
+    "desc": "Международнай эвэды праздникин Бакалдын Иеӈнэ – 100 анӈаничи Нируӈна районду со аяӈаԧа туристическай страна ори,",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/evenki/2026/11/23/narodnyj-ansambl-gulun-zavoeval-gran-pri-mezhdunarodnogo-konkursa-v-uzbekistane/",
+    "link": "https://ilken.ru/evenki/2026/11/23/pervyj-mezhdunarodnyj-bakaldyn-v-iengre-priznan-luchshim-turisticheskim-sobytiem-goda-strany/",
     "languageNews": true
   },
   {
@@ -9360,15 +9543,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/k_zora9SbhdHgnjB3kEB-krxfGpGqMdHyxU3R-Tx1C1VxDoQ38NP7XH_-lijYQR8RBPyMiuZOhWhDgll31w7rm0LxUtLCEgDwH0P3eGhPFsepxZw9SCOu-mwdiZen_zA7-wLw-KAjgqate9hszitnDma832CiIn6HqQtY9Joss_EBTui901oPSdB1p4aovWrXbClpmiLSpfKhwlUlMe-IVXgiweRtmU0W3eflyI-hja14KbGl3_DXtqcoi8j70HlTYxKvap2-0yC63GNVGCJkAYMK_ee9CQrCBDse7mBUbrbeHYen9wkobTdramMmJ3g6llSC3Y4HPoaG-PfSb0jCQ.jpg"
   },
   {
-    "region": "Новости на эвенкийском",
-    "date": "2026-11-23",
+    "region": "Общие новости",
+    "date": "2026-11-22",
     "source": "Илкэн · Улгур",
-    "title": "Элэкэсипты Международнай Бакалдын Иеӈнэду со аяӈаԧа туристическай ори эр анӈаниду",
-    "desc": "Международнай эвэды праздникин Бакалдын Иеӈнэ – 100 анӈаничи Нируӈна районду со аяӈаԧа туристическай страна ори,",
+    "title": "Нить, которая связывает меня с предками…",
+    "desc": "ИЛКЭН. В рамках Декады Олонхо мы запускаем серию интервью со сказителями, исследователями и хранителями эпической",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/evenki/2026/11/23/pervyj-mezhdunarodnyj-bakaldyn-v-iengre-priznan-luchshim-turisticheskim-sobytiem-goda-strany/",
-    "languageNews": true
+    "link": "https://ilken.ru/2026/11/22/nit-kotoraya-svyazyvaet-menya-s-predkami/"
   },
   {
     "region": "Красноярский край",
@@ -9393,13 +9575,13 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
-    "date": "2026-11-22",
+    "date": "2026-11-21",
     "source": "Илкэн · Улгур",
-    "title": "Нить, которая связывает меня с предками…",
-    "desc": "ИЛКЭН. В рамках Декады Олонхо мы запускаем серию интервью со сказителями, исследователями и хранителями эпической",
+    "title": "Юкагирский двуязычный мир",
+    "desc": "Два юкагирских языка Юкагиры, этноним – wадул/одул, древнейшее автохтонное население Сибири, носители Циркумполярной культуры охотников,",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/22/nit-kotoraya-svyazyvaet-menya-s-predkami/"
+    "link": "https://ilken.ru/2026/11/21/yukagirskij-dvuyazychnyj-mir/"
   },
   {
     "region": "Красноярский край",
@@ -9424,14 +9606,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/UlpBhGFKp3Vu23yQ-ZQWNuaKCNO0pgGcuenS5zVa9-Yul9P9a0DITN-uWnDntQyhulaNCd4vSNYaftcLyzh_hoCL4Bom2X6SIcYkLGQf2FBbEkuAnxqVv2fYa2tOoRl0nkk5b7vZgzta6onFEL0k2WfdNx6gqkF2MgtKoFrUrKJHRcCa0yuwGA7SsEKD4Laj_C2btaD_jrmrawDNfS_8iOUAHj0qY7XvJJF30n9m4jI3InZBLQa5eZVMPDgdagv9qrjTfWG34VL4SojCco-iVqzLvwzJR4qIUIkzUDBIqR7p9M9hExUmTwDiZNipWhcJBIQeGXLtYMBfX-q2kfxVYQ.jpg"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-21",
+    "region": "Якутия",
+    "date": "2026-11-20",
     "source": "Илкэн · Улгур",
-    "title": "Юкагирский двуязычный мир",
-    "desc": "Два юкагирских языка Юкагиры, этноним – wадул/одул, древнейшее автохтонное население Сибири, носители Циркумполярной культуры охотников,",
+    "title": "Оленей стало больше, как и волчьих шкур",
+    "desc": "Волчьи стаи продолжают кружить вокруг оленьих стад, особенно на участках Алданского, Булунского, Верхоянского, Кобяйского, Нерюнгринского",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/21/yukagirskij-dvuyazychnyj-mir/"
+    "link": "https://ilken.ru/2026/11/20/olenej-stalo-bolshe-kak-i-volchih-shkur/"
   },
   {
     "region": "Красноярский край",
@@ -9457,13 +9639,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-11-20",
+    "date": "2026-11-19",
     "source": "Илкэн · Улгур",
-    "title": "Оленей стало больше, как и волчьих шкур",
-    "desc": "Волчьи стаи продолжают кружить вокруг оленьих стад, особенно на участках Алданского, Булунского, Верхоянского, Кобяйского, Нерюнгринского",
+    "title": "Молодой педагог из Булунского района рассказал о работе на Крайнем Севере",
+    "desc": "Молодой педагог Федор Чахов преподает биологию и химию в Хара-Улахской школе Булунского района. Он переехал",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/20/olenej-stalo-bolshe-kak-i-volchih-shkur/"
+    "link": "https://ilken.ru/2026/11/19/molodoj-pedagog-iz-bulunskogo-rajona-rasskazal-o-rabote-na-krajnem-severe/"
   },
   {
     "region": "Красноярский край",
@@ -9487,13 +9669,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-11-19",
+    "date": "2026-11-17",
     "source": "Илкэн · Улгур",
-    "title": "Молодой педагог из Булунского района рассказал о работе на Крайнем Севере",
-    "desc": "Молодой педагог Федор Чахов преподает биологию и химию в Хара-Улахской школе Булунского района. Он переехал",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/19/molodoj-pedagog-iz-bulunskogo-rajona-rasskazal-o-rabote-na-krajnem-severe/"
+    "title": "Елена Голомарева: Предлагаемые изменения на закрепление территориальных особенностей Арктики – это наш правовой щит",
+    "desc": "Председатель постоянного комитета Государственного Собрания (Ил Тумэн) РС (Я) по вопросам коренных малочисленных народов Севера",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ilken.ru/2026/11/17/elena-golomareva-predlagaemye-izmeneniya-na-zakreplenie-territorialnyh-osobennostej-arktiki-eto-nash-pravovoj-shhit/"
   },
   {
     "region": "Красноярский край",
@@ -9508,13 +9690,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-11-17",
+    "date": "2026-11-16",
     "source": "Илкэн · Улгур",
-    "title": "Елена Голомарева: Предлагаемые изменения на закрепление территориальных особенностей Арктики – это наш правовой щит",
-    "desc": "Председатель постоянного комитета Государственного Собрания (Ил Тумэн) РС (Я) по вопросам коренных малочисленных народов Севера",
+    "title": "Усть-янский этноисполнитель Гарпани Солинга получил приглашение на «Фабрику звезд»",
+    "desc": "Гавриил Суздалов, известный под сценическим именем Гарпани Солинга, получил персональное приглашение на «Фабрику звезд» от",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://ilken.ru/2026/11/17/elena-golomareva-predlagaemye-izmeneniya-na-zakreplenie-territorialnyh-osobennostej-arktiki-eto-nash-pravovoj-shhit/"
+    "link": "https://ilken.ru/2026/11/16/ust-yanskij-etnoispolnitel-garpani-solinga-poluchil-priglashenie-na-fabriku-zvezd/"
   },
   {
     "region": "Общие новости",
@@ -9529,13 +9711,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-11-16",
+    "date": "2026-11-15",
     "source": "Илкэн · Улгур",
-    "title": "Усть-янский этноисполнитель Гарпани Солинга получил приглашение на «Фабрику звезд»",
-    "desc": "Гавриил Суздалов, известный под сценическим именем Гарпани Солинга, получил персональное приглашение на «Фабрику звезд» от",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ilken.ru/2026/11/16/ust-yanskij-etnoispolnitel-garpani-solinga-poluchil-priglashenie-na-fabriku-zvezd/"
+    "title": "ОТКРЫТОЕ ОБРАЩЕНИЕ",
+    "desc": "Депутатам Государственного Собрания (Ил Тумэн) Республики Саха (Якутия), депутатам Государственной Думы РФ, руководству Министерства сельского",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ilken.ru/2026/11/15/otkrytoe-obrashhenie/"
   },
   {
     "region": "Красноярский край",
@@ -9550,13 +9732,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-11-15",
+    "date": "2026-11-13",
     "source": "Илкэн · Улгур",
-    "title": "ОТКРЫТОЕ ОБРАЩЕНИЕ",
-    "desc": "Депутатам Государственного Собрания (Ил Тумэн) Республики Саха (Якутия), депутатам Государственной Думы РФ, руководству Министерства сельского",
+    "title": "Единая территория — равные права: почему коренные народы Севера не должны остаться за бортом большого развития",
+    "desc": "Когда государство создаёт новые экономические зоны, важно не забыть о тех, кто жил на этих",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/15/otkrytoe-obrashhenie/"
+    "link": "https://ilken.ru/2026/11/13/edinaya-territoriya-ravnye-prava-pochemu-korennye-narody-severa-ne-dolzhny-ostatsya-za-bortom-bolshogo-razvitiya/"
   },
   {
     "region": "Красноярский край",
@@ -9573,11 +9755,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-11-13",
     "source": "Илкэн · Улгур",
-    "title": "Единая территория — равные права: почему коренные народы Севера не должны остаться за бортом большого развития",
-    "desc": "Когда государство создаёт новые экономические зоны, важно не забыть о тех, кто жил на этих",
+    "title": "Жиганская ряпушка в топ-списке 100 лучших товаров России",
+    "desc": "Наверняка, многие знают или слышали про вкусную и нежную жиганскую ряпушку (кюндевка), которую можно употреблять",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/13/edinaya-territoriya-ravnye-prava-pochemu-korennye-narody-severa-ne-dolzhny-ostatsya-za-bortom-bolshogo-razvitiya/"
+    "link": "https://ilken.ru/2026/11/13/zhiganskaya-ryapushka-v-top-spiske-100-luchshih-tovarov-rossii/"
   },
   {
     "region": "Красноярский край",
@@ -9594,11 +9776,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-11-13",
     "source": "Илкэн · Улгур",
-    "title": "Жиганская ряпушка в топ-списке 100 лучших товаров России",
-    "desc": "Наверняка, многие знают или слышали про вкусную и нежную жиганскую ряпушку (кюндевка), которую можно употреблять",
+    "title": "Михаил Погодаев принял участие в круглом столе в Совете Федерации",
+    "desc": "12 ноября 2026 года в Совете Федерации Федерального Собрания Российской Федерации состоялся круглый стол на",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/13/zhiganskaya-ryapushka-v-top-spiske-100-luchshih-tovarov-rossii/"
+    "link": "https://ilken.ru/2026/11/13/mihail-pogodaev-prinyal-uchastie-v-kruglom-stole-v-sovete-federaczii/"
   },
   {
     "region": "Красноярский край",
@@ -9615,11 +9797,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-11-13",
     "source": "Илкэн · Улгур",
-    "title": "Михаил Погодаев принял участие в круглом столе в Совете Федерации",
-    "desc": "12 ноября 2026 года в Совете Федерации Федерального Собрания Российской Федерации состоялся круглый стол на",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/13/mihail-pogodaev-prinyal-uchastie-v-kruglom-stole-v-sovete-federaczii/"
+    "title": "АРКТИКА БУДУЩЕГО: КАК ИННОВАЦИИ МЕНЯЮТ ЖИЗНЬ НА СЕВЕРЕ",
+    "desc": "Современные технологии становятся помощниками в развитии традиционного хозяйства, сохранении культуры и улучшении качества жизни коренных",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ilken.ru/2026/11/13/arktika-budushhego-kak-innovaczii-menyayut-zhizn-na-severe/"
   },
   {
     "region": "Красноярский край",
@@ -9631,27 +9813,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13159",
     "image": "https://cdn4.telesco.pe/file/VxuK5ALQNSEiNdkr2nrB6aDcbHVNv0R-XG7pzeknjQctCY8Dih7yaJmSKUBaGbAeHuA-oxAtUIId3UkS8QGDBA4atskCa4b_68YlwWrnwm2k0QzrlSkkuGXqItPS_fnQIY6FSXihr7KLV_Anj7RzhEpjNhZGxg1t03DpYo4-1ZMRj5QM4Fi82E8gglUEoEirEygMBCqqezT7uGGIWkE0_H99r2I5bsdeuAmHB6as0cR9hIPF37wxxxKJuWIAH8-KpqD7DLAJsKfrJU4AlvXHCQaQDPOBV5sT0YH7mzZu7lLs7B6uhercjVKY6H04CQfk9cH2oLQ1Js7vx7Q7R4HBmw.jpg"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-11-13",
-    "source": "Илкэн · Улгур",
-    "title": "АРКТИКА БУДУЩЕГО: КАК ИННОВАЦИИ МЕНЯЮТ ЖИЗНЬ НА СЕВЕРЕ",
-    "desc": "Современные технологии становятся помощниками в развитии традиционного хозяйства, сохранении культуры и улучшении качества жизни коренных",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ilken.ru/2026/11/13/arktika-budushhego-kak-innovaczii-menyayut-zhizn-na-severe/"
-  },
-  {
-    "region": "Красноярский край",
-    "date": "2026-11-06",
-    "source": "Эвенкийская жизнь · Telegram",
-    "title": "Жители Эвенкии могут получить адресную материальную помощь Жители поселка Тура и населенных пунктов Илимпийской группы поселений, оказавшиеся в трудной жизненной ситуации, могут об",
-    "desc": "Жители Эвенкии могут получить адресную материальную помощь Жители поселка Тура и населенных пунктов Илимпийской группы поселений, оказавшиеся в трудной жизненной ситуации, могут обратиться за единовременной адресной материальной помощью. Эта мера поддержки особенно актуальна в условиях роста цен на продовольствие, вызванного сложностями с доставкой грузов на север Эвенкии. При поддержке правительства Красноярского кр",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/evenkya_life/13130",
-    "image": "https://cdn4.telesco.pe/file/oXhPYiBaKO1w7MqIKVbsRR8Zc2H2N1R-2ihOGfT_D79AoMM5NFE0EB10y5NaMNRUydrIp5XSXKVXIoLh1x-TX_vedt-5SHXvGF8cRNpgL5mDgF0D5vDoQ-PtQN0NxL2_ba2iuyq-PMnz25xLMACg_Hir-R0ay5qBD_ro6oeRTW270a_4AwWm5ctVVC3EXOBz9DRSnVH2h1VREyBUjqzO_96Lu_D8ZnfRnOHtTt5N-WhsWoNkcb_a_Q6TJDgDLAm2vldRVnuVvKPtukWwyq7Oxl8xBOnl_3KWzdS2Jpij_vhkxe8mDR8L5ZaOrYeOuibwjPzLL8vUR3Cc_2gArJ3ItQ.jpg"
   },
   {
     "region": "Новости на эвенкийском",
@@ -9666,14 +9827,14 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-11-05",
+    "date": "2026-11-06",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Ночь искусств провели в Ванаварской ДШИ под девизом «В единстве культур — сила народа» Педагоги школы пригласили работников культуры, которые сами часто бывают в роли наставников,",
-    "desc": "Ночь искусств провели в Ванаварской ДШИ под девизом «В единстве культур — сила народа» Педагоги школы пригласили работников культуры, которые сами часто бывают в роли наставников, подготовили для них обучающую программу в игровой форме, дав возможность почувствовать себя в роли учеников. Первым делом гости мероприятия посетили урок теории музыки. Педагог Людмила Липская познакомила новых учеников с творчеством композ",
+    "title": "Жители Эвенкии могут получить адресную материальную помощь Жители поселка Тура и населенных пунктов Илимпийской группы поселений, оказавшиеся в трудной жизненной ситуации, могут об",
+    "desc": "Жители Эвенкии могут получить адресную материальную помощь Жители поселка Тура и населенных пунктов Илимпийской группы поселений, оказавшиеся в трудной жизненной ситуации, могут обратиться за единовременной адресной материальной помощью. Эта мера поддержки особенно актуальна в условиях роста цен на продовольствие, вызванного сложностями с доставкой грузов на север Эвенкии. При поддержке правительства Красноярского кр",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13096",
-    "image": "https://cdn4.telesco.pe/file/rf9RNbgS_HNBNF4tHk9-TWOlbTM9Fr2CcfiG7JqqUMzkoIp9q9bnNb6GxINXoSWvZq7q8Ipth3UU1jWSnKo0Eyi4__HwLvDUxmP3dcMN0f4JhFICjowb5uQ6tBTmC69vYVcGYsBn2iOCDBNMkx4LAY8H7Djc2woxEtzpoxA8KXX1vEufyKtkazFoYT40v7SSeAOd5HnCA8lTVMhaLAGvGZqo1i9gFIyPECV1Q2efiYpsx8KWfpqyNnTn7QI9GTe1YDyG85nAtbaFjlPy1EVEzAxVjoicRJG71z2MJquMDJ9LvWHfBoIbaEdR-cKRCMx_4b6O2Wa2MDYKXHjEyzf5aA.jpg"
+    "link": "https://t.me/evenkya_life/13130",
+    "image": "https://cdn4.telesco.pe/file/oXhPYiBaKO1w7MqIKVbsRR8Zc2H2N1R-2ihOGfT_D79AoMM5NFE0EB10y5NaMNRUydrIp5XSXKVXIoLh1x-TX_vedt-5SHXvGF8cRNpgL5mDgF0D5vDoQ-PtQN0NxL2_ba2iuyq-PMnz25xLMACg_Hir-R0ay5qBD_ro6oeRTW270a_4AwWm5ctVVC3EXOBz9DRSnVH2h1VREyBUjqzO_96Lu_D8ZnfRnOHtTt5N-WhsWoNkcb_a_Q6TJDgDLAm2vldRVnuVvKPtukWwyq7Oxl8xBOnl_3KWzdS2Jpij_vhkxe8mDR8L5ZaOrYeOuibwjPzLL8vUR3Cc_2gArJ3ItQ.jpg"
   },
   {
     "region": "Якутия",
@@ -9689,12 +9850,12 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-11-05",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "День народного единства состоялся в Ванаваре Праздничный концерт прошёл в Доме культуры. На сцене выступили артисты средней школы, детской школы искусств, ДК. В холле расположилась",
-    "desc": "День народного единства состоялся в Ванаваре Праздничный концерт прошёл в Доме культуры. На сцене выступили артисты средней школы, детской школы искусств, ДК. В холле расположилась выставка мастеров. Ранее Дом культуры объявил конкурс «Творение добрых рук» по изготовлению кисета с элементами культуры народов, населяющих Ванавару. Победителей наградили призами во время концертной программы. Прислать новость @newsevenk",
+    "title": "Ночь искусств провели в Ванаварской ДШИ под девизом «В единстве культур — сила народа» Педагоги школы пригласили работников культуры, которые сами часто бывают в роли наставников,",
+    "desc": "Ночь искусств провели в Ванаварской ДШИ под девизом «В единстве культур — сила народа» Педагоги школы пригласили работников культуры, которые сами часто бывают в роли наставников, подготовили для них обучающую программу в игровой форме, дав возможность почувствовать себя в роли учеников. Первым делом гости мероприятия посетили урок теории музыки. Педагог Людмила Липская познакомила новых учеников с творчеством композ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/13121",
-    "image": "https://cdn4.telesco.pe/file/oXhPYiBaKO1w7MqIKVbsRR8Zc2H2N1R-2ihOGfT_D79AoMM5NFE0EB10y5NaMNRUydrIp5XSXKVXIoLh1x-TX_vedt-5SHXvGF8cRNpgL5mDgF0D5vDoQ-PtQN0NxL2_ba2iuyq-PMnz25xLMACg_Hir-R0ay5qBD_ro6oeRTW270a_4AwWm5ctVVC3EXOBz9DRSnVH2h1VREyBUjqzO_96Lu_D8ZnfRnOHtTt5N-WhsWoNkcb_a_Q6TJDgDLAm2vldRVnuVvKPtukWwyq7Oxl8xBOnl_3KWzdS2Jpij_vhkxe8mDR8L5ZaOrYeOuibwjPzLL8vUR3Cc_2gArJ3ItQ.jpg"
+    "link": "https://t.me/evenkya_life/13096",
+    "image": "https://cdn4.telesco.pe/file/rf9RNbgS_HNBNF4tHk9-TWOlbTM9Fr2CcfiG7JqqUMzkoIp9q9bnNb6GxINXoSWvZq7q8Ipth3UU1jWSnKo0Eyi4__HwLvDUxmP3dcMN0f4JhFICjowb5uQ6tBTmC69vYVcGYsBn2iOCDBNMkx4LAY8H7Djc2woxEtzpoxA8KXX1vEufyKtkazFoYT40v7SSeAOd5HnCA8lTVMhaLAGvGZqo1i9gFIyPECV1Q2efiYpsx8KWfpqyNnTn7QI9GTe1YDyG85nAtbaFjlPy1EVEzAxVjoicRJG71z2MJquMDJ9LvWHfBoIbaEdR-cKRCMx_4b6O2Wa2MDYKXHjEyzf5aA.jpg"
   },
   {
     "region": "Якутия",
@@ -9705,6 +9866,27 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ilken.ru/2026/11/11/kogda-tradicziya-zvuchit-sovremenno-triumf-enneken-v-yakutske-i-genhe/"
+  },
+  {
+    "region": "Красноярский край",
+    "date": "2026-11-05",
+    "source": "Эвенкийская жизнь · Telegram",
+    "title": "День народного единства состоялся в Ванаваре Праздничный концерт прошёл в Доме культуры. На сцене выступили артисты средней школы, детской школы искусств, ДК. В холле расположилась",
+    "desc": "День народного единства состоялся в Ванаваре Праздничный концерт прошёл в Доме культуры. На сцене выступили артисты средней школы, детской школы искусств, ДК. В холле расположилась выставка мастеров. Ранее Дом культуры объявил конкурс «Творение добрых рук» по изготовлению кисета с элементами культуры народов, населяющих Ванавару. Победителей наградили призами во время концертной программы. Прислать новость @newsevenk",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/evenkya_life/13121",
+    "image": "https://cdn4.telesco.pe/file/oXhPYiBaKO1w7MqIKVbsRR8Zc2H2N1R-2ihOGfT_D79AoMM5NFE0EB10y5NaMNRUydrIp5XSXKVXIoLh1x-TX_vedt-5SHXvGF8cRNpgL5mDgF0D5vDoQ-PtQN0NxL2_ba2iuyq-PMnz25xLMACg_Hir-R0ay5qBD_ro6oeRTW270a_4AwWm5ctVVC3EXOBz9DRSnVH2h1VREyBUjqzO_96Lu_D8ZnfRnOHtTt5N-WhsWoNkcb_a_Q6TJDgDLAm2vldRVnuVvKPtukWwyq7Oxl8xBOnl_3KWzdS2Jpij_vhkxe8mDR8L5ZaOrYeOuibwjPzLL8vUR3Cc_2gArJ3ItQ.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-10",
+    "source": "Илкэн · Улгур",
+    "title": "Новости из Эвено-Бытантая",
+    "desc": "Как сообщил начальник Эвено-Бытантайского участка АО «Дороги Арктики» Василий Горохов, зимники открыты до всех наслегов.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ilken.ru/2026/11/10/novosti-iz-eveno-bytantaya/"
   },
   {
     "region": "Красноярский край",
@@ -9721,11 +9903,11 @@ window.newsStories=[
     "region": "Общие новости",
     "date": "2026-11-10",
     "source": "Илкэн · Улгур",
-    "title": "Новости из Эвено-Бытантая",
-    "desc": "Как сообщил начальник Эвено-Бытантайского участка АО «Дороги Арктики» Василий Горохов, зимники открыты до всех наслегов.",
+    "title": "Культурный мост «Хатыстыр—Гэньхэ»: ансамбль «Эннэкэн» ярко представил эвенкийскую культуру Якутии в Китае",
+    "desc": "Народный фольклорный ансамбль КМНС «Эннэкэн» из Беллетского наслега с триумфом выступил в Китайской Народной Республике",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/10/novosti-iz-eveno-bytantaya/"
+    "link": "https://ilken.ru/2026/11/10/kulturnyj-most-hatystyr-genhe-ansambl-enneken-yarko-predstavil-evenkijskuyu-kulturu-yakutii-v-kitae/"
   },
   {
     "region": "Красноярский край",
@@ -9739,14 +9921,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/fJP3bqOQdDhi9EY6Z907KJcXXR2ZqZrCTSEnCiVP-Dzhx0SX6aXorK1R8KWEjKrn1YLrZplHgg5u3o6K0O5dKOIY6yIsqXfHYDKIvjDs6hiX6uE0JVZS2BBDFlAZOUaJyPUSFCHWfk6_uAUzue_80GU90m_alYpKyMrCLGFm8oUlsRdEatAgHriHgHpS6sHukfclP8Z-JcHzL76Svc7rMgzVlqNo_AvzK7QYkgfAZQ7fwX6_XmR48-vkAa7jJJlfn7RxTi_UXk42vterqRJvqRIw6Je3YpBKkJxmaEs0NZ6vjbHD8Apxek5iTRTy8EnCW0a4YEu5kGP_cQHT99FGvA.jpg"
   },
   {
-    "region": "Общие новости",
+    "region": "Якутия",
     "date": "2026-11-10",
     "source": "Илкэн · Улгур",
-    "title": "Культурный мост «Хатыстыр—Гэньхэ»: ансамбль «Эннэкэн» ярко представил эвенкийскую культуру Якутии в Китае",
-    "desc": "Народный фольклорный ансамбль КМНС «Эннэкэн» из Беллетского наслега с триумфом выступил в Китайской Народной Республике",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/10/kulturnyj-most-hatystyr-genhe-ansambl-enneken-yarko-predstavil-evenkijskuyu-kulturu-yakutii-v-kitae/"
+    "title": "К 90-летию Чокурдаха и 95-летию Аллаиховского улуса: вечер о культуре и людях района",
+    "desc": "3 ноября в малом зале этнокультурного центра «Инди» им. М.И. Дуткина прошёл уже традиционный тематический",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ilken.ru/2026/11/10/k-90-letiyu-chokurdaha-i-95-letiyu-allaihovskogo-ulusa-vecher-o-kulture-i-lyudyah-rajona/"
   },
   {
     "region": "Красноярский край",
@@ -9760,14 +9942,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/l6cHsqldysVm2jxJQdemXGqGzJLXuTQEm-dbD1wR0TUsdGDP3OhJLZQOxB_4jeTjy36TDe7ym0OgHdKAfLBYSYvdgC4JR56Q-2FpKSplXEvmUOfoJklW0Lvo8CtDNkt7mF-jempUTFIykOFMide2w4T7VSHpnqWjIZ1iKGMxfIP6BjEQsrs3HvZJFsLjkJKTRCty11KrYxqMKgIchAOrxzYNOv63lJwRNfgn5Mcav4NnOboz_93kex3JOIJigfMNS7rPolbd0gAjgmB8peeI5cPjgeQabn2p1WxzgEQJ9OT4vJzZDDvksFrV2AavRgJ_FBm7vY-03jJwR2xALOKltg.jpg"
   },
   {
-    "region": "Якутия",
+    "region": "Общие новости",
     "date": "2026-11-10",
     "source": "Илкэн · Улгур",
-    "title": "К 90-летию Чокурдаха и 95-летию Аллаиховского улуса: вечер о культуре и людях района",
-    "desc": "3 ноября в малом зале этнокультурного центра «Инди» им. М.И. Дуткина прошёл уже традиционный тематический",
+    "title": "Анастасия Норкина: «Возрождение оленеводства – долгий путь»",
+    "desc": "Основательница КФХ на Чукотке Анастасия Норкина рассказала, как создать оленеводческое предприятие с нуля Полтора года",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://ilken.ru/2026/11/10/k-90-letiyu-chokurdaha-i-95-letiyu-allaihovskogo-ulusa-vecher-o-kulture-i-lyudyah-rajona/"
+    "link": "https://ilken.ru/2026/11/10/anastasiya-norkina-vozrozhdenie-olenevodstva-dolgij-put/"
   },
   {
     "region": "Общие новости",
@@ -9781,14 +9963,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/l6cHsqldysVm2jxJQdemXGqGzJLXuTQEm-dbD1wR0TUsdGDP3OhJLZQOxB_4jeTjy36TDe7ym0OgHdKAfLBYSYvdgC4JR56Q-2FpKSplXEvmUOfoJklW0Lvo8CtDNkt7mF-jempUTFIykOFMide2w4T7VSHpnqWjIZ1iKGMxfIP6BjEQsrs3HvZJFsLjkJKTRCty11KrYxqMKgIchAOrxzYNOv63lJwRNfgn5Mcav4NnOboz_93kex3JOIJigfMNS7rPolbd0gAjgmB8peeI5cPjgeQabn2p1WxzgEQJ9OT4vJzZDDvksFrV2AavRgJ_FBm7vY-03jJwR2xALOKltg.jpg"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-10",
+    "region": "Забайкальский край",
+    "date": "2026-11-09",
     "source": "Илкэн · Улгур",
-    "title": "Анастасия Норкина: «Возрождение оленеводства – долгий путь»",
-    "desc": "Основательница КФХ на Чукотке Анастасия Норкина рассказала, как создать оленеводческое предприятие с нуля Полтора года",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ilken.ru/2026/11/10/anastasiya-norkina-vozrozhdenie-olenevodstva-dolgij-put/"
+    "title": "«ЭВЭДЫ ДУННЭ»: ЯЗЫК ПРЕДКОВ — НАСЛЕДИЕ, КОТОРОЕ ОБЪЕДИНЯЕТ ПОКОЛЕНИЯ",
+    "desc": "В Чите прошёл Международный фестиваль эвенкийского языка и культуры, объединивший представителей эвенкийского народа из регионов",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ilken.ru/2026/11/09/evedy-dunne-yazyk-predkov-nasledie-kotoroe-obedinyaet-pokoleniya/"
   },
   {
     "region": "Красноярский край",
@@ -9802,14 +9984,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/STZSp2KAjiP4Om21DWAWUBDvIHDX43JJwb3zrd36JCbo5GjxFi6e0jejqPMrecli0551NdxS0HWhaTHP4aq-ZUIcKk8J12UFj3MdrCqCNrYlT985rSPc6gFfdNLOCZ3SfIvroHqKJw0TLErFisWYKL2_z42bAMlJtg-TNdjpfjRXmYBd2shjkh6-5vR-swfsnFiflZuJoIE_z6PSKgWS-KyBxu2q4p28WyZ2qcAHPgxkPPYfAqcItydKh3M5Nvf7derQMAwiLGv3xTHMIDX5tsXzxJJnRNYCjeHXN4my1_07vYcPAP1n1FXYq2IsXVPxI6TukcaWpqwthjEd0E6Z0A.jpg"
   },
   {
-    "region": "Забайкальский край",
+    "region": "Якутия",
     "date": "2026-11-09",
     "source": "Илкэн · Улгур",
-    "title": "«ЭВЭДЫ ДУННЭ»: ЯЗЫК ПРЕДКОВ — НАСЛЕДИЕ, КОТОРОЕ ОБЪЕДИНЯЕТ ПОКОЛЕНИЯ",
-    "desc": "В Чите прошёл Международный фестиваль эвенкийского языка и культуры, объединивший представителей эвенкийского народа из регионов",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/09/evedy-dunne-yazyk-predkov-nasledie-kotoroe-obedinyaet-pokoleniya/"
+    "title": "В Ил Тумэне обсудили законопроект о создании единой территории опережающего развития Дальнего Востока и Арктики",
+    "desc": "6 ноября состоялось рабочее совещание постоянного комитета Ил Тумэн РС (Я) по вопросам коренных малочисленных",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ilken.ru/2026/11/09/v-il-tumene-obsudili-zakonoproekt-o-sozdanii-edinoj-territorii-operezhayushhego-razvitiya-dalnego-vostoka-i-arktiki/"
   },
   {
     "region": "Красноярский край",
@@ -9823,14 +10005,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/GCAtHJTHMJ0Hh_8HrWLoL0ZB1lAf6h4A50IGn0Q11W3Ueg2PVz7H55YtA8jlhMSENv0tStVrnD7YrCfImDN2cftI1KCMCtwpyXIaoU6SjhXkdIqUBJ77non7ZsUUBXZbv8O6L_EBdf24fKHD2xZ5hGAgMf0v5HnkASYKauJ7L8kz30nDkvIv19tkHLmS1MDuQEeJZms42H602F10hf_DOXAhF0Qf1JS5nO8N8I5SH1NY-VzvkZRDaVJ_BGLlZUZWgO5KxxouN2s-RnXO_k1jH3iLmHemFXJ94EW8EGHyfTg1EEGDjVrzNP8kpnmdd0AQSSh20l_mJw5aPbg1uDxwVw.jpg"
   },
   {
-    "region": "Якутия",
-    "date": "2026-11-09",
+    "region": "Общие новости",
+    "date": "2026-11-07",
     "source": "Илкэн · Улгур",
-    "title": "В Ил Тумэне обсудили законопроект о создании единой территории опережающего развития Дальнего Востока и Арктики",
-    "desc": "6 ноября состоялось рабочее совещание постоянного комитета Ил Тумэн РС (Я) по вопросам коренных малочисленных",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ilken.ru/2026/11/09/v-il-tumene-obsudili-zakonoproekt-o-sozdanii-edinoj-territorii-operezhayushhego-razvitiya-dalnego-vostoka-i-arktiki/"
+    "title": "«Сберечь то, что может исчезнуть»: худрук Театра КМНС — о танце, языке и памяти народа",
+    "desc": "Климент Черемкин рассказал, как за 12 лет театр прошел путь от танцевального коллектива до самостоятельной",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ilken.ru/2026/11/07/sberech-to-chto-mozhet-ischeznut-hudruk-teatra-kmns-o-tancze-yazyke-i-pamyati-naroda/"
   },
   {
     "region": "Общие новости",
@@ -9845,13 +10027,13 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
-    "date": "2026-11-07",
+    "date": "2026-11-06",
     "source": "Илкэн · Улгур",
-    "title": "«Сберечь то, что может исчезнуть»: худрук Театра КМНС — о танце, языке и памяти народа",
-    "desc": "Климент Черемкин рассказал, как за 12 лет театр прошел путь от танцевального коллектива до самостоятельной",
+    "title": "Жители Джаргалаха за обустройство улиц",
+    "desc": "Проводимая в республике программа по поддержке местных инициатив согласно приказа министерства финансов позволяет муниципалитетам решать",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/07/sberech-to-chto-mozhet-ischeznut-hudruk-teatra-kmns-o-tancze-yazyke-i-pamyati-naroda/"
+    "link": "https://ilken.ru/2026/11/06/zhiteli-dzhargalaha-za-obustrojstvo-ulicz/"
   },
   {
     "region": "Красноярский край",
@@ -9865,14 +10047,14 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/GCAtHJTHMJ0Hh_8HrWLoL0ZB1lAf6h4A50IGn0Q11W3Ueg2PVz7H55YtA8jlhMSENv0tStVrnD7YrCfImDN2cftI1KCMCtwpyXIaoU6SjhXkdIqUBJ77non7ZsUUBXZbv8O6L_EBdf24fKHD2xZ5hGAgMf0v5HnkASYKauJ7L8kz30nDkvIv19tkHLmS1MDuQEeJZms42H602F10hf_DOXAhF0Qf1JS5nO8N8I5SH1NY-VzvkZRDaVJ_BGLlZUZWgO5KxxouN2s-RnXO_k1jH3iLmHemFXJ94EW8EGHyfTg1EEGDjVrzNP8kpnmdd0AQSSh20l_mJw5aPbg1uDxwVw.jpg"
   },
   {
-    "region": "Общие новости",
+    "region": "Якутия",
     "date": "2026-11-06",
     "source": "Илкэн · Улгур",
-    "title": "Жители Джаргалаха за обустройство улиц",
-    "desc": "Проводимая в республике программа по поддержке местных инициатив согласно приказа министерства финансов позволяет муниципалитетам решать",
+    "title": "Приглашаем на вечер памяти Анны Васильевны Куриловой",
+    "desc": "19 ноября в 14:00 в Музее музыки и фольклора народов Якутии им. А.П. Решетниковой состоится",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/06/zhiteli-dzhargalaha-za-obustrojstvo-ulicz/"
+    "link": "https://ilken.ru/2026/11/06/priglashaem-na-vecher-pamyati-anny-vasilevny-kurilovoj/"
   },
   {
     "region": "Красноярский край",
@@ -9887,13 +10069,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-11-06",
+    "date": "2026-11-05",
     "source": "Илкэн · Улгур",
-    "title": "Приглашаем на вечер памяти Анны Васильевны Куриловой",
-    "desc": "19 ноября в 14:00 в Музее музыки и фольклора народов Якутии им. А.П. Решетниковой состоится",
+    "title": "Проектный офис по устойчивому развитию КМНС принял участие в пленарной сессии «Народы России» с участием Президента России",
+    "desc": "Проектный офис по устойчивому развитию коренных малочисленных народов Севера, Сибири и Дальнего Востока принял участие",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/06/priglashaem-na-vecher-pamyati-anny-vasilevny-kurilovoj/"
+    "link": "https://ilken.ru/2026/11/05/proektnyj-ofis-po-ustojchivomu-razvitiyu-kmns-prinyal-uchastie-v-plenarnoj-sessii-narody-rossii-s-uchastiem-prezidenta-rossii/"
   },
   {
     "region": "Красноярский край",
@@ -9908,13 +10090,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-11-05",
+    "date": "2026-11-04",
     "source": "Илкэн · Улгур",
-    "title": "Проектный офис по устойчивому развитию КМНС принял участие в пленарной сессии «Народы России» с участием Президента России",
-    "desc": "Проектный офис по устойчивому развитию коренных малочисленных народов Севера, Сибири и Дальнего Востока принял участие",
+    "title": "На конкурс перевода на языки коренных народов Севера поступило более 70 работ: названы победители",
+    "desc": "ЯКУТСК, 2 ноября 2026 года — Подведены итоги конкурса перевода литературных произведений на языки коренных",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/05/proektnyj-ofis-po-ustojchivomu-razvitiyu-kmns-prinyal-uchastie-v-plenarnoj-sessii-narody-rossii-s-uchastiem-prezidenta-rossii/"
+    "link": "https://ilken.ru/2026/11/04/na-konkurs-perevoda-na-yazyki-korennyh-narodov-severa-postupilo-bolee-70-rabot-nazvany-pobediteli/"
   },
   {
     "region": "Общие новости",
@@ -9931,11 +10113,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-11-04",
     "source": "Илкэн · Улгур",
-    "title": "На конкурс перевода на языки коренных народов Севера поступило более 70 работ: названы победители",
-    "desc": "ЯКУТСК, 2 ноября 2026 года — Подведены итоги конкурса перевода литературных произведений на языки коренных",
+    "title": "От Минина и Пожарского до наших дней. Якутск отмечает День народного единства",
+    "desc": "День народного единства – государственный праздник, символизирующий сплоченность, взаимовыручку, дружбу и силу многонационального народа России.",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/04/na-konkurs-perevoda-na-yazyki-korennyh-narodov-severa-postupilo-bolee-70-rabot-nazvany-pobediteli/"
+    "link": "https://ilken.ru/2026/11/04/ot-minina-i-pozharskogo-do-nashih-dnej-yakutsk-otmechaet-den-narodnogo-edinstva/"
   },
   {
     "region": "Красноярский край",
@@ -9952,11 +10134,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-11-04",
     "source": "Илкэн · Улгур",
-    "title": "От Минина и Пожарского до наших дней. Якутск отмечает День народного единства",
-    "desc": "День народного единства – государственный праздник, символизирующий сплоченность, взаимовыручку, дружбу и силу многонационального народа России.",
+    "title": "Поздравление Главы Якутии с Днем народного единства",
+    "desc": "Дорогие якутяне! Сердечно поздравляю вас с Днем народного единства в Год единства народов России! Президент",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/04/ot-minina-i-pozharskogo-do-nashih-dnej-yakutsk-otmechaet-den-narodnogo-edinstva/"
+    "link": "https://ilken.ru/2026/11/04/pozdravlenie-glavy-yakutii-s-dnem-narodnogo-edinstva/"
   },
   {
     "region": "Общие новости",
@@ -9971,13 +10153,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-11-04",
+    "date": "2026-11-02",
     "source": "Илкэн · Улгур",
-    "title": "Поздравление Главы Якутии с Днем народного единства",
-    "desc": "Дорогие якутяне! Сердечно поздравляю вас с Днем народного единства в Год единства народов России! Президент",
+    "title": "Двойной юбилей Капиталины Егоровны Трынкиной: 80 лет мудрости и 50 лет любви",
+    "desc": "От имени Ассоциации эвенков Республики Саха (Якутия) сердечно поздравляем Капиталину Егоровну Трынкину с 80‑летием и",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/04/pozdravlenie-glavy-yakutii-s-dnem-narodnogo-edinstva/"
+    "link": "https://ilken.ru/2026/11/02/dvojnoj-yubilej-kapitaliny-egorovny-trynkinoj-80-let-mudrosti-i-50-let-lyubvi/"
   },
   {
     "region": "Красноярский край",
@@ -9994,11 +10176,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-11-02",
     "source": "Илкэн · Улгур",
-    "title": "Двойной юбилей Капиталины Егоровны Трынкиной: 80 лет мудрости и 50 лет любви",
-    "desc": "От имени Ассоциации эвенков Республики Саха (Якутия) сердечно поздравляем Капиталину Егоровну Трынкину с 80‑летием и",
+    "title": "В Якутске презентовали настольную игру «Хокто» для изучения эвенкийского языка",
+    "desc": "В Якутске в молодёжном центре «Патриот» презентовали этно-образовательную настольную игру «Хокто». Она создана для изучения",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/02/dvojnoj-yubilej-kapitaliny-egorovny-trynkinoj-80-let-mudrosti-i-50-let-lyubvi/"
+    "link": "https://ilken.ru/2026/11/02/v-yakutske-proshla-prezentacziya/"
   },
   {
     "region": "Красноярский край",
@@ -10015,11 +10197,12 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-11-02",
     "source": "Илкэн · Улгур",
-    "title": "В Якутске презентовали настольную игру «Хокто» для изучения эвенкийского языка",
-    "desc": "В Якутске в молодёжном центре «Патриот» презентовали этно-образовательную настольную игру «Хокто». Она создана для изучения",
+    "title": "Якутскайду остолмэвэ эвинмэ «Хокто» эвэдывэ турэнмэ татылда очал",
+    "desc": "Якутскайду илмакта центраду «патриот» этно-образовательнайва остолмэвэ эвинмэ «Хокто» очал. Нуӈанма эвэдывэ турэнмэ таткада, федеральнай агенстват",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/11/02/v-yakutske-proshla-prezentacziya/"
+    "link": "https://ilken.ru/evenki/2026/11/02/v-yakutske-proshla-prezentacziya/",
+    "languageNews": true
   },
   {
     "region": "Красноярский край",
@@ -10034,14 +10217,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-11-02",
+    "date": "2026-10-31",
     "source": "Илкэн · Улгур",
-    "title": "Якутскайду остолмэвэ эвинмэ «Хокто» эвэдывэ турэнмэ татылда очал",
-    "desc": "Якутскайду илмакта центраду «патриот» этно-образовательнайва остолмэвэ эвинмэ «Хокто» очал. Нуӈанма эвэдывэ турэнмэ таткада, федеральнай агенстват",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://ilken.ru/evenki/2026/11/02/v-yakutske-proshla-prezentacziya/",
-    "languageNews": true
+    "title": "Стратегия выживания в Арктике: что решили на Суглане 30 октября",
+    "desc": "30 октября в зале заседаний Районного Совета депутатов прошла встреча действующего созыва Суглана с ветеранами района. [Новости](https://ilken.ru/category/novosti/)",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ilken.ru/2026/10/31/strategiya-vyzhivaniya-v-arktike-chto-reshili-na-suglane-30-oktyabrya/"
   },
   {
     "region": "Общие новости",
@@ -10056,13 +10238,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-10-31",
+    "date": "2026-10-30",
     "source": "Илкэн · Улгур",
-    "title": "Стратегия выживания в Арктике: что решили на Суглане 30 октября",
-    "desc": "30 октября в зале заседаний Районного Совета депутатов прошла встреча действующего созыва Суглана с ветеранами района. [Новости](https://ilken.ru/category/novosti/)",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ilken.ru/2026/10/31/strategiya-vyzhivaniya-v-arktike-chto-reshili-na-suglane-30-oktyabrya/"
+    "title": "Заявление Совета старейшин юкагирского народа",
+    "desc": "В социальных сетях и сети «Интернет» распространяется информация об участии Шадрина Вячеслава Ивановича и Исакова",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ilken.ru/2026/10/30/zayavlenie-soveta-starejshin-yukagirskogo-naroda/"
   },
   {
     "region": "Красноярский край",
@@ -10077,13 +10259,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-10-30",
+    "date": "2026-10-29",
     "source": "Илкэн · Улгур",
-    "title": "Заявление Совета старейшин юкагирского народа",
-    "desc": "В социальных сетях и сети «Интернет» распространяется информация об участии Шадрина Вячеслава Ивановича и Исакова",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://ilken.ru/2026/10/30/zayavlenie-soveta-starejshin-yukagirskogo-naroda/"
+    "title": "«В Якутске много шума и суеты», — оленевод Слепцов ответил на вопросы Sakhaday прямо из глухой лесотундры",
+    "desc": "Знакомьтесь, — 27-летний Дмитрий Слепцов, наполовину эвен, наполовину саха. Он потомственный оленевод, его родители, братья",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ilken.ru/2026/10/29/v-yakutske-mnogo-shuma-i-suety-olenevod-slepczov-otvetil-na-voprosy-sakhaday-pryamo-iz-gluhoj-lesotundry/"
   },
   {
     "region": "Общие новости",
@@ -10100,11 +10282,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-10-29",
     "source": "Илкэн · Улгур",
-    "title": "«В Якутске много шума и суеты», — оленевод Слепцов ответил на вопросы Sakhaday прямо из глухой лесотундры",
-    "desc": "Знакомьтесь, — 27-летний Дмитрий Слепцов, наполовину эвен, наполовину саха. Он потомственный оленевод, его родители, братья",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ilken.ru/2026/10/29/v-yakutske-mnogo-shuma-i-suety-olenevod-slepczov-otvetil-na-voprosy-sakhaday-pryamo-iz-gluhoj-lesotundry/"
+    "title": "В Якутске концертом «Мы — люди Севера» завершился день «Код Севера»",
+    "desc": "28 октября в Доме дружбы народов имени А.Е. Кулаковского в Якутске прошёл концерт «Мы —",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ilken.ru/2026/10/29/v-yakutske-konczertom-my-lyudi-severa-zavershilsya-den-kod-severa/"
   },
   {
     "region": "Красноярский край",
@@ -10121,11 +10303,12 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-10-29",
     "source": "Илкэн · Улгур",
-    "title": "В Якутске концертом «Мы — люди Севера» завершился день «Код Севера»",
-    "desc": "28 октября в Доме дружбы народов имени А.Е. Кулаковского в Якутске прошёл концерт «Мы —",
+    "title": "«Якутскайду кэтэ мигдын тадук хаватан» – этэечимни Слепцов ханӈусалду Sakhaday эгдэндук улгучэндерэн",
+    "desc": "Салдыкэллу, – 27 анӈаничи Дмитрий Слепцов, калтака эвен, калтака ёко. Этэечимни, нуӈанни амтылви, энтылви, акнил,",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/10/29/v-yakutske-konczertom-my-lyudi-severa-zavershilsya-den-kod-severa/"
+    "link": "https://ilken.ru/evenki/2026/10/29/v-yakutske-mnogo-shuma-i-suety-olenevod-slepczov-otvetil-na-voprosy-sakhaday-pryamo-iz-gluhoj-lesotundry/",
+    "languageNews": true
   },
   {
     "region": "Красноярский край",
@@ -10140,14 +10323,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-10-29",
+    "date": "2026-10-28",
     "source": "Илкэн · Улгур",
-    "title": "«Якутскайду кэтэ мигдын тадук хаватан» – этэечимни Слепцов ханӈусалду Sakhaday эгдэндук улгучэндерэн",
-    "desc": "Салдыкэллу, – 27 анӈаничи Дмитрий Слепцов, калтака эвен, калтака ёко. Этэечимни, нуӈанни амтылви, энтылви, акнил,",
+    "title": "Родной язык и культура — основа сохранения самобытности",
+    "desc": "28 октября в Доме дружбы народов имени А. Е. Кулаковского состоялась стратегическая сессия «Роль и",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/evenki/2026/10/29/v-yakutske-mnogo-shuma-i-suety-olenevod-slepczov-otvetil-na-voprosy-sakhaday-pryamo-iz-gluhoj-lesotundry/",
-    "languageNews": true
+    "link": "https://ilken.ru/2026/10/28/rodnoj-yazyk-i-kultura-osnova-sohraneniya-samobytnosti/"
   },
   {
     "region": "Общие новости",
@@ -10164,11 +10346,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-10-28",
     "source": "Илкэн · Улгур",
-    "title": "Родной язык и культура — основа сохранения самобытности",
-    "desc": "28 октября в Доме дружбы народов имени А. Е. Кулаковского состоялась стратегическая сессия «Роль и",
+    "title": "Как в якутском селе Тяня возвращают к жизни эвенкийский язык",
+    "desc": "В небольшом селе Тяня Олёкминского района Якутии дети снимают мультфильмы на эвенкийском языке, записывают рассказы",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/10/28/rodnoj-yazyk-i-kultura-osnova-sohraneniya-samobytnosti/"
+    "link": "https://ilken.ru/2026/10/28/kak-v-yakutskom-sele-tyanya-vozvrashhayut-k-zhizni-evenkijskij-yazyk/"
   },
   {
     "region": "Красноярский край",
@@ -10182,27 +10364,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/lZ2cKAyLM_UZhsh_27FdMR0ToOB3GRWVkbixRqNsycWlawxMRZ4YhX68lyEXtrCBz3kHd9kSGUnwfXHap0pq4HqOKlxWScYpCRbuuC2g-NrnxmTy3kSnXMd5mnDQvkwv2OAKbq-xwgkoE_LpF_x44fXqo7QpDMb117wXsjDwOgypUAQnvUL65P3G1-QFdqYHtozeJxA2eoUv52eejGSYCs4o6rTwcmHTRHyBVN3Lt8vfoh2GOm3JpQCG77ZENx1xM2hfGXCgKjf52O2gmaf5i7_WTGNXpq8xG7rhuhuTDLUAnieLss9PpYA6LLK6Wawt0wmQ7tx9Sy5UQ-8DhSA5bw.jpg"
   },
   {
-    "region": "Якутия",
-    "date": "2026-10-28",
-    "source": "Илкэн · Улгур",
-    "title": "Как в якутском селе Тяня возвращают к жизни эвенкийский язык",
-    "desc": "В небольшом селе Тяня Олёкминского района Якутии дети снимают мультфильмы на эвенкийском языке, записывают рассказы",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://ilken.ru/2026/10/28/kak-v-yakutskom-sele-tyanya-vozvrashhayut-k-zhizni-evenkijskij-yazyk/"
-  },
-  {
-    "region": "Томская область",
-    "date": "2026-10-14",
-    "source": "Эвенкийская жизнь · Telegram",
-    "title": "Эвенкийский ансамбль «Осиктакан» выступил на Всероссийском форуме в Томске Эвенкийский народный ансамбль песни и танца «Осиктакан» представил своё творчество на Втором Всероссийс",
-    "desc": "Эвенкийский ансамбль «Осиктакан» выступил на Всероссийском форуме в Томске Эвенкийский народный ансамбль песни и танца «Осиктакан» представил своё творчество на Втором Всероссийском культурном форуме коренных малочисленных народов России в Томске. На одной сцене с «Осиктаканом» выступили творческие коллективы из разных регионов — ансамбли «Алтай», «Тагтал», «Солоны», «Пор‑Бажын» и другие. Концерты прошли в Томской",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/evenkya_life/12777",
-    "image": "https://cdn4.telesco.pe/file/VmTaLKO_XvszyYqcflzt5iM-lvReoQeKIz4gcYaYzHOz8mIMWGiX-xAmp1UD0fc_7FkV6brkSQlKLtXrFEtTlbQAP8qefWI20_djlu75qvD-EtU6VzQt8uyVb4jwhSWcPgx2MzBMceA54Nl4NJCXc5q1mhe10l4elmK0d5E0PDer9mEFxjQCneXJFrjZRdffezsjXymm9kygVNYNnSmkii17UftYirX1OeqFaci3QEByRCf9N9yW9Z5kyWJRSNq0ibfpyTOxjAaUzLoilDTt9HieY2jbgA15TOgPcqAi0jFF9NmjaIEFSQEZB4PSkFphPEIemtEsjWOoGky9egm8bA.jpg"
-  },
-  {
     "region": "Красноярский край",
     "date": "2026-10-28",
     "source": "Илкэн · Улгур",
@@ -10213,14 +10374,14 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/10/28/olenekczy-namereny-ne-povtorit-proshlogodnyuyu-situacziyu/"
   },
   {
-    "region": "Красноярский край",
+    "region": "Томская область",
     "date": "2026-10-14",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Ванаваре запустили экологический и культурный проекты Автономная некоммерческая организация «Балдыран» начала реализацию двух новых грантовых проектов в Ванаваре. Первый — «Эк",
-    "desc": "В Ванаваре запустили экологический и культурный проекты Автономная некоммерческая организация «Балдыран» начала реализацию двух новых грантовых проектов в Ванаваре. Первый — «Экокультура на Подкаменной». Его цель — привить детям и подросткам бережное отношение к природе. Старт проекту дал экосубботник на берегу Подкаменной Тунгуски. Мероприятие открыли концертной программой, участники спели песни о малой родине, а",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/evenkya_life/12782",
+    "title": "Эвенкийский ансамбль «Осиктакан» выступил на Всероссийском форуме в Томске Эвенкийский народный ансамбль песни и танца «Осиктакан» представил своё творчество на Втором Всероссийс",
+    "desc": "Эвенкийский ансамбль «Осиктакан» выступил на Всероссийском форуме в Томске Эвенкийский народный ансамбль песни и танца «Осиктакан» представил своё творчество на Втором Всероссийском культурном форуме коренных малочисленных народов России в Томске. На одной сцене с «Осиктаканом» выступили творческие коллективы из разных регионов — ансамбли «Алтай», «Тагтал», «Солоны», «Пор‑Бажын» и другие. Концерты прошли в Томской",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/evenkya_life/12777",
     "image": "https://cdn4.telesco.pe/file/VmTaLKO_XvszyYqcflzt5iM-lvReoQeKIz4gcYaYzHOz8mIMWGiX-xAmp1UD0fc_7FkV6brkSQlKLtXrFEtTlbQAP8qefWI20_djlu75qvD-EtU6VzQt8uyVb4jwhSWcPgx2MzBMceA54Nl4NJCXc5q1mhe10l4elmK0d5E0PDer9mEFxjQCneXJFrjZRdffezsjXymm9kygVNYNnSmkii17UftYirX1OeqFaci3QEByRCf9N9yW9Z5kyWJRSNq0ibfpyTOxjAaUzLoilDTt9HieY2jbgA15TOgPcqAi0jFF9NmjaIEFSQEZB4PSkFphPEIemtEsjWOoGky9egm8bA.jpg"
   },
   {
@@ -10237,12 +10398,12 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-14",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Вот так сейчас выглядит берег Нижней Тунгуски около поселка Юкта. Жители населённого пункта рассказали, что по реке несет шугу. Рыбка, кстати, ловится Фото Никиты Егорова Прислать",
-    "desc": "Вот так сейчас выглядит берег Нижней Тунгуски около поселка Юкта. Жители населённого пункта рассказали, что по реке несет шугу. Рыбка, кстати, ловится Фото Никиты Егорова Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "title": "В Ванаваре запустили экологический и культурный проекты Автономная некоммерческая организация «Балдыран» начала реализацию двух новых грантовых проектов в Ванаваре. Первый — «Эк",
+    "desc": "В Ванаваре запустили экологический и культурный проекты Автономная некоммерческая организация «Балдыран» начала реализацию двух новых грантовых проектов в Ванаваре. Первый — «Экокультура на Подкаменной». Его цель — привить детям и подросткам бережное отношение к природе. Старт проекту дал экосубботник на берегу Подкаменной Тунгуски. Мероприятие открыли концертной программой, участники спели песни о малой родине, а",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/12775",
-    "image": "https://cdn4.telesco.pe/file/r70CasWAkvTH_EI0fGIsCqNR1htukj41bf_-Q1s9BMGBCjSQ54OkbnVCBUP7vpF7tsEQGsDs7K5CKS1bNd5ZDOmim5gtEUYRkT4oIk81A0zzmuJ36bTVLp-zDv7KBI-KhWMfoS7XCle8W7Qi7NbogvbpCuv06nNaBbQ4YEBTCgSbSGBYlSVibwwoP1Bj83_EmmEpbmF2E5_am1eqi_DZTMfNFlNQM07ItWWXsMMvxkZIKKQljh_e7fPCS7-CpgHNyL5qN2ZSIhMRVPYOrlEqgE43dVE4-3OxjRtowC1HeBeDTp_jRhRCjQP7TqUSooROnMIF2Txjh2u6tfNa71rcbA.jpg"
+    "link": "https://t.me/evenkya_life/12782",
+    "image": "https://cdn4.telesco.pe/file/VmTaLKO_XvszyYqcflzt5iM-lvReoQeKIz4gcYaYzHOz8mIMWGiX-xAmp1UD0fc_7FkV6brkSQlKLtXrFEtTlbQAP8qefWI20_djlu75qvD-EtU6VzQt8uyVb4jwhSWcPgx2MzBMceA54Nl4NJCXc5q1mhe10l4elmK0d5E0PDer9mEFxjQCneXJFrjZRdffezsjXymm9kygVNYNnSmkii17UftYirX1OeqFaci3QEByRCf9N9yW9Z5kyWJRSNq0ibfpyTOxjAaUzLoilDTt9HieY2jbgA15TOgPcqAi0jFF9NmjaIEFSQEZB4PSkFphPEIemtEsjWOoGky9egm8bA.jpg"
   },
   {
     "region": "Новости на эвенкийском",
@@ -10259,11 +10420,11 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-14",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Жителю Ванавары Айнуру Шакирову вручили выигрыш победителя Викторины-2026 Айнур работает бортмехаником вертолета МИ-8. 18 сентября он пошел на выборы, рядом с избирательным участко",
-    "desc": "Жителю Ванавары Айнуру Шакирову вручили выигрыш победителя Викторины-2026 Айнур работает бортмехаником вертолета МИ-8. 18 сентября он пошел на выборы, рядом с избирательным участком волонтеры выдавали билеты Викторины 2026, посвященной Году единства народов России. Айнур заполнил билет и даже не надеялся на удачу. Но на следующий день ему позвонили и сообщили о том, что он выиграл смартфон. 12 октября в здании админи",
+    "title": "Вот так сейчас выглядит берег Нижней Тунгуски около поселка Юкта. Жители населённого пункта рассказали, что по реке несет шугу. Рыбка, кстати, ловится Фото Никиты Егорова Прислать",
+    "desc": "Вот так сейчас выглядит берег Нижней Тунгуски около поселка Юкта. Жители населённого пункта рассказали, что по реке несет шугу. Рыбка, кстати, ловится Фото Никиты Егорова Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/12765",
+    "link": "https://t.me/evenkya_life/12775",
     "image": "https://cdn4.telesco.pe/file/r70CasWAkvTH_EI0fGIsCqNR1htukj41bf_-Q1s9BMGBCjSQ54OkbnVCBUP7vpF7tsEQGsDs7K5CKS1bNd5ZDOmim5gtEUYRkT4oIk81A0zzmuJ36bTVLp-zDv7KBI-KhWMfoS7XCle8W7Qi7NbogvbpCuv06nNaBbQ4YEBTCgSbSGBYlSVibwwoP1Bj83_EmmEpbmF2E5_am1eqi_DZTMfNFlNQM07ItWWXsMMvxkZIKKQljh_e7fPCS7-CpgHNyL5qN2ZSIhMRVPYOrlEqgE43dVE4-3OxjRtowC1HeBeDTp_jRhRCjQP7TqUSooROnMIF2Txjh2u6tfNa71rcbA.jpg"
   },
   {
@@ -10278,14 +10439,14 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-10-13",
+    "date": "2026-10-14",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Спецрейсы с продуктами задерживаются из-за погоды Самолеты с продовольственными товарами не смогли прибыть в окружной центр ни в выходные, ни в понедельник. Вылет несколько раз пер",
-    "desc": "Спецрейсы с продуктами задерживаются из-за погоды Самолеты с продовольственными товарами не смогли прибыть в окружной центр ни в выходные, ни в понедельник. Вылет несколько раз переносили из-за снегопада и низкой облачности. Напомним, проблема со снабжением возникла из-за низкого уровня воды в Нижней Тунгуске и сокращением навигации. Вопрос был отработан главой территории при поддержке администрации губернатора и пра",
+    "title": "Жителю Ванавары Айнуру Шакирову вручили выигрыш победителя Викторины-2026 Айнур работает бортмехаником вертолета МИ-8. 18 сентября он пошел на выборы, рядом с избирательным участко",
+    "desc": "Жителю Ванавары Айнуру Шакирову вручили выигрыш победителя Викторины-2026 Айнур работает бортмехаником вертолета МИ-8. 18 сентября он пошел на выборы, рядом с избирательным участком волонтеры выдавали билеты Викторины 2026, посвященной Году единства народов России. Айнур заполнил билет и даже не надеялся на удачу. Но на следующий день ему позвонили и сообщили о том, что он выиграл смартфон. 12 октября в здании админи",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/12745",
-    "image": "https://cdn4.telesco.pe/file/L5zR3CxMAwinVsvftjsOV_dNZ5O_SDJeuDWs2nwReuKHZAFb3yNtVlU4WFzBAWmlgdZnbS58PW4uRHVu1AbhkIBg7VlGs3dlOYagmKAS6BZC-wVmgDHBjwtSzSW7wPDIP5fr2m5BMEH8m8qxsrAXPQOIKULbnTlxpPz794cN4HMO79tXkJbiMtyLSWCb0dFvz7_ScrlOYCdw9aV0rz9YZAQC0t1L-f1WqDt5Vc8993pGM0UW8ktyfvyPUDClLBIYsR7QHC_QFLZw-4z6aJP_HGq0ge2OoIF4yGWiWv-S8g6anl7hjVqG4yYRCEdQOpCrXCGWopY6cHjqhfEsRSf3hA.jpg"
+    "link": "https://t.me/evenkya_life/12765",
+    "image": "https://cdn4.telesco.pe/file/r70CasWAkvTH_EI0fGIsCqNR1htukj41bf_-Q1s9BMGBCjSQ54OkbnVCBUP7vpF7tsEQGsDs7K5CKS1bNd5ZDOmim5gtEUYRkT4oIk81A0zzmuJ36bTVLp-zDv7KBI-KhWMfoS7XCle8W7Qi7NbogvbpCuv06nNaBbQ4YEBTCgSbSGBYlSVibwwoP1Bj83_EmmEpbmF2E5_am1eqi_DZTMfNFlNQM07ItWWXsMMvxkZIKKQljh_e7fPCS7-CpgHNyL5qN2ZSIhMRVPYOrlEqgE43dVE4-3OxjRtowC1HeBeDTp_jRhRCjQP7TqUSooROnMIF2Txjh2u6tfNa71rcbA.jpg"
   },
   {
     "region": "Новости на эвенкийском",
@@ -10302,11 +10463,11 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-13",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В детском саду Байкита прошёл «День добра и уважения» В детском саду «Олененок» отметили «День добра и уважения». На сцене прошёл совместный концерт, который подарил всем тёплые",
-    "desc": "В детском саду Байкита прошёл «День добра и уважения» В детском саду «Олененок» отметили «День добра и уважения». На сцене прошёл совместный концерт, который подарил всем тёплые эмоции. В программе выступили воспитанники и сотрудники детского сада, группа по хореографии «Созвездие», танцевальный коллектив сотрудников «Рябинушка», танцевальная группа Дома детского творчества села Байкит, коллективы Дома культуры сел",
+    "title": "Спецрейсы с продуктами задерживаются из-за погоды Самолеты с продовольственными товарами не смогли прибыть в окружной центр ни в выходные, ни в понедельник. Вылет несколько раз пер",
+    "desc": "Спецрейсы с продуктами задерживаются из-за погоды Самолеты с продовольственными товарами не смогли прибыть в окружной центр ни в выходные, ни в понедельник. Вылет несколько раз переносили из-за снегопада и низкой облачности. Напомним, проблема со снабжением возникла из-за низкого уровня воды в Нижней Тунгуске и сокращением навигации. Вопрос был отработан главой территории при поддержке администрации губернатора и пра",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/12755",
+    "link": "https://t.me/evenkya_life/12745",
     "image": "https://cdn4.telesco.pe/file/L5zR3CxMAwinVsvftjsOV_dNZ5O_SDJeuDWs2nwReuKHZAFb3yNtVlU4WFzBAWmlgdZnbS58PW4uRHVu1AbhkIBg7VlGs3dlOYagmKAS6BZC-wVmgDHBjwtSzSW7wPDIP5fr2m5BMEH8m8qxsrAXPQOIKULbnTlxpPz794cN4HMO79tXkJbiMtyLSWCb0dFvz7_ScrlOYCdw9aV0rz9YZAQC0t1L-f1WqDt5Vc8993pGM0UW8ktyfvyPUDClLBIYsR7QHC_QFLZw-4z6aJP_HGq0ge2OoIF4yGWiWv-S8g6anl7hjVqG4yYRCEdQOpCrXCGWopY6cHjqhfEsRSf3hA.jpg"
   },
   {
@@ -10323,11 +10484,11 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-13",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Представители Эвенкии участвуют в конференции по сохранению родных языков 13 октября в Сибирском федеральном университете начала работу двухдневная научно-практическая конференция",
-    "desc": "Представители Эвенкии участвуют в конференции по сохранению родных языков 13 октября в Сибирском федеральном университете начала работу двухдневная научно-практическая конференция «Сохранение и развитие языков коренных малочисленных народов Российской Федерации в Красноярском крае». В мероприятии принимают участие представители Эвенкии. Конференция объединила ученых, педагогов, представителей органов власти и носител",
+    "title": "В детском саду Байкита прошёл «День добра и уважения» В детском саду «Олененок» отметили «День добра и уважения». На сцене прошёл совместный концерт, который подарил всем тёплые",
+    "desc": "В детском саду Байкита прошёл «День добра и уважения» В детском саду «Олененок» отметили «День добра и уважения». На сцене прошёл совместный концерт, который подарил всем тёплые эмоции. В программе выступили воспитанники и сотрудники детского сада, группа по хореографии «Созвездие», танцевальный коллектив сотрудников «Рябинушка», танцевальная группа Дома детского творчества села Байкит, коллективы Дома культуры сел",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/evenkya_life/12746",
+    "link": "https://t.me/evenkya_life/12755",
     "image": "https://cdn4.telesco.pe/file/L5zR3CxMAwinVsvftjsOV_dNZ5O_SDJeuDWs2nwReuKHZAFb3yNtVlU4WFzBAWmlgdZnbS58PW4uRHVu1AbhkIBg7VlGs3dlOYagmKAS6BZC-wVmgDHBjwtSzSW7wPDIP5fr2m5BMEH8m8qxsrAXPQOIKULbnTlxpPz794cN4HMO79tXkJbiMtyLSWCb0dFvz7_ScrlOYCdw9aV0rz9YZAQC0t1L-f1WqDt5Vc8993pGM0UW8ktyfvyPUDClLBIYsR7QHC_QFLZw-4z6aJP_HGq0ge2OoIF4yGWiWv-S8g6anl7hjVqG4yYRCEdQOpCrXCGWopY6cHjqhfEsRSf3hA.jpg"
   },
   {
@@ -10339,6 +10500,27 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ilken.ru/2026/10/25/sinilgen-kak-zavet-berech-prirodu/"
+  },
+  {
+    "region": "Красноярский край",
+    "date": "2026-10-13",
+    "source": "Эвенкийская жизнь · Telegram",
+    "title": "Представители Эвенкии участвуют в конференции по сохранению родных языков 13 октября в Сибирском федеральном университете начала работу двухдневная научно-практическая конференция",
+    "desc": "Представители Эвенкии участвуют в конференции по сохранению родных языков 13 октября в Сибирском федеральном университете начала работу двухдневная научно-практическая конференция «Сохранение и развитие языков коренных малочисленных народов Российской Федерации в Красноярском крае». В мероприятии принимают участие представители Эвенкии. Конференция объединила ученых, педагогов, представителей органов власти и носител",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/evenkya_life/12746",
+    "image": "https://cdn4.telesco.pe/file/L5zR3CxMAwinVsvftjsOV_dNZ5O_SDJeuDWs2nwReuKHZAFb3yNtVlU4WFzBAWmlgdZnbS58PW4uRHVu1AbhkIBg7VlGs3dlOYagmKAS6BZC-wVmgDHBjwtSzSW7wPDIP5fr2m5BMEH8m8qxsrAXPQOIKULbnTlxpPz794cN4HMO79tXkJbiMtyLSWCb0dFvz7_ScrlOYCdw9aV0rz9YZAQC0t1L-f1WqDt5Vc8993pGM0UW8ktyfvyPUDClLBIYsR7QHC_QFLZw-4z6aJP_HGq0ge2OoIF4yGWiWv-S8g6anl7hjVqG4yYRCEdQOpCrXCGWopY6cHjqhfEsRSf3hA.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-10-25",
+    "source": "Илкэн · Улгур",
+    "title": "Бэгину Борису Николаеву – с юбилеем!",
+    "desc": "Борис Ануфриевич Николаев — выдающийся государственный и общественный деятель Республики Саха (Якутия), чья биография неразрывно",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ilken.ru/2026/10/25/beginu-borisu-nikolaevu-s-yubileem/"
   },
   {
     "region": "Общие новости",
@@ -10353,13 +10535,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-10-25",
+    "date": "2026-10-24",
     "source": "Илкэн · Улгур",
-    "title": "Бэгину Борису Николаеву – с юбилеем!",
-    "desc": "Борис Ануфриевич Николаев — выдающийся государственный и общественный деятель Республики Саха (Якутия), чья биография неразрывно",
+    "title": "Памяти этномузыковеда Шейкина",
+    "desc": "Голоса тайги, шепот тундры и танец солнца: как в Якутске ожила музыкальная этнография 15 октября",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/10/25/beginu-borisu-nikolaevu-s-yubileem/"
+    "link": "https://ilken.ru/2026/10/24/pamyati-etnomuzykoveda-shejkina/"
   },
   {
     "region": "Красноярский край",
@@ -10376,11 +10558,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-10-24",
     "source": "Илкэн · Улгур",
-    "title": "Памяти этномузыковеда Шейкина",
-    "desc": "Голоса тайги, шепот тундры и танец солнца: как в Якутске ожила музыкальная этнография 15 октября",
+    "title": "Эвенский свадебный обряд «Манаридяк» вошёл в Федеральный реестр этнокультурного достояния",
+    "desc": "Магаданская область впервые вошла в Федеральный реестр объектов нематериального этнокультурного достояния народов России, что стало",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/10/24/pamyati-etnomuzykoveda-shejkina/"
+    "link": "https://ilken.ru/2026/10/24/evenskij-svadebnyj-obryad-manaridyak-voshyol-v-federalnyj-reestr-etnokulturnogo-dostoyaniya/"
   },
   {
     "region": "Красноярский край",
@@ -10397,11 +10579,11 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-10-24",
     "source": "Илкэн · Улгур",
-    "title": "Эвенский свадебный обряд «Манаридяк» вошёл в Федеральный реестр этнокультурного достояния",
-    "desc": "Магаданская область впервые вошла в Федеральный реестр объектов нематериального этнокультурного достояния народов России, что стало",
+    "title": "Юные хранители традиции: русскоустьинские школьники покорили «Старт в науке—2026»",
+    "desc": "В «Сириусе» завершился XXIX Всероссийский международный конкурс научно‑исследовательских и творческих работ учащихся «Старт в науке",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/10/24/evenskij-svadebnyj-obryad-manaridyak-voshyol-v-federalnyj-reestr-etnokulturnogo-dostoyaniya/"
+    "link": "https://ilken.ru/2026/10/24/yunye-hraniteli-tradiczii-russkoustinskie-shkolniki-pokorili-start-v-nauke-2026/"
   },
   {
     "region": "Красноярский край",
@@ -10415,13 +10597,13 @@ window.newsStories=[
   },
   {
     "region": "Якутия",
-    "date": "2026-10-24",
+    "date": "2026-10-23",
     "source": "Илкэн · Улгур",
-    "title": "Юные хранители традиции: русскоустьинские школьники покорили «Старт в науке—2026»",
-    "desc": "В «Сириусе» завершился XXIX Всероссийский международный конкурс научно‑исследовательских и творческих работ учащихся «Старт в науке",
+    "title": "Код Севера: Этно-лаборатория наследия",
+    "desc": "С 25 октября по 4 ноября Дом дружбы народов имени А.Е. Кулаковского приглашает на Международную",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://ilken.ru/2026/10/24/yunye-hraniteli-tradiczii-russkoustinskie-shkolniki-pokorili-start-v-nauke-2026/"
+    "link": "https://ilken.ru/2026/10/23/kod-severa-etno-laboratoriya-naslediya/"
   },
   {
     "region": "Красноярский край",
@@ -10437,26 +10619,6 @@ window.newsStories=[
     "region": "Якутия",
     "date": "2026-10-23",
     "source": "Илкэн · Улгур",
-    "title": "Код Севера: Этно-лаборатория наследия",
-    "desc": "С 25 октября по 4 ноября Дом дружбы народов имени А.Е. Кулаковского приглашает на Международную",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://ilken.ru/2026/10/23/kod-severa-etno-laboratoriya-naslediya/"
-  },
-  {
-    "region": "Красноярский край",
-    "date": "2026-10-09",
-    "source": "Эвенкийская жизнь · Telegram",
-    "title": "«Эвенкийская жизнь» получила спецприз на медиафоруме «Енисей»! Награду наша газета получила в номинации «Единые ценности» за сохранение национальных традиций коренных малочисленных",
-    "desc": "«Эвенкийская жизнь» получила спецприз на медиафоруме «Енисей»! Награду наша газета получила в номинации «Единые ценности» за сохранение национальных традиций коренных малочисленных народов Севера. Дорогие читатели, мы рады работать для вас, и спасибо вам, что остаетесь с нами!",
-    "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/evenkya_life/12655",
-    "image": "https://cdn4.telesco.pe/file/Au7zfHOMJrbbDNYn4QCm4i8uFQb4kECuU1btyu__MjhH9Klu9dspyr0CeAvayuI5Qrdw9mfZCU90tcqo9-EMK31dVJIDY2-NTi7Gz9UwFX2lvUVvB5tXdf9nOgZXc2Kie2hf6HjUMeKwL1iFJi1VtadciwrXP081Lpe9b9y78R4KT5is6bt2aXs9ROE5M6mPJfK8rsIS8it3yg2gydyMo-AOeSYY0g-NJh6NouuqOdJ1eY9dspknsrN-8-xRppLL_kDqt_18ipbnhkh3c4GJgbvE8DUy6P1qmPXbfLBNB73dHvTTVpkWmqg_-FWb7H84zlPMzCLw-0dr7lrRAhDRyg.jpg"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-10-23",
-    "source": "Илкэн · Улгур",
     "title": "Елена Голомарева поблагодарила Юрия Трутнева за поддержку инициатив для Якутии",
     "desc": "Трутнев занимал пост полпреда в ДФО с 2013 года Председатель комитета Государственного Собрания (Ил Тумэн)",
     "tags": "эвенки эвенкийский язык новости",
@@ -10467,10 +10629,10 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-09",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Красноярском крае выпустят книги о культуре и языках коренных народов Севера В Красноярском крае издадут три книги, посвящённые культурному и историческому наследию северных наро",
-    "desc": "В Красноярском крае выпустят книги о культуре и языках коренных народов Севера В Красноярском крае издадут три книги, посвящённые культурному и историческому наследию северных народов. Проекты стали победителями конкурсного отбора, на который поступило 24 предложения от муниципалитетов региона. Оценкой заявок занималась рабочая группа — в неё вошли депутаты краевого Заксобрания, представители муниципалитетов, обществ",
+    "title": "«Эвенкийская жизнь» получила спецприз на медиафоруме «Енисей»! Награду наша газета получила в номинации «Единые ценности» за сохранение национальных традиций коренных малочисленных",
+    "desc": "«Эвенкийская жизнь» получила спецприз на медиафоруме «Енисей»! Награду наша газета получила в номинации «Единые ценности» за сохранение национальных традиций коренных малочисленных народов Севера. Дорогие читатели, мы рады работать для вас, и спасибо вам, что остаетесь с нами!",
     "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/evenkya_life/12658",
+    "link": "https://t.me/evenkya_life/12655",
     "image": "https://cdn4.telesco.pe/file/Au7zfHOMJrbbDNYn4QCm4i8uFQb4kECuU1btyu__MjhH9Klu9dspyr0CeAvayuI5Qrdw9mfZCU90tcqo9-EMK31dVJIDY2-NTi7Gz9UwFX2lvUVvB5tXdf9nOgZXc2Kie2hf6HjUMeKwL1iFJi1VtadciwrXP081Lpe9b9y78R4KT5is6bt2aXs9ROE5M6mPJfK8rsIS8it3yg2gydyMo-AOeSYY0g-NJh6NouuqOdJ1eY9dspknsrN-8-xRppLL_kDqt_18ipbnhkh3c4GJgbvE8DUy6P1qmPXbfLBNB73dHvTTVpkWmqg_-FWb7H84zlPMzCLw-0dr7lrRAhDRyg.jpg"
   },
   {
@@ -10485,13 +10647,13 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-10-08",
+    "date": "2026-10-09",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Эвенкию отправляется очередной рейс с продуктами Накануне выполнено два рейса, на сегодня запланирован ещё один. Это более 13 тонн овощей, фруктов, молочной и мясной продукции и",
-    "desc": "В Эвенкию отправляется очередной рейс с продуктами Накануне выполнено два рейса, на сегодня запланирован ещё один. Это более 13 тонн овощей, фруктов, молочной и мясной продукции и других важных товаров. Продовольствие завозят не только для обеспечения социальных учреждений, но и для реализации населению. На ближайшее время планируются еще несколько грузовых авиарейсов. Ранее, с 14 по 17 сентября, в пять рейсов завезл",
+    "title": "В Красноярском крае выпустят книги о культуре и языках коренных народов Севера В Красноярском крае издадут три книги, посвящённые культурному и историческому наследию северных наро",
+    "desc": "В Красноярском крае выпустят книги о культуре и языках коренных народов Севера В Красноярском крае издадут три книги, посвящённые культурному и историческому наследию северных народов. Проекты стали победителями конкурсного отбора, на который поступило 24 предложения от муниципалитетов региона. Оценкой заявок занималась рабочая группа — в неё вошли депутаты краевого Заксобрания, представители муниципалитетов, обществ",
     "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/evenkya_life/12639",
-    "image": "https://cdn4.telesco.pe/file/oEcgwRwGKqS-9saj153iW4ste00TyTkedOJvHEoRuo6wfyDhFbfdnnFesiNTBP9djUu7QYylfrGzrYo1GVWmPdpguBMGKRNOisGo6341FCtffqdojwiG6VfnMyg6oRQslC3NwEedQW4yiyEE1ks0FqfUBqxUzkVGDYIWbBxNSdUyhEvfFm07PUYRzEi6iP45FDj6g8_Yfl8eoVWypzSzs7iAAm_41lMz-X3pWuGZuNc3MidHS4UA5HzOtvfheGwPTztU4MR_cs7xc5wP3wSncFjyBvJV7zZ5l2vV8tLyluAo9xaKRHF_mXxHBlyE5k6EvUvh5gAePBsndX5nUvE2og.jpg"
+    "link": "https://t.me/evenkya_life/12658",
+    "image": "https://cdn4.telesco.pe/file/Au7zfHOMJrbbDNYn4QCm4i8uFQb4kECuU1btyu__MjhH9Klu9dspyr0CeAvayuI5Qrdw9mfZCU90tcqo9-EMK31dVJIDY2-NTi7Gz9UwFX2lvUVvB5tXdf9nOgZXc2Kie2hf6HjUMeKwL1iFJi1VtadciwrXP081Lpe9b9y78R4KT5is6bt2aXs9ROE5M6mPJfK8rsIS8it3yg2gydyMo-AOeSYY0g-NJh6NouuqOdJ1eY9dspknsrN-8-xRppLL_kDqt_18ipbnhkh3c4GJgbvE8DUy6P1qmPXbfLBNB73dHvTTVpkWmqg_-FWb7H84zlPMzCLw-0dr7lrRAhDRyg.jpg"
   },
   {
     "region": "Якутия",
@@ -10507,11 +10669,11 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-08",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Журналисты «Эвенкийской жизни» участвуют в медиафоруме «Енисей»",
-    "desc": "Газета сообщила об участии своей команды в медиафоруме в Красноярске. Программу открыло пленарное заседание о влиянии медиа на образ будущего.",
-    "tags": "эвенки культура коренные народы",
-    "relevance": "direct",
-    "link": "https://t.me/evenkya_life/12640"
+    "title": "В Эвенкию отправляется очередной рейс с продуктами Накануне выполнено два рейса, на сегодня запланирован ещё один. Это более 13 тонн овощей, фруктов, молочной и мясной продукции и",
+    "desc": "В Эвенкию отправляется очередной рейс с продуктами Накануне выполнено два рейса, на сегодня запланирован ещё один. Это более 13 тонн овощей, фруктов, молочной и мясной продукции и других важных товаров. Продовольствие завозят не только для обеспечения социальных учреждений, но и для реализации населению. На ближайшее время планируются еще несколько грузовых авиарейсов. Ранее, с 14 по 17 сентября, в пять рейсов завезл",
+    "tags": "эвенки эвенкийский язык новости",
+    "link": "https://t.me/evenkya_life/12639",
+    "image": "https://cdn4.telesco.pe/file/oEcgwRwGKqS-9saj153iW4ste00TyTkedOJvHEoRuo6wfyDhFbfdnnFesiNTBP9djUu7QYylfrGzrYo1GVWmPdpguBMGKRNOisGo6341FCtffqdojwiG6VfnMyg6oRQslC3NwEedQW4yiyEE1ks0FqfUBqxUzkVGDYIWbBxNSdUyhEvfFm07PUYRzEi6iP45FDj6g8_Yfl8eoVWypzSzs7iAAm_41lMz-X3pWuGZuNc3MidHS4UA5HzOtvfheGwPTztU4MR_cs7xc5wP3wSncFjyBvJV7zZ5l2vV8tLyluAo9xaKRHF_mXxHBlyE5k6EvUvh5gAePBsndX5nUvE2og.jpg"
   },
   {
     "region": "Якутия",
@@ -10526,13 +10688,13 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-10-07",
+    "date": "2026-10-08",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Охотникам и рыбакам Эвенкии помогают подготовиться к промысловому сезону В Эвенкийском муниципальном округе охотники и рыбаки из числа коренных малочисленных народов получают подде",
-    "desc": "Охотникам и рыбакам Эвенкии помогают подготовиться к промысловому сезону В Эвенкийском муниципальном округе охотники и рыбаки из числа коренных малочисленных народов получают поддержку к промысловому сезону. В этом году единовременную социальную выплату в размере 27 989 рублей получили 753 промысловика. Кроме этого, им компенсируют расходы на горюче-смазочные материалы и доставку на промысловые участки воздушным тран",
-    "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/evenkya_life/12622",
-    "image": "https://cdn4.telesco.pe/file/gV4ul9a631hcC8Jru7r0ZXGXkPxdHh2U7-UIrgUbZZuGsjo6PW5HcW4aSxVcD6Ao6q2iWTYv0BaxhXgHtR69psJSB4t0AbXbJ7UmN8N0eAfbanov5EtjemLb9Ko5-AAn-N4jZ1S-i706b1M-iajdf1m0Mz_q2SJBMLSbcEXM7LXfPQw4sBc_vMzMcyZiOdELCSVw6H0Pvpt91I4U2nNVCZWaJsfm9JfLcU16-WWsGXuQ-3ZHRPZ5uY8GsyRCYGGeGgFZ3PIMBDiSH08uaF3keOgklEbgjKIXymXXX-RglR3y5Jt6e73kim_c86n_OcwMAIOPvdcQ23HPQL6xAiyJQQ.jpg"
+    "title": "Журналисты «Эвенкийской жизни» участвуют в медиафоруме «Енисей»",
+    "desc": "Газета сообщила об участии своей команды в медиафоруме в Красноярске. Программу открыло пленарное заседание о влиянии медиа на образ будущего.",
+    "tags": "эвенки культура коренные народы",
+    "relevance": "direct",
+    "link": "https://t.me/evenkya_life/12640"
   },
   {
     "region": "Якутия",
@@ -10548,10 +10710,10 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-07",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Льготный тариф на электроэнергию Состоялась рабочая встреча заместителя председателя комитета по развитию Арктики и делам коренных малочисленных народов краевого Заксобрания Алекса",
-    "desc": "Льготный тариф на электроэнергию Состоялась рабочая встреча заместителя председателя комитета по развитию Арктики и делам коренных малочисленных народов краевого Заксобрания Александра Зарубина с заместителем министра тарифной политики Красноярского края Алексеем Андреевым. На ней обсуждены вопросы корректировки новых тарифов на электроэнергию и расчетов потребления. Замминистра проинформировал о том, что соответству",
+    "title": "Охотникам и рыбакам Эвенкии помогают подготовиться к промысловому сезону В Эвенкийском муниципальном округе охотники и рыбаки из числа коренных малочисленных народов получают подде",
+    "desc": "Охотникам и рыбакам Эвенкии помогают подготовиться к промысловому сезону В Эвенкийском муниципальном округе охотники и рыбаки из числа коренных малочисленных народов получают поддержку к промысловому сезону. В этом году единовременную социальную выплату в размере 27 989 рублей получили 753 промысловика. Кроме этого, им компенсируют расходы на горюче-смазочные материалы и доставку на промысловые участки воздушным тран",
     "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/evenkya_life/12625",
+    "link": "https://t.me/evenkya_life/12622",
     "image": "https://cdn4.telesco.pe/file/gV4ul9a631hcC8Jru7r0ZXGXkPxdHh2U7-UIrgUbZZuGsjo6PW5HcW4aSxVcD6Ao6q2iWTYv0BaxhXgHtR69psJSB4t0AbXbJ7UmN8N0eAfbanov5EtjemLb9Ko5-AAn-N4jZ1S-i706b1M-iajdf1m0Mz_q2SJBMLSbcEXM7LXfPQw4sBc_vMzMcyZiOdELCSVw6H0Pvpt91I4U2nNVCZWaJsfm9JfLcU16-WWsGXuQ-3ZHRPZ5uY8GsyRCYGGeGgFZ3PIMBDiSH08uaF3keOgklEbgjKIXymXXX-RglR3y5Jt6e73kim_c86n_OcwMAIOPvdcQ23HPQL6xAiyJQQ.jpg"
   },
   {
@@ -10568,10 +10730,10 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-07",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Эвенкию вылетели два новых рейса с продовольствием Об этом рассказал руководитель краевого агентства по развитию северных территорий и поддержке КМН Антон Нарчуганов. Он также пр",
-    "desc": "В Эвенкию вылетели два новых рейса с продовольствием Об этом рассказал руководитель краевого агентства по развитию северных территорий и поддержке КМН Антон Нарчуганов. Он также прокомментировал текущую ситуацию со снабжением территории. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "title": "Льготный тариф на электроэнергию Состоялась рабочая встреча заместителя председателя комитета по развитию Арктики и делам коренных малочисленных народов краевого Заксобрания Алекса",
+    "desc": "Льготный тариф на электроэнергию Состоялась рабочая встреча заместителя председателя комитета по развитию Арктики и делам коренных малочисленных народов краевого Заксобрания Александра Зарубина с заместителем министра тарифной политики Красноярского края Алексеем Андреевым. На ней обсуждены вопросы корректировки новых тарифов на электроэнергию и расчетов потребления. Замминистра проинформировал о том, что соответству",
     "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/evenkya_life/12638",
+    "link": "https://t.me/evenkya_life/12625",
     "image": "https://cdn4.telesco.pe/file/gV4ul9a631hcC8Jru7r0ZXGXkPxdHh2U7-UIrgUbZZuGsjo6PW5HcW4aSxVcD6Ao6q2iWTYv0BaxhXgHtR69psJSB4t0AbXbJ7UmN8N0eAfbanov5EtjemLb9Ko5-AAn-N4jZ1S-i706b1M-iajdf1m0Mz_q2SJBMLSbcEXM7LXfPQw4sBc_vMzMcyZiOdELCSVw6H0Pvpt91I4U2nNVCZWaJsfm9JfLcU16-WWsGXuQ-3ZHRPZ5uY8GsyRCYGGeGgFZ3PIMBDiSH08uaF3keOgklEbgjKIXymXXX-RglR3y5Jt6e73kim_c86n_OcwMAIOPvdcQ23HPQL6xAiyJQQ.jpg"
   },
   {
@@ -10588,11 +10750,11 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-07",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Красноярске дебютировал национальный коллектив «Дюкэкон»",
-    "desc": "В коллективе выступают молодые представители коренных народов из Эвенкии и Таймыра. Дебют состоялся на «Сокровищах Севера» и «Кочевье Севера»; в репертуаре — эвенкийские танцы.",
-    "tags": "эвенки культура коренные народы",
-    "relevance": "direct",
-    "link": "https://t.me/evenkya_life/12635"
+    "title": "В Эвенкию вылетели два новых рейса с продовольствием Об этом рассказал руководитель краевого агентства по развитию северных территорий и поддержке КМН Антон Нарчуганов. Он также пр",
+    "desc": "В Эвенкию вылетели два новых рейса с продовольствием Об этом рассказал руководитель краевого агентства по развитию северных территорий и поддержке КМН Антон Нарчуганов. Он также прокомментировал текущую ситуацию со снабжением территории. Прислать новость @newsevenkia_bot Подписаться на «Эвенкийская жизнь» Мы в МАХ",
+    "tags": "эвенки эвенкийский язык новости",
+    "link": "https://t.me/evenkya_life/12638",
+    "image": "https://cdn4.telesco.pe/file/gV4ul9a631hcC8Jru7r0ZXGXkPxdHh2U7-UIrgUbZZuGsjo6PW5HcW4aSxVcD6Ao6q2iWTYv0BaxhXgHtR69psJSB4t0AbXbJ7UmN8N0eAfbanov5EtjemLb9Ko5-AAn-N4jZ1S-i706b1M-iajdf1m0Mz_q2SJBMLSbcEXM7LXfPQw4sBc_vMzMcyZiOdELCSVw6H0Pvpt91I4U2nNVCZWaJsfm9JfLcU16-WWsGXuQ-3ZHRPZ5uY8GsyRCYGGeGgFZ3PIMBDiSH08uaF3keOgklEbgjKIXymXXX-RglR3y5Jt6e73kim_c86n_OcwMAIOPvdcQ23HPQL6xAiyJQQ.jpg"
   },
   {
     "region": "Общие новости",
@@ -10606,13 +10768,13 @@ window.newsStories=[
   },
   {
     "region": "Красноярский край",
-    "date": "2026-10-06",
+    "date": "2026-10-07",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "90 лет мудрости и доброты. В начале октября свой юбилей отметила почетный житель Эвенкии Мария Кирилловна Межанцис Высокое звание ей было присвоено в этом году. И хотя уже два деся",
-    "desc": "90 лет мудрости и доброты. В начале октября свой юбилей отметила почетный житель Эвенкии Мария Кирилловна Межанцис Высокое звание ей было присвоено в этом году. И хотя уже два десятка лет Мария Кирилловна не живет в Эвенкии – она выехала в Красноярск, в город с более мягкими климатическими условиями, – ее сердце навсегда осталось на Севере и с эвенкийцами. Рассказываем о её жизни. Прислать новость @newsevenkia_bot",
-    "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/evenkya_life/12611",
-    "image": "https://cdn4.telesco.pe/file/QIBMbfHQgFrrmVzzduYUcDtXr3A6BjFNFI3zaB0Cua9zGBkzba9sl0fqQWevLWASRGL8gPkMJXzewWP7FCrk3qhWpZ-DCFLDilpVBHT06_9wOSrr5nSrBb5bmPCJz3oXhI9rY3C-JG9GkFRVP7bwNcOTNtwSVRkaN9gdk7DMRHBhJrihsx-0_rESNJtw3pm8cqghHCnYVHO-_wUprhasqcCI8C_QOALbjtDpsim8c2RPsx5uF9_AJc4rOxny5HPBet9h90BJbxV2n7vjkzyidD2yyzpEvgOlqkxrPw9TrWC2xyJdQ6vJtRo6hIR66IpwPtg05FhqobqfCWFI80kG7A.jpg"
+    "title": "В Красноярске дебютировал национальный коллектив «Дюкэкон»",
+    "desc": "В коллективе выступают молодые представители коренных народов из Эвенкии и Таймыра. Дебют состоялся на «Сокровищах Севера» и «Кочевье Севера»; в репертуаре — эвенкийские танцы.",
+    "tags": "эвенки культура коренные народы",
+    "relevance": "direct",
+    "link": "https://t.me/evenkya_life/12635"
   },
   {
     "region": "Новости на эвенкийском",
@@ -10629,10 +10791,10 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-06",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Есть ли продукты в Эконде? Разбираемся после жалоб жителей В поселковых мессенджерах жители Эконды обсуждают ситуацию с продуктами и сообщают о нехватке некоторых товаров. Мы решил",
-    "desc": "Есть ли продукты в Эконде? Разбираемся после жалоб жителей В поселковых мессенджерах жители Эконды обсуждают ситуацию с продуктами и сообщают о нехватке некоторых товаров. Мы решили уточнить, действительно ли в местном магазине есть дефицит самых необходимых продуктов, и обратились за комментарием к главе поселка Надежде Удыгир. По ее словам, основные продукты в магазине есть, и имеющихся запасов хватит до открытия з",
+    "title": "90 лет мудрости и доброты. В начале октября свой юбилей отметила почетный житель Эвенкии Мария Кирилловна Межанцис Высокое звание ей было присвоено в этом году. И хотя уже два деся",
+    "desc": "90 лет мудрости и доброты. В начале октября свой юбилей отметила почетный житель Эвенкии Мария Кирилловна Межанцис Высокое звание ей было присвоено в этом году. И хотя уже два десятка лет Мария Кирилловна не живет в Эвенкии – она выехала в Красноярск, в город с более мягкими климатическими условиями, – ее сердце навсегда осталось на Севере и с эвенкийцами. Рассказываем о её жизни. Прислать новость @newsevenkia_bot",
     "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/evenkya_life/12601",
+    "link": "https://t.me/evenkya_life/12611",
     "image": "https://cdn4.telesco.pe/file/QIBMbfHQgFrrmVzzduYUcDtXr3A6BjFNFI3zaB0Cua9zGBkzba9sl0fqQWevLWASRGL8gPkMJXzewWP7FCrk3qhWpZ-DCFLDilpVBHT06_9wOSrr5nSrBb5bmPCJz3oXhI9rY3C-JG9GkFRVP7bwNcOTNtwSVRkaN9gdk7DMRHBhJrihsx-0_rESNJtw3pm8cqghHCnYVHO-_wUprhasqcCI8C_QOALbjtDpsim8c2RPsx5uF9_AJc4rOxny5HPBet9h90BJbxV2n7vjkzyidD2yyzpEvgOlqkxrPw9TrWC2xyJdQ6vJtRo6hIR66IpwPtg05FhqobqfCWFI80kG7A.jpg"
   },
   {
@@ -10649,10 +10811,10 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-06",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Как обстоят дела с продуктами в Ессее? Узнали у заместителя главы заполярного поселка Алексея Эспек о ситуации с продуктами в местном магазине и обеспечен ли населенный пункт всем",
-    "desc": "Как обстоят дела с продуктами в Ессее? Узнали у заместителя главы заполярного поселка Алексея Эспек о ситуации с продуктами в местном магазине и обеспечен ли населенный пункт всем необходимым до открытия зимней дороги. По его информации, основные продовольственные товары завезли ранее, их достаточно на межсезонный период. На полках есть мука, сахар, растительное и сливочное масло, крупы, макаронные изделия, колбаса,",
+    "title": "Есть ли продукты в Эконде? Разбираемся после жалоб жителей В поселковых мессенджерах жители Эконды обсуждают ситуацию с продуктами и сообщают о нехватке некоторых товаров. Мы решил",
+    "desc": "Есть ли продукты в Эконде? Разбираемся после жалоб жителей В поселковых мессенджерах жители Эконды обсуждают ситуацию с продуктами и сообщают о нехватке некоторых товаров. Мы решили уточнить, действительно ли в местном магазине есть дефицит самых необходимых продуктов, и обратились за комментарием к главе поселка Надежде Удыгир. По ее словам, основные продукты в магазине есть, и имеющихся запасов хватит до открытия з",
     "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/evenkya_life/12609",
+    "link": "https://t.me/evenkya_life/12601",
     "image": "https://cdn4.telesco.pe/file/QIBMbfHQgFrrmVzzduYUcDtXr3A6BjFNFI3zaB0Cua9zGBkzba9sl0fqQWevLWASRGL8gPkMJXzewWP7FCrk3qhWpZ-DCFLDilpVBHT06_9wOSrr5nSrBb5bmPCJz3oXhI9rY3C-JG9GkFRVP7bwNcOTNtwSVRkaN9gdk7DMRHBhJrihsx-0_rESNJtw3pm8cqghHCnYVHO-_wUprhasqcCI8C_QOALbjtDpsim8c2RPsx5uF9_AJc4rOxny5HPBet9h90BJbxV2n7vjkzyidD2yyzpEvgOlqkxrPw9TrWC2xyJdQ6vJtRo6hIR66IpwPtg05FhqobqfCWFI80kG7A.jpg"
   },
   {
@@ -10669,10 +10831,10 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-06",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "В Туру готовятся новые спецрейсы В связи с отсутствием судоходства на реке Нижняя Тунгуска и ограниченными запасами свежих продуктов питания (овощи, фрукты, молоко, яйца) в Туре и",
-    "desc": "В Туру готовятся новые спецрейсы В связи с отсутствием судоходства на реке Нижняя Тунгуска и ограниченными запасами свежих продуктов питания (овощи, фрукты, молоко, яйца) в Туре и поселках Илимпии, постановлением администрации Эвенкии на территории этих населенных пунктов введен режим функционирования «Повышенная готовность». При этом в местных магазинах в наличии основные товары длительного хранения: овощные, рыбные",
+    "title": "Как обстоят дела с продуктами в Ессее? Узнали у заместителя главы заполярного поселка Алексея Эспек о ситуации с продуктами в местном магазине и обеспечен ли населенный пункт всем",
+    "desc": "Как обстоят дела с продуктами в Ессее? Узнали у заместителя главы заполярного поселка Алексея Эспек о ситуации с продуктами в местном магазине и обеспечен ли населенный пункт всем необходимым до открытия зимней дороги. По его информации, основные продовольственные товары завезли ранее, их достаточно на межсезонный период. На полках есть мука, сахар, растительное и сливочное масло, крупы, макаронные изделия, колбаса,",
     "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/evenkya_life/12617",
+    "link": "https://t.me/evenkya_life/12609",
     "image": "https://cdn4.telesco.pe/file/QIBMbfHQgFrrmVzzduYUcDtXr3A6BjFNFI3zaB0Cua9zGBkzba9sl0fqQWevLWASRGL8gPkMJXzewWP7FCrk3qhWpZ-DCFLDilpVBHT06_9wOSrr5nSrBb5bmPCJz3oXhI9rY3C-JG9GkFRVP7bwNcOTNtwSVRkaN9gdk7DMRHBhJrihsx-0_rESNJtw3pm8cqghHCnYVHO-_wUprhasqcCI8C_QOALbjtDpsim8c2RPsx5uF9_AJc4rOxny5HPBet9h90BJbxV2n7vjkzyidD2yyzpEvgOlqkxrPw9TrWC2xyJdQ6vJtRo6hIR66IpwPtg05FhqobqfCWFI80kG7A.jpg"
   },
   {
@@ -10690,12 +10852,11 @@ window.newsStories=[
     "region": "Красноярский край",
     "date": "2026-10-06",
     "source": "Эвенкийская жизнь · Telegram",
-    "title": "Яркой финальной точкой медиафорума «Енисей» станет «Медианочь» 9 октября медиафорум «Енисей» завершится ярким событием – в 20.00 в Красноярске начнется «Медианочь». Гостей ждет бол",
-    "desc": "Яркой финальной точкой медиафорума «Енисей» станет «Медианочь» 9 октября медиафорум «Енисей» завершится ярким событием – в 20.00 в Красноярске начнется «Медианочь». Гостей ждет большая медиатусовка с яркими перформансами, интерактивными площадками, фотозонами и встречами с журналистами, которых в этот вечер можно будет увидеть совсем с другой стороны – вне привычной рабочей атмосферы. Свою творческую площадку подгото",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/evenkya_life/12621",
-    "image": "https://cdn4.telesco.pe/file/cNaCIwUb0ZVPCzrAi--bhW_W5ANDrHry-rfTE-q2mJiX__BBOq10BH-o_Y7-5nStpsBj5jdrKK68AvtHBJes_b8jd8gxL38zc4FtAWcnEqkmfV8RtDK1hreE-6PBHQxidnmRvTkgsvjFn2UvuEBQEOA6Gl3ehNRHN8SemXxYUIIagab_HjG654tI_oYOOlxpgvTN7zCIK5tHNWK3Hywsq66Lcy3yRJcL4P3mVakCoh5WVYz5UZYTkznSE6i8DSIBURvYu-HisPScBvl6jn9WMpu-2-drE_X9lo7PD4lIUiDxb9lmdVfDI6FpBrxsTP4O7MvAkL_TjFs16aI0qKlBuw.jpg"
+    "title": "В Туру готовятся новые спецрейсы В связи с отсутствием судоходства на реке Нижняя Тунгуска и ограниченными запасами свежих продуктов питания (овощи, фрукты, молоко, яйца) в Туре и",
+    "desc": "В Туру готовятся новые спецрейсы В связи с отсутствием судоходства на реке Нижняя Тунгуска и ограниченными запасами свежих продуктов питания (овощи, фрукты, молоко, яйца) в Туре и поселках Илимпии, постановлением администрации Эвенкии на территории этих населенных пунктов введен режим функционирования «Повышенная готовность». При этом в местных магазинах в наличии основные товары длительного хранения: овощные, рыбные",
+    "tags": "эвенки эвенкийский язык новости",
+    "link": "https://t.me/evenkya_life/12617",
+    "image": "https://cdn4.telesco.pe/file/QIBMbfHQgFrrmVzzduYUcDtXr3A6BjFNFI3zaB0Cua9zGBkzba9sl0fqQWevLWASRGL8gPkMJXzewWP7FCrk3qhWpZ-DCFLDilpVBHT06_9wOSrr5nSrBb5bmPCJz3oXhI9rY3C-JG9GkFRVP7bwNcOTNtwSVRkaN9gdk7DMRHBhJrihsx-0_rESNJtw3pm8cqghHCnYVHO-_wUprhasqcCI8C_QOALbjtDpsim8c2RPsx5uF9_AJc4rOxny5HPBet9h90BJbxV2n7vjkzyidD2yyzpEvgOlqkxrPw9TrWC2xyJdQ6vJtRo6hIR66IpwPtg05FhqobqfCWFI80kG7A.jpg"
   },
   {
     "region": "Якутия",
@@ -10706,6 +10867,17 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ilken.ru/2026/10/20/tradiczionnye-znaniya-i-lokalnye-prodovolstvennye-sistemy-proektnyj-ofis-predstavil-predlozheniya-po-ustojchivomu-razvitiyu-territorij-kmn/"
+  },
+  {
+    "region": "Красноярский край",
+    "date": "2026-10-06",
+    "source": "Эвенкийская жизнь · Telegram",
+    "title": "Яркой финальной точкой медиафорума «Енисей» станет «Медианочь» 9 октября медиафорум «Енисей» завершится ярким событием – в 20.00 в Красноярске начнется «Медианочь». Гостей ждет бол",
+    "desc": "Яркой финальной точкой медиафорума «Енисей» станет «Медианочь» 9 октября медиафорум «Енисей» завершится ярким событием – в 20.00 в Красноярске начнется «Медианочь». Гостей ждет большая медиатусовка с яркими перформансами, интерактивными площадками, фотозонами и встречами с журналистами, которых в этот вечер можно будет увидеть совсем с другой стороны – вне привычной рабочей атмосферы. Свою творческую площадку подгото",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/evenkya_life/12621",
+    "image": "https://cdn4.telesco.pe/file/cNaCIwUb0ZVPCzrAi--bhW_W5ANDrHry-rfTE-q2mJiX__BBOq10BH-o_Y7-5nStpsBj5jdrKK68AvtHBJes_b8jd8gxL38zc4FtAWcnEqkmfV8RtDK1hreE-6PBHQxidnmRvTkgsvjFn2UvuEBQEOA6Gl3ehNRHN8SemXxYUIIagab_HjG654tI_oYOOlxpgvTN7zCIK5tHNWK3Hywsq66Lcy3yRJcL4P3mVakCoh5WVYz5UZYTkznSE6i8DSIBURvYu-HisPScBvl6jn9WMpu-2-drE_X9lo7PD4lIUiDxb9lmdVfDI6FpBrxsTP4O7MvAkL_TjFs16aI0qKlBuw.jpg"
   },
   {
     "region": "Якутия",
