@@ -1,6 +1,37 @@
 window.newsStories=[
   {
     "region": "Общие новости",
+    "date": "2026-12-31",
+    "source": "amurmedia.ru",
+    "title": "12 эпох Деда Мороза - наши дни: ИИ, андроиды и новая технологическая эра",
+    "desc": "Масштабная трансформация мира к середине 2020-х: развитие ИИ, робототехники и умных городов. Как технологии меняют общество и почему в эпоху искусственного интеллекта новогодние традиции и вера в чудо остаются неизменными.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2705999"
+  },
+  {
+    "region": "Амурская область",
+    "date": "2026-12-31",
+    "source": "ampravda.ru",
+    "title": "Более 150 мероприятий, посвящённых Году единства народов в России, проведено в Приамурье в 2026 году",
+    "desc": "На территории Амурской области живут представители 112 национальностей, в том числе коренные малочисленные народы Севера. И с их участием в 2026 году, который был объявлен Годом единства народов России, в Приамурье прошло более 156 тематических мероприятий. Об этом сообщили в правительстве региона.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ampravda.ru/2026/12/31/bolee-150-meropriiatii-posviashhennyx-godu-edinstva-narodov-v-rossii-provedeno-v-priamure-v-2026-godu"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-12-31",
+    "source": "Новости Нерюнгри · Telegram",
+    "title": "Александр Кошуков: «Мы прошли непростой год достойно — впереди время новых возможностей» Народный депутат Государственного Собрания (Ил Тумэн) Республики Саха (Якутия) Александр Ан",
+    "desc": "Александр Кошуков: «Мы прошли непростой год достойно — впереди время новых возможностей» Народный депутат Государственного Собрания (Ил Тумэн) Республики Саха (Якутия) Александр Андреевич Кошуков обратился к жителям Нерюнгринского района с поздравлением с Новым годом и Рождеством Христовым. *** Уважаемые жители Нерюнгринского района — всех наших родных поселений: Нерюнгри, Чульмана, Беркакита, Серебряного Бора, Иенгр",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/novosti_neryungri/28441",
+    "image": "https://cdn4.telesco.pe/file/b_NUn7aICzOlZaxHUJFi1kG_C3e5ilgyx7RV_YCC5WJmOU6abZOCiB9FCDrD9Q1SAlKwjb6Lhxb1QWOnHwcH2jEW1Yni6JnWE2TGQ2ANfJ_idj2P_JXLUalf69SPOTytYdT1FKzqIXbvANiNsmdnHXvk2dyEkFUGhqpOVZEzpbVg3UR3b3aNxvpKGykLeRa9ju7CEHANfL9hl7fVdJ3JhYiHbB6NdDSCZfzOQ1Iu6Ocl8ZmL-EsouXnf7zx4n2GnbkZb-kjhzHkx-mn_z5H2GeVS5gnmZkf73qGXDg6IKbDfpA8SPc50hhqw4bMWgoLTX7GHYkPVTh71a0fSOX478A.jpg"
+  },
+  {
+    "region": "Общие новости",
     "date": "2026-12-30",
     "source": "Эвенкийская жизнь · Telegram",
     "title": "ВАЖНО ЗНАТЬ ЖИТЕЛЯМ ТУРЫ Дорогие земляки! Новогодние и рождественские праздники — время отдыха, но важные службы продолжают работать, чтобы обеспечить вашу безопасность и комфорт",
@@ -9,16 +40,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13904",
     "image": "https://cdn4.telesco.pe/file/fT16Qeqf3WNog022_bEXCpiz73zgNizw9siahoHRgoupLJ3UgJpiGXiWTeXor_3ab9MikQtGDdqhHpbjusyCOqdpQWS5veSKk1jDpfjzGFysRBZLi7BIi2af_BVgRBqS-hm4HN-TcWWAB8nBfcGGCkVAN1PU8ti-b6y-6xBQHjy3bFbO1QnV9w4xjcmc6XUct6YNFMWyj5fdjCvUiH1Wad2JjmpSJ9pIYlcihsczZuSPo3tPc6R_fMNJ8yZeQGLMqkvZ92GQbtENRJOop73bYlD7A6erjLbHpPhrWx1iX--6Tr5vHwsnGm7dz_L81GJ4EqBWsbT4xlZoHpDC1PvWtw.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-12-30",
-    "source": "amurmedia.ru",
-    "title": "Еще две ледовые переправы открыли в Хабаровском крае",
-    "desc": "Еще две ледовые переправы начали работу в Хабаровском крае. Одна из них расположена в Охотском муниципальном округе на реке Охота, вторая — в районе имени Полины Осипенко через реку Амгунь вблизи села Удинск. Об этом сообщили в Главном управлении МЧС России по Хабаровскому краю.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2728028"
   },
   {
     "region": "Общие новости",
@@ -92,6 +113,38 @@ window.newsStories=[
     "link": "https://gorodnabire.ru/index.php/component/content/article/63003-v-eao-sozdayut-novuyu-geografiyu-puteshestvij-i-otkryvayut-zabytoe-nasledie?catid=13"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-12-30",
+    "source": "网易新闻客户端",
+    "title": "鄂伦春族人冬天到杭州游玩，“真的冻哭了，零下三十度我们都不怕” - 网易新闻客户端",
+    "desc": "鄂伦春族人冬天到杭州游玩，“真的冻哭了，零下三十度我们都不怕” 网易新闻客户端",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YcWxhZl92Zi1zOGN6VVZUY3ktbThVWkFOZnlZbEs5NG9IWFVLNE93UWl4OUxBaFFSVTItV0NMaU11X0pTQmhBdDYzU0VueWRVeUpR?oc=5",
+    "overviewRu": "Зимой орокенцы посетили Ханчжоу. \"Было так холодно, что мы плакали. Нам не страшны минус 30 градусов по Цельсию\". Клиент новостей NetEase"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-30",
+    "source": "RUTUBE",
+    "title": "Счастливые эвенки на краю земли - RUTUBE",
+    "desc": "Счастливые эвенки на краю земли RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WY2dFdnpsMDB3M2w2djdBcS00d24wWG9NcW03bjljRFByVXZIVndZaE5zT0ZnelZSdGh2V25GNnIyeXByd0VuQkZ4dk02MHU5U3d2UzhxX1Y4LVh2UVE?oc=5"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-30",
+    "source": "CCTV节目官网",
+    "title": "《读书》 20261230 《鄂温克的驼鹿》/《喜鹊窝》/《夏天的故事》 绘本里的童年 1 - CCTV节目官网",
+    "desc": "《读书》 20261230 《鄂温克的驼鹿》/《喜鹊窝》/《夏天的故事》 绘本里的童年 1 CCTV节目官网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GQWVKZVZRWTEtZG1Uc2xZX1JaOFMxdnNmcnpPN0dCMzYtRmlvamFBOVpoZE5uYXB4VmV6RHE4d1p4cTI0M2hXSnNfd0QxYzNZWTRHeHA2YTdwaDc0Sjc2VmRxYXRQbVAwbHNMdkhwR0hJU0gtR1E?oc=5",
+    "overviewRu": "«Чтение» 20261230 «Лось Эвенки» / «Сорочье гнездо» / «Летняя история» Детство в книжках с картинками 1 Официальный сайт программы видеонаблюдения"
+  },
+  {
     "region": "Якутия",
     "date": "2026-12-29",
     "source": "14.ru",
@@ -163,17 +216,6 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVl6UWxQSE9oWVNhVEc2NC11TGlVRzE5X25qaXVhSzl1eEJ3elozNGJuTFhhQ3FaUmhtV1FoRG1fQVFfSzFtdEZkLVF5REJzcm1sOWxpNWRfRVJKbkh5eHMtLWxHNWk3UTRHcUxxQjdNRmpuNnQyNzVVbUxuc1RWT2poSS1DdmtneHJadGdLWlVoaWRuSW9sSGxQSkRUMEIxZEdMaE1YMGJLdFI2Q2Y3aElpQlA?oc=5"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-28",
-    "source": "新华网",
-    "title": "第十三届鄂伦春冰雪“伊萨仁”启幕 - 新华网",
-    "desc": "第十三届鄂伦春冰雪“伊萨仁”启幕 新华网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcnBSc2VuQ2Q3SWVQSE1JaGR0TGM4aDBhWGVGWDhWOE8wd3BMcDVtMy1IeDA4YmFKQlJxWnpfQlJRek42VXVraFhOaTJ3dHAwS2JVTTZGdENnYUdmNmFXc0UtMFIyeUd0dFRqRm9SczFnM2Q3LW10eW1QMGZ1cE5GVWtVZw?oc=5",
-    "overviewRu": "13-й Орокенский ледово-снежный «Исарен» стартует Синьхуанет"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-12-28",
     "source": "ethnoinfo.ru",
@@ -184,6 +226,17 @@ window.newsStories=[
     "link": "https://ethnoinfo.ru/prodat-sebe-zhe-kak-regiony-upakovyvayut-tradiczii-v-turprodukt"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-12-28",
+    "source": "QQ News",
+    "title": "这个冬天来内蒙古，不只有呼伦贝尔，鄂伦春这个冰雪盛会超好逛！ - QQ News",
+    "desc": "这个冬天来内蒙古，不只有呼伦贝尔，鄂伦春这个冰雪盛会超好逛！ QQ News",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWdGtOdFVucDRRNTdVdjJrR19RYzRRemxSSFdQODQxNm11TUJFX09qMDNyNE93SXNGaWF2TlJvN21ZTjhaVGg4V3I5Zm5IV1lFeFQweGJB?oc=5",
+    "overviewRu": "Если вы приедете во Внутреннюю Монголию этой зимой, Хулунбуир — не единственное место, которое стоит посетить. Орокен, фестиваль льда и снега, — отличное место для посещения! Новости QQ"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-12-27",
     "source": "Порт Амур",
@@ -192,16 +245,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14VnFIeXU1cldscDNOSHBkMGMwemMxemZLVjhKbHlYRkJfT0Myd0dtaW4zcGRFQU5ucDJrWGNHSEtjNUg5eEREb1hTMzFzLUhTY3ZkdTFRRHU3aXJUcWpfWmxoTnNaalU1QUlFNWVnSzZlUFpXaEEwVXI4U3I?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-27",
-    "source": "RUTUBE",
-    "title": "Эвенки, эпизод 2: У каждого юного эвенка есть мечта CGTN - RUTUBE",
-    "desc": "Эвенки, эпизод 2: У каждого юного эвенка есть мечта CGTN RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4QUpRLUE5SWxYeWxyRkFfc0pTLVVWX21wOEwzQi1lVTFNMGw3bkJ1ZWpHS21zQ3d3LXBwcVROR2RuaDQ3WUdoTHI5QmQ3STgybWFoWDRhZ1FNdjNBLXR5S3RDeXFQMThD?oc=5"
   },
   {
     "region": "Якутия",
@@ -315,17 +358,6 @@ window.newsStories=[
     "link": "https://www.chita.ru/text/incidents/2026/12/25/76856640"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-24",
-    "source": "QQ News",
-    "title": "俞敏洪到访伊春，受鄂伦春舞欢迎，忍不住随众人共舞 - QQ News",
-    "desc": "俞敏洪到访伊春，受鄂伦春舞欢迎，忍不住随众人共舞 QQ News",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvOEVEWkZXRWtqM29kMmFNZ0xvdWhqaGNma05xby1iRTlpTkdOcWNvLWt6ZlJNLUh3RDlIZGJ0b20xY0FWM3g0a2x6cElKSDJZYVNFUWtn?oc=5",
-    "overviewRu": "Ю Минхун посетил Ичунь и был встречен танцем Орокен. Он не мог не потанцевать со всеми QQ News"
-  },
-  {
     "region": "Хабаровский край",
     "date": "2026-12-23",
     "source": "Хабаровский край сегодня",
@@ -394,16 +426,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzBVcEY5Znd3b0Z6RUFvVEpaUXJMaF9aaVEzZVUtMlZ3OW1WM3FncUpVR1BjQjAwUEJWZk5OQjQtSk5QcFhGbFl3bG50bjNxMldnSjlMaGhqSDc3QVc1d2haemJWMUp6WFBTa21GdFRsVTFVN2tCU2h3OTVydEtNTmxDeld6NUdwQUk0cWsxWFgtNGxVSEhoN0RCa2d4QU1zc0g5MnVGS1h1cTZ3MVJ6R3B3ekVMSnRreVRVWE4zem1fWWtmdHc?oc=5"
-  },
-  {
-    "region": "Амурская область",
-    "date": "2026-12-17",
-    "source": "ampravda.ru",
-    "title": "Газовая компания в Благовещенске стала призером премии «Звезда Дальнего Востока»",
-    "desc": "ООО «Газпром переработка Благовещенск» отметили на федеральном уровне за лидерство в создании высококвалифицированных рабочих мест. Компания стала призером премии «Звезда Дальнего Востока». На ее предприятии — Амурском газоперерабатывающем заводе создано более пяти тысяч мест для квалифицированных специалистов.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ampravda.ru/2026/12/17/gazovaia-kompaniia-v-blagoveshhenske-stala-prizerom-premii-zvezda-dalnego-vostoka"
   },
   {
     "region": "Сахалинская область",
@@ -594,17 +616,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOEZldWVwTVNzT29mal9oTGZ3ajlNOWZDWVMxNzZELURNampQWHdNV1hkTHhGVTRZemdqaEdlbUI3RjBXOVZLSXZDU1lEdUkyeVZTZm5oQzdnay1laTJYVXQ2N0hjQlA1TE5MY0k1bmloTUtSUjdFcFA4aEtVVmg5Y0RsVW44R25LaGJsZnpQLU5xTUtMbVp3?oc=5"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-12-09",
-    "source": "CCTV节目官网",
-    "title": "[民歌中国]鄂伦春族民歌《鄂伦春小唱》 演唱：葛仁娜 - CCTV节目官网",
-    "desc": "[民歌中国]鄂伦春族民歌《鄂伦春小唱》 演唱：葛仁娜 CCTV节目官网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOS1U0bWRiRTg5b1hWeWw5NzRpVFJkN3E5S3Y3eFpIMS1VYUZRdW1JN3hGdnd3YlcwQ2pNRHUzeldSTDV5RlhveHZwRFZHQXA1bk82bF9FQ1ZIMlk3Q0hsUVJfUlJEbXNxQXh5VkhFTk1oUlFWSlE?oc=5",
-    "overviewRu": "[Народная песня Китая] Орокенская народная песня «Oroqen Little Sing» Исполнитель: Гэ Ренна Официальный сайт программы CCTV"
   },
   {
     "region": "Бурятия",
@@ -1188,17 +1199,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://gtrksakha.ru/news/2026/11/08/v-olenevodcheskih-hozyajstvah-yakutii-idet-osennyaya-koralizaciya"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-11-06",
-    "source": "Новости Нерюнгри · Telegram",
-    "title": "От кочевых троп до промышленного гиганта: Нерюнгринскому району – ровно 100 лет! 6 ноября 2026 года отмечается 51-я годовщина со дня рождения города Нерюнгри. А менее, чем через дв",
-    "desc": "От кочевых троп до промышленного гиганта: Нерюнгринскому району – ровно 100 лет! 6 ноября 2026 года отмечается 51-я годовщина со дня рождения города Нерюнгри. А менее, чем через два месяца - 29 декабря 2026 года - отметит столетие со дня своего рождения весь Нерюнгринский (в момент возникновения – Тимптонский) район! Основатель исторического музея «Мир времени», краевед Александр Андреевич Кошуков, в рамках работы ор",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/novosti_neryungri/28281",
-    "image": "https://cdn4.telesco.pe/file/PNCyzdZ1auVrpJWBwRh6jtqfNo2DTQTLvETDwNTbItrOeEFyzejESgoDm7b6WtlavVd45kNaxLWLKlGLYxGmaRfKlNemiFgkL944-i_0neUHef2xhKlUxAxj_HrUYcJ4i4TQnpQSj6P2R6NEYMfvSdy8dFpBjp-IIKdOAzwvhhIoQnue3hR2BQ4Dtm9w4yKZKe_IsSryxkl5J2WMfnx_oUspgl6XwDDNx8vX1YVCiK_Zgha3aVZdGEOMYbB5-vHw6_MZb0AZ15Qz6GHQCJZq1NmAyGx9x6dybg-Ja3vcG6F4y6SiVJa3TFeCIYq3-taSU4qkV1f6QA46YGHmWlh3ZQ.jpg"
   },
   {
     "region": "Якутия",
@@ -1936,6 +1936,37 @@ window.newsStories=[
     "link": "https://www.press-line.ru/news/2026/06/v-krasnoyarskom-krae-otprazdnovali-evenkijskij-novyj-god"
   },
   {
+    "region": "Общие новости",
+    "date": "2026-12-31",
+    "source": "amurmedia.ru",
+    "title": "Билет в юность без пересадок: 8 вопросов про советский Новый год — пройдут только \"свои\"",
+    "desc": "Пройдите ностальгический тест от ИА AmurMedia из 8 вопросов о новогодних традициях: ватные игрушки, «Ирония судьбы» и оливье. Вспомните детали праздника!",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2718281"
+  },
+  {
+    "region": "Амурская область",
+    "date": "2026-12-17",
+    "source": "ampravda.ru",
+    "title": "Газовая компания в Благовещенске стала призером премии «Звезда Дальнего Востока»",
+    "desc": "ООО «Газпром переработка Благовещенск» отметили на федеральном уровне за лидерство в создании высококвалифицированных рабочих мест. Компания стала призером премии «Звезда Дальнего Востока». На ее предприятии — Амурском газоперерабатывающем заводе создано более пяти тысяч мест для квалифицированных специалистов.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ampravda.ru/2026/12/17/gazovaia-kompaniia-v-blagoveshhenske-stala-prizerom-premii-zvezda-dalnego-vostoka"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-11-06",
+    "source": "Новости Нерюнгри · Telegram",
+    "title": "От кочевых троп до промышленного гиганта: Нерюнгринскому району – ровно 100 лет! 6 ноября 2026 года отмечается 51-я годовщина со дня рождения города Нерюнгри. А менее, чем через дв",
+    "desc": "От кочевых троп до промышленного гиганта: Нерюнгринскому району – ровно 100 лет! 6 ноября 2026 года отмечается 51-я годовщина со дня рождения города Нерюнгри. А менее, чем через два месяца - 29 декабря 2026 года - отметит столетие со дня своего рождения весь Нерюнгринский (в момент возникновения – Тимптонский) район! Основатель исторического музея «Мир времени», краевед Александр Андреевич Кошуков, в рамках работы ор",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/novosti_neryungri/28281",
+    "image": "https://cdn4.telesco.pe/file/PNCyzdZ1auVrpJWBwRh6jtqfNo2DTQTLvETDwNTbItrOeEFyzejESgoDm7b6WtlavVd45kNaxLWLKlGLYxGmaRfKlNemiFgkL944-i_0neUHef2xhKlUxAxj_HrUYcJ4i4TQnpQSj6P2R6NEYMfvSdy8dFpBjp-IIKdOAzwvhhIoQnue3hR2BQ4Dtm9w4yKZKe_IsSryxkl5J2WMfnx_oUspgl6XwDDNx8vX1YVCiK_Zgha3aVZdGEOMYbB5-vHw6_MZb0AZ15Qz6GHQCJZq1NmAyGx9x6dybg-Ja3vcG6F4y6SiVJa3TFeCIYq3-taSU4qkV1f6QA46YGHmWlh3ZQ.jpg"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-29",
     "source": "Эвенкийская жизнь · Telegram",
@@ -1945,16 +1976,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13886",
     "image": "https://cdn4.telesco.pe/file/u_v1LrzOqYTlnQx9DluvViG1eA7HAGvXbQmD2NgpqpFBGdDBWTvEBliVHH7kilAraXf9yeK0-__krh0GeCJavvznFBFV8WsGJKPkLO4ryqFYFrKdBiM5Ckl8er-tqJHlpqpqtLBdseZGY56X1j1jcGSEjqMkfgBeYKo_M6vDAp7lJndx1iBjqThL-EtRKs2BjpcFFeglKulF0hSherRyQKufvCZ6m6O5BWgvuA0sZMyaXX8kA4PD_HVNCxkC7BGQwoCDSqT2oVamDzZC59RMo2BVWGURc1gWeBnSBrxnlgjD3UY7NlGX9rZaV-YyY6AR9-w8uZmeFrTL081EWYJK3A.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-29",
-    "source": "amurmedia.ru",
-    "title": "Итоги дня: былинный театр, шальные деньги, охотская рыба и новогодний транспорт",
-    "desc": "Самые читаемые новости нашего информагентства за 29 декабря",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2727226"
   },
   {
     "region": "Еврейская автономная область",
@@ -1998,14 +2019,46 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBlVmRPNGlGaFI0aC1JNWhfcjM4WHA0djdNU3JCYW5Bd3BldmVMS0ZXemVkU2hzVWgxX3BhaDV3?oc=5"
   },
   {
-    "region": "Красноярский край",
-    "date": "2026-12-17",
+    "region": "Общие новости",
+    "date": "2026-12-30",
     "source": "Таймырский телеграф",
-    "title": "Правительство края упростило получение выплат для оленеводов и охотников Эвенкии - Таймырский телеграф",
-    "desc": "Правительство края упростило получение выплат для оленеводов и охотников Эвенкии Таймырский телеграф",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONkw5QUxxSVdwQjZXTFVHS19yTGRYQmxubXNDVEZkMV9pblRrZkF1Q2YzNG1KRVlaVEVDUXV6R2pSZEdRVnUyRUJaQkZibTh6UXdZVXNIMThOU1Y0dnk1am5fQmZfLW8wVzZaMnZpYk5ZMXdEcE9fU0NTN0xOSGpvZklETEk4c0stbC03Y29RNWkzX0dhd1Zva25Dd042ZXMxN0Q1OTlpVzVuRlltOFVlRzhJbw?oc=5"
+    "title": "Эвенки: таёжные охотники с озера Хантайского - Таймырский телеграф",
+    "desc": "Эвенки: таёжные охотники с озера Хантайского Таймырский телеграф",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2cG1SdkdwYlpVdDUzR1liVHBuWGc3WGZGdXgxMTRRM2t1M0dSRDNwb1BlVEdCSDktZUZTb1FEX3NSSThBTVZlMF8wc1hzbjRYUGVValN5dGd4S2hPN2lHVGFqblFWTUZITjNSVHpTd0ZQSTZmVFplcl81MA?oc=5"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-30",
+    "source": "内蒙古新闻网",
+    "title": "第十三届鄂伦春冰雪“伊萨仁”燃情启幕 - 内蒙古新闻网",
+    "desc": "第十三届鄂伦春冰雪“伊萨仁”燃情启幕 内蒙古新闻网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11ZjRna1BPRHhSSHpiQ1g5X3ZIY1c4blM5RzdSbE1QNXVhR3VZUlBuNEtQVDNSRGZhZG1xMEQtaGJ6YVl6by1xREQyeXVRWG8tTldPM0VMMS0yZzFkOE1neEtYY2tHTkU1aWhjeEFpSQ?oc=5",
+    "overviewRu": "13-й турнир по льду и снегу Орокен «Исарен» стартует с волнением Сеть новостей Внутренней Монголии"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-27",
+    "source": "RUTUBE",
+    "title": "Эвенки, эпизод 2: У каждого юного эвенка есть мечта CGTN - RUTUBE",
+    "desc": "Эвенки, эпизод 2: У каждого юного эвенка есть мечта CGTN RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4QUpRLUE5SWxYeWxyRkFfc0pTLVVWX21wOEwzQi1lVTFNMGw3bkJ1ZWpHS21zQ3d3LXBwcVROR2RuaDQ3WUdoTHI5QmQ3STgybWFoWDRhZ1FNdjNBLXR5S3RDeXFQMThD?oc=5"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-09",
+    "source": "CCTV节目官网",
+    "title": "[民歌中国]鄂伦春族民歌《鄂伦春小唱》 演唱：葛仁娜 - CCTV节目官网",
+    "desc": "[民歌中国]鄂伦春族民歌《鄂伦春小唱》 演唱：葛仁娜 CCTV节目官网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOS1U0bWRiRTg5b1hWeWw5NzRpVFJkN3E5S3Y3eFpIMS1VYUZRdW1JN3hGdnd3YlcwQ2pNRHUzeldSTDV5RlhveHZwRFZHQXA1bk82bF9FQ1ZIMlk3Q0hsUVJfUlJEbXNxQXh5VkhFTk1oUlFWSlE?oc=5",
+    "overviewRu": "[Народная песня Китая] Орокенская народная песня «Oroqen Little Sing» Исполнитель: Гэ Ренна Официальный сайт программы CCTV"
   },
   {
     "region": "Якутия",
@@ -2069,17 +2122,6 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGlDYkhjTGkwMkdTZ3V5U1V6NVJyRWRSakg3aFBPYTZYaDdDUGRIOTk4N1BRU012SnhsRG1pdmttZWZFODNaV2xYUjVwQ28xdEpqal9QZkxnbXJadnZ2R3N2cm1IaUNzQzBnUkVPQllnbnpXUEVxZ2toanBaUS1XZUN6ai04S1lHeU9LSlREcWd0T0tmYnZ0Q21B?oc=5"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-28",
-    "source": "内蒙古新闻网",
-    "title": "来鄂伦春共赴一场冰雪之约 - 内蒙古新闻网",
-    "desc": "来鄂伦春共赴一场冰雪之约 内蒙古新闻网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lZ24tVkVEdTVKMGhoZlBJeTdPWmllTzJFcUxkTjJ5a2Zna1pBLWI5T1VyT2p6YnV2RTcwaHJSekhRTG4zZ3dRWWlnRTRrdW9hbkVBay1MM2doRmpMZE41QV9BWE10SU9XQndqdUNYZw?oc=5",
-    "overviewRu": "Приезжайте в Орокен на снежное свидание Внутренняя Монголия News Network"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-12-24",
     "source": "ethnoinfo.ru",
@@ -2090,6 +2132,17 @@ window.newsStories=[
     "link": "https://ethnoinfo.ru/stal-kotoraya-risuet-zlatoustovskaya-gravyura"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-12-24",
+    "source": "QQ News",
+    "title": "俞敏洪到访伊春，受鄂伦春舞欢迎，忍不住随众人共舞 - QQ News",
+    "desc": "俞敏洪到访伊春，受鄂伦春舞欢迎，忍不住随众人共舞 QQ News",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvOEVEWkZXRWtqM29kMmFNZ0xvdWhqaGNma05xby1iRTlpTkdOcWNvLWt6ZlJNLUh3RDlIZGJ0b20xY0FWM3g0a2x6cElKSDJZYVNFUWtn?oc=5",
+    "overviewRu": "Ю Минхун посетил Ичунь и был встречен танцем Орокен. Он не мог не потанцевать со всеми QQ News"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-11-13",
     "source": "Порт Амур",
@@ -2098,16 +2151,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTS1ZSzhmanhxMVNxb3Q4cTE1UlcwbGVjUFZuZnpvSGxtNG5WdmN6VngwdnAybDlIaFhwY254UUpsY2c0U01rU0FWZFc2MUF6cTBNdmlmV2d5ZmZqcS1yaTVWck5DdHdmUWc4STk5eUxSdmJrYTMwa0c0LXVySExsblQxX0N2dHNDZ0ZRWmVOcTBSMXdqMEFmaWJkOWRZbDRoUEtGaUhGc3lVZw?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-24",
-    "source": "RUTUBE",
-    "title": "VLOG ЭВЕНКИЙСКИЙ НАРОДНЫЙ ПРАЗДНИК «ЭДЭРИЛ БАКАЛДЫН» | День оленевода | 2025 🦌 - RUTUBE",
-    "desc": "VLOG ЭВЕНКИЙСКИЙ НАРОДНЫЙ ПРАЗДНИК «ЭДЭРИЛ БАКАЛДЫН» | День оленевода | 2025 🦌 RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53RDdreXlOcm5LQXZjdy1fRWNWcFFzTUx2Vm0tYlhfMWFmZlpnZ1R1Z1dScWtXN3JHM1lPbndVa04wZ3JCTFFQOEZ5UjNEVktraFJFSTJGMVdHR0FNLTNXZjVzRjRLcXlW?oc=5"
   },
   {
     "region": "Якутия",
@@ -2221,17 +2264,6 @@ window.newsStories=[
     "link": "https://www.chita.ru/text/world/2026/12/07/76814335"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-17",
-    "source": "QQ News",
-    "title": "冰雪鄂伦春·青春志愿行——2026年寒假志愿服务岗位等你来 - QQ News",
-    "desc": "冰雪鄂伦春·青春志愿行——2026年寒假志愿服务岗位等你来 QQ News",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQQ1ZYMzNJSE5HbVFrZ1lSWTVhWTYwR2o5QmNCRm53TU1fWkVfRTF3aTFDRmJrcm92NnpmZEJXekxXejNxN213WWhMMTBabmFiMWpNMkpn?oc=5",
-    "overviewRu": "Молодежный волонтёрский тур «Ледяной и снег» Орокен · Волонтерская служба на зимних каникулах 2026 года ждет вас QQ News"
-  },
-  {
     "region": "Хабаровский край",
     "date": "2026-11-03",
     "source": "Хабаровский край сегодня",
@@ -2290,16 +2322,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PS3p5TFgzX1hBTjY3emZHMUpseTh2M19qSHlvcXRLVlYwV0lNM0lMSEZNckRVRTlybU4xSDF2UG90U2RnTkE0QXBDRQ?oc=5"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-12-08",
-    "source": "ampravda.ru",
-    "title": "Мост через Амур свяжет Китай с Арктикой: Василий Орлов обсудил проект Джалинда — Мохэ с главой Минтранса РФ",
-    "desc": "Будущий 700-метровый мост через реку Амур у поселка Джалинда в Сковородинском округе станет частью большого международного маршрута. Его включат в новый транспортный коридор Мохэ — Найба — Магадан, который пройдет через Приамурье и Якутию и соединит северо-восток Китая с портом Магадан и арктическим побережьем. Накануне этот грандиозный проект обсудили в Москве на совещании под председательством министра транспорта Р",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ampravda.ru/2026/12/08/most-cerez-amur-sviazet-kitai-s-arktikoi-vasilii-orlov-obsudil-proekt-dzalinda-moxe-s-glavoi-mintransa-rf"
   },
   {
     "region": "Сахалинская область",
@@ -2755,17 +2777,6 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/11/04/bolee-300-ploshadok-i-tysyachi-uchastnikov-v-yakutii-v-den-narodnogo-edinstva-sostoyalsya-etnograficheskij-diktant"
   },
   {
-    "region": "Якутия",
-    "date": "2026-10-13",
-    "source": "Новости Нерюнгри · Telegram",
-    "title": "Закон не писан? Почему золотодобытчики в Иенгре игнорируют Налоговый кодекс РФ Народный депутат Якутии Государственного Собрания (Ил Тумэн) Александр Кошуков поднимает злободневный",
-    "desc": "Закон не писан? Почему золотодобытчики в Иенгре игнорируют Налоговый кодекс РФ Народный депутат Якутии Государственного Собрания (Ил Тумэн) Александр Кошуков поднимает злободневный вопрос, который касается не только бюджетной справедливости, но и всего будущего существования уникального эвенкийского наслега. На территории Иенгры — единственного места компактного проживания эвенков в Южной Якутии — ведётся масштабная",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/novosti_neryungri/28187",
-    "image": "https://cdn4.telesco.pe/file/oU9MkyfLZrRR9OCGqLZDeZUV9McYU5jb5PXqpefr_UNOnfpr3cnZc1nKjjffhn4NvRLSIY0nKoQAayMFEMmXOuenkt77PN-gjsliMx-t3UiP3uCH08dZTxYP9d_iD0Q1s80p1VjuCv4w82M2BcckaLH7VEY0DRYhV23Qs7xvb2D7k4hHVyKHnhB_OmSOYp-t-n24tyAGGPnK6yH0Q_toTQQiklZUPGrqM7fGK9C6xb3I6VS1GKyT348ylB-srKHG4PJvnSIdyFjopje9HRqTdxYEEYh3g4gj2a6Q6xKbL7hXIdcoB38lhiTRueKUDPoXWfIcn5xFTkeB2g1h2Lt8BQ.jpg"
-  },
-  {
     "region": "Хабаровский край",
     "date": "2026-10-30",
     "source": "Флагман-ньюс",
@@ -2991,6 +3002,37 @@ window.newsStories=[
     "link": "https://sakh.online/news/18/2026-08-27/na-poberezhie-zaliva-chayvo-proshyol-prazdnik-olenevodov-kurey-2026-524421"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-12-30",
+    "source": "amurmedia.ru",
+    "title": "Еще две ледовые переправы открыли в Хабаровском крае",
+    "desc": "Еще две ледовые переправы начали работу в Хабаровском крае. Одна из них расположена в Охотском муниципальном округе на реке Охота, вторая — в районе имени Полины Осипенко через реку Амгунь вблизи села Удинск. Об этом сообщили в Главном управлении МЧС России по Хабаровскому краю.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2728028"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-12-08",
+    "source": "ampravda.ru",
+    "title": "Мост через Амур свяжет Китай с Арктикой: Василий Орлов обсудил проект Джалинда — Мохэ с главой Минтранса РФ",
+    "desc": "Будущий 700-метровый мост через реку Амур у поселка Джалинда в Сковородинском округе станет частью большого международного маршрута. Его включат в новый транспортный коридор Мохэ — Найба — Магадан, который пройдет через Приамурье и Якутию и соединит северо-восток Китая с портом Магадан и арктическим побережьем. Накануне этот грандиозный проект обсудили в Москве на совещании под председательством министра транспорта Р",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ampravda.ru/2026/12/08/most-cerez-amur-sviazet-kitai-s-arktikoi-vasilii-orlov-obsudil-proekt-dzalinda-moxe-s-glavoi-mintransa-rf"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-10-13",
+    "source": "Новости Нерюнгри · Telegram",
+    "title": "Закон не писан? Почему золотодобытчики в Иенгре игнорируют Налоговый кодекс РФ Народный депутат Якутии Государственного Собрания (Ил Тумэн) Александр Кошуков поднимает злободневный",
+    "desc": "Закон не писан? Почему золотодобытчики в Иенгре игнорируют Налоговый кодекс РФ Народный депутат Якутии Государственного Собрания (Ил Тумэн) Александр Кошуков поднимает злободневный вопрос, который касается не только бюджетной справедливости, но и всего будущего существования уникального эвенкийского наслега. На территории Иенгры — единственного места компактного проживания эвенков в Южной Якутии — ведётся масштабная",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/novosti_neryungri/28187",
+    "image": "https://cdn4.telesco.pe/file/oU9MkyfLZrRR9OCGqLZDeZUV9McYU5jb5PXqpefr_UNOnfpr3cnZc1nKjjffhn4NvRLSIY0nKoQAayMFEMmXOuenkt77PN-gjsliMx-t3UiP3uCH08dZTxYP9d_iD0Q1s80p1VjuCv4w82M2BcckaLH7VEY0DRYhV23Qs7xvb2D7k4hHVyKHnhB_OmSOYp-t-n24tyAGGPnK6yH0Q_toTQQiklZUPGrqM7fGK9C6xb3I6VS1GKyT348ylB-srKHG4PJvnSIdyFjopje9HRqTdxYEEYh3g4gj2a6Q6xKbL7hXIdcoB38lhiTRueKUDPoXWfIcn5xFTkeB2g1h2Lt8BQ.jpg"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-29",
     "source": "Эвенкийская жизнь · Telegram",
@@ -3000,16 +3042,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://t.me/evenkya_life/13879",
     "image": "https://cdn4.telesco.pe/file/u_v1LrzOqYTlnQx9DluvViG1eA7HAGvXbQmD2NgpqpFBGdDBWTvEBliVHH7kilAraXf9yeK0-__krh0GeCJavvznFBFV8WsGJKPkLO4ryqFYFrKdBiM5Ckl8er-tqJHlpqpqtLBdseZGY56X1j1jcGSEjqMkfgBeYKo_M6vDAp7lJndx1iBjqThL-EtRKs2BjpcFFeglKulF0hSherRyQKufvCZ6m6O5BWgvuA0sZMyaXX8kA4PD_HVNCxkC7BGQwoCDSqT2oVamDzZC59RMo2BVWGURc1gWeBnSBrxnlgjD3UY7NlGX9rZaV-YyY6AR9-w8uZmeFrTL081EWYJK3A.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-12-29",
-    "source": "amurmedia.ru",
-    "title": "365 тонн охотской рыбы отправили из Хабаровского края в два региона России",
-    "desc": "Груз железнодорожным транспортом направили в Калужскую и Нижегородскую области",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2726626"
   },
   {
     "region": "Еврейская автономная область",
@@ -3053,14 +3085,35 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFB5SVBwMGFvZ2laUlVLOXRrM0wzTmtQR3gzSVNzWnhiclJhMFFBMWU4NDVuQkFLUUNoLVVYOFBR?oc=5"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-02",
+    "region": "Красноярский край",
+    "date": "2026-12-17",
     "source": "Таймырский телеграф",
-    "title": "Из Мексики в арктическую тундру: телеканал RT снял на Таймыре фильм о кочевой жизни оленеводов - Таймырский телеграф",
-    "desc": "Из Мексики в арктическую тундру: телеканал RT снял на Таймыре фильм о кочевой жизни оленеводов Таймырский телеграф",
+    "title": "Правительство края упростило получение выплат для оленеводов и охотников Эвенкии - Таймырский телеграф",
+    "desc": "Правительство края упростило получение выплат для оленеводов и охотников Эвенкии Таймырский телеграф",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjhwdGRKbFBWbVhFcWRrZWptekJNU3dBMHNsUWNkZ1J1RmNLS2VpSEg5NWN4cFluRmViNWRkZmxYc3VqOEo3cy1OdGp6T29PWU5VQVhnNWhqRE55WVcydUtIOThwWlVMOWVZTUhFVi1lbU9kZVhaSVp1Skt0eWYtNVFHM0s3OXF0RDV3VmdyUGRYR2I1SHJoQWREa2cyWWhUNm9qZEZ1cXJ2V19kbWNIR3JMMjNsb08xdGdkZ1p2Y1ExT1RDclAw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONkw5QUxxSVdwQjZXTFVHS19yTGRYQmxubXNDVEZkMV9pblRrZkF1Q2YzNG1KRVlaVEVDUXV6R2pSZEdRVnUyRUJaQkZibTh6UXdZVXNIMThOU1Y0dnk1am5fQmZfLW8wVzZaMnZpYk5ZMXdEcE9fU0NTN0xOSGpvZklETEk4c0stbC03Y29RNWkzX0dhd1Zva25Dd042ZXMxN0Q1OTlpVzVuRlltOFVlRzhJbw?oc=5"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-28",
+    "source": "新华网",
+    "title": "第十三届鄂伦春冰雪“伊萨仁”启幕 - 新华网",
+    "desc": "第十三届鄂伦春冰雪“伊萨仁”启幕 新华网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcnBSc2VuQ2Q3SWVQSE1JaGR0TGM4aDBhWGVGWDhWOE8wd3BMcDVtMy1IeDA4YmFKQlJxWnpfQlJRek42VXVraFhOaTJ3dHAwS2JVTTZGdENnYUdmNmFXc0UtMFIyeUd0dFRqRm9SczFnM2Q3LW10eW1QMGZ1cE5GVWtVZw?oc=5",
+    "overviewRu": "13-й Орокенский ледово-снежный «Исарен» стартует Синьхуанет"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-24",
+    "source": "RUTUBE",
+    "title": "VLOG ЭВЕНКИЙСКИЙ НАРОДНЫЙ ПРАЗДНИК «ЭДЭРИЛ БАКАЛДЫН» | День оленевода | 2025 🦌 - RUTUBE",
+    "desc": "VLOG ЭВЕНКИЙСКИЙ НАРОДНЫЙ ПРАЗДНИК «ЭДЭРИЛ БАКАЛДЫН» | День оленевода | 2025 🦌 RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53RDdreXlOcm5LQXZjdy1fRWNWcFFzTUx2Vm0tYlhfMWFmZlpnZ1R1Z1dScWtXN3JHM1lPbndVa04wZ3JCTFFQOEZ5UjNEVktraFJFSTJGMVdHR0FNLTNXZjVzRjRLcXlW?oc=5"
   },
   {
     "region": "Общие новости",
@@ -3094,17 +3147,6 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVJtMThYaEdQNU9tSUp6eDR4MEo4d2hKSkw2MTVpVkRhYm9VTnY3RWFJYW9zeEdfZUNQZTBwZndGbTc0dmEzdTlmaURTa3dVUGc0aTZGMUdZX3J6TUNqdWpGRHNRcEVYOWM4cXEwSGJCUmJZc2hJcFVOTlFIWkxncVl1N1RkUVVNVmJ4VnFWUTdqRkctM29BaXhmTlQxWk91MzZtWUF1NWFFYmRFbGE5a1Ruamc?oc=5"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-26",
-    "source": "中国新闻网",
-    "title": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 - 中国新闻网",
-    "desc": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 中国新闻网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaOVJTNnNWUTIzZUZGM0VaMHdtMm55Yks3WjBMMkMtZXdoN1FlZWZiaFgyWkgxY3VFTTVkZ2RJQVo1QlM0YzNKQmVldEJIQTlxMEZ1ekFPR05ERXJ5SkdDMlhNQV8tTnRG?oc=5",
-    "overviewRu": "Начинается фестиваль льда и снега Орокен, туристы в стране и за рубежом знакомятся с тысячелетней охотничьей культурой China News Network"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-12-08",
     "source": "ethnoinfo.ru",
@@ -3115,14 +3157,15 @@ window.newsStories=[
     "link": "https://ethnoinfo.ru/ambassador-ketov-zhenshhina-kotoraya-smenila-imya-na-rodovoe-chtoby-narod-chislom-v-tysyachu-ne-ischez-iz-pamyati"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-24",
-    "source": "RUTUBE",
-    "title": "Зачем эвенки делали татуировки на лице? - RUTUBE",
-    "desc": "Зачем эвенки делали татуировки на лице? RUTUBE",
+    "region": "Зарубежные источники",
+    "date": "2026-12-17",
+    "source": "QQ News",
+    "title": "冰雪鄂伦春·青春志愿行——2026年寒假志愿服务岗位等你来 - QQ News",
+    "desc": "冰雪鄂伦春·青春志愿行——2026年寒假志愿服务岗位等你来 QQ News",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3NHVGbUJPSW9LcU9vbVc5X2JnZ2c1dS1mUTdOVGxhdklfM2VKYVVjRTFydEE4TWdCVTNvZDgtZUhqN0VMa1NPcDFjdzMzd21EdmI3OFJTanNTUlVyazNwUFlkUm9oeDBG?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQQ1ZYMzNJSE5HbVFrZ1lSWTVhWTYwR2o5QmNCRm53TU1fWkVfRTF3aTFDRmJrcm92NnpmZEJXekxXejNxN213WWhMMTBabmFiMWpNMkpn?oc=5",
+    "overviewRu": "Молодежный волонтёрский тур «Ледяной и снег» Орокен · Волонтерская служба на зимних каникулах 2026 года ждет вас QQ News"
   },
   {
     "region": "Якутия",
@@ -3236,17 +3279,6 @@ window.newsStories=[
     "link": "https://www.chita.ru/text/animals/2026/11/22/76778492"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-11-02",
-    "source": "QQ News",
-    "title": "Орочонская народная песня сильнее звучит вживую",
-    "desc": "Короткий материал посвящён орочонской народной песне: автор отмечает, что живое исполнение производит особенно сильное впечатление. Публикация знакомит с музыкальной традицией орочонов.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BV0l0eE05TzdORGoyV0R5V2NGWHhySDZLQm5RS3luaTc1ZWhhbDlXSzFuRkZIWVA0SS12SHhiN3JLY2dMUHQyWXhBV3NjVldZelVFbU1B?oc=5",
-    "overviewRu": "Короткий материал посвящён орочонской народной песне: автор отмечает, что живое исполнение производит особенно сильное впечатление. Публикация знакомит с музыкальной традицией орочонов."
-  },
-  {
     "region": "Хабаровский край",
     "date": "2026-10-28",
     "source": "Хабаровский край сегодня",
@@ -3275,16 +3307,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vaFpVeHI3a3lBSGp5SlFkR05mczFBekdlejgwWE1NcTlqWUdiRWtDb2hUaGItdU5oMEVBSWJlaE10SzhsUElwdlJRRDJQc09yVnh0eUlOakw4Zw?oc=5"
-  },
-  {
-    "region": "Амурская область",
-    "date": "2026-12-04",
-    "source": "ampravda.ru",
-    "title": "«Теплые, светлые, со всеми коммуникациями»: за год в Амурской области построили 13 современных ФАПов",
-    "desc": "Еще 13 современных фельдшерско-акушерских пунктов заменили устаревшие медучреждения в Амурской области. Новые ФАПы в этом году построили в Серышевском, Белогорском, Ивановском, Октябрьском, Магдагачинском, Шимановском, Тындинском и Мазановском округах, а также в Селемджинском районе. Теперь в комфортных помещениях фельдшерскую помощь оказывают в селах Белогорка, Поляна, Лохвицы, Правовосточное, Новомихайловка, Максим",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ampravda.ru/2026/12/04/teplye-svetlye-so-vsemi-kommunikaciiami-za-god-v-amurskoi-oblasti-postroili-13-sovremennyx-fapov"
   },
   {
     "region": "Хабаровский край",
@@ -3607,17 +3629,6 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/tv/2026/10/26/vypusk-vesti-saha-26102026-2110"
   },
   {
-    "region": "Якутия",
-    "date": "2026-10-12",
-    "source": "Новости Нерюнгри · Telegram",
-    "title": "Нашёл оружие – ответил по закону Нерюнгринский городской суд Республики Саха (Якутия) признал мужчину виновным в незаконном хранении и передаче огнестрельного оружия (ч. 1 ст. 222",
-    "desc": "Нашёл оружие – ответил по закону Нерюнгринский городской суд Республики Саха (Якутия) признал мужчину виновным в незаконном хранении и передаче огнестрельного оружия (ч. 1 ст. 222 УК РФ). Судом установлено, что летом 2015 года осужденный, находясь в лесном массиве, нашел обрез двуствольного гладкоствольного охотничьего ружья и в нарушение требований законодательства, не имея специального разрешения на хранение огнест",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/novosti_neryungri/28177",
-    "image": "https://cdn4.telesco.pe/file/JwZvbNOX2LqNMOkoqOxPGb1v2o56XHgcxRrM7Boco0tpwPZR4K65QxS3DMBR3VOpswfUfpxGQdVQUTeYLZNBoOrf75ze4XutEMvt7va6F0aeh6vc5J25-K_RsEcF8svKeD6g404XjpQe7twQZ1qpEY8Cb2Kwq0NEKaXad-c9KisOX4P_UbcWKLSq59odEHGHHS7Nbo_IrzHSn6qSGY_gGRlntWtP-WopCrnksk1LND6vlLsq1XMwSkPVIA60vOqGOEP9nGDWqQVJ1Osig3EF98-g4AivplHwqKVJqs7wsoCcCKLESvhIRpJboc1Bw-2Fl3GNRWCID7kuRJUg4k0j5A.jpg"
-  },
-  {
     "region": "Бурятия",
     "date": "2026-10-16",
     "source": "Центр «Арун",
@@ -3687,6 +3698,37 @@ window.newsStories=[
     "link": "https://www.vesti-krasnoyarsk.ru/news/proisshestviya/post-61696/"
   },
   {
+    "region": "Общие новости",
+    "date": "2026-12-30",
+    "source": "amurmedia.ru",
+    "title": "12 эпох Деда Мороза - начало XXI века: тучные нулевые и потребительский бум",
+    "desc": "Россия в эпоху нулевых: экономический рост, развитие технологий, появление супермаркетов и формирование новой потребительской культуры. Как менялась жизнь граждан.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2705988"
+  },
+  {
+    "region": "Амурская область",
+    "date": "2026-12-04",
+    "source": "ampravda.ru",
+    "title": "«Теплые, светлые, со всеми коммуникациями»: за год в Амурской области построили 13 современных ФАПов",
+    "desc": "Еще 13 современных фельдшерско-акушерских пунктов заменили устаревшие медучреждения в Амурской области. Новые ФАПы в этом году построили в Серышевском, Белогорском, Ивановском, Октябрьском, Магдагачинском, Шимановском, Тындинском и Мазановском округах, а также в Селемджинском районе. Теперь в комфортных помещениях фельдшерскую помощь оказывают в селах Белогорка, Поляна, Лохвицы, Правовосточное, Новомихайловка, Максим",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ampravda.ru/2026/12/04/teplye-svetlye-so-vsemi-kommunikaciiami-za-god-v-amurskoi-oblasti-postroili-13-sovremennyx-fapov"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-10-12",
+    "source": "Новости Нерюнгри · Telegram",
+    "title": "Нашёл оружие – ответил по закону Нерюнгринский городской суд Республики Саха (Якутия) признал мужчину виновным в незаконном хранении и передаче огнестрельного оружия (ч. 1 ст. 222",
+    "desc": "Нашёл оружие – ответил по закону Нерюнгринский городской суд Республики Саха (Якутия) признал мужчину виновным в незаконном хранении и передаче огнестрельного оружия (ч. 1 ст. 222 УК РФ). Судом установлено, что летом 2015 года осужденный, находясь в лесном массиве, нашел обрез двуствольного гладкоствольного охотничьего ружья и в нарушение требований законодательства, не имея специального разрешения на хранение огнест",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/novosti_neryungri/28177",
+    "image": "https://cdn4.telesco.pe/file/JwZvbNOX2LqNMOkoqOxPGb1v2o56XHgcxRrM7Boco0tpwPZR4K65QxS3DMBR3VOpswfUfpxGQdVQUTeYLZNBoOrf75ze4XutEMvt7va6F0aeh6vc5J25-K_RsEcF8svKeD6g404XjpQe7twQZ1qpEY8Cb2Kwq0NEKaXad-c9KisOX4P_UbcWKLSq59odEHGHHS7Nbo_IrzHSn6qSGY_gGRlntWtP-WopCrnksk1LND6vlLsq1XMwSkPVIA60vOqGOEP9nGDWqQVJ1Osig3EF98-g4AivplHwqKVJqs7wsoCcCKLESvhIRpJboc1Bw-2Fl3GNRWCID7kuRJUg4k0j5A.jpg"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-28",
     "source": "Эвенкийская жизнь · Telegram",
@@ -3696,16 +3738,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13869",
     "image": "https://cdn4.telesco.pe/file/F3nQVEbdDT6thhdl2PSd56OpTdCjVVlGLwgHlzC_o4useGwBecg2Zw1kHSoQxcYF_14Jg__g0373n6SgxkZ4oBvH70Yn_dI_rWfYVj9tBdYvVCV-g96ioVajVjzpFqq4Kw1HN19_LlFMIvZxLjq27WItuSb_X3gmUW3gjOQ3_86AqfBgrM1syYwyQnEUtuemojB5wWF5Or4lQJjwxbb0mWatfEDiMmMJX8ncfGPYjG8tx10np638KEkpLFC_xu34GMRbAOmZgJdGExTJtMD5gDHYLwg-HvrnjEMSaaEFXdwNYvEmuATbbDaQnJdMJmRJ4VfUEtAoEQrHvn1T-xRyqQ.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-12-22",
-    "source": "amurmedia.ru",
-    "title": "Тепло вернулось в дома Охотска после масштабных перебоев с отоплением",
-    "desc": "В поселке Охотск Хабаровского края восстановлено стабильное теплоснабжение более 80 жилых домов. Авария на угольной котельной устранена, отопление подается в нормативном режиме.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2719616"
   },
   {
     "region": "Общие новости",
@@ -3750,13 +3782,34 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
-    "date": "2026-11-23",
+    "date": "2026-12-02",
     "source": "Таймырский телеграф",
-    "title": "От тундры до собственного дома: как краевая программа меняет жизнь оленеводов Таймыра - Таймырский телеграф",
-    "desc": "От тундры до собственного дома: как краевая программа меняет жизнь оленеводов Таймыра Таймырский телеграф",
+    "title": "Из Мексики в арктическую тундру: телеканал RT снял на Таймыре фильм о кочевой жизни оленеводов - Таймырский телеграф",
+    "desc": "Из Мексики в арктическую тундру: телеканал RT снял на Таймыре фильм о кочевой жизни оленеводов Таймырский телеграф",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV1M4YzVYQ2tfVUdpMldQUTJTSlNSOENYSGJPMzViV2RzcVpCUF9UTGxjTlJuMGlRRkp4RllQeDdfc3FTblV1N1hfbUNWWWhRMW9ucXpkTzVvSHlGUjhNNTk5S0prMDJZWVZ4WDdPWFotR1JtTWVCeV82YVFLTlZjVXh5dXl4LUJoM2VhcWpnX21tTnJtcHR6OEtTanNnLS1XYUlpTmhYRmI0UURNQjVKbUthRlR4Y0Vq?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjhwdGRKbFBWbVhFcWRrZWptekJNU3dBMHNsUWNkZ1J1RmNLS2VpSEg5NWN4cFluRmViNWRkZmxYc3VqOEo3cy1OdGp6T29PWU5VQVhnNWhqRE55WVcydUtIOThwWlVMOWVZTUhFVi1lbU9kZVhaSVp1Skt0eWYtNVFHM0s3OXF0RDV3VmdyUGRYR2I1SHJoQWREa2cyWWhUNm9qZEZ1cXJ2V19kbWNIR3JMMjNsb08xdGdkZ1p2Y1ExT1RDclAw?oc=5"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-28",
+    "source": "内蒙古新闻网",
+    "title": "来鄂伦春共赴一场冰雪之约 - 内蒙古新闻网",
+    "desc": "来鄂伦春共赴一场冰雪之约 内蒙古新闻网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lZ24tVkVEdTVKMGhoZlBJeTdPWmllTzJFcUxkTjJ5a2Zna1pBLWI5T1VyT2p6YnV2RTcwaHJSekhRTG4zZ3dRWWlnRTRrdW9hbkVBay1MM2doRmpMZE41QV9BWE10SU9XQndqdUNYZw?oc=5",
+    "overviewRu": "Приезжайте в Орокен на снежное свидание Внутренняя Монголия News Network"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-24",
+    "source": "RUTUBE",
+    "title": "Зачем эвенки делали татуировки на лице? - RUTUBE",
+    "desc": "Зачем эвенки делали татуировки на лице? RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3NHVGbUJPSW9LcU9vbVc5X2JnZ2c1dS1mUTdOVGxhdklfM2VKYVVjRTFydEE4TWdCVTNvZDgtZUhqN0VMa1NPcDFjdzMzd21EdmI3OFJTanNTUlVyazNwUFlkUm9oeDBG?oc=5"
   },
   {
     "region": "Общие новости",
@@ -3790,17 +3843,6 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk51cjZxMzFJNV9DbTdEXzdfaW44OTBCVE5uSTI2RGN3Rm1KdE5LTmJKTGVBNVcyXzlfRnBKSkVkV3Zpd0Ezd2s3U09XSThvUnpUMVlPTUx5VFZ6aF9GakJWcUV5RjdEUmpZSVB1aTJGcG5Nc0d3QW5XZ2dHTDBMUjZiOTJkRmNRdWdQU0FsZnlmc1BwbmpWMzVXYjhyM0xfeE9HNzhtZE5CSmZWX1prOGFhU1BXeHg5SGNkdVF3MA?oc=5"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-26",
-    "source": "网易新闻客户端",
-    "title": "桦树皮盒、篝火DJ、雪迷宫，2026内蒙古鄂伦春冰雪伊萨仁，玩进冰天雪地 - 网易新闻客户端",
-    "desc": "桦树皮盒、篝火DJ、雪迷宫，2026内蒙古鄂伦春冰雪伊萨仁，玩进冰天雪地 网易新闻客户端",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tck42TWYwS21tVE9ZS2I0a0dERmRaUTdXb1FGdXR0YTJRT1M4bTM0dThtMENSMnBLTktUZENKaEJIREdhWU56VkVFcjRnNWRmOHJj?oc=5",
-    "overviewRu": "Берестяной ящик, диджей у костра, снежный лабиринт, Внутренняя Монголия, 2026 Орокен Лед и Снег Исарен, игра во льду и снегу NetEase News Client"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-12-08",
     "source": "ethnoinfo.ru",
@@ -3811,14 +3853,15 @@ window.newsStories=[
     "link": "https://ethnoinfo.ru/korennye-narody-voshli-v-arkticheskuyu-strategiyu-chem-zapomnilas-pervaya-dekada-dekabrya"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-24",
-    "source": "RUTUBE",
-    "title": "Главный эвенкийский праздник «Бакалдын» - RUTUBE",
-    "desc": "Главный эвенкийский праздник «Бакалдын» RUTUBE",
+    "region": "Зарубежные источники",
+    "date": "2026-11-02",
+    "source": "QQ News",
+    "title": "Орочонская народная песня сильнее звучит вживую",
+    "desc": "Короткий материал посвящён орочонской народной песне: автор отмечает, что живое исполнение производит особенно сильное впечатление. Публикация знакомит с музыкальной традицией орочонов.",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UaVd5Uko1LXJGOVdyQk9YX21Pb3hPUl85a3N4cy1BNHA4U2QxRzRWV19oWmF0MnJ2QnhWU19kNEF6b1hFdHFOd1lFcVV2cVpYMVNYejRZMUtUNDJMYnM4OTFIb3NIREdS?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BV0l0eE05TzdORGoyV0R5V2NGWHhySDZLQm5RS3luaTc1ZWhhbDlXSzFuRkZIWVA0SS12SHhiN3JLY2dMUHQyWXhBV3NjVldZelVFbU1B?oc=5",
+    "overviewRu": "Короткий материал посвящён орочонской народной песне: автор отмечает, что живое исполнение производит особенно сильное впечатление. Публикация знакомит с музыкальной традицией орочонов."
   },
   {
     "region": "Общие новости",
@@ -3922,17 +3965,6 @@ window.newsStories=[
     "link": "https://www.chita.ru/text/animals/2026/11/07/76750857"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-10-15",
-    "source": "QQ News",
-    "title": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 - QQ News",
-    "desc": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 QQ News",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wTnA2TWtILUxuZ0xFMmd3QmRwV2p1QmQ5NmxXaGJnSFVLUFB0UDFjT1l6MFRJV3QyMWxaZnpQQXFHemkxaGh2UmROc1dzWV9pdjFsTmNn?oc=5",
-    "overviewRu": "В Рейкьявике на полях форума Arctic Circle прошла встреча об изменении климата и жизни сообщества эвенков-оленеводов. Жители Аолугуи рассказали о сезонном выпасе оленей и традиционных знаниях о тайге; участники обсудили, как этот опыт помогает сохранять культуру и может учитываться в диалоге об устойчивом развитии Арктики."
-  },
-  {
     "region": "Якутия",
     "date": "2026-12-09",
     "source": "yakutia-daily.ru",
@@ -3951,16 +3983,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mUzBSbWVncUpqd3l0YW9BMXkwVEJmT2VVTGp5cGgyQ0ZDbkNBWDJZUGpxaTBjWml6MG5paGxDVEt1ODlZQmpGYmVNWng1cms?oc=5"
-  },
-  {
-    "region": "Амурская область",
-    "date": "2026-11-27",
-    "source": "ampravda.ru",
-    "title": "Амурчанка получила грант на «China Friendly клуб» для знакомства российских и китайских студентов",
-    "desc": "Студентка Амурского колледжа строительства и ЖКХ выиграла грант Росмолодежи на пространство международного сотрудничества. «China Friendly клуб» станет местом для литературно-музыкальных вечеров, экскурсий по городу, квартирников, творческих воркшопов и дегустаций.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://ampravda.ru/2026/11/27/amurcanka-polucila-grant-na-china-friendly-klub-dlia-znakomstva-rossiiskix-i-kitaiskix-studentov"
   },
   {
     "region": "Хабаровский край",
@@ -4192,6 +4214,26 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/09/07/nacionalnyj-prazdnik-bakaldyn-voshyol-chislo-finalistov-vserossijskoj-premii-turizma-russian-event-awards/"
   },
   {
+    "region": "Общие новости",
+    "date": "2026-12-30",
+    "source": "amurmedia.ru",
+    "title": "Вы — главный сказочник страны, если ответите на 10/10 о Деде Морозе и Новом годе — тест",
+    "desc": "Насколько хорошо вы знаете традиции Нового года? Пройдите увлекательный тест о Деде Морозе, Снегурочке и истории праздника. Проверьте себя и узнайте новые факты!",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2727714"
+  },
+  {
+    "region": "Амурская область",
+    "date": "2026-11-27",
+    "source": "ampravda.ru",
+    "title": "Амурчанка получила грант на «China Friendly клуб» для знакомства российских и китайских студентов",
+    "desc": "Студентка Амурского колледжа строительства и ЖКХ выиграла грант Росмолодежи на пространство международного сотрудничества. «China Friendly клуб» станет местом для литературно-музыкальных вечеров, экскурсий по городу, квартирников, творческих воркшопов и дегустаций.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://ampravda.ru/2026/11/27/amurcanka-polucila-grant-na-china-friendly-klub-dlia-znakomstva-rossiiskix-i-kitaiskix-studentov"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-26",
     "source": "Эвенкийская жизнь · Telegram",
@@ -4201,16 +4243,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://t.me/evenkya_life/13851",
     "image": "https://cdn4.telesco.pe/file/uOQy-Y_9IAmBrQmicOw6v4vujEsiFo554Tb-LR9wZTkWZ3xQLivIbjRv9SwjMGPLgncVN7F1DXPwPEWpraWJR8TMwvG-2EeFnPgTZcIU4G3i5-PxrKMtxA4GtKiaB2zvOm3jGQj7QWQO-XNvIGTJYW4hcBjeSDJ00MuO6jfw2FIDUNysivRfK-uMQTnA309sVOrAqHC-EXazXheEaglMn8R4P4TiYSfRP3eoXmlpn0bWOwRwZyqdKSSYyyJXb9foUjmcCFukRux2YcXwmOmgJ8SOvf8YD_6x1nxegTxKpOkI4QdHC6cPktdeGHbR22_313veyiZUSgqCLMgrjzCTmQ.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-12-14",
-    "source": "amurmedia.ru",
-    "title": "Аварийную бригаду из Хабаровска направили в Охотск для ремонта котельной",
-    "desc": "Аварийная бригада из Хабаровска направлена в Охотск для ремонта котельной МКУ 10,5 МВт. Подробности ликвидации аварии и проверки хода работ замминистра ЖКХ края.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2711944"
   },
   {
     "region": "Еврейская автономная область",
@@ -4257,11 +4289,32 @@ window.newsStories=[
     "region": "Общие новости",
     "date": "2026-11-23",
     "source": "Таймырский телеграф",
-    "title": "В Таймырском колледже назвали лучших молодых оленеводов - Таймырский телеграф",
-    "desc": "В Таймырском колледже назвали лучших молодых оленеводов Таймырский телеграф",
+    "title": "От тундры до собственного дома: как краевая программа меняет жизнь оленеводов Таймыра - Таймырский телеграф",
+    "desc": "От тундры до собственного дома: как краевая программа меняет жизнь оленеводов Таймыра Таймырский телеграф",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdUNKWVN2NGJldUVRQWYxZWQ0VkdxLXlxT05aa0NyVFotc3A3aC1VVWNnWmtaMFdMZU5KSVRRdkZJdVcxRjVmYjZrSEVQVFZPVjFoazhoSFJMLXlmZWx5Q1lWSXZyTU8xeVh2akRvRDFQNXBoeVpvUE5idlJkRHhkNkVRaHpKbnV2bHQ5U2ZNRHI0b1U?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV1M4YzVYQ2tfVUdpMldQUTJTSlNSOENYSGJPMzViV2RzcVpCUF9UTGxjTlJuMGlRRkp4RllQeDdfc3FTblV1N1hfbUNWWWhRMW9ucXpkTzVvSHlGUjhNNTk5S0prMDJZWVZ4WDdPWFotR1JtTWVCeV82YVFLTlZjVXh5dXl4LUJoM2VhcWpnX21tTnJtcHR6OEtTanNnLS1XYUlpTmhYRmI0UURNQjVKbUthRlR4Y0Vq?oc=5"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-27",
+    "source": "凤凰网",
+    "title": "第十三届鄂伦春冰雪“伊萨仁”燃情启幕 - 凤凰网",
+    "desc": "第十三届鄂伦春冰雪“伊萨仁”燃情启幕 凤凰网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11S2RsUDBBSkFQN3RqNXFUcDV5eUQwQlU1bTlzWTNhcFVzb0kxbDZOVXJ5RU94VnByckZ3VHBCcGY2YlNZSkgxeHRhNFQ?oc=5",
+    "overviewRu": "13-й турнир Oroqen Ice and Snow «Isaren» стартует с волнением Phoenix.com"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-24",
+    "source": "RUTUBE",
+    "title": "Главный эвенкийский праздник «Бакалдын» - RUTUBE",
+    "desc": "Главный эвенкийский праздник «Бакалдын» RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UaVd5Uko1LXJGOVdyQk9YX21Pb3hPUl85a3N4cy1BNHA4U2QxRzRWV19oWmF0MnJ2QnhWU19kNEF6b1hFdHFOd1lFcVV2cVpYMVNYejRZMUtUNDJMYnM4OTFIb3NIREdS?oc=5"
   },
   {
     "region": "Якутия",
@@ -4295,17 +4348,6 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0JraVJrblAzZDE2N19aZXdfLVQxYkwxRWN5Uk5DTWZaWFlJdlotWEVBZjk3eklJUXFoZ0RHV0ZYUFlQU1V5Ym9tZXNfdzBEcHRWZVU1b2RycTI5a0poNjhBR01MMVVDWjF6YVNOMGhNMEI3emE3bFlUZ2F6UFBERmZTeTU3alhsWWk0c2M2VGJWRWo1ZE53c0NsVUlleGp4UDBWNzc5TnVEYV9u?oc=5"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-26",
-    "source": "搜狐网",
-    "title": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 - 搜狐网",
-    "desc": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 搜狐网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVRLZmdlNk1vRXNiMm9BQkFDN0p0VmdfQWhLT0JqSVpZX1R4Ql9NNDFON19DQnZiaWxjVzNocFpBR2tXaVlaUUFTalBQTjlaSkY5dE9aSGJoQVFqYTV1ZEkwRWtxSEhZZXYzRktMOGhmN054VHFEYUE0TGp2YUNuV19ackRnUnFx?oc=5",
-    "overviewRu": "Стартует Фестиваль льда и снега Орокен, туристы в стране и за рубежом знакомятся с тысячелетней охотничьей культурой Sohu.com"
-  },
-  {
     "region": "Якутия",
     "date": "2026-12-04",
     "source": "ethnoinfo.ru",
@@ -4316,14 +4358,15 @@ window.newsStories=[
     "link": "https://ethnoinfo.ru/etnodajdzhest-ot-dolganskoj-legendy-v-yakutii-do-ramayany-na-andamanskih-ostrovah-glavnoe-na-4-dekabrya-2026-goda"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-12-24",
-    "source": "RUTUBE",
-    "title": "#БАКАЛДЫН-2021 - RUTUBE",
-    "desc": "#БАКАЛДЫН-2021 RUTUBE",
+    "region": "Зарубежные источники",
+    "date": "2026-10-15",
+    "source": "QQ News",
+    "title": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 - QQ News",
+    "desc": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 QQ News",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pb0ZURTVWU2hnREg2VExwSlA0Und4TlctYXFubGlXT2JEUEEtUS1MMVB3N0huYUREc1ZjWmlKMTQ0QjdtVS12N0wxamFycDJqUWNnY2ZsRjZ6Z0hhQjFxeGdsc3h2NEpU?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wTnA2TWtILUxuZ0xFMmd3QmRwV2p1QmQ5NmxXaGJnSFVLUFB0UDFjT1l6MFRJV3QyMWxaZnpQQXFHemkxaGh2UmROc1dzWV9pdjFsTmNn?oc=5",
+    "overviewRu": "В Рейкьявике на полях форума Arctic Circle прошла встреча об изменении климата и жизни сообщества эвенков-оленеводов. Жители Аолугуи рассказали о сезонном выпасе оленей и традиционных знаниях о тайге; участники обсудили, как этот опыт помогает сохранять культуру и может учитываться в диалоге об устойчивом развитии Арктики."
   },
   {
     "region": "Якутия",
@@ -4425,16 +4468,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://yakutia-daily.ru/384922-2"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-10",
-    "source": "ampravda.ru",
-    "title": "До 3,8 тонны меда за сезон: пчеловод из Бурейского округа открыл пасеку на «дальневосточном гектаре»",
-    "desc": "В селе Семеновка Бурейского округа появилась пасека, которая приносит до 3,8 тонны меда за сезон. Ее создал амурчанин Михаил Голиков — пчеловод с более чем 30-летним стажем. Свое место для ульев он получил несколько лет назад по президентской программе «Дальневосточный гектар», освоил участок и оформил его в собственность. Теперь на его столе всегда есть цветочный, гречишный, липовый и подсолнечниковый мед.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ampravda.ru/2026/11/10/do-38-tonny-meda-za-sezon-pcelovod-iz-bureiskogo-okruga-otkryl-paseku-na-dalnevostocnom-gektare"
   },
   {
     "region": "Хабаровский край",
@@ -4577,6 +4610,26 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTExhWDhxNGpaYlltUUlLaTB6TW9LcGMwS1dXNFZlU0ZHaHVwbHFZa1BDTG15SGs5S1RtbDFBdDg3ZDJNalpJTEY0TjlRcVZtTHVKQTJidXVibElOVV9RWGUwM1hpX0l2UE5jNkxVTGtpZDhGeFNnQjBqeHZPVmJodE4xV1JxV2JfWG5HUlQ4WXJIem9RQmVyRjI5VUpGU1hha1o3RWhrTEN6NjRoQk9BbUF3cmx1OUw0dlZQcGk5QlFxbjAxTTU4?oc=5"
   },
   {
+    "region": "Общие новости",
+    "date": "2026-12-29",
+    "source": "amurmedia.ru",
+    "title": "Итоги дня: былинный театр, шальные деньги, охотская рыба и новогодний транспорт",
+    "desc": "Самые читаемые новости нашего информагентства за 29 декабря",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2727226"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-10",
+    "source": "ampravda.ru",
+    "title": "До 3,8 тонны меда за сезон: пчеловод из Бурейского округа открыл пасеку на «дальневосточном гектаре»",
+    "desc": "В селе Семеновка Бурейского округа появилась пасека, которая приносит до 3,8 тонны меда за сезон. Ее создал амурчанин Михаил Голиков — пчеловод с более чем 30-летним стажем. Свое место для ульев он получил несколько лет назад по президентской программе «Дальневосточный гектар», освоил участок и оформил его в собственность. Теперь на его столе всегда есть цветочный, гречишный, липовый и подсолнечниковый мед.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ampravda.ru/2026/11/10/do-38-tonny-meda-za-sezon-pcelovod-iz-bureiskogo-okruga-otkryl-paseku-na-dalnevostocnom-gektare"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-26",
     "source": "Эвенкийская жизнь · Telegram",
@@ -4586,16 +4639,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13855",
     "image": "https://cdn4.telesco.pe/file/T0kVT7nER8Q5brJaji7z5vFnOa4aNrP04U6p_b_28_HhnLuJSowGQF0fwUoOnCT7ZdMO8POlQw8iZzxk7mpaFl9mYtY9Jqla2ZgIxwjUibz_7Ei6QQAPzhorRC5aiLoHLUnCxAfK0MTsrmrwJknzELwOg1VObfKuMj2Jh4tQsJSnWs3IRngmYVASSXFQifnCqhLsxZrx6kfrVXVQbsdYNASao5rhln0YqIgtSsIhADka_c3HWFQyosYFx0i1X2w47wEUzF8XbAMH8DKRhMA0RuN1G_5HTUT6Uyl5fS1MaPlB9Ec-yG5932iXY14nzgxmixta297Y53ROCIwliIjysA.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-12-06",
-    "source": "amurmedia.ru",
-    "title": "Правила промысла волосатого краба, судака и симы изменят в Хабаровском крае",
-    "desc": "В Хабаровском крае расширят возможности рыболовства. Росрыболовство утвердило новые правила добычи симы, судака и волосатого краба. Подробности изменений и сроки.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2704209"
   },
   {
     "region": "Еврейская автономная область",
@@ -4629,14 +4672,35 @@ window.newsStories=[
     "link": "https://arun-rb.ru/epizodyi-festivalya-evenkijskoj-kulturyi-im-vs-gonchikova-2026.html"
   },
   {
-    "region": "Красноярский край",
-    "date": "2026-10-30",
+    "region": "Общие новости",
+    "date": "2026-11-23",
     "source": "Таймырский телеграф",
-    "title": "Грантовый проект «Аюкан» помогает сохранить эвенкийскую культуру и приобщить к ней детей Ванавары - Таймырский телеграф",
-    "desc": "Грантовый проект «Аюкан» помогает сохранить эвенкийскую культуру и приобщить к ней детей Ванавары Таймырский телеграф",
+    "title": "В Таймырском колледже назвали лучших молодых оленеводов - Таймырский телеграф",
+    "desc": "В Таймырском колледже назвали лучших молодых оленеводов Таймырский телеграф",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdUNKWVN2NGJldUVRQWYxZWQ0VkdxLXlxT05aa0NyVFotc3A3aC1VVWNnWmtaMFdMZU5KSVRRdkZJdVcxRjVmYjZrSEVQVFZPVjFoazhoSFJMLXlmZWx5Q1lWSXZyTU8xeVh2akRvRDFQNXBoeVpvUE5idlJkRHhkNkVRaHpKbnV2bHQ5U2ZNRHI0b1U?oc=5"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-26",
+    "source": "中国新闻网",
+    "title": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 - 中国新闻网",
+    "desc": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 中国新闻网",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSW10TDlsNTNpUDNCNVk2TDZhTkoyalgteXdCZ0Q5OTNGSVlxdGNraHZpOU1BaWQtNE84WnJ0cDVYOUJYbFA5dzcyX3NvcjJqYUlKczg0MEZRMXZJSk5TUG9VWkFRUHRGTTNEN0lUVnc0V1ZfUkViQVhWakNzLTRobG5rMndJOWtrZUw3YkpydTFCVzFyOWEwMUFwV0ZVZGdaVHpheUpsd05QLWdfQUZzZkRRdmgtRm9mZjBTVHExOXcyaHNWQWc?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaOVJTNnNWUTIzZUZGM0VaMHdtMm55Yks3WjBMMkMtZXdoN1FlZWZiaFgyWkgxY3VFTTVkZ2RJQVo1QlM0YzNKQmVldEJIQTlxMEZ1ekFPR05ERXJ5SkdDMlhNQV8tTnRG?oc=5",
+    "overviewRu": "Начинается фестиваль льда и снега Орокен, туристы в стране и за рубежом знакомятся с тысячелетней охотничьей культурой China News Network"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-24",
+    "source": "RUTUBE",
+    "title": "#БАКАЛДЫН-2021 - RUTUBE",
+    "desc": "#БАКАЛДЫН-2021 RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pb0ZURTVWU2hnREg2VExwSlA0Und4TlctYXFubGlXT2JEUEEtUS1MMVB3N0huYUREc1ZjWmlKMTQ0QjdtVS12N0wxamFycDJqUWNnY2ZsRjZ6Z0hhQjFxeGdsc3h2NEpU?oc=5"
   },
   {
     "region": "Якутия",
@@ -4670,17 +4734,6 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaU5OMV9RaWMzSmhUdzhvUE1tOTFkajk1d0hBaF9HbUtBVzNzYUNCZnZna3ZpUVp1bGhaOTJJT0trYm5zVGEtWm9GWnB2dnRFeHBSSWRVejlJOUtqcDAyN0tlM2RSb3E4T1ZwdG9ZWUtST25MVkVQQVkwbDk5aGtXenJYVE1pc1lIV3NSZ2doUXRvYjJ2TEkxQ0ZlVnI4SHZmZE5wTXZ1LVhzYVBjaENkQk5SNWVJX2ZvY0JsOFRfRllkUXRXS0E?oc=5"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-26",
-    "source": "微博",
-    "title": "雪落林海盛会启 冰雪燃动鄂伦春 第十三届鄂伦春冰雪“伊萨仁”燃情启 - 微博",
-    "desc": "雪落林海盛会启 冰雪燃动鄂伦春 第十三届鄂伦春冰雪“伊萨仁”燃情启 微博",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkM5YUF3MkV4SzRQbUtBWGpCbkhfMW1famVhOGVjbE9iYlVYcldTVGcteFRBVFlnOFpIcXlDWDlkTWE0R3p6MTc2ZElJVEIwSWpHYTZEU0VKbzhURlNhWkNFRVZKVzZMZ2dSNkZnV0g1N1A3a1YyRndJWENsbzNQTEhkNmFTZw?oc=5",
-    "overviewRu": "Начинается грандиозный сбор снега, падающего на лесное море, лед и снег сверкают Орокен, 13-й Орокенский лед и снег «Исарен» сверкает Weibo"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-12-02",
     "source": "ethnoinfo.ru",
@@ -4689,16 +4742,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/narody-kaspiya-kto-zhivyot-u-vody-kotoraya-uhodit"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-21",
-    "source": "RUTUBE",
-    "title": "ЧЕГО СТОИТ ОПАСАТЬСЯ В БЕСКРАЙНИХ ЛЕСАХ СИБИРИ? Пять загадочных таёжных историй от эвенков - RUTUBE",
-    "desc": "ЧЕГО СТОИТ ОПАСАТЬСЯ В БЕСКРАЙНИХ ЛЕСАХ СИБИРИ? Пять загадочных таёжных историй от эвенков RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96X0J0eTJoMFBISkZMbWZfNW5OVkxMNUR6TlFnN2huWW50bC1BMEluemxlTXNWeURja05reEtVZkt3eHI0NTNmWlJ4Tkg0SzB1bHA1ZUtFYVJHUkV4di1kUnVUcTF0aDVY?oc=5"
   },
   {
     "region": "Якутия",
@@ -4800,16 +4843,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://yakutia-daily.ru/kudo-iz-yakutii-uchenik-dmitriya-korkina-o-pobedah-nad-fadzaevym-i-kornilaevym"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-13",
-    "source": "ampravda.ru",
-    "title": "ЗабЖД готовится к росту грузоперевозок после запуска крупнейших инвестпроектов в Приамурье",
-    "desc": "Забайкальская железная дорога с опережением расширяет мощности под перевозку дополнительных объемов грузов с новых предприятий Амурской области. Об этом шла речь на встрече губернатора Василия Орлова с начальником ЗабЖД Владимиром Антонцом.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://ampravda.ru/2026/10/13/socialnye-proekty-i-perspektivy-gruzovyx-perevozok-glava-priamuria-vstretilsia-s-nacalnikom-zabzd"
   },
   {
     "region": "Хабаровский край",
@@ -4923,6 +4956,26 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSklyNERwbFNTb2NYUkZFT2hHR2h2dzJZdFJPekdKbUw1bF9PbFNyRDVRdHBHSEItZUdWSmtFYTdLRTF1N2RISjZDSmotcWttZTVRcVQ4bHRjS0xHUS1PQURDR0M2QzduWlRYRFh6bXlRQ3lvRGxWVGktdV9xTFNybEpjbHFqRm56a29EcnpRcF9MWlJOcEVZckxTODVVNlliM2c?oc=5"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-12-29",
+    "source": "amurmedia.ru",
+    "title": "365 тонн охотской рыбы отправили из Хабаровского края в два региона России",
+    "desc": "Груз железнодорожным транспортом направили в Калужскую и Нижегородскую области",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2726626"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-13",
+    "source": "ampravda.ru",
+    "title": "ЗабЖД готовится к росту грузоперевозок после запуска крупнейших инвестпроектов в Приамурье",
+    "desc": "Забайкальская железная дорога с опережением расширяет мощности под перевозку дополнительных объемов грузов с новых предприятий Амурской области. Об этом шла речь на встрече губернатора Василия Орлова с начальником ЗабЖД Владимиром Антонцом.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://ampravda.ru/2026/10/13/socialnye-proekty-i-perspektivy-gruzovyx-perevozok-glava-priamuria-vstretilsia-s-nacalnikom-zabzd"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-12-25",
     "source": "Эвенкийская жизнь · Telegram",
@@ -4932,16 +4985,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13841",
     "image": "https://cdn4.telesco.pe/file/uOQy-Y_9IAmBrQmicOw6v4vujEsiFo554Tb-LR9wZTkWZ3xQLivIbjRv9SwjMGPLgncVN7F1DXPwPEWpraWJR8TMwvG-2EeFnPgTZcIU4G3i5-PxrKMtxA4GtKiaB2zvOm3jGQj7QWQO-XNvIGTJYW4hcBjeSDJ00MuO6jfw2FIDUNysivRfK-uMQTnA309sVOrAqHC-EXazXheEaglMn8R4P4TiYSfRP3eoXmlpn0bWOwRwZyqdKSSYyyJXb9foUjmcCFukRux2YcXwmOmgJ8SOvf8YD_6x1nxegTxKpOkI4QdHC6cPktdeGHbR22_313veyiZUSgqCLMgrjzCTmQ.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-12-03",
-    "source": "amurmedia.ru",
-    "title": "Тайны дальневосточной флоры раскрыли на выставке \"Ботанический перекресток\" в Хабаровске",
-    "desc": "Экспозиция музея Гродекова объединила истории научных экспедиций и знания коренных народов о растительном мире родного края",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2699869"
   },
   {
     "region": "Еврейская автономная область",
@@ -4975,14 +5018,35 @@ window.newsStories=[
     "link": "https://arun-rb.ru/ministr-kulturyi-buryatii-soelma-dagaeva-o-festivale-imenni-gonchikova.html"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-10-28",
+    "region": "Красноярский край",
+    "date": "2026-10-30",
     "source": "Таймырский телеграф",
-    "title": "Перевыпас северных оленей грозит истощением пастбищ Арктики - Таймырский телеграф",
-    "desc": "Перевыпас северных оленей грозит истощением пастбищ Арктики Таймырский телеграф",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRnNhYnlmTDRfZFJzMjd2b3Y4UWMxMC1zMFJrRlpodkNzbTNXcVlFNUs4N1dmWlktNkNrUE9kczJOejJpelN1cVlZTEpYeU5rR1ZRQkxOa2NCODkzMmZhUHBNaHU5bEF2OEx5MW5oV1lGaWQ1ckZFMk1HdEV3dll2RDhYUHRZNGVrRlNvRmp3M2JZdl82Yk1MQmZR?oc=5"
+    "title": "Грантовый проект «Аюкан» помогает сохранить эвенкийскую культуру и приобщить к ней детей Ванавары - Таймырский телеграф",
+    "desc": "Грантовый проект «Аюкан» помогает сохранить эвенкийскую культуру и приобщить к ней детей Ванавары Таймырский телеграф",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSW10TDlsNTNpUDNCNVk2TDZhTkoyalgteXdCZ0Q5OTNGSVlxdGNraHZpOU1BaWQtNE84WnJ0cDVYOUJYbFA5dzcyX3NvcjJqYUlKczg0MEZRMXZJSk5TUG9VWkFRUHRGTTNEN0lUVnc0V1ZfUkViQVhWakNzLTRobG5rMndJOWtrZUw3YkpydTFCVzFyOWEwMUFwV0ZVZGdaVHpheUpsd05QLWdfQUZzZkRRdmgtRm9mZjBTVHExOXcyaHNWQWc?oc=5"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-26",
+    "source": "网易新闻客户端",
+    "title": "桦树皮盒、篝火DJ、雪迷宫，2026内蒙古鄂伦春冰雪伊萨仁，玩进冰天雪地 - 网易新闻客户端",
+    "desc": "桦树皮盒、篝火DJ、雪迷宫，2026内蒙古鄂伦春冰雪伊萨仁，玩进冰天雪地 网易新闻客户端",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tck42TWYwS21tVE9ZS2I0a0dERmRaUTdXb1FGdXR0YTJRT1M4bTM0dThtMENSMnBLTktUZENKaEJIREdhWU56VkVFcjRnNWRmOHJj?oc=5",
+    "overviewRu": "Берестяной ящик, диджей у костра, снежный лабиринт, Внутренняя Монголия, 2026 Орокен Лед и Снег Исарен, игра во льду и снегу NetEase News Client"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-21",
+    "source": "RUTUBE",
+    "title": "ЧЕГО СТОИТ ОПАСАТЬСЯ В БЕСКРАЙНИХ ЛЕСАХ СИБИРИ? Пять загадочных таёжных историй от эвенков - RUTUBE",
+    "desc": "ЧЕГО СТОИТ ОПАСАТЬСЯ В БЕСКРАЙНИХ ЛЕСАХ СИБИРИ? Пять загадочных таёжных историй от эвенков RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96X0J0eTJoMFBISkZMbWZfNW5OVkxMNUR6TlFnN2huWW50bC1BMEluemxlTXNWeURja05reEtVZkt3eHI0NTNmWlJ4Tkg0SzB1bHA1ZUtFYVJHUkV4di1kUnVUcTF0aDVY?oc=5"
   },
   {
     "region": "Якутия",
@@ -5006,17 +5070,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/eum3p4Lfo7GUeCBRm5VF2LWmLr82FY8cjJppMxAPEUirZyRzUl-t2enBqKT9_MSDgeBcLE5oAJcvfDYGsM58A6JET_rm5Skq6Dlr9SHXSD78it5Oc70wyRwD-mu_a4wfYlE1NYZxr1khlLqdS_zvfh6M8fTwRLtanKw1ShsE9spGY4RogG090hY9ahffsjSOKEOy58Dio30FR7wnYX0IfSbcBCiORXJwhzYVc-pmj5FpSak6RItGIa6J3cyB1w7cH10U6NBBG87L5Oigr_ZjzgNW10L3z_UvDIPWQaAKCUB_ya8Jdu_RI2q_pXk31AB9PtO1kYQcANdur6LZOVVzFw.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-23",
-    "source": "微博",
-    "title": "漠河鄂伦春族非遗传承：撮罗子搭建与民族艺术画布 - 微博",
-    "desc": "漠河鄂伦春族非遗传承：撮罗子搭建与民族艺术画布 微博",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zVzNRRDh4emdOYU5JZkRDUWhpaTV2U1V6U3pHOWhZS29qNFBHcUNERW5ZMTdETVpWWVNxdFMwZ2ZiU0p0NVE3TWEyZ2xQc1FETU05R2pyMlRDRlFHTENDNzI4c05HdjRtVkJSdXBB?oc=5",
-    "overviewRu": "Нематериальное наследие Мохэ Орокена: конструкция Тулуози и холст национального искусства Weibo"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-12-01",
     "source": "ethnoinfo.ru",
@@ -5025,16 +5078,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/pravo-na-zemlyu-kak-pastbishha-protivostoyat-promyshlennym-proektam-v-skandinavii-kanade-i-rossii"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-19",
-    "source": "RUTUBE",
-    "title": "Аристократами Сибири Эвенки #народ #сибирь #тундра #шаманы #эвенки #религия #традиции #мир #история - RUTUBE",
-    "desc": "Аристократами Сибири Эвенки #народ #сибирь #тундра #шаманы #эвенки #религия #традиции #мир #история RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWlZoZzFocE9scjYwU2R6V2RGZWxxUmZsU3lUSE1hVmJBUkdTU3ZrSmZUcTJSMmpsYUZET1pPcDJMS3pMWUpKMUZ1U2RZVW5hdTZDdFk2M3ROaWlCaVZEby1pOFlPTUxR?oc=5"
   },
   {
     "region": "Общие новости",
@@ -5188,6 +5231,16 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/26/300-tonn-zolota-za-vsyu-istoriyu-raboty-zolotoizvlekatelnoj-fabriki-na-kuranahskom-rudnom-pole"
   },
   {
+    "region": "Общие новости",
+    "date": "2026-12-29",
+    "source": "amurmedia.ru",
+    "title": "Душа требует перемен: выбросьте эти 7 вещей и откройте дорогу навстречу новому",
+    "desc": "Хотите впустить в жизнь новое? Начните с уборки. ИА AmurMedia рассказывает, какие 7 вещей нужно срочно убрать из дома, чтобы снять энергетический груз и привлечь удачу. Список предметов для расхламления и советы по обновлению пространства.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2690536"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-24",
     "source": "Эвенкийская жизнь · Telegram",
@@ -5197,16 +5250,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13829",
     "image": "https://cdn4.telesco.pe/file/Od1jFLCo87XCrGR3l7qxU5Y9qaflI850CBuB0pw8yLIxT6ZBaAzp7PYQlDfj36HV8iOkuLlGs92S4g6U7I8ZUngKvYZKtg165428wtygDLPZ1C0bSUhUdyMcCh7hbhQCsxsJX4EEeV_oQ-X05p6FYWlazsGn3ZIvnom1ZyLUpdmB1OFGQ7HVJ6zXjyOY0CuWgWT_SWCLcEr_DnvvuyTVwaZlqBeWigH8EE3nf_z7KoaOZ7kXKq4R0pMSyUIuLzwRNbp5fHGPNglXWR--AJ1Va8uT6VGw2XF6TJTLWmf3LGyR_1yZL_Bc3dQRguRTqvXRSNFT86capfYg286dyzYp1g.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-11-27",
-    "source": "amurmedia.ru",
-    "title": "В Хабаровске приступили к установке главной новогодней ёлки края",
-    "desc": "Зелёная красавица \"вырастет\" до 18 метров в высоту, традиционно став центральным элементом праздничного оформления новогоднего городка",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2695501"
   },
   {
     "region": "Еврейская автономная область",
@@ -5241,13 +5284,34 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
-    "date": "2026-10-27",
+    "date": "2026-10-28",
     "source": "Таймырский телеграф",
-    "title": "Оленеводы и промысловики получат новые балки - Таймырский телеграф",
-    "desc": "Оленеводы и промысловики получат новые балки Таймырский телеграф",
+    "title": "Перевыпас северных оленей грозит истощением пастбищ Арктики - Таймырский телеграф",
+    "desc": "Перевыпас северных оленей грозит истощением пастбищ Арктики Таймырский телеграф",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1bnR2UG9WamJibGJuQjZJN2t6QWZJVFpGQ1J1OUlMeVVPZHp2dlVEelNxNV9zdWxRbW40OW1PdGg2bWRwcm1WUGZxV09rSXZGNk03QkY5dlMyZ09uaEpnLVFWZXpTSF9HcmtZOTJfMDJKZi1pM3VFcW9zVQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRnNhYnlmTDRfZFJzMjd2b3Y4UWMxMC1zMFJrRlpodkNzbTNXcVlFNUs4N1dmWlktNkNrUE9kczJOejJpelN1cVlZTEpYeU5rR1ZRQkxOa2NCODkzMmZhUHBNaHU5bEF2OEx5MW5oV1lGaWQ1ckZFMk1HdEV3dll2RDhYUHRZNGVrRlNvRmp3M2JZdl82Yk1MQmZR?oc=5"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-26",
+    "source": "搜狐网",
+    "title": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 - 搜狐网",
+    "desc": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 搜狐网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVRLZmdlNk1vRXNiMm9BQkFDN0p0VmdfQWhLT0JqSVpZX1R4Ql9NNDFON19DQnZiaWxjVzNocFpBR2tXaVlaUUFTalBQTjlaSkY5dE9aSGJoQVFqYTV1ZEkwRWtxSEhZZXYzRktMOGhmN054VHFEYUE0TGp2YUNuV19ackRnUnFx?oc=5",
+    "overviewRu": "Стартует Фестиваль льда и снега Орокен, туристы в стране и за рубежом знакомятся с тысячелетней охотничьей культурой Sohu.com"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-19",
+    "source": "RUTUBE",
+    "title": "Аристократами Сибири Эвенки #народ #сибирь #тундра #шаманы #эвенки #религия #традиции #мир #история - RUTUBE",
+    "desc": "Аристократами Сибири Эвенки #народ #сибирь #тундра #шаманы #эвенки #религия #традиции #мир #история RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWlZoZzFocE9scjYwU2R6V2RGZWxxUmZsU3lUSE1hVmJBUkdTU3ZrSmZUcTJSMmpsYUZET1pPcDJMS3pMWUpKMUZ1U2RZVW5hdTZDdFk2M3ROaWlCaVZEby1pOFlPTUxR?oc=5"
   },
   {
     "region": "Якутия",
@@ -5271,17 +5335,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-21",
-    "source": "央视网",
-    "title": "桦树皮船“驶”上云端 鄂伦春非遗走出大兴安岭 - 央视网",
-    "desc": "桦树皮船“驶”上云端 鄂伦春非遗走出大兴安岭 央视网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kWU5tRGpGY2RINXItX1VlWjlwRVUtU1pLOVZCcGpNWGxYNHFpS1ZFQzhVOXhwaENuZ2ZwdVMtc0lIbjVHd3ZEeFVPMDZHbzZNVGdzZm8wUURRTWtrM2xZZ2ZYOENpUnZ1U1Rnc08yYkVsZU83TWk5YUNn?oc=5",
-    "overviewRu": "Берестяная лодка «плывет» в облака, нематериальное культурное наследие Орокен покидает горы Большого Хингана CCTV.com"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-11-26",
     "source": "ethnoinfo.ru",
@@ -5290,16 +5343,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/ekonomika-olenevodstva-kto-vladeet-stadom-na-yamale"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-18",
-    "source": "RUTUBE",
-    "title": "Как Эвенки Гнали ЛОСЯ Три Дня по Насту БЕЗ РУЖЬЯ И СОБАК - RUTUBE",
-    "desc": "Как Эвенки Гнали ЛОСЯ Три Дня по Насту БЕЗ РУЖЬЯ И СОБАК RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83VkF1Rk1UcmFGdjYyOEZKalRnNE00bk5WRUYxUUFwbnBQdVd2dTVMVU9JRWR5MUxzdTZVd0I3RFFlSnFRWndPRkItaVpBbktpQkROcEhpbjltNmZ0d0RVeGJfb2I4Yl9X?oc=5"
   },
   {
     "region": "Общие новости",
@@ -5433,6 +5476,16 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/25/uchenye-inzhenery-i-gejmery-yakutii-mogut-stat-uchastnikami-mezhdunarodnogo-simpoziuma-sozdavaya-budushee"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-12-29",
+    "source": "amurmedia.ru",
+    "title": "Девятнадцать ёлок и один великан — как украсили Хабаровск к Новому году",
+    "desc": "В праздничном оформлении города нашли отражение достижения края, местные промыслы и традиции нескольких поколений горожан",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2722159"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-23",
     "source": "Эвенкийская жизнь · Telegram",
@@ -5442,16 +5495,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13801",
     "image": "https://cdn4.telesco.pe/file/KvOwQihUCkkIsdYB2tysxpUi2LTe_BQV7P8_F7BsodFDaMPkQ9K1iYhaz_EaVOsEoH_HvezdLhSi7Rh1jpvNfmvBo7NlNCK4ajfBNujN0QRCsvKSPxI1ED6b9CSpVx9023YGMcpLvKlKbiNCt5WXQYnIeI4oPhJL7CIlVcMawu2Zo2iqa_OzSCzupjL3rxzL4ptS2sk-mli9rquNDLNYieEUlpCE-oUiKBs0kl-qCe-7f8Nq4Po0EPPgIZJd8er88xYI3IJ1Ghrg3aRjPFKrSiZaLKKi0gLRBHcZI2hJkoMPNPtgfrdPbt289U5hoYa2ets0fHrLEte4KNrCc2R8cQ.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-27",
-    "source": "amurmedia.ru",
-    "title": "Лимиты на охоту на бурого медведя отменили",
-    "desc": "С 27 ноября Минприроды пересматривает квоты на добычу бурого хищника",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2695168"
   },
   {
     "region": "Еврейская автономная область",
@@ -5492,7 +5535,28 @@ window.newsStories=[
     "desc": "Оленеводы и промысловики получат новые балки Таймырский телеграф",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONHItNTlkd0VNSERodWZSS1FyUFpuTFdFMDBkUlFmWkJiRzBWQm9qSUtWaGpMVlhQNDhJX04ydWdJZ3BDcXJXZTdSSVVWcEJQckFteU5CRE1lV0psMDRnLTZvZkRyTzdyWXJOTGY5ak1fb1JMdDJRcFhZUk5XTEhoYWF3?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1bnR2UG9WamJibGJuQjZJN2t6QWZJVFpGQ1J1OUlMeVVPZHp2dlVEelNxNV9zdWxRbW40OW1PdGg2bWRwcm1WUGZxV09rSXZGNk03QkY5dlMyZ09uaEpnLVFWZXpTSF9HcmtZOTJfMDJKZi1pM3VFcW9zVQ?oc=5"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-26",
+    "source": "微博",
+    "title": "雪落林海盛会启 冰雪燃动鄂伦春 第十三届鄂伦春冰雪“伊萨仁”燃情启 - 微博",
+    "desc": "雪落林海盛会启 冰雪燃动鄂伦春 第十三届鄂伦春冰雪“伊萨仁”燃情启 微博",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkM5YUF3MkV4SzRQbUtBWGpCbkhfMW1famVhOGVjbE9iYlVYcldTVGcteFRBVFlnOFpIcXlDWDlkTWE0R3p6MTc2ZElJVEIwSWpHYTZEU0VKbzhURlNhWkNFRVZKVzZMZ2dSNkZnV0g1N1A3a1YyRndJWENsbzNQTEhkNmFTZw?oc=5",
+    "overviewRu": "Начинается грандиозный сбор снега, падающего на лесное море, лед и снег сверкают Орокен, 13-й Орокенский лед и снег «Исарен» сверкает Weibo"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-18",
+    "source": "RUTUBE",
+    "title": "Как Эвенки Гнали ЛОСЯ Три Дня по Насту БЕЗ РУЖЬЯ И СОБАК - RUTUBE",
+    "desc": "Как Эвенки Гнали ЛОСЯ Три Дня по Насту БЕЗ РУЖЬЯ И СОБАК RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83VkF1Rk1UcmFGdjYyOEZKalRnNE00bk5WRUYxUUFwbnBQdVd2dTVMVU9JRWR5MUxzdTZVd0I3RFFlSnFRWndPRkItaVpBbktpQkROcEhpbjltNmZ0d0RVeGJfb2I4Yl9X?oc=5"
   },
   {
     "region": "Красноярский край",
@@ -5516,17 +5580,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-15",
-    "source": "网易新闻客户端",
-    "title": "北纬五十度的鄂伦春，一场跨越近两千公里的奔赴 - 网易新闻客户端",
-    "desc": "北纬五十度的鄂伦春，一场跨越近两千公里的奔赴 网易新闻客户端",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tY3JIaHZUS1ZraldIc3ZBYnNyN0N1Z2hXdU1XU0tDUkVMYXZad3hkOVE1LTFfVzlpc3F5SzNDTkx6LTFMOHFHMVUxUlVKa1MyLW8w?oc=5",
-    "overviewRu": "Орокен на 50 градусах северной широты, путешествие протяженностью почти 2000 километров NetEase News Client"
-  },
-  {
     "region": "Якутия",
     "date": "2026-11-26",
     "source": "ethnoinfo.ru",
@@ -5535,16 +5588,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/etnodajdzhest-ot-dnya-kultury-saha-v-yakutii-do-mezhdunarodnogo-festivalya-kukol-vo-vetname-glavnoe-na-26-noyabrya-2026-goda"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-16",
-    "source": "RUTUBE",
-    "title": "Как живут Эвенки - RUTUBE",
-    "desc": "Как живут Эвенки RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ycXAtTHVvUDltZ0FuM0g1WXc2bS16MG1Tbm5WX0RJQUVDV1dmOTljb0UtYWg3cVY3SDJuaG9HMUFYdHBNSE9LcEN5UGt4djl3VWdDaDhIVUVtNmtlQUFQTEwzeHJiQUZt?oc=5"
   },
   {
     "region": "Якутия",
@@ -5679,6 +5722,16 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
+    "date": "2026-12-29",
+    "source": "amurmedia.ru",
+    "title": "12 эпох Деда Мороза - 1990–2000 годы: лихие 90-е, новые русские и рынок",
+    "desc": "Переход России к рыночной экономике в 1990-е годы: последствия распада СССР, приватизация, социальное расслоение и феномен «новых русских». Главные символы эпохи и культурные сдвиги.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2701501"
+  },
+  {
+    "region": "Общие новости",
     "date": "2026-12-21",
     "source": "Эвенкийская жизнь · Telegram",
     "title": "Ветхое жилье в северных поселках требует новых решений На заседании комитета по развитию Арктики и делам КМН краевого парламента депутаты рассмотрели вопрос о состоянии аварийного",
@@ -5687,16 +5740,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13775",
     "image": "https://cdn4.telesco.pe/file/ff5qhrQJeRtJmoJlyvooJtUd-CpaZQqTeTmOyNvMq22x-5XNtqeRWxkcburbP0JA6p0HUda83YY4QUH_QklYtr--81CauBgHSMp76_YOQtcEBImiO2KgsS2inJogZp6g18FrSJNE7RzN8Ni_WWDKKd0WGUmWkfIXhsKTMEHN0eRiKXQtyDk7vbl4ZTfLeCJ-4LvP1J6xnvgC3b9T9X1O08Sw92vF-Bg7OHzfZnnp7gCrarfk-1fPdmTH_jZZo748jFLIDWKv81G51j_ay4x_Gsl98mD4bJ2bv-U6aUOx5bJHybDac6LnvfWLTBJrB-xPpjBnTzvcqezIPlV9wPYSIA.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-11-14",
-    "source": "amurmedia.ru",
-    "title": "Итоги дня: золотой дубль, выброс газов, ИИ в школах, Могилевский дворик, рыбалка по-новому",
-    "desc": "Самые читаемые новости нашего информагентства за 14 ноября",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2681876"
   },
   {
     "region": "Еврейская автономная область",
@@ -5720,13 +5763,35 @@ window.newsStories=[
     "link": "https://arun-rb.ru/pevecz-yan-solovyov-o-festivale-evenkijskoj-kulturyi-imeni-gonchikova.html"
   },
   {
-    "region": "Красноярский край",
-    "date": "2026-09-11",
+    "region": "Общие новости",
+    "date": "2026-10-27",
     "source": "Таймырский телеграф",
-    "title": "На Таймыре отметили День языков народов России",
-    "desc": "В праздничной программе звучали стихи на языках коренных народов, в том числе на эвенкийском; открылась выставка книг и словарей.",
-    "tags": "таймыр эвенкийский язык культура",
-    "link": "https://www.ttelegraf.ru/news/na-tajmyre-otmetili-den-yazykov-narodov-rossii/"
+    "title": "Оленеводы и промысловики получат новые балки - Таймырский телеграф",
+    "desc": "Оленеводы и промысловики получат новые балки Таймырский телеграф",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONHItNTlkd0VNSERodWZSS1FyUFpuTFdFMDBkUlFmWkJiRzBWQm9qSUtWaGpMVlhQNDhJX04ydWdJZ3BDcXJXZTdSSVVWcEJQckFteU5CRE1lV0psMDRnLTZvZkRyTzdyWXJOTGY5ak1fb1JMdDJRcFhZUk5XTEhoYWF3?oc=5"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-26",
+    "source": "新浪财经",
+    "title": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 - 新浪财经",
+    "desc": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 新浪财经",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlFQN1hXekVPNHVnREtwdWlCalVZSFlTQmFGYW03eVdLbHR5MGpnLVBIUi10Q2ZvbE1wQkNQbFZTVG1oczhNeGllSEVydmtaTEo1UjVrQTF3UUV6NXVTMzhMazd4V0VtcGM4ajkxX0FCMFNNd3d4U2FvT2pkX3BSbjJJREpYTFE?oc=5",
+    "overviewRu": "Начинается Фестиваль льда и снега Орокен, туристы в стране и за рубежом знакомятся с тысячелетней охотничьей культурой Sina Finance"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-16",
+    "source": "RUTUBE",
+    "title": "Как живут Эвенки - RUTUBE",
+    "desc": "Как живут Эвенки RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ycXAtTHVvUDltZ0FuM0g1WXc2bS16MG1Tbm5WX0RJQUVDV1dmOTljb0UtYWg3cVY3SDJuaG9HMUFYdHBNSE9LcEN5UGt4djl3VWdDaDhIVUVtNmtlQUFQTEwzeHJiQUZt?oc=5"
   },
   {
     "region": "Якутия",
@@ -5750,17 +5815,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-08",
-    "source": "央视网",
-    "title": "根河市敖鲁古雅鄂温克族乡绘就银龄幸福图 - 央视网",
-    "desc": "根河市敖鲁古雅鄂温克族乡绘就银龄幸福图 央视网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CbTZFTFBqbzdrcE5WaTlSZHlmSHl0N21WRlN3WmlYd3hJbUlqMFRraFRLbUZNVThxMlNnb1h4MXF4MUI0TGxkdk01UTU5SkZQSmM1NjdKSDRYUW9qQmxOX0M3Xy1sTWVQLUlZQV9lVGRKTi1nZDJDNmpn?oc=5",
-    "overviewRu": "Поселок Аолугуя Эвенки в городе Гэньхэ рисует картину счастья серебряного века CCTV.com"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-11-26",
     "source": "ethnoinfo.ru",
@@ -5769,16 +5823,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/saamy-narod-kotoryj-ne-vpisalsya-v-graniczu"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-13",
-    "source": "RUTUBE",
-    "title": "ЭВЕНКИЙСКИЙ НАСЛЕГ | КАК ЭВЕНКИ РОДИНУ ОБРЕЛИ | ДОКУМЕНТАЛЬНЫЙ ФИЛЬМ - RUTUBE",
-    "desc": "ЭВЕНКИЙСКИЙ НАСЛЕГ | КАК ЭВЕНКИ РОДИНУ ОБРЕЛИ | ДОКУМЕНТАЛЬНЫЙ ФИЛЬМ RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44bWpaRHVyamJjZnFTdy1tbko1cWZrM2g2dFJUVC1tNDlwSHJjWEJvblB2RVFacG9XSGh0TU1taEw5c0tQOFN6OWJlUVNWVHZabXhhaEItRU4zQ3FzU0lOcVA5WlN3Sjlh?oc=5"
   },
   {
     "region": "Якутия",
@@ -5892,6 +5936,16 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/23/opershtab-yakutii-soobshaet-dannye-po-otpusku-topliva-na-azs-po-sostoyaniyu-na-1800-23-oktyabrya"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-12-22",
+    "source": "amurmedia.ru",
+    "title": "Тепло вернулось в дома Охотска после масштабных перебоев с отоплением",
+    "desc": "В поселке Охотск Хабаровского края восстановлено стабильное теплоснабжение более 80 жилых домов. Авария на угольной котельной устранена, отопление подается в нормативном режиме.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2719616"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-21",
     "source": "Эвенкийская жизнь · Telegram",
@@ -5901,16 +5955,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://t.me/evenkya_life/13773",
     "image": "https://cdn4.telesco.pe/file/ff5qhrQJeRtJmoJlyvooJtUd-CpaZQqTeTmOyNvMq22x-5XNtqeRWxkcburbP0JA6p0HUda83YY4QUH_QklYtr--81CauBgHSMp76_YOQtcEBImiO2KgsS2inJogZp6g18FrSJNE7RzN8Ni_WWDKKd0WGUmWkfIXhsKTMEHN0eRiKXQtyDk7vbl4ZTfLeCJ-4LvP1J6xnvgC3b9T9X1O08Sw92vF-Bg7OHzfZnnp7gCrarfk-1fPdmTH_jZZo748jFLIDWKv81G51j_ay4x_Gsl98mD4bJ2bv-U6aUOx5bJHybDac6LnvfWLTBJrB-xPpjBnTzvcqezIPlV9wPYSIA.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-13",
-    "source": "amurmedia.ru",
-    "title": "Специалистов охотнадзора обучили особенностям анестезиологии крупных кошачьих",
-    "desc": "Ветеринары показали как безопасно проводить манипуляции с тиграми, леопардами и другими крупными хищниками",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2680590"
   },
   {
     "region": "Еврейская автономная область",
@@ -5934,6 +5978,36 @@ window.newsStories=[
     "link": "https://arun-rb.ru/syuzhet-telekanala-bgtrk-o-xii-festivale-evenkijskoj-kulturyi-imeni-viktora-gonchikova.html"
   },
   {
+    "region": "Красноярский край",
+    "date": "2026-09-11",
+    "source": "Таймырский телеграф",
+    "title": "На Таймыре отметили День языков народов России",
+    "desc": "В праздничной программе звучали стихи на языках коренных народов, в том числе на эвенкийском; открылась выставка книг и словарей.",
+    "tags": "таймыр эвенкийский язык культура",
+    "link": "https://www.ttelegraf.ru/news/na-tajmyre-otmetili-den-yazykov-narodov-rossii/"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-23",
+    "source": "微博",
+    "title": "漠河鄂伦春族非遗传承：撮罗子搭建与民族艺术画布 - 微博",
+    "desc": "漠河鄂伦春族非遗传承：撮罗子搭建与民族艺术画布 微博",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zVzNRRDh4emdOYU5JZkRDUWhpaTV2U1V6U3pHOWhZS29qNFBHcUNERW5ZMTdETVpWWVNxdFMwZ2ZiU0p0NVE3TWEyZ2xQc1FETU05R2pyMlRDRlFHTENDNzI4c05HdjRtVkJSdXBB?oc=5",
+    "overviewRu": "Нематериальное наследие Мохэ Орокена: конструкция Тулуози и холст национального искусства Weibo"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-13",
+    "source": "RUTUBE",
+    "title": "ЭВЕНКИЙСКИЙ НАСЛЕГ | КАК ЭВЕНКИ РОДИНУ ОБРЕЛИ | ДОКУМЕНТАЛЬНЫЙ ФИЛЬМ - RUTUBE",
+    "desc": "ЭВЕНКИЙСКИЙ НАСЛЕГ | КАК ЭВЕНКИ РОДИНУ ОБРЕЛИ | ДОКУМЕНТАЛЬНЫЙ ФИЛЬМ RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44bWpaRHVyamJjZnFTdy1tbko1cWZrM2g2dFJUVC1tNDlwSHJjWEJvblB2RVFacG9XSGh0TU1taEw5c0tQOFN6OWJlUVNWVHZabXhhaEItRU4zQ3FzU0lOcVA5WlN3Sjlh?oc=5"
+  },
+  {
     "region": "Приморский край",
     "date": "2026-10-20",
     "source": "14.ru",
@@ -5955,17 +6029,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-07",
-    "source": "直播吧",
-    "title": "冬天敖鲁古雅，女子拿苔藓投喂白色驯鹿 - 直播吧",
-    "desc": "冬天敖鲁古雅，女子拿苔藓投喂白色驯鹿 直播吧",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ndmVPbUc0bUdQTnl5RldYQU1iWFRYZ1lhcGd3NzVtc09ub3VXVHV0WlBGNDIzVGFEVXIteU1kQnFhVlN1dGhocVNka3hNYlR2Q3M3WG9pVVlVRG11TzZFaU1HR21EZy14ejBF?oc=5",
-    "overviewRu": "В древнем Аолулу зимой женщина кормит белых оленей мхом. Прямая трансляция"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-11-25",
     "source": "ethnoinfo.ru",
@@ -5974,16 +6037,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ethnoinfo.ru/ohota-kak-pravilo-promyslovye-tradiczii-narodov-urala-i-sibiri"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-11",
-    "source": "RUTUBE",
-    "title": "Эвенки - дети тайги, хранители северного огня! - RUTUBE",
-    "desc": "Эвенки - дети тайги, хранители северного огня! RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OWFlHcGQtbTh1SjlvMVc4eGlMcHB1UDlBdVVmeXV0ZjVkVUVnNTdDOU14aEhIMFpJSVNfczZQWlo2S21TQjVKdU01Q2xjbjE0aHB0S0pPUFNIRUt6OTl6ZVV4SjNaVUh5?oc=5"
   },
   {
     "region": "Якутия",
@@ -6097,6 +6150,16 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/23/v-yakutii-ustanovleno-bolee-32-tysyach-avtonomnyh-dymovyh-pozharnyh-izveshatelej"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-12-14",
+    "source": "amurmedia.ru",
+    "title": "Аварийную бригаду из Хабаровска направили в Охотск для ремонта котельной",
+    "desc": "Аварийная бригада из Хабаровска направлена в Охотск для ремонта котельной МКУ 10,5 МВт. Подробности ликвидации аварии и проверки хода работ замминистра ЖКХ края.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2711944"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-20",
     "source": "Эвенкийская жизнь · Telegram",
@@ -6106,16 +6169,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://t.me/evenkya_life/13768",
     "image": "https://cdn4.telesco.pe/file/jaz6MSU2jOAgkrOy_buREZuIgIxrw9ES-95DOf9t6Ux13JY1qmtLWwFPMF2qZVy9xLY2iu5rbzBwmRVEyQUPqG9BAmAwNeEH1Uuu1JsOehjvoXHuTkXvEztFoivXczn98jSNTusBJL6lQhYB98Eo1E3LpZJe5XEfcWnkDcS6TdORb2NLQ5BK7CcTr4YXT5jWpEZp2UHiFPI1DvOOIYoFVXCxXfUt7CCOm1CKVkKH-esisw_jKRs-p_Jb1yHLeuSDacUaEyrhr3e5QXhGr_fgCp0DlcGUoaWgoN_Rf5B7JgADOq9KRddTbY0maraUl3isx7_Z2i3zK5CfkuPKlZKPSg.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-11-09",
-    "source": "amurmedia.ru",
-    "title": "В Хабаровском крае в пункте пропуска Покровка отмечен рост грузооборота на 71%",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2675597"
   },
   {
     "region": "Еврейская автономная область",
@@ -6139,6 +6192,27 @@ window.newsStories=[
     "link": "https://arun-rb.ru/festival-imeni-v.s.-gonchikova-sobral-v-buryatii-anshlag.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-12-21",
+    "source": "央视网",
+    "title": "桦树皮船“驶”上云端 鄂伦春非遗走出大兴安岭 - 央视网",
+    "desc": "桦树皮船“驶”上云端 鄂伦春非遗走出大兴安岭 央视网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kWU5tRGpGY2RINXItX1VlWjlwRVUtU1pLOVZCcGpNWGxYNHFpS1ZFQzhVOXhwaENuZ2ZwdVMtc0lIbjVHd3ZEeFVPMDZHbzZNVGdzZm8wUURRTWtrM2xZZ2ZYOENpUnZ1U1Rnc08yYkVsZU83TWk5YUNn?oc=5",
+    "overviewRu": "Берестяная лодка «плывет» в облака, нематериальное культурное наследие Орокен покидает горы Большого Хингана CCTV.com"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-11",
+    "source": "RUTUBE",
+    "title": "Эвенки - дети тайги, хранители северного огня! - RUTUBE",
+    "desc": "Эвенки - дети тайги, хранители северного огня! RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OWFlHcGQtbTh1SjlvMVc4eGlMcHB1UDlBdVVmeXV0ZjVkVUVnNTdDOU14aEhIMFpJSVNfczZQWlo2S21TQjVKdU01Q2xjbjE0aHB0S0pPUFNIRUt6OTl6ZVV4SjNaVUh5?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-02",
     "source": "14.RU",
@@ -6160,17 +6234,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-07",
-    "source": "微博",
-    "title": "呼伦贝尔敖鲁古雅白驯鹿与雪后林海同框景观 - 微博",
-    "desc": "呼伦贝尔敖鲁古雅白驯鹿与雪后林海同框景观 微博",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRS0FYNEx0emY4WlJjZEtjYnFhT1lQTFVQdEJJZWo3ZTYwdFdOU01hN0N0bGd3WjNHZ2RERjRxajZ1SGdJVG5aU3ZDUF9seUVYRXFsNFUyOTJIYm5CVzEwLW5YYUNnYUhMT1RxYnVn?oc=5",
-    "overviewRu": "Белый олень Хулунбуир Аолугуя и лесное море после снега в одном кадре Weibo"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-11-25",
     "source": "ethnoinfo.ru",
@@ -6179,16 +6242,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/tri-zakona-o-malochislennyh-narodah-perechni-sovety-i-ohota-chto-reshaet-duma"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-10",
-    "source": "RUTUBE",
-    "title": "В 1871 ГОДУ ЗАПИСАЛИ РАССКАЗ СТАРОГО ЭВЕНКА О ТУНГУСКЕ. Он видел железных птиц - RUTUBE",
-    "desc": "В 1871 ГОДУ ЗАПИСАЛИ РАССКАЗ СТАРОГО ЭВЕНКА О ТУНГУСКЕ. Он видел железных птиц RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BazFvVUVvM1VPRm9IRklmakg1OU9NamFSS2dWdVBBWDUzZTF2WXprbkZDNlhTazhaZlE5S0MxX3hDU24yejNGQWgzc2h6d1ZFX05RNWJXZ243VHJ6MGxSV1hyV0E3YVNu?oc=5"
   },
   {
     "region": "Якутия",
@@ -6282,6 +6335,16 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/23/bolee-200-chelovek-posetili-dvuhdnevnyj-seminar-minfina-yakutii"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-12-06",
+    "source": "amurmedia.ru",
+    "title": "Правила промысла волосатого краба, судака и симы изменят в Хабаровском крае",
+    "desc": "В Хабаровском крае расширят возможности рыболовства. Росрыболовство утвердило новые правила добычи симы, судака и волосатого краба. Подробности изменений и сроки.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2704209"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-20",
     "source": "Эвенкийская жизнь · Telegram",
@@ -6291,16 +6354,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13771",
     "image": "https://cdn4.telesco.pe/file/jaz6MSU2jOAgkrOy_buREZuIgIxrw9ES-95DOf9t6Ux13JY1qmtLWwFPMF2qZVy9xLY2iu5rbzBwmRVEyQUPqG9BAmAwNeEH1Uuu1JsOehjvoXHuTkXvEztFoivXczn98jSNTusBJL6lQhYB98Eo1E3LpZJe5XEfcWnkDcS6TdORb2NLQ5BK7CcTr4YXT5jWpEZp2UHiFPI1DvOOIYoFVXCxXfUt7CCOm1CKVkKH-esisw_jKRs-p_Jb1yHLeuSDacUaEyrhr3e5QXhGr_fgCp0DlcGUoaWgoN_Rf5B7JgADOq9KRddTbY0maraUl3isx7_Z2i3zK5CfkuPKlZKPSg.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-11-02",
-    "source": "amurmedia.ru",
-    "title": "Кухня школы №24 Комсомольска-на-Амуре стала одной из лучших в стране",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2669412"
   },
   {
     "region": "Еврейская автономная область",
@@ -6324,6 +6377,27 @@ window.newsStories=[
     "link": "https://arun-rb.ru/v-buryatii-proshyol-pervyij-den-festivalya-imeni-viktora-gonchikova.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-12-15",
+    "source": "网易新闻客户端",
+    "title": "北纬五十度的鄂伦春，一场跨越近两千公里的奔赴 - 网易新闻客户端",
+    "desc": "北纬五十度的鄂伦春，一场跨越近两千公里的奔赴 网易新闻客户端",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tY3JIaHZUS1ZraldIc3ZBYnNyN0N1Z2hXdU1XU0tDUkVMYXZad3hkOVE1LTFfVzlpc3F5SzNDTkx6LTFMOHFHMVUxUlVKa1MyLW8w?oc=5",
+    "overviewRu": "Орокен на 50 градусах северной широты, путешествие протяженностью почти 2000 километров NetEase News Client"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-10",
+    "source": "RUTUBE",
+    "title": "В 1871 ГОДУ ЗАПИСАЛИ РАССКАЗ СТАРОГО ЭВЕНКА О ТУНГУСКЕ. Он видел железных птиц - RUTUBE",
+    "desc": "В 1871 ГОДУ ЗАПИСАЛИ РАССКАЗ СТАРОГО ЭВЕНКА О ТУНГУСКЕ. Он видел железных птиц RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BazFvVUVvM1VPRm9IRklmakg1OU9NamFSS2dWdVBBWDUzZTF2WXprbkZDNlhTazhaZlE5S0MxX3hDU24yejNGQWgzc2h6d1ZFX05RNWJXZ243VHJ6MGxSV1hyV0E3YVNu?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-06-20",
     "source": "14.RU",
@@ -6344,17 +6418,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/kKLMOBpjs638rGiz8r4vjKGs5LjtX0RuYLBIZBosl99X-lv3VpnAX9krNDIOXhCZOqKrkb40D9c0pwtWqpiAFnvc6jMP_FTY4jcDRCR11FzmFwuFFFSEESprB9TBV03rQXKpGfe2KQCQnpw_65c2dXpHGi5bY_xHAjhRxU4-ki9Ozx_xdJ_xv5fZazRgG1xEqzWy0Q80JTPmvlJ6tfOZSbthrSNh-mW7fTUCkCMnkNIBctUjb2dertoUXxNoJnQaZaThSY4Ja_jqGwPPhIPIV3QrRpp_QVnAosXbjLTueiFTORBpccI4nzVU-nJk9e2s0bfq7ZINdwQO5raTr_Ltsw.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-06",
-    "source": "微博",
-    "title": "内蒙古敖鲁古雅白驯鹿与雪后林海同框 治愈景致 - 微博",
-    "desc": "内蒙古敖鲁古雅白驯鹿与雪后林海同框 治愈景致 微博",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xeFhVR3RpRklHdzlpNjZqTWdMMnFFNEo4MFBHdW9URm9lT1EtTkhaODJUWHpLRDNKeFY5cG13OU1ReGR4NlUxRllpRS1EYm9uUUNpakR6S0ZNTmRsY01PVXVja1N5X0JheUE3NER3?oc=5",
-    "overviewRu": "Древний белый олень в Аолугу, Внутренняя Монголия, и лесное море после снега находятся в одном кадре. Лечебные пейзажи Weibo"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-11-24",
     "source": "ethnoinfo.ru",
@@ -6363,16 +6426,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/vstrecha-na-opushke-zachem-nekontaktnye-narody-vyhodyat-iz-lesa"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-09",
-    "source": "RUTUBE",
-    "title": "#малочисленныенароды #эвенки - RUTUBE",
-    "desc": "#малочисленныенароды #эвенки RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSdzN3SEhJSzd0S3JvNXNPbEs5QnNsYW9vT2VPM0xVaGFuWlhxT3FheU1SRkdTbWkzdjVvVkozZUV0RG5HbE0yTG1JOGduZjAxaWUzaEtRMkhIVktaY2Q5azRZWWFBS0Yz?oc=5"
   },
   {
     "region": "Якутия",
@@ -6466,6 +6519,16 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/23/v-yakutii-chestvovali-pervogo-predsedatelya-konstitucionnogo-suda-respubliki-dmitriya-mironova"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-12-03",
+    "source": "amurmedia.ru",
+    "title": "Тайны дальневосточной флоры раскрыли на выставке \"Ботанический перекресток\" в Хабаровске",
+    "desc": "Экспозиция музея Гродекова объединила истории научных экспедиций и знания коренных народов о растительном мире родного края",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2699869"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-19",
     "source": "Эвенкийская жизнь · Telegram",
@@ -6475,16 +6538,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13765",
     "image": "https://cdn4.telesco.pe/file/Ab4oO5A0vAwdpm35R3EGQ81_uNAHPtjw12xorNYzdmgAfrh7V99f9aO3r40o_eVVP6kjvPFyIJoQj52A1JhRrFyUcIvxcm2fdqmuv5P2SREQsp2jxeXrD1QOQbaMetFVtCFMqcFDgOSv-kKMdultqT9Zl-qRsNUNm5MjAEk4Qwa81uewJ36YhK42GgxRqiCA_IAYZtuOP16es1NryqC2wXz9l3CJOMMgLqThCs2uaEmhWAsfGQCfR2CksC4h0bLRH6fKMxh0Ls0xy2E2LdEsNfjpGxQcHgJ_JWqTmP6nHEuPnqIlHWCWNgwTy7woBgUExYsD0FhqZx4KV7UY5VYuDw.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-11-01",
-    "source": "amurmedia.ru",
-    "title": "Итоги дня: эксперт дал оценку Хабаровскому краю, экспорт икры, гибель рыбаков",
-    "desc": "Самые читаемые новости нашего информагентства за 1 ноября",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2668933"
   },
   {
     "region": "Еврейская автономная область",
@@ -6508,6 +6561,27 @@ window.newsStories=[
     "link": "https://arun-rb.ru/ot-udyi-na-udu-v-buryatiyu-priexali-evenki-xabarovskogo-kraya.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-12-08",
+    "source": "央视网",
+    "title": "根河市敖鲁古雅鄂温克族乡绘就银龄幸福图 - 央视网",
+    "desc": "根河市敖鲁古雅鄂温克族乡绘就银龄幸福图 央视网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CbTZFTFBqbzdrcE5WaTlSZHlmSHl0N21WRlN3WmlYd3hJbUlqMFRraFRLbUZNVThxMlNnb1h4MXF4MUI0TGxkdk01UTU5SkZQSmM1NjdKSDRYUW9qQmxOX0M3Xy1sTWVQLUlZQV9lVGRKTi1nZDJDNmpn?oc=5",
+    "overviewRu": "Поселок Аолугуя Эвенки в городе Гэньхэ рисует картину счастья серебряного века CCTV.com"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-09",
+    "source": "RUTUBE",
+    "title": "#малочисленныенароды #эвенки - RUTUBE",
+    "desc": "#малочисленныенароды #эвенки RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSdzN3SEhJSzd0S3JvNXNPbEs5QnNsYW9vT2VPM0xVaGFuWlhxT3FheU1SRkdTbWkzdjVvVkozZUV0RG5HbE0yTG1JOGduZjAxaWUzaEtRMkhIVktaY2Q5azRZWWFBS0Yz?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-12-10",
     "source": "Новости «Якутия 24» · Telegram",
@@ -6519,17 +6593,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/GAuLqSy5B5i41S4fY014uuPQ3W_sbB2mnE1XLx5FLqO-RSf0bS13zvCuu3nuCXdCpGZGlE9eOA_F4JdJWVuaHjOmBx5p2720FaPtug4LHQ1lAYOO0PhmSLATvrwug2Df0NHo6QQw1vap3L8r09F-ZMT_p_s5lwB46W76zVB58MkxrrlE3HIjnG6NrUpo2QI9G45tFFSAbh6_TblS8R9PXJakj1bChNNPDD-KMgAXiUFBSlb1lIyR4HuS_qmLHlYwR4c12RRCvXMEgTLiHKDRU56_HoiIRFB-UoBsi81jxEyxjVRZbJ4gXZWz6v8nMEersOCjQiGL4Tvf6Ei14vkezQ.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-12-05",
-    "source": "微博",
-    "title": "微博视频精选大赏：哈尔滨呈现大兴安岭的勇敢鄂伦春族 - 微博",
-    "desc": "微博视频精选大赏：哈尔滨呈现大兴安岭的勇敢鄂伦春族 微博",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83dXFRQXdReGVzVDdfSVdSdzFQQTRxS3pzMWRDUFJxTURJZ3VKRGdkdnA2ay1tVTlfbXpDZ2R4WEV2bmJoMXV0RDB1M094Q0RieXZSdVBCQlFtZUV4UG1WRzNSQ19GMVVFT3QxWE5R?oc=5",
-    "overviewRu": "Премия Weibo Video Selection: Харбин представляет отважных орокенцев Большого Хингана Weibo"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-11-17",
     "source": "ethnoinfo.ru",
@@ -6538,16 +6601,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/etnodajdzhest-ot-kazachej-pesni-v-kizlyare-do-nedeli-kultury-v-daklake-glavnoe-na-17-noyabrya-2026-goda"
-  },
-  {
-    "region": "Амурская область",
-    "date": "2026-12-09",
-    "source": "RUTUBE",
-    "title": "#малочисленныенародыроссии #эвенки #амурскаяобласть - RUTUBE",
-    "desc": "#малочисленныенародыроссии #эвенки #амурскаяобласть RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xQVYtV3hWT2cxUE5PNUx4d3BzUW0wMHByblRxQ3poR1ZKUVh3YnFMcUZpT2xDRzJ2SXRGcF9QTExOLUV3YldFdWc4NUVZVl9PZkxPT0dkZl9hWmE3SmdtM3lQRXBUdUhj?oc=5"
   },
   {
     "region": "Якутия",
@@ -6621,6 +6674,16 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/tv/2026/10/23/vypusk-vesti-saha-23102026-1130"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-11-27",
+    "source": "amurmedia.ru",
+    "title": "В Хабаровске приступили к установке главной новогодней ёлки края",
+    "desc": "Зелёная красавица \"вырастет\" до 18 метров в высоту, традиционно став центральным элементом праздничного оформления новогоднего городка",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2695501"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-19",
     "source": "Эвенкийская жизнь · Telegram",
@@ -6630,16 +6693,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13766",
     "image": "https://cdn4.telesco.pe/file/Ab4oO5A0vAwdpm35R3EGQ81_uNAHPtjw12xorNYzdmgAfrh7V99f9aO3r40o_eVVP6kjvPFyIJoQj52A1JhRrFyUcIvxcm2fdqmuv5P2SREQsp2jxeXrD1QOQbaMetFVtCFMqcFDgOSv-kKMdultqT9Zl-qRsNUNm5MjAEk4Qwa81uewJ36YhK42GgxRqiCA_IAYZtuOP16es1NryqC2wXz9l3CJOMMgLqThCs2uaEmhWAsfGQCfR2CksC4h0bLRH6fKMxh0Ls0xy2E2LdEsNfjpGxQcHgJ_JWqTmP6nHEuPnqIlHWCWNgwTy7woBgUExYsD0FhqZx4KV7UY5VYuDw.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-31",
-    "source": "amurmedia.ru",
-    "title": "Итоги дня: выборы глав муниципальных округов, северный завоз, госизмена",
-    "desc": "Самые читаемые новости информагентства за 31 октября",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2668395"
   },
   {
     "region": "Еврейская автономная область",
@@ -6663,6 +6716,27 @@ window.newsStories=[
     "link": "https://arun-rb.ru/na-festivale-im-vs-gonchikova-predstavyat-izdeliya-evenkijskix-mastericz.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-12-07",
+    "source": "直播吧",
+    "title": "冬天敖鲁古雅，女子拿苔藓投喂白色驯鹿 - 直播吧",
+    "desc": "冬天敖鲁古雅，女子拿苔藓投喂白色驯鹿 直播吧",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ndmVPbUc0bUdQTnl5RldYQU1iWFRYZ1lhcGd3NzVtc09ub3VXVHV0WlBGNDIzVGFEVXIteU1kQnFhVlN1dGhocVNka3hNYlR2Q3M3WG9pVVlVRG11TzZFaU1HR21EZy14ejBF?oc=5",
+    "overviewRu": "В древнем Аолулу зимой женщина кормит белых оленей мхом. Прямая трансляция"
+  },
+  {
+    "region": "Амурская область",
+    "date": "2026-12-09",
+    "source": "RUTUBE",
+    "title": "#малочисленныенародыроссии #эвенки #амурскаяобласть - RUTUBE",
+    "desc": "#малочисленныенародыроссии #эвенки #амурскаяобласть RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xQVYtV3hWT2cxUE5PNUx4d3BzUW0wMHByblRxQ3poR1ZKUVh3YnFMcUZpT2xDRzJ2SXRGcF9QTExOLUV3YldFdWc4NUVZVl9PZkxPT0dkZl9hWmE3SmdtM3lQRXBUdUhj?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-12-02",
     "source": "Новости «Якутия 24» · Telegram",
@@ -6674,17 +6748,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/QeAeugQKveTipXh7bF38sJSLPEeBq15ubtVTseSLbNtnn0Ksy6ka63VyJ_RT8MpwWAEjxsP8BMce7Tv5MF85vY5b_zovuI0Cyt-Y1x8aT4MVll-5HhlChGzOX6dnkL2u5mKAOWpBBJdP6hrvYBBDNpFDjkAf-pZ7az0fQgtfFl5Ql1jmq7RP68iy8AiArwfcSVfOb0X6WOzOZXttIJZCL6srPjmlxxZPkWG6BBQ7EPF9w7beLe-vhHgsy4HV4ISWumVqVfcJ6b_gU8P3U9z3uRwBOcmGVYQEqumlwGTSK__0cdazE6Xx1i0OC179seX_UKbq85FtDgTPoeQWPQB6GA.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-11-25",
-    "source": "腾讯新闻",
-    "title": "11月25日发布，外国游客也被鄂伦春族文化所吸引，绝美雪景搭配独特人文让人一眼爱上 - 腾讯新闻",
-    "desc": "11月25日发布，外国游客也被鄂伦春族文化所吸引，绝美雪景搭配独特人文让人一眼爱上 腾讯新闻",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tV3lzWUdleTNpQnFQZWc0MGhfOFRkb0FDMl80TVNUdFUzVEROc1Eyd0FmT3pTMjBmTERPdjNfR3hyazB4ak9kNlBrMnhLYmVRZDFkVl9n?oc=5",
-    "overviewRu": "Выпущенный 25 ноября, иностранных туристов также привлекает культура Орокен. Красивые снежные пейзажи и уникальные гуманитарные науки заставляют людей влюбляться с первого взгляда Tencent News"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-11-13",
     "source": "ethnoinfo.ru",
@@ -6693,16 +6756,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/slova-kotorye-est-tolko-v-derevne-chto-govoryat-dialekty-o-tom-kak-lyudi-zhili"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-09",
-    "source": "RUTUBE",
-    "title": "#малочисленныенароды #эвенки - RUTUBE",
-    "desc": "#малочисленныенароды #эвенки RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsZTJvSTNtSkRRcUxpSXJsc1h5UFdYVVBfM0QyQVBacm9RZDIxMzFTdjU5MUpqUmR4Tmx6LUVBZVIxZ081VlJvR29odlZwZ2lLQlVmeUZGVVF0bER3cUJyc2I4YWp2Mldu?oc=5"
   },
   {
     "region": "Общие новости",
@@ -6776,6 +6829,16 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/20/v-yakutii-podveli-predvaritelnye-itogi-navigacii-2026-goda"
   },
   {
+    "region": "Общие новости",
+    "date": "2026-11-27",
+    "source": "amurmedia.ru",
+    "title": "Лимиты на охоту на бурого медведя отменили",
+    "desc": "С 27 ноября Минприроды пересматривает квоты на добычу бурого хищника",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2695168"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-18",
     "source": "Эвенкийская жизнь · Telegram",
@@ -6785,16 +6848,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13756",
     "image": "https://cdn4.telesco.pe/file/ZPMWN6Em4XQgyBP_XrCEwUS5vXCYIktyAdllbROBLBzEHKauw0OnO-mh_3HH5fJj4z2a5z9sL41FLBfnBx9OZjDvV5w2jgMWn-FIvuqy55zwu9SHn9R7C8yD69ZvLT0WzhB6cf0100pWbtXmBHrngPNLau1Vodb-dq0szETpaxsrJ71uuQ1dmGQZZ4plapSFtWC50C0YaJQe0-8ZtXUrKSm42OBQHsBne_4NWyvAsmTdkQ8G41Fzz_soQ9i3soJ75zeOsHqoIsMtRpXuHr4ZF7ZaTTHJuIHfG2BiqMfAJP2IrYVDl_jpKIelcBdw8WHxvO0aTUjKW-SjGHVNAUZ1jg.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-10-31",
-    "source": "amurmedia.ru",
-    "title": "Северный завоз в Хабаровском крае на 2027 год начали готовить заранее",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2668370"
   },
   {
     "region": "Еврейская автономная область",
@@ -6818,6 +6871,27 @@ window.newsStories=[
     "link": "https://arun-rb.ru/na-festival-gonchikova-v-buryatii-soberutsya-evenki-so-vsej-rossii.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-12-07",
+    "source": "微博",
+    "title": "呼伦贝尔敖鲁古雅白驯鹿与雪后林海同框景观 - 微博",
+    "desc": "呼伦贝尔敖鲁古雅白驯鹿与雪后林海同框景观 微博",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRS0FYNEx0emY4WlJjZEtjYnFhT1lQTFVQdEJJZWo3ZTYwdFdOU01hN0N0bGd3WjNHZ2RERjRxajZ1SGdJVG5aU3ZDUF9seUVYRXFsNFUyOTJIYm5CVzEwLW5YYUNnYUhMT1RxYnVn?oc=5",
+    "overviewRu": "Белый олень Хулунбуир Аолугуя и лесное море после снега в одном кадре Weibo"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-09",
+    "source": "RUTUBE",
+    "title": "#малочисленныенароды #эвенки - RUTUBE",
+    "desc": "#малочисленныенароды #эвенки RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsZTJvSTNtSkRRcUxpSXJsc1h5UFdYVVBfM0QyQVBacm9RZDIxMzFTdjU5MUpqUmR4Tmx6LUVBZVIxZ081VlJvR29odlZwZ2lLQlVmeUZGVVF0bER3cUJyc2I4YWp2Mldu?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-30",
     "source": "Новости «Якутия 24» · Telegram",
@@ -6829,17 +6903,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/O5E0rR7a-MBIYAolptiOYUa-0jrZ1lrLjVCTMB3bCFi684BB4pJEPv0kiaBVBYUnH6Zqqc3iBXXnbsYWW63RA5g2pgYvadztg3dVFKlSAXRiDuUywfMZHe5t9jQvu8rnNj-92rGNTKpFk9lwWWHY1Ou1Nj5iXyLGTlZ5kI4mppTKaOCMwGigOCwciPjB762vTN6IGS3Z3kSykVzrIFh2QU6E0P6wA27unoSr8Y2UOYHrDkw8-MnGATKEQFqqJ3eKY8eca0jTZOo6XWktqIQlInhP1VIWWMtqMom3dvvbaS5aKyhBcs-55krwzXj-WG8Si_DjpXVSPrB73--iCkPSyQ.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-11-23",
-    "source": "央视网",
-    "title": "[风华国乐]鄂伦春族民歌《库码哈与舞曲》 演奏：娜妮筝乐团 - 央视网",
-    "desc": "[风华国乐]鄂伦春族民歌《库码哈与舞曲》 演奏：娜妮筝乐团 央视网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqZHpWdGxXVmVvVTVBYXh3OXlHcDQxNEdYNmVaRldsNWVQX29rblh1SEVwSlB6VkxIMm1wY0RQcVFOM2N5US1BaXdqcU9fdTI3d1V1MWlTNk9wd2ZNemRQQ3p3VUtEZUdGYmpTbnpFMXk0aFZPM1E?oc=5",
-    "overviewRu": "[Китайская музыка Фэнхуа] Народная песня Орокэн «Кумаха и танец» Исполняет: Ансамбль Нани Чжэн CCTV.com"
-  },
-  {
     "region": "Красноярский край",
     "date": "2026-11-07",
     "source": "ethnoinfo.ru",
@@ -6848,16 +6911,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ethnoinfo.ru/etnoafisha-kuda-pojti-7-8-noyabrya-2026-goda"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-09",
-    "source": "RUTUBE",
-    "title": "Виртуальная выставка \"Эвенки - аристократы Сибири\" - RUTUBE",
-    "desc": "Виртуальная выставка \"Эвенки - аристократы Сибири\" RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9paEVXNElpbVlQalZSeVlrNXRaWTNKb0FNOThVNU01bjJyQzZwaEdzblNvd2dHUHZ3ak9QY3B5OGFVRnRlNWRuVHBiWXhPSUg3amM0UUhvVk1RamZxaU94Qm1rR3VpTGlL?oc=5"
   },
   {
     "region": "Якутия",
@@ -6931,6 +6984,16 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/19/mostovoj-perehod-cherez-lenu-v-yakutii-vstupil-v-klyuchevuyu-fazu-stroitelstva"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-11-14",
+    "source": "amurmedia.ru",
+    "title": "Итоги дня: золотой дубль, выброс газов, ИИ в школах, Могилевский дворик, рыбалка по-новому",
+    "desc": "Самые читаемые новости нашего информагентства за 14 ноября",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2681876"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-17",
     "source": "Эвенкийская жизнь · Telegram",
@@ -6940,16 +7003,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13746",
     "image": "https://cdn4.telesco.pe/file/nIizZvN52YbSsB55Gg2QaJ_C5SJmmD2m9PuJpNhqOAkz77ByLUMMVnjbKGM03WGK7tKT-EhRUUJeIeB0agCIFZCzBM6rfAdGDgP3pmJ5XTQoCG7UFNvp6SWwhGgAWd_PavH-bXHnBINHB0eIMiKbCbueP74T-c7D-BEvnT5h73gfvNZfCiirRBh8elcFaK-V4iMGR3m6mFqvMWzx3rAVV8NyYa5KHbTEYCKeTWCDeQgh7Pru3V9oivVgnocLyvHbDQC8ZzGevX46d3XguGWIGSqcLbX7aPaCuszaY_EaLJMwdKLoKP_CgWDhEhfGMZaiXjD5b8cnUyt_vRKulGe5uw.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-10-30",
-    "source": "amurmedia.ru",
-    "title": "В Хабаровске после реконструкции открыли стадион школы № 1",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2667447"
   },
   {
     "region": "Еврейская автономная область",
@@ -6973,6 +7026,27 @@ window.newsStories=[
     "link": "https://arun-rb.ru/na-festivale-imeni-gonchikova-vyistupyat-evenki-yakutii-i-irkutskoj-oblasti.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-12-06",
+    "source": "微博",
+    "title": "内蒙古敖鲁古雅白驯鹿与雪后林海同框 治愈景致 - 微博",
+    "desc": "内蒙古敖鲁古雅白驯鹿与雪后林海同框 治愈景致 微博",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xeFhVR3RpRklHdzlpNjZqTWdMMnFFNEo4MFBHdW9URm9lT1EtTkhaODJUWHpLRDNKeFY5cG13OU1ReGR4NlUxRllpRS1EYm9uUUNpakR6S0ZNTmRsY01PVXVja1N5X0JheUE3NER3?oc=5",
+    "overviewRu": "Древний белый олень в Аолугу, Внутренняя Монголия, и лесное море после снега находятся в одном кадре. Лечебные пейзажи Weibo"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-09",
+    "source": "RUTUBE",
+    "title": "Виртуальная выставка \"Эвенки - аристократы Сибири\" - RUTUBE",
+    "desc": "Виртуальная выставка \"Эвенки - аристократы Сибири\" RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9paEVXNElpbVlQalZSeVlrNXRaWTNKb0FNOThVNU01bjJyQzZwaEdzblNvd2dHUHZ3ak9QY3B5OGFVRnRlNWRuVHBiWXhPSUg3amM0UUhvVk1RamZxaU94Qm1rR3VpTGlL?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-26",
     "source": "Новости «Якутия 24» · Telegram",
@@ -6984,17 +7058,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/fatH_0A7_s56PUM8YFt71SZ4gTo8V8rIEOp8fSEQpEYHqSzwxvnYZhHm9AjC2bGstq7SiUxCQWjCAZV2iS55WlwRDnFTyA9RsmQGKHknl9rLj9PfyV8lqwVTEy7skhSJgNjDoKWTL0VAzUmBPIwcVdBneVrNuTAAUjpdD0-LpqXiQDmdcBXWBOs6kbhl_HI6IKvX85AhPuvhyyMoY8sbHgBfwrk8ayP7jPkP3UsZf_nfwZGUMUQMELgTe3BlqcoswEEsDxgvwM0KxCTuwZwHZKxgrhWbO_w1eDUXL2OL9dLc9qFuxU1BfkGyZw7IEU_gczeeQTlTLBa5P0abuVN0Ag.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-11-20",
-    "source": "新华网",
-    "title": "寒江雪韵 鄂伦春冬日雾凇 - 新华网",
-    "desc": "寒江雪韵 鄂伦春冬日雾凇 新华网",
-    "overviewRu": "Зимний иней орочонов: морозная красота холодной реки.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbUVnZTlfNDI5Q3hDQ2FYUS1WenAwcjhON0s2TDl5U2lERmVnLUVUWjZIRUNhdzVBN2pqYWxfR0MyQzFWMVRJNzRTVFMwaC1hbDkzY0ppWkdYanB6RDQtQS1JcVNkeERLbXZqeUpxMUp2NkxEY0RHbFlLeUNnbHBmODZ4OA?oc=5"
-  },
-  {
     "region": "Общие новости",
     "date": "2026-11-04",
     "source": "ethnoinfo.ru",
@@ -7003,16 +7066,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ethnoinfo.ru/kogda-my-vmeste-my-silnee-v-detskom-sadu-olimp-den-narodnogo-edinstva-stal-prazdnikom-druzhby"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-08",
-    "source": "RUTUBE",
-    "title": "Новый Бубен Шаманизм эвенков- орочонов - RUTUBE",
-    "desc": "Новый Бубен Шаманизм эвенков- орочонов RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0VVNxaGI3OVM2UmhDS0xxUWgzcmNZX241UmtDT1Uzcmd2QlhHWGpmdTl5M1hHZEhnY2NZb2lFcTBBNGVBLXJhbThlbUVJYjdSV05SamNKMXMzb3BSbmpucEt5ci1QV0Vu?oc=5"
   },
   {
     "region": "Якутия",
@@ -7077,6 +7130,16 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
+    "date": "2026-11-13",
+    "source": "amurmedia.ru",
+    "title": "Специалистов охотнадзора обучили особенностям анестезиологии крупных кошачьих",
+    "desc": "Ветеринары показали как безопасно проводить манипуляции с тиграми, леопардами и другими крупными хищниками",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2680590"
+  },
+  {
+    "region": "Общие новости",
     "date": "2026-12-16",
     "source": "Эвенкийская жизнь · Telegram",
     "title": "Вот такой пассажир готовится к посадке на рейс Тура – Тутончаны Незадолго до этого его спасли, выходили, а теперь отправляют к месту будущей службы - охотником и сторожем. На север",
@@ -7085,16 +7148,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13725",
     "image": "https://cdn4.telesco.pe/file/rFSJWqLc7ELqm00cKrdgbi_lxusAtE09RWGaCI8tHh9u8hFnct0FzsS09H5kH_livMnBb0la0wsdyo1yRnomm91ok8Fw5bfce_YyXd1XEx9oOPWS_9auo1WDKugJ7nRpOBmTUh0itOwrEJXljV7t_cwR4HYj_c2dAphUk9Krn_h3VpMommfN1xmMtsCD59xAS66DdJEovU8b9v3flpRa7qDahI9-dk2TbkjBCzc1C-xpS7fMbbSIQgf3bR1KWVLjdPtcljiNqtfZQm6vg6zbEe0zacJPuHkyNv7K6WBfItoWSeavtSWU6hLCfuOywbcPUQ4aiMwxC9opy5KuqIJ9tw.jpg"
-  },
-  {
-    "region": "Амурская область",
-    "date": "2026-10-30",
-    "source": "amurmedia.ru",
-    "title": "Амурский тигр и \"Школьное телевидение\": соглашение о просветительских материалах для школ",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2667306"
   },
   {
     "region": "Еврейская автономная область",
@@ -7118,6 +7171,27 @@ window.newsStories=[
     "link": "https://arun-rb.ru/evenkijskaya-etnopevicza-ayaa-primet-uchastie-v-festivale-imeni-v.s.-gonchikova.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-12-05",
+    "source": "微博",
+    "title": "微博视频精选大赏：哈尔滨呈现大兴安岭的勇敢鄂伦春族 - 微博",
+    "desc": "微博视频精选大赏：哈尔滨呈现大兴安岭的勇敢鄂伦春族 微博",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83dXFRQXdReGVzVDdfSVdSdzFQQTRxS3pzMWRDUFJxTURJZ3VKRGdkdnA2ay1tVTlfbXpDZ2R4WEV2bmJoMXV0RDB1M094Q0RieXZSdVBCQlFtZUV4UG1WRzNSQ19GMVVFT3QxWE5R?oc=5",
+    "overviewRu": "Премия Weibo Video Selection: Харбин представляет отважных орокенцев Большого Хингана Weibo"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-08",
+    "source": "RUTUBE",
+    "title": "Новый Бубен Шаманизм эвенков- орочонов - RUTUBE",
+    "desc": "Новый Бубен Шаманизм эвенков- орочонов RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0VVNxaGI3OVM2UmhDS0xxUWgzcmNZX241UmtDT1Uzcmd2QlhHWGpmdTl5M1hHZEhnY2NZb2lFcTBBNGVBLXJhbThlbUVJYjdSV05SamNKMXMzb3BSbmpucEt5ci1QV0Vu?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-24",
     "source": "Новости «Якутия 24» · Telegram",
@@ -7129,17 +7203,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/r1s0nu2XttSlsOWMuHPEtmdbBpNyPTMmEiC6hlhWF-zhidpk-_QL5xyST0fmXmyXUdIQwDI8fML62fXOV_VNxTKcidMMM6OnGxOARAk5hBsvOJ6hrqQY_nPHlb-sfTBTildS_apHTON83X3Y15lCvi3C9KuwuLRPIO0xp8Zcdc_MDcvQ0MPN9_X3TqmK5ohXrnnaM2ZCEvP4VF1eNJGueaTAEeP1sHTXY3ogo2jP0EQzQIxuTXBjWtuDsyGjaLEOynMpqCYMhllRBUVtjdmvNa6COkckfKyPTgK-RoTGwktJxlXq7CcRi2V4oS7NF36D-c5JSNYv7aaQKIN5bYJIbA.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-11-20",
-    "source": "新华网",
-    "title": "寒江雪韵 鄂伦春冬日雾凇 - 新华网",
-    "desc": "寒江雪韵 鄂伦春冬日雾凇 新华网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wQ0JQOTJVZmNOd09HSDdZSlVaajNRSWVwYTJUZVVPUEtranF5dlhzbmU4NmJ2bUs3SWVXeDgxWTF5dzdsbU1WcGp3dDc0LVJmbkxxVHVBemRCYkp2YlJzNG9rT0IxWE45U2cwSXpjanl5Rkd0RUE?oc=5",
-    "overviewRu": "Снежная рифма на холодной реке Орокен, зимний иней Xinhuanet"
-  },
-  {
     "region": "Забайкальский край",
     "date": "2026-11-03",
     "source": "ethnoinfo.ru",
@@ -7148,16 +7211,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ethnoinfo.ru/etnodajdzhest-ot-evedy-dunne-v-chite-do-vsemirnogo-festivalya-kultury-v-karachi-glavnoe-na-3-noyabrya-2026-goda"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-07",
-    "source": "RUTUBE",
-    "title": "Эвенкийский традиционный праздник Бакалдын - RUTUBE",
-    "desc": "Эвенкийский традиционный праздник Бакалдын RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96STgtQ0s1VjZlZTU3T25OLUEtV0lMdkZuTUl3QVowNG8yZHhqNlVTd2dtYVJlTWRJSWJTOEhBTU1KWE00MnlEWjNfUnlVb1ZKTU9fOTBmMnQ2anFUbG1nTjFWVHY1M2l0?oc=5"
   },
   {
     "region": "Якутия",
@@ -7211,6 +7264,16 @@ window.newsStories=[
     "link": "https://yakutia-daily.ru/severnyj-zavoz-v-yakutii-vypolnen-na-949-ot-plana"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-11-09",
+    "source": "amurmedia.ru",
+    "title": "В Хабаровском крае в пункте пропуска Покровка отмечен рост грузооборота на 71%",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2675597"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-16",
     "source": "Эвенкийская жизнь · Telegram",
@@ -7220,16 +7283,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13724",
     "image": "https://cdn4.telesco.pe/file/rFSJWqLc7ELqm00cKrdgbi_lxusAtE09RWGaCI8tHh9u8hFnct0FzsS09H5kH_livMnBb0la0wsdyo1yRnomm91ok8Fw5bfce_YyXd1XEx9oOPWS_9auo1WDKugJ7nRpOBmTUh0itOwrEJXljV7t_cwR4HYj_c2dAphUk9Krn_h3VpMommfN1xmMtsCD59xAS66DdJEovU8b9v3flpRa7qDahI9-dk2TbkjBCzc1C-xpS7fMbbSIQgf3bR1KWVLjdPtcljiNqtfZQm6vg6zbEe0zacJPuHkyNv7K6WBfItoWSeavtSWU6hLCfuOywbcPUQ4aiMwxC9opy5KuqIJ9tw.jpg"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-10-29",
-    "source": "amurmedia.ru",
-    "title": "Итоги дня: олениха отправляется домой, кошка фараона и морские гады кусаются",
-    "desc": "Самые читаемые новости нашего информагентства за 29 октября",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2666607"
   },
   {
     "region": "Еврейская автономная область",
@@ -7253,6 +7306,27 @@ window.newsStories=[
     "link": "https://arun-rb.ru/na-festivale-imeni-v.s.-gonchikova-vyistupit-etno-pevicza-aina.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-25",
+    "source": "腾讯新闻",
+    "title": "11月25日发布，外国游客也被鄂伦春族文化所吸引，绝美雪景搭配独特人文让人一眼爱上 - 腾讯新闻",
+    "desc": "11月25日发布，外国游客也被鄂伦春族文化所吸引，绝美雪景搭配独特人文让人一眼爱上 腾讯新闻",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tV3lzWUdleTNpQnFQZWc0MGhfOFRkb0FDMl80TVNUdFUzVEROc1Eyd0FmT3pTMjBmTERPdjNfR3hyazB4ak9kNlBrMnhLYmVRZDFkVl9n?oc=5",
+    "overviewRu": "Выпущенный 25 ноября, иностранных туристов также привлекает культура Орокен. Красивые снежные пейзажи и уникальные гуманитарные науки заставляют людей влюбляться с первого взгляда Tencent News"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-07",
+    "source": "RUTUBE",
+    "title": "Эвенкийский традиционный праздник Бакалдын - RUTUBE",
+    "desc": "Эвенкийский традиционный праздник Бакалдын RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96STgtQ0s1VjZlZTU3T25OLUEtV0lMdkZuTUl3QVowNG8yZHhqNlVTd2dtYVJlTWRJSWJTOEhBTU1KWE00MnlEWjNfUnlVb1ZKTU9fOTBmMnQ2anFUbG1nTjFWVHY1M2l0?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-23",
     "source": "Новости «Якутия 24» · Telegram",
@@ -7264,16 +7338,6 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/hUbmxYdro2nw7KYkUgGY0jODfQTMVty3yUBNNZWSyo4uCHivevMrPQ0S7ogV4QbMJwDu1YxzJvceBSK-9TrcWs9n2XH6p59JFWQhqxskrVl2B7x57xEJYYj-XgiM2Ie2xI7LGc9_4MAN_yVyA8pOaHWlG8QFHmUWFFfuCXV9IdlNg1iduRLyBuQPa_yyIl_g5bPR4Kjcys31gTDg9j19Fe9WlCiTWrWKSjtGuQKrZ96gmcSF4UxKBkLn0lLTyKhTdQsWTWndaa1N3w9fwa9hQth0DW1pHnipVzLaF0-yi3lQ7MiviPLJ3q8ABFFjt4j_S15NxK2UrSK0Zgad4jpn7Q.jpg"
   },
   {
-    "region": "Зарубежные источники",
-    "date": "2026-11-16",
-    "source": "腾讯新闻",
-    "title": "踏雪扬鞭奔赴莽莽林海 探访鄂伦春千里雪野 策马相逢森林山灵 - 腾讯新闻",
-    "desc": "踏雪扬鞭奔赴莽莽林海 探访鄂伦春千里雪野 策马相逢森林山灵 腾讯新闻",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51NWV6dHh4cndka3g3a0wzSjV2WmVSWFFoeExBRDZfTEZYZVcxRXlRRTUzdlo2UnJFWnVUNUxtTFEzSEladG9PdUNGZE5STGdXZVlpcDhn?oc=5"
-  },
-  {
     "region": "Якутия",
     "date": "2026-10-27",
     "source": "ethnoinfo.ru",
@@ -7282,16 +7346,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://ethnoinfo.ru/dialog-kultur-v-yakutii-razvorachivaetsya-masshtabnaya-programma-ko-dnyu-narodnogo-edinstva"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-06",
-    "source": "RUTUBE",
-    "title": "Обучающее видео. Эвенки - RUTUBE",
-    "desc": "Обучающее видео. Эвенки RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMzFTRV8weGwzdkdtNXd3cVFGNk9zWmdadUZyXzM5VU9ESUhNWmRZNWtzaUNjYUJaVERncUYwcGhLVGpDWVZMZnlETjdVZF9fQjNFYWZxbE1qX1dzdWZpbzZ0cjBUSDNT?oc=5"
   },
   {
     "region": "Общие новости",
@@ -7344,6 +7398,16 @@ window.newsStories=[
     "link": "https://yakutia-daily.ru/verhovnyj-sud-yakutii-ostavil-v-sile-prigovor-vinovniku-smertelnogo-dtp-s-molodym-sportsmenom"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-11-02",
+    "source": "amurmedia.ru",
+    "title": "Кухня школы №24 Комсомольска-на-Амуре стала одной из лучших в стране",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2669412"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-15",
     "source": "Эвенкийская жизнь · Telegram",
@@ -7353,16 +7417,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13705",
     "image": "https://cdn4.telesco.pe/file/nXMX6aWkiUR4Es-ugHFmB__Ds_aRc8NZCDi2E8UIuAqZ9x5KJLuajB_Je-kFrrTpGgbkrxCNHQlo2_s04USDHLyrf1YGm8dsMBxgaHFVAmUx75xBHOHpcrZu9XhV7_arnk9ZFblh-iiAKwle3gSZYFPCFr0XslVtieVO4Ck-EyOg1gm0AWawGxfpcfZFNaJ44AOFYI9MBQJ3omTBMghzV4xzxkRr7x2XGs8e_8Yzdpvr_x7Dy-x4Nkoa9Jo8TlSeNQb0c6d7iBsYVj2U89xji9vRTmLs_ROvz2fj-TWtjLKOoVZMd0TGP9KVVglou2OebSyDoswXVI5wOSnYu0FFiw.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-10-15",
-    "source": "amurmedia.ru",
-    "title": "Отопительный сезон начался во всех районах Хабаровского края: запущены все 318 котельных",
-    "desc": "В первую очередь тепло получили социальные объекты: больницы, детские сады и школы, затем его подали в жилые дома",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2652209"
   },
   {
     "region": "Еврейская автономная область",
@@ -7386,6 +7440,27 @@ window.newsStories=[
     "link": "https://arun-rb.ru/valentina-matvienko-posetila-ekspozicziyu-czentra-arun.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-23",
+    "source": "央视网",
+    "title": "[风华国乐]鄂伦春族民歌《库码哈与舞曲》 演奏：娜妮筝乐团 - 央视网",
+    "desc": "[风华国乐]鄂伦春族民歌《库码哈与舞曲》 演奏：娜妮筝乐团 央视网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqZHpWdGxXVmVvVTVBYXh3OXlHcDQxNEdYNmVaRldsNWVQX29rblh1SEVwSlB6VkxIMm1wY0RQcVFOM2N5US1BaXdqcU9fdTI3d1V1MWlTNk9wd2ZNemRQQ3p3VUtEZUdGYmpTbnpFMXk0aFZPM1E?oc=5",
+    "overviewRu": "[Китайская музыка Фэнхуа] Народная песня Орокэн «Кумаха и танец» Исполняет: Ансамбль Нани Чжэн CCTV.com"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-06",
+    "source": "RUTUBE",
+    "title": "Обучающее видео. Эвенки - RUTUBE",
+    "desc": "Обучающее видео. Эвенки RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMzFTRV8weGwzdkdtNXd3cVFGNk9zWmdadUZyXzM5VU9ESUhNWmRZNWtzaUNjYUJaVERncUYwcGhLVGpDWVZMZnlETjdVZF9fQjNFYWZxbE1qX1dzdWZpbzZ0cjBUSDNT?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-20",
     "source": "Новости «Якутия 24» · Telegram",
@@ -7395,26 +7470,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/92534",
     "image": "https://cdn4.telesco.pe/file/iRbciDEcFlQVOWEWSLvrN6xzPQVc7tOTI6RtwifU3dZtmwDzz9s4twq2sK9hZ9DMnQxWYy6LLfj0PMrM63c7FG1aG1j7yHdV1Mvd1jVYZ1ZlxZO7Xc5B8xasAb7psbRFSbJ89exrvFIRVIROXFOedTN9-8FJM3tHgKEaeBMrkdBwdzmMohYD1mw1wlG4vvMfKcXYY0YqO9AvocDyfMKL6A_eTrNW5V-1pV6lG4rP1B8pO3yh3xG4fA3Fen8J35rWit14SGNCIqw0PdOwAv937RGBzjLF14eTCtFsNq4EXlwzc5gaDQb7sAp_EqY1Cqf-3GwSzw-zM--Ak83g5VuvKg.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-16",
-    "source": "凤凰网",
-    "title": "鄂温克族自治旗：盘活集体资源 壮大集体经济 - 凤凰网",
-    "desc": "鄂温克族自治旗：盘活集体资源 壮大集体经济 凤凰网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvLWJCWjFsbGo3aGtockZPME1XYzFHOUFlaUdaekxMdDB2SW9pbEk0VktIOTFNOU1oYUtUeXNjRmpZeERDWmNDcGpZZ1g?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-06",
-    "source": "RUTUBE",
-    "title": "Видео для детей. Эвенки - RUTUBE",
-    "desc": "Видео для детей. Эвенки RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSUlZlSGRyc0JjZkN1TkZKOFpyLUNKanZ3cUNlN2JicWRaWFN0eWtwWE5CM0VwWkVEWFVLNkt5X3FUSG93OW94YTN2akVlSWZCZDJ6MnNsSnEtX3k0WEFqb1pBalBNYllH?oc=5"
   },
   {
     "region": "Якутия",
@@ -7467,6 +7522,16 @@ window.newsStories=[
     "link": "https://yakutia-daily.ru/v-yakutii-otremontiruyut-95-km-dorog-v-2026-godu"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-11-01",
+    "source": "amurmedia.ru",
+    "title": "Итоги дня: эксперт дал оценку Хабаровскому краю, экспорт икры, гибель рыбаков",
+    "desc": "Самые читаемые новости нашего информагентства за 1 ноября",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2668933"
+  },
+  {
     "region": "Красноярский край",
     "date": "2026-12-14",
     "source": "Эвенкийская жизнь · Telegram",
@@ -7476,16 +7541,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/evenkya_life/13692",
     "image": "https://cdn4.telesco.pe/file/Gc-dL2qtwN6mMfdUfQX4sn1VdwfmWnNTYUGg_IYIDsTefM3gGN08P2zp-hwdId8xpsxOTnOPnQ93XSzUCGWTF__uVA1m_R6q9cX7sfnOGk5mLXJl2ayWVqzxOoGH5X87wB_M8M7wIjX1EZzzzvnbpuXNqugLKHzHFSLAvjp_xckUt9TaUM2MjlvNQhjUU2-LuLbuR_rbKwdAIcSK5-HuKdJBVG_EYF5MiHVwMLSS1YcrAS_I_myB4kG13t7b_Xqzumv0KAe0nyV5fKXnuEhMpxohihlbyzLCuzgE0nlbcuWQd1FSLunvhdSGHbpcRzDt8cJ-j9Z6hMN6YEl8jdN3Fg.jpg"
-  },
-  {
-    "region": "Хабаровский край",
-    "date": "2026-10-15",
-    "source": "amurmedia.ru",
-    "title": "В Хабаровском крае открыли охоту на пушных животных",
-    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://amurmedia.ru/news/2652036"
   },
   {
     "region": "Еврейская автономная область",
@@ -7509,6 +7564,27 @@ window.newsStories=[
     "link": "https://arun-rb.ru/czentr-arun-podderzhal-seminar-igryi-narodov-rossii.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-20",
+    "source": "新华网",
+    "title": "寒江雪韵 鄂伦春冬日雾凇 - 新华网",
+    "desc": "寒江雪韵 鄂伦春冬日雾凇 新华网",
+    "overviewRu": "Зимний иней орочонов: морозная красота холодной реки.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbUVnZTlfNDI5Q3hDQ2FYUS1WenAwcjhON0s2TDl5U2lERmVnLUVUWjZIRUNhdzVBN2pqYWxfR0MyQzFWMVRJNzRTVFMwaC1hbDkzY0ppWkdYanB6RDQtQS1JcVNkeERLbXZqeUpxMUp2NkxEY0RHbFlLeUNnbHBmODZ4OA?oc=5"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-06",
+    "source": "RUTUBE",
+    "title": "Видео для детей. Эвенки - RUTUBE",
+    "desc": "Видео для детей. Эвенки RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSUlZlSGRyc0JjZkN1TkZKOFpyLUNKanZ3cUNlN2JicWRaWFN0eWtwWE5CM0VwWkVEWFVLNkt5X3FUSG93OW94YTN2akVlSWZCZDJ6MnNsSnEtX3k0WEFqb1pBalBNYllH?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-20",
     "source": "Новости «Якутия 24» · Telegram",
@@ -7518,26 +7594,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/92520",
     "image": "https://cdn4.telesco.pe/file/iRbciDEcFlQVOWEWSLvrN6xzPQVc7tOTI6RtwifU3dZtmwDzz9s4twq2sK9hZ9DMnQxWYy6LLfj0PMrM63c7FG1aG1j7yHdV1Mvd1jVYZ1ZlxZO7Xc5B8xasAb7psbRFSbJ89exrvFIRVIROXFOedTN9-8FJM3tHgKEaeBMrkdBwdzmMohYD1mw1wlG4vvMfKcXYY0YqO9AvocDyfMKL6A_eTrNW5V-1pV6lG4rP1B8pO3yh3xG4fA3Fen8J35rWit14SGNCIqw0PdOwAv937RGBzjLF14eTCtFsNq4EXlwzc5gaDQb7sAp_EqY1Cqf-3GwSzw-zM--Ak83g5VuvKg.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-15",
-    "source": "潮新闻客户端",
-    "title": "山河秋意浓# 穿越呼中卡玛兰大桥。\"卡玛兰\"是鄂温克语，意为寒冬时节——也有人说原意是\"玉带\"。卡玛兰大桥原名呼中大桥，位于大兴安岭呼中区北部、呼玛河上，是一座建于1969—1972年的九孔连拱老桥，现为“大兴安岭地区历史建筑”，已不再通车，主要作为景观桥 - 潮新闻客户端",
-    "desc": "山河秋意浓# 穿越呼中卡玛兰大桥。\"卡玛兰\"是鄂温克语，意为寒冬时节——也有人说原意是\"玉带\"。卡玛兰大桥原名呼中大桥，位于大兴安岭呼中区北部、呼玛河上，是一座建于1969—1972年的九孔连拱老桥，现为“大兴安岭地区历史建筑”，已不再通车，主要作为景观桥 潮新闻客户端",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmNUZ3Q2Q3SWk1dnV3dEluMkpTWF9ST2ZlWTZtc1U4Q0Y1cWNkMjA0dmtQN01DZkVabGY3WENnQ19qV05nbVRHS21JcnFOQ3B1bHZhN3pTX0JkOEZUYU1aZHZzX1UwYjBlZjJBWWphTmZFUHlnYXk0?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-17",
-    "source": "RUTUBE",
-    "title": "Бакалдын, что значит встреча - RUTUBE",
-    "desc": "Бакалдын, что значит встреча RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tWm1rVUJaLUNxX0x6VThuU0ZhZEx4UHdEVERrckxTLVpYUmdnVFBvWGh4SGtjYmZJWHFMSDI0RG4ycEVTVThMQy03X3BZZzR4TVFwRjlCY25YcVJfYmdjWXZKV1ppdWRr?oc=5"
   },
   {
     "region": "Якутия",
@@ -7592,6 +7648,16 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
+    "date": "2026-10-31",
+    "source": "amurmedia.ru",
+    "title": "Итоги дня: выборы глав муниципальных округов, северный завоз, госизмена",
+    "desc": "Самые читаемые новости информагентства за 31 октября",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2668395"
+  },
+  {
+    "region": "Общие новости",
     "date": "2026-12-14",
     "source": "Эвенкийская жизнь · Telegram",
     "title": "В Туре прошел фестиваль дошкольных образовательных организаций «Поющий оленёнок» Мероприятие объединило юных артистов, педагогов и гостей праздника. Главные цели фестиваля - повыше",
@@ -7623,6 +7689,27 @@ window.newsStories=[
     "link": "https://arun-rb.ru/v-ulan-ude-projdet-festival-evenkijskoj-kulturyi-im.-v.s.-gonchikova.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-20",
+    "source": "新华网",
+    "title": "寒江雪韵 鄂伦春冬日雾凇 - 新华网",
+    "desc": "寒江雪韵 鄂伦春冬日雾凇 新华网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wQ0JQOTJVZmNOd09HSDdZSlVaajNRSWVwYTJUZVVPUEtranF5dlhzbmU4NmJ2bUs3SWVXeDgxWTF5dzdsbU1WcGp3dDc0LVJmbkxxVHVBemRCYkp2YlJzNG9rT0IxWE45U2cwSXpjanl5Rkd0RUE?oc=5",
+    "overviewRu": "Снежная рифма на холодной реке Орокен, зимний иней Xinhuanet"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-17",
+    "source": "RUTUBE",
+    "title": "Бакалдын, что значит встреча - RUTUBE",
+    "desc": "Бакалдын, что значит встреча RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tWm1rVUJaLUNxX0x6VThuU0ZhZEx4UHdEVERrckxTLVpYUmdnVFBvWGh4SGtjYmZJWHFMSDI0RG4ycEVTVThMQy03X3BZZzR4TVFwRjlCY25YcVJfYmdjWXZKV1ppdWRr?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-19",
     "source": "Новости «Якутия 24» · Telegram",
@@ -7632,26 +7719,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/92476",
     "image": "https://cdn4.telesco.pe/file/aAZTQJtqWIJH9UX5fKqdL3_SVRuEQPfSlgJCkTvcX0vhAQjXO_NYrTLNWpFR3-eD5F0GMGukTl1IcEfm4X2FkKiRGs4gTgbwEhsU1CWU1rL-kwJMfblPrM99sja48tlEC0QfEkYuEn-BaT9qwdA7s01xHNsxKeZ7WrSZP6-YmnL2XXAPMv8D5yzY9xq3uttImXv4fo_HEa8EEf758VA3AzK1farGZXfs609TkuCT_mUvU3CS4ePBBWiuYTySzPHh5b5fgShGj1vWkgSNhATHDcBGOwRKSTlTyeXYSYircQCWsGv4_4FV9EWxg-Rzhf70_rf_uYvi7fiGHfqLS9rvag.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-15",
-    "source": "凤凰网",
-    "title": "传民族天籁 续文脉薪火！2026年鄂伦春族传统民歌培训班顺利开班 - 凤凰网",
-    "desc": "传民族天籁 续文脉薪火！2026年鄂伦春族传统民歌培训班顺利开班 凤凰网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ubXlDY1JUNGczT1gtcnNPYW1JUnhWUWN1UFdCMHNZdlAtZ2F6a0h2MlItU0h1TWU4V1o0MjBPZzF2VmVnMHhKNHQ5WHA?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-17",
-    "source": "RUTUBE",
-    "title": "Мы живем в России - Эвенки (Видеоэнциклопедия нашей страны) - RUTUBE",
-    "desc": "Мы живем в России - Эвенки (Видеоэнциклопедия нашей страны) RUTUBE",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45cFZHZnBhM2tFc2thZFFJbmtydzdjRXhyaEFwMGl5ZllHbjhabnpvRU5sTGxHd3dlUDVWZXFfRXVjQlhlSVY1YTdmT1dHbm5ac0d3Qm1VS0RoRFNsSWQwSlZsekZOTm1l?oc=5"
   },
   {
     "region": "Якутия",
@@ -7695,6 +7762,16 @@ window.newsStories=[
     "link": "https://yakutia-daily.ru/matkapital-na-vtorogo-rebenka-v-2027-godu-mozhet-dostignut-1029-mln-rublej"
   },
   {
+    "region": "Хабаровский край",
+    "date": "2026-10-31",
+    "source": "amurmedia.ru",
+    "title": "Северный завоз в Хабаровском крае на 2027 год начали готовить заранее",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2668370"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-12-14",
     "source": "Эвенкийская жизнь · Telegram",
@@ -7727,6 +7804,26 @@ window.newsStories=[
     "link": "https://arun-rb.ru/pesni-evenkijskogo-pevcza-i-kompozitora-maksima-dzhenkoulya.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-16",
+    "source": "腾讯新闻",
+    "title": "踏雪扬鞭奔赴莽莽林海 探访鄂伦春千里雪野 策马相逢森林山灵 - 腾讯新闻",
+    "desc": "踏雪扬鞭奔赴莽莽林海 探访鄂伦春千里雪野 策马相逢森林山灵 腾讯新闻",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51NWV6dHh4cndka3g3a0wzSjV2WmVSWFFoeExBRDZfTEZYZVcxRXlRRTUzdlo2UnJFWnVUNUxtTFEzSEladG9PdUNGZE5STGdXZVlpcDhn?oc=5"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-11-17",
+    "source": "RUTUBE",
+    "title": "Мы живем в России - Эвенки (Видеоэнциклопедия нашей страны) - RUTUBE",
+    "desc": "Мы живем в России - Эвенки (Видеоэнциклопедия нашей страны) RUTUBE",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45cFZHZnBhM2tFc2thZFFJbmtydzdjRXhyaEFwMGl5ZllHbjhabnpvRU5sTGxHd3dlUDVWZXFfRXVjQlhlSVY1YTdmT1dHbm5ac0d3Qm1VS0RoRFNsSWQwSlZsekZOTm1l?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-10",
     "source": "Новости «Якутия 24» · Telegram",
@@ -7736,17 +7833,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/92158",
     "image": "https://cdn4.telesco.pe/file/HTvBlLXmhPUx7bYx60I0T69Zcen9e9UlYvtqjhJOwR2py0bOLWkhWY8FWPhiQt31QPB1qkXjfH3wHFSRlccvEk-kTDzP_NTFzKA91y0D6lAU-9IWPgpjkjFiatpvPhlKShYbtTHXdZX-B5DoeM6mXhQSVfVgHG776K3dgTqVaDmhg_Br-SFUPyHmyrywasxhfwsjC4TmhqHIx4cMAocWiX6LXLqYpyvBV_SDYBm9BrpzcaXQsz2j-AdSkFuFFRAGg3qYSgbzxQIqx64l3TOy3MDWnZOHj_rzozKMnHiP3R0T83fijNkCN_dy3ryouT_8x0ZP_OJUJ0Wxhbs279KiHw.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-10",
-    "source": "内蒙古新闻网",
-    "title": "Зимняя Аолугуя: жизнь эвенков-оленеводов в тайге",
-    "desc": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jWWFFcmhMeGZHUjRidHUydV9LOU5OUFhuWmVvcGRKM1NuQmpSLTFsOVphV1hJTjlBcExGbWk0am9IWnJHNG1jUDJJVHpFaVdVMHlyQmdhRUFGczFGejVSQUlzd3l2WDhFYmZDaEplSQ?oc=5",
-    "overviewRu": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества."
   },
   {
     "region": "Якутия",
@@ -7777,6 +7863,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTm1LMy1UVjBvWHZiMVhMbDN5Q3o3VW93VExfZWs3Z0hNaC1JSk9yNW1ERERiT0JsSVFjTjExbnVjUWRBbUwxdXcwMVZTSDF3YWNoTWw2b20wZTBySmtsWWQtU3dTdTduekhaVjhHVEhPWDB1R1VUUFlrZVZGbWFiRFpDUXo0QdIBhgFBVV95cUxQTm1LMy1UVjBvWHZiMVhMbDN5Q3o3VW93VExfZWs3Z0hNaC1JSk9yNW1ERERiT0JsSVFjTjExbnVjUWRBbUwxdXcwMVZTSDF3YWNoTWw2b20wZTBySmtsWWQtU3dTdTduekhaVjhHVEhPWDB1R1VUUFlrZVZGbWFiRFpDUXo0QQ?oc=5"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-10-30",
+    "source": "amurmedia.ru",
+    "title": "В Хабаровске после реконструкции открыли стадион школы № 1",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2667447"
   },
   {
     "region": "Красноярский край",
@@ -7811,6 +7907,16 @@ window.newsStories=[
     "link": "https://arun-rb.ru/v-pervyij-den-zimyi-vas-zhdyot-festival-evenkijskoj-kulturyi.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-16",
+    "source": "凤凰网",
+    "title": "鄂温克族自治旗：盘活集体资源 壮大集体经济 - 凤凰网",
+    "desc": "鄂温克族自治旗：盘活集体资源 壮大集体经济 凤凰网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvLWJCWjFsbGo3aGtockZPME1XYzFHOUFlaUdaekxMdDB2SW9pbEk0VktIOTFNOU1oYUtUeXNjRmpZeERDWmNDcGpZZ1g?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-04",
     "source": "Новости «Якутия 24» · Telegram",
@@ -7820,17 +7926,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://t.me/yk24ru/91964",
     "image": "https://cdn4.telesco.pe/file/uaZJJ1S0rD-Fs8cAWkw2hDTQbYUJKP_P2yI4lq_HexMUoT7NLfRZegugGhIoFYLFBnwB6Ld2Z8VFsiEjSUbXK_q9tKEjWUlxqxQC1ov7KDHnZ69DIoORUMDf4WZdEtsr_o0MhRW56GdAT9m64hdzNELNB2n78S3LPNUTEVnaTDFAw5A0O0lx1k07fn4xD_RwMFPD-jw72ugdrqbrb-_kR7qv0KTiNhN8stlLHsHbauhBIZdy_DA5cNgdC3KGPqfeOZmB3LpWw_YZOPSNeiMxaYN-tSuOoHCy3qN0Rgor4aQbOUOJI2mBE_RE4X4q1pznW5x589neSjmmEsXROYV6Sw.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-08",
-    "source": "新华网",
-    "title": "Зимняя Аолугуя: жизнь эвенков-оленеводов в тайге",
-    "desc": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMnRYd1JLWXBVOHV2TFUtRGVrNXdzQXM0SU4tN3VnWC1GeVk5S2kwcldQZnhBSERVZ0JZbmU3dXE3V0JyOEtNekJoVWN0Y3NnSW9naEF3YUdMUVVweENITjJjYkQ2M2hydW5VX3c1S2dtaDFoRzRtdjlFSnV1OEtXV3AzYw?oc=5",
-    "overviewRu": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества."
   },
   {
     "region": "Новости на эвенкийском",
@@ -7852,6 +7947,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.kmnsoyuz.ru/news/53787"
+  },
+  {
+    "region": "Амурская область",
+    "date": "2026-10-30",
+    "source": "amurmedia.ru",
+    "title": "Амурский тигр и \"Школьное телевидение\": соглашение о просветительских материалах для школ",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2667306"
   },
   {
     "region": "Красноярский край",
@@ -7886,6 +7991,16 @@ window.newsStories=[
     "link": "https://arun-rb.ru/v-buryatii-snimut-film-o-snajpere-evenke-semyone-nomokonove.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-15",
+    "source": "潮新闻客户端",
+    "title": "山河秋意浓# 穿越呼中卡玛兰大桥。\"卡玛兰\"是鄂温克语，意为寒冬时节——也有人说原意是\"玉带\"。卡玛兰大桥原名呼中大桥，位于大兴安岭呼中区北部、呼玛河上，是一座建于1969—1972年的九孔连拱老桥，现为“大兴安岭地区历史建筑”，已不再通车，主要作为景观桥 - 潮新闻客户端",
+    "desc": "山河秋意浓# 穿越呼中卡玛兰大桥。\"卡玛兰\"是鄂温克语，意为寒冬时节——也有人说原意是\"玉带\"。卡玛兰大桥原名呼中大桥，位于大兴安岭呼中区北部、呼玛河上，是一座建于1969—1972年的九孔连拱老桥，现为“大兴安岭地区历史建筑”，已不再通车，主要作为景观桥 潮新闻客户端",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmNUZ3Q2Q3SWk1dnV3dEluMkpTWF9ST2ZlWTZtc1U4Q0Y1cWNkMjA0dmtQN01DZkVabGY3WENnQ19qV05nbVRHS21JcnFOQ3B1bHZhN3pTX0JkOEZUYU1aZHZzX1UwYjBlZjJBWWphTmZFUHlnYXk0?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-04",
     "source": "Новости «Якутия 24» · Telegram",
@@ -7895,17 +8010,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://t.me/yk24ru/91949",
     "image": "https://cdn4.telesco.pe/file/uaZJJ1S0rD-Fs8cAWkw2hDTQbYUJKP_P2yI4lq_HexMUoT7NLfRZegugGhIoFYLFBnwB6Ld2Z8VFsiEjSUbXK_q9tKEjWUlxqxQC1ov7KDHnZ69DIoORUMDf4WZdEtsr_o0MhRW56GdAT9m64hdzNELNB2n78S3LPNUTEVnaTDFAw5A0O0lx1k07fn4xD_RwMFPD-jw72ugdrqbrb-_kR7qv0KTiNhN8stlLHsHbauhBIZdy_DA5cNgdC3KGPqfeOZmB3LpWw_YZOPSNeiMxaYN-tSuOoHCy3qN0Rgor4aQbOUOJI2mBE_RE4X4q1pznW5x589neSjmmEsXROYV6Sw.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-08",
-    "source": "新华网",
-    "title": "Зимняя Аолугуя: жизнь эвенков-оленеводов в тайге",
-    "desc": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tRDFiWGdWSTRrLVFHb1ZuT2JjejlMbktrOUxTN1ZZWV9FVlNrcFR3bVRCVzE5RlB2ejZ4aVhrNnlNQ2NmbllxTGYtZ0N1VEhrVUo0SkJ6eVBwTjIzZFZfSHoyLV9TNnFoZFdrdUVPNVZFU0o0NWc?oc=5",
-    "overviewRu": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества."
   },
   {
     "region": "Новости на эвенкийском",
@@ -7927,6 +8031,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.kmnsoyuz.ru/news/53775"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-10-29",
+    "source": "amurmedia.ru",
+    "title": "Итоги дня: олениха отправляется домой, кошка фараона и морские гады кусаются",
+    "desc": "Самые читаемые новости нашего информагентства за 29 октября",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2666607"
   },
   {
     "region": "Красноярский край",
@@ -7961,6 +8075,16 @@ window.newsStories=[
     "link": "https://arun-rb.ru/prodolzhaetsya-priem-zayavok-na-konkurs-dalnij-vostok-zemlya-priklyuchenij.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-15",
+    "source": "凤凰网",
+    "title": "传民族天籁 续文脉薪火！2026年鄂伦春族传统民歌培训班顺利开班 - 凤凰网",
+    "desc": "传民族天籁 续文脉薪火！2026年鄂伦春族传统民歌培训班顺利开班 凤凰网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ubXlDY1JUNGczT1gtcnNPYW1JUnhWUWN1UFdCMHNZdlAtZ2F6a0h2MlItU0h1TWU4V1o0MjBPZzF2VmVnMHhKNHQ5WHA?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-03",
     "source": "Новости «Якутия 24» · Telegram",
@@ -7970,17 +8094,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91941",
     "image": "https://cdn4.telesco.pe/file/ny7ZV-CCLqnRZ6MCoh9DaJng7ZEnptjZgIImhnlxo8ltdd_8uwFLQQzt1xmXhHPUWF4ArnRgjxgnwmmvjnFwa6Q2ZVLZPwFUVfSaQeh7VlDucKsHYiwXjNtrDAvJfGPKSVnc_n5PamvWTyjMT384FV3YMiPRqkY0GjVw_XqWH8pFQS_iujMYkQhAddmDRKIX_jYS5ewfc50dKkVOM50c3I9bTsOs-SUweiicaXz3ueZ6bNZ6lgwuFUrXapYUJX3Gqfbw8V_kcGHyed6KC1WiMfNI8Wh8DquLVO3jZ-H6iPQazH-mBFISRYj85-suXynmxQffM_mzv8b-2GrddrZMpQ.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-08",
-    "source": "新华网",
-    "title": "Охотник из эвенкийского оленеводческого сообщества играет на губной гармошке",
-    "desc": "Публикация предлагает услышать исполнение Хэ Се, которого источник представляет как охотника последнего поколения в эвенкийском оленеводческом сообществе. Через его музыку автор знакомит с Аолугуей и её культурой.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY1BWelBBdG01Y2JHaU5Gc3NsNFd6RXA1Y0FkVGs2RW5sRHVaVFhrRnNPNl8yZWlnZnEzejVWbkd4ODZDbWE1OHpSNHQ1enNSdnNHOXVtYTY2UTBTY29TQXZVVXpxYjFuX0RFQUsxbnBOMUcteXZlQkZVV3pZRGczRkNuUQ?oc=5",
-    "overviewRu": "Публикация предлагает услышать исполнение Хэ Се, которого источник представляет как охотника последнего поколения в эвенкийском оленеводческом сообществе. Через его музыку автор знакомит с Аолугуей и её культурой."
   },
   {
     "region": "Якутия",
@@ -8001,6 +8114,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.kmnsoyuz.ru/news/53765"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-10-15",
+    "source": "amurmedia.ru",
+    "title": "Отопительный сезон начался во всех районах Хабаровского края: запущены все 318 котельных",
+    "desc": "В первую очередь тепло получили социальные объекты: больницы, детские сады и школы, затем его подали в жилые дома",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2652209"
   },
   {
     "region": "Красноярский край",
@@ -8035,6 +8158,17 @@ window.newsStories=[
     "link": "https://arun-rb.ru/vyistavka-na-vserossijskom-kulturnom-forum-korennyix-malochislennyix-narodov-rossii.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-10",
+    "source": "内蒙古新闻网",
+    "title": "Зимняя Аолугуя: жизнь эвенков-оленеводов в тайге",
+    "desc": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jWWFFcmhMeGZHUjRidHUydV9LOU5OUFhuWmVvcGRKM1NuQmpSLTFsOVphV1hJTjlBcExGbWk0am9IWnJHNG1jUDJJVHpFaVdVMHlyQmdhRUFGczFGejVSQUlzd3l2WDhFYmZDaEplSQ?oc=5",
+    "overviewRu": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества."
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-03",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8044,17 +8178,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91936",
     "image": "https://cdn4.telesco.pe/file/ny7ZV-CCLqnRZ6MCoh9DaJng7ZEnptjZgIImhnlxo8ltdd_8uwFLQQzt1xmXhHPUWF4ArnRgjxgnwmmvjnFwa6Q2ZVLZPwFUVfSaQeh7VlDucKsHYiwXjNtrDAvJfGPKSVnc_n5PamvWTyjMT384FV3YMiPRqkY0GjVw_XqWH8pFQS_iujMYkQhAddmDRKIX_jYS5ewfc50dKkVOM50c3I9bTsOs-SUweiicaXz3ueZ6bNZ6lgwuFUrXapYUJX3Gqfbw8V_kcGHyed6KC1WiMfNI8Wh8DquLVO3jZ-H6iPQazH-mBFISRYj85-suXynmxQffM_mzv8b-2GrddrZMpQ.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-08",
-    "source": "手机网易网",
-    "title": "Актёр Ван Яньлин исполнил классическую орочонскую народную песню",
-    "desc": "Публикация рассказывает об исполнении актёром Ван Яньлином классической народной песни орочонов. Материал обращает внимание на музыкальное наследие народа.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Sei1xb1g2NE1KOUdidjFrZk1PeFhNWWpPWDFQSWQ1Ums5RUtReVFjazk5OE1XVG9vQWpWUWtHc2RQbWpZWXRaQnJhTmJyQzFtVGNEMQ?oc=5",
-    "overviewRu": "Публикация рассказывает об исполнении актёром Ван Яньлином классической народной песни орочонов. Материал обращает внимание на музыкальное наследие народа."
   },
   {
     "region": "Якутия",
@@ -8075,6 +8198,16 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://news.kmnsoyuz.ru/news/53738"
+  },
+  {
+    "region": "Хабаровский край",
+    "date": "2026-10-15",
+    "source": "amurmedia.ru",
+    "title": "В Хабаровском крае открыли охоту на пушных животных",
+    "desc": "Региональная тема, важная для жизни северных территорий. Читайте оригинал в СМИ.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://amurmedia.ru/news/2652036"
   },
   {
     "region": "Красноярский край",
@@ -8108,6 +8241,17 @@ window.newsStories=[
     "link": "https://arun-rb.ru/fotografii-maksima-dzhenkoulya-s-etnofestivalya-sokrovishha-severa-2026-v-krasnoyarske.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-08",
+    "source": "新华网",
+    "title": "Зимняя Аолугуя: жизнь эвенков-оленеводов в тайге",
+    "desc": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMnRYd1JLWXBVOHV2TFUtRGVrNXdzQXM0SU4tN3VnWC1GeVk5S2kwcldQZnhBSERVZ0JZbmU3dXE3V0JyOEtNekJoVWN0Y3NnSW9naEF3YUdMUVVweENITjJjYkQ2M2hydW5VX3c1S2dtaDFoRzRtdjlFSnV1OEtXV3AzYw?oc=5",
+    "overviewRu": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества."
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-03",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8117,17 +8261,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91943",
     "image": "https://cdn4.telesco.pe/file/uaZJJ1S0rD-Fs8cAWkw2hDTQbYUJKP_P2yI4lq_HexMUoT7NLfRZegugGhIoFYLFBnwB6Ld2Z8VFsiEjSUbXK_q9tKEjWUlxqxQC1ov7KDHnZ69DIoORUMDf4WZdEtsr_o0MhRW56GdAT9m64hdzNELNB2n78S3LPNUTEVnaTDFAw5A0O0lx1k07fn4xD_RwMFPD-jw72ugdrqbrb-_kR7qv0KTiNhN8stlLHsHbauhBIZdy_DA5cNgdC3KGPqfeOZmB3LpWw_YZOPSNeiMxaYN-tSuOoHCy3qN0Rgor4aQbOUOJI2mBE_RE4X4q1pznW5x589neSjmmEsXROYV6Sw.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-08",
-    "source": "新华网",
-    "title": "Охотник из эвенкийского оленеводческого сообщества играет на губной гармошке",
-    "desc": "Публикация предлагает услышать исполнение Хэ Се, которого источник представляет как охотника последнего поколения в эвенкийском оленеводческом сообществе. Через его музыку автор знакомит с Аолугуей и её культурой.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mTVEyaTVOVXkxaHFjb1dMa1EzdXFOMnpkZmVzdUtpc3JKdF9FSHR6QWlqMFBQQWVLb2I3dXo1dVFFMkszZEFDLTY1WE14b1BIaDl4NEpqZ0hWSjF4OTNfbElSRHNfTzBCM3E2U3ViVjU5SzBCTkE?oc=5",
-    "overviewRu": "Публикация предлагает услышать исполнение Хэ Се, которого источник представляет как охотника последнего поколения в эвенкийском оленеводческом сообществе. Через его музыку автор знакомит с Аолугуей и её культурой."
   },
   {
     "region": "Якутия",
@@ -8181,6 +8314,17 @@ window.newsStories=[
     "link": "https://arun-rb.ru/czentr-arun-prodolzhaet-konkurs-moya-rodoslovnaya-mi%D3%88ni-dyugan-mi%D3%88ni-dyalan.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-08",
+    "source": "新华网",
+    "title": "Зимняя Аолугуя: жизнь эвенков-оленеводов в тайге",
+    "desc": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tRDFiWGdWSTRrLVFHb1ZuT2JjejlMbktrOUxTN1ZZWV9FVlNrcFR3bVRCVzE5RlB2ejZ4aVhrNnlNQ2NmbllxTGYtZ0N1VEhrVUo0SkJ6eVBwTjIzZFZfSHoyLV9TNnFoZFdrdUVPNVZFU0o0NWc?oc=5",
+    "overviewRu": "Материал знакомит с Аолугуей во Внутренней Монголии — общиной эвенков-оленеводов в окрестностях Гэньхэ. Зимний сюжет рассказывает о тайге, оленях и жизни сообщества."
+  },
+  {
     "region": "Общие новости",
     "date": "2026-10-29",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8190,16 +8334,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91786",
     "image": "https://cdn4.telesco.pe/file/mi116DjE_0gFbQC3vld8XgJkWPCggjZ1SYeV7dhp9kHLzffFPvbHtsW6Y8do6cmmZNd17nUa5MTq71K2Z8-QsDkT5pkz0gsAXlhQl4rJ91qptxFDJw3Gr_p4klqm8sAbCzc3c06R06jFbRoRNovjWGGMISmfMuwsFVsMTsyIXWDBP_g0-L0pOOoE5SkGAMcPVx8uCT1WPHPzrHZe4OyajWkLoNv6hnaRH5-C5i-XH2m2V9FuGbk4fzN5ZXtNY8849Bk2QIubT5CGQpoWBmuWnNLDggwEVB9e4R0is114lbLPkjRmuQfsSXg_sZdiEId96axq9xIuL08ucR8AM5EoaQ.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-07",
-    "source": "凤凰网",
-    "title": "鄂伦春拾物集——蓝莓 - 凤凰网",
-    "desc": "鄂伦春拾物集——蓝莓 凤凰网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SemJsRy1RbExkQldhUGFfZlkxNVVUU0VuZTRGVkY1bWRyX1J6eTJYNmpfSUkydjRfUnRmZWRxODNoWnZISWMydVJtUEE?oc=5"
   },
   {
     "region": "Якутия",
@@ -8243,6 +8377,17 @@ window.newsStories=[
     "link": "https://arun-rb.ru/kulturu-evenkov-buryatii-pokazali-predstavitelyu-minoboronyi-rf.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-08",
+    "source": "新华网",
+    "title": "Охотник из эвенкийского оленеводческого сообщества играет на губной гармошке",
+    "desc": "Публикация предлагает услышать исполнение Хэ Се, которого источник представляет как охотника последнего поколения в эвенкийском оленеводческом сообществе. Через его музыку автор знакомит с Аолугуей и её культурой.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY1BWelBBdG01Y2JHaU5Gc3NsNFd6RXA1Y0FkVGs2RW5sRHVaVFhrRnNPNl8yZWlnZnEzejVWbkd4ODZDbWE1OHpSNHQ1enNSdnNHOXVtYTY2UTBTY29TQXZVVXpxYjFuX0RFQUsxbnBOMUcteXZlQkZVV3pZRGczRkNuUQ?oc=5",
+    "overviewRu": "Публикация предлагает услышать исполнение Хэ Се, которого источник представляет как охотника последнего поколения в эвенкийском оленеводческом сообществе. Через его музыку автор знакомит с Аолугуей и её культурой."
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-27",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8252,17 +8397,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91675",
     "image": "https://cdn4.telesco.pe/file/o_z_bVoDjBR_XelqBq1C7fA5qnNkDif8OD7Jrj5clu_0Ij7Ukg1mkcFJacLIso7IPyvnm1Q8nxVq7wW1ithwxPS3bYJcza0-1Xx6wg_6FthejS1yrwPYEklps2TjMxhPTQTAJD2nDUuVE7ZVTpizjPO2HtksGCM1Z_ZDa9N2hcump049rDfqCL5nd3YolhmKng0_a6XPTIiIjBRnr-7RQMOmVu7nJu9p1YYmKUPGxAd5yi0hKxkTeLmY0SZT4y23Ug_spQlYjxy5RJBsBlgSIpSvVZ-SG3LJAHaLTejzjcs9MLTc6t6Xj79ZeJvBDEYrVYpjGIEDxF4ylV3eY5BobQ.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-06",
-    "source": "凤凰网",
-    "title": "Для участников марафона подготовили поездки в Аолугуя",
-    "desc": "Публикация сообщает о специальных туристических предложениях для участников марафона в районе Гэньхэ. Среди них — поездка в Аолугуя, известную эвенкийской культурой и оленеводством.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zcl9fbkIzU05naEpPSDU3Z1lSU2dseFZXMWZUSW41SndhamU3ZnJXMy01N3dtMnFmM1dhb0NxejVYZ2htbXRRSmlvQXI?oc=5",
-    "overviewRu": "Публикация сообщает о специальных туристических предложениях для участников марафона в районе Гэньхэ. Среди них — поездка в Аолугуя, известную эвенкийской культурой и оленеводством."
   },
   {
     "region": "Якутия",
@@ -8307,6 +8441,17 @@ window.newsStories=[
     "link": "https://arun-rb.ru/eksponatyi-vyistavki-na-vserossijskom-forume-korennyix-narodov.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-08",
+    "source": "手机网易网",
+    "title": "Актёр Ван Яньлин исполнил классическую орочонскую народную песню",
+    "desc": "Публикация рассказывает об исполнении актёром Ван Яньлином классической народной песни орочонов. Материал обращает внимание на музыкальное наследие народа.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Sei1xb1g2NE1KOUdidjFrZk1PeFhNWWpPWDFQSWQ1Ums5RUtReVFjazk5OE1XVG9vQWpWUWtHc2RQbWpZWXRaQnJhTmJyQzFtVGNEMQ?oc=5",
+    "overviewRu": "Публикация рассказывает об исполнении актёром Ван Яньлином классической народной песни орочонов. Материал обращает внимание на музыкальное наследие народа."
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-27",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8316,16 +8461,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91712",
     "image": "https://cdn4.telesco.pe/file/NBlWku-koDUPEIkH1V5dXAoiYYRD65L4oIz_U41UnNoe5rMC3mR9nD7cGkaetolE8nHOYdZ49y_CjAybBBaRRal1QOOwSNgtvBU1pEeAgmMz_gjvrlFi6lNfGx-dHQGtist8obM-9Gmg8MLAERT8RJpg3vO33-fxoemFI91j2kQxySZNV69OYFpSFH9ADRj-3CjpiRjltSow2Yyw3390zvHUsDX1m0CdfnJoaN-3qAOf6zewDI5JBIL7HLsefspVuR7pw7cvgTlriG6mhuQHgy_pLJYgQXmWTS7vkuAJWGZgiP3UIEUvUuc86_lh2Hz_iNMUOcggyj8NeTAgG5PpFA.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-04",
-    "source": "凤凰网",
-    "title": "艺术赋能林海文脉｜国际青年艺术家汪柯帆走进鄂伦春探寻森林文化 - 凤凰网",
-    "desc": "艺术赋能林海文脉｜国际青年艺术家汪柯帆走进鄂伦春探寻森林文化 凤凰网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRYXMxb3hyREZ3djhBQmxGVjF2WTRHZjFGUnI3bWUxNXNLcDhmU0x4WURsdDd1WFBKT1dua2tFNGZYd2hsX29JR2JqTG4?oc=5"
   },
   {
     "region": "Общие новости",
@@ -8370,6 +8505,17 @@ window.newsStories=[
     "link": "https://arun-rb.ru/czentr-arun-uchastvoval-v-festivale-den-buryatii-v-krugu-pervyix.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-08",
+    "source": "新华网",
+    "title": "Охотник из эвенкийского оленеводческого сообщества играет на губной гармошке",
+    "desc": "Публикация предлагает услышать исполнение Хэ Се, которого источник представляет как охотника последнего поколения в эвенкийском оленеводческом сообществе. Через его музыку автор знакомит с Аолугуей и её культурой.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mTVEyaTVOVXkxaHFjb1dMa1EzdXFOMnpkZmVzdUtpc3JKdF9FSHR6QWlqMFBQQWVLb2I3dXo1dVFFMkszZEFDLTY1WE14b1BIaDl4NEpqZ0hWSjF4OTNfbElSRHNfTzBCM3E2U3ViVjU5SzBCTkE?oc=5",
+    "overviewRu": "Публикация предлагает услышать исполнение Хэ Се, которого источник представляет как охотника последнего поколения в эвенкийском оленеводческом сообществе. Через его музыку автор знакомит с Аолугуей и её культурой."
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-26",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8379,17 +8525,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91634",
     "image": "https://cdn4.telesco.pe/file/CJg64nIIN9jNsDz18Xnm475LEFD6ehVsyHrqkRFQBNQTP79liQzKqMpmqWCrmJ0B83l47LHl6gvZgJ26TmnHktQuw73wDiVU6OeSDUJid4RdLKNshbD2W_EEzl92GTn_tCsrAw_QDeBM9V_ZhTforN-cFgIxSwOkba5IjS-aRVoIBZ3wqbD4KSWUvMq8YffdnPdhs05xvBAQERmDH6z4RUAjIurpyczl4oZgYtHrC-Yu1r9I_fiMoSv1sh75MPhMnMJZBNa2DVCe8lx53ts3KCKLJYJdL59Utm9R0MAjwWYxRIU2QVBH4cp6jnoVD6Z78bhZlCzmFactyZ-vHx1jcA.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-11-03",
-    "source": "新浪财经",
-    "title": "В орочонских районах провели финансово-просветительскую акцию",
-    "desc": "Агробанк провёл в районах проживания орочонов просветительскую акцию «Спокойствие и защита каждой семьи». Материал посвящён финансовому просвещению местных жителей.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZYThmYkEtOTUtOEcwZk1aQ3hNYlVZcFF4Y1pobDg2OEhQTnZISTBMb0hHYUx0UFVDTkkwbjVtY2VKZTVGLXdjZkd0dEFPaVhjY2d1VFFZaVBqRjFVd3lBUnp3aWg0X29ZOThpc29TTUI1T01LYnc?oc=5",
-    "overviewRu": "Агробанк провёл в районах проживания орочонов просветительскую акцию «Спокойствие и защита каждой семьи». Материал посвящён финансовому просвещению местных жителей."
   },
   {
     "region": "Якутия",
@@ -8433,6 +8568,16 @@ window.newsStories=[
     "link": "https://arun-rb.ru/epizodyi-festivalya-bajkalskij-argish-2026.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-07",
+    "source": "凤凰网",
+    "title": "鄂伦春拾物集——蓝莓 - 凤凰网",
+    "desc": "鄂伦春拾物集——蓝莓 凤凰网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SemJsRy1RbExkQldhUGFfZlkxNVVUU0VuZTRGVkY1bWRyX1J6eTJYNmpfSUkydjRfUnRmZWRxODNoWnZISWMydVJtUEE?oc=5"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-10-23",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8442,17 +8587,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91611",
     "image": "https://cdn4.telesco.pe/file/g9wdpJl_988I4CtxUZok1tMftPcM28issCVmGRur28HmppJlAZoKssflDjfW_sYxfd0rMsABep-U-56g3uTGgeKkqogEm6WWMq4GmPiE5JwM2Rzeh18FiqK9MPynb14hQJEnvToeGNi_Vv0bNRTIc0ODpWwQFZ4PGHx8vEbm9PqICRJLw-znWZW-eZ85AJrb2-RW7lG-0UhtACAR2Z37hft80q35P68frQ6NDtCbwOphljUnnbx5lkwLGi0bmEEaFRdRj8ot_8z0Vz83dl5wtVbp911CTfeUWbRFfnjPacbg8CYccbj_tHhE39l8iFRweUCHAzJMDolB_M8nv-6Rgw.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-10-30",
-    "source": "凤凰网",
-    "title": "Полиция орочонского района укрепила безопасность во время снегопада",
-    "desc": "Публикация рассказывает о работе полиции орочонского района в условиях снегопада и о мерах по обеспечению безопасности жителей.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DVjNEcjdVd1pERWRsQ3RueHplVkJyM0JNZWN6SXdXLUtpaDZuQTVEUXRoaloySFRNVDVkLWs3M0lacld3Mm9fck4xa0s?oc=5",
-    "overviewRu": "Публикация рассказывает о работе полиции орочонского района в условиях снегопада и о мерах по обеспечению безопасности жителей."
   },
   {
     "region": "Якутия",
@@ -8496,6 +8630,17 @@ window.newsStories=[
     "link": "https://arun-rb.ru/czentr-arun-otkryivaet-nabor-v-ansambl-guluvun.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-06",
+    "source": "凤凰网",
+    "title": "Для участников марафона подготовили поездки в Аолугуя",
+    "desc": "Публикация сообщает о специальных туристических предложениях для участников марафона в районе Гэньхэ. Среди них — поездка в Аолугуя, известную эвенкийской культурой и оленеводством.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zcl9fbkIzU05naEpPSDU3Z1lSU2dseFZXMWZUSW41SndhamU3ZnJXMy01N3dtMnFmM1dhb0NxejVYZ2htbXRRSmlvQXI?oc=5",
+    "overviewRu": "Публикация сообщает о специальных туристических предложениях для участников марафона в районе Гэньхэ. Среди них — поездка в Аолугуя, известную эвенкийской культурой и оленеводством."
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-19",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8505,17 +8650,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91453",
     "image": "https://cdn4.telesco.pe/file/N3cJNSF2EI2hIAoS1bmio_l7k32YpINLozJA-5MqMWKoZxpszA0mi6jbPzv1yT-Dd1KP5PUR7A01Ux3N_doC3VOsv13SVBMufOO0DnY9A_sfx3H3chlCXEQmDvbE6ygiUSQmkZjoRtrHfbB06WkJnk9IEo12p5xoCzotb3Oho8k4gGBNJ1t2PlffE6UbSDIkYnDGRikRfmzwLb3qxYFa8imfPWy3qtbmJNilck4N5feSdpdHE3eRPsZSq7YF4hMbMiBFNBoEPw67pnn3-yQrtXRcozpbIZ0wvN9Hbe0VMNDOvvT36AmESq-Fyqmr68JfN1gnmU6UP86jk6qtampInA.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-10-30",
-    "source": "凤凰网",
-    "title": "Снег в Хингане: зимнее путешествие к орочонам",
-    "desc": "Материал приглашает познакомиться с зимней жизнью орочонов в горах Большого Хингана и с культурой народа, связанной с тайгой.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxUkVCRnMtR2dMX0I0NndFMDVva3NTYWRXWERULVB1dTBJVzU4Zm11dmktZ2hnWUVtMm5MeHFod1dKWGtYcE9IWTlaRWs?oc=5",
-    "overviewRu": "Материал приглашает познакомиться с зимней жизнью орочонов в горах Большого Хингана и с культурой народа, связанной с тайгой."
   },
   {
     "region": "Якутия",
@@ -8559,6 +8693,16 @@ window.newsStories=[
     "link": "https://arun-rb.ru/czentr-arun-provel-vserossijskij-diktant-na-evenkijskom-yazyike.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-04",
+    "source": "凤凰网",
+    "title": "艺术赋能林海文脉｜国际青年艺术家汪柯帆走进鄂伦春探寻森林文化 - 凤凰网",
+    "desc": "艺术赋能林海文脉｜国际青年艺术家汪柯帆走进鄂伦春探寻森林文化 凤凰网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRYXMxb3hyREZ3djhBQmxGVjF2WTRHZjFGUnI3bWUxNXNLcDhmU0x4WURsdDd1WFBKT1dua2tFNGZYd2hsX29JR2JqTG4?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-16",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8568,17 +8712,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91402",
     "image": "https://cdn4.telesco.pe/file/bzTQlGZB5gP4Xg0rOpkVK_IRR10W51-A-xHgHiK2N9pfLtgXIYGIDcpXfzDmMdOWshtSnv61cREgMEqgceTwLTdf5jXxs03Zx1rFeAjnr61H0v1DkRuCELwUnYsOXvjceiUACsey93qlZoPVUD_3Q8NZiy_xKKIH-oFdot9y5z0nT9fSHxBdT53MOBI6FymZQjRDTzb78GCVTaZhxW0owLE9iLt6VMUoui9QO6gMndwJsOcJ7lyFuWTTPqJ0_a9gY0ZRvbz66TjK58ICfrzadUgoQpvflKqRfteUmyQoEefh3Le8QK0QGjZRbYG2MSY7ZsQTzBWu8Xyj90BpRxQe0A.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-10-19",
-    "source": "经济参考报",
-    "title": "大爱老区公益计划走进鄂伦春 助力老年人守住钱袋子 - 经济参考报",
-    "desc": "大爱老区公益计划走进鄂伦春 助力老年人守住钱袋子 经济参考报",
-    "overviewRu": "В Орочонском автономном хошуне для почти ста пожилых людей провели занятие по финансовой безопасности. Участникам объяснили, как распознавать распространённые схемы мошенничества — от обмана с медицинскими товарами и сомнительными вложениями до подделки голоса и лица с помощью ИИ, — и что делать, если они столкнулись с обманом.",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONFI1Q3BqRF9qcDdhM3Jqd1hiWHhrN1hmSWJ5ZlB6bHFTVXo1V1N0V2NRWGt0MkotY1hWRlFIaXJzTUVJRmI5QmpQRFo5MG9kTDJwZHZ6eTV2MWkybTg0U1VMd3g1cXg5RFd5RjRpYjNiWU1iQ0J4RTVtOGh1dDVZNQ?oc=5"
   },
   {
     "region": "Общие новости",
@@ -8622,6 +8755,17 @@ window.newsStories=[
     "link": "https://arun-rb.ru/evenki-bypyatii-ppinyali-ychactie-vo-bcepoccijckom-fopyme.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-11-03",
+    "source": "新浪财经",
+    "title": "В орочонских районах провели финансово-просветительскую акцию",
+    "desc": "Агробанк провёл в районах проживания орочонов просветительскую акцию «Спокойствие и защита каждой семьи». Материал посвящён финансовому просвещению местных жителей.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZYThmYkEtOTUtOEcwZk1aQ3hNYlVZcFF4Y1pobDg2OEhQTnZISTBMb0hHYUx0UFVDTkkwbjVtY2VKZTVGLXdjZkd0dEFPaVhjY2d1VFFZaVBqRjFVd3lBUnp3aWg0X29ZOThpc29TTUI1T01LYnc?oc=5",
+    "overviewRu": "Агробанк провёл в районах проживания орочонов просветительскую акцию «Спокойствие и защита каждой семьи». Материал посвящён финансовому просвещению местных жителей."
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-13",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8631,17 +8775,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91287",
     "image": "https://cdn4.telesco.pe/file/S0JIN07DTLZ33oVdgMjNR8o5dMjeUnxZ3kpakQAQ4bvr_5L67kv6UykBVbmQ1tyUs__K8722DgyOUnH3vVCZt1ju2KSyZ1z7pC7STvHK2ZGz_QDOQb0QvyvwDTnBF_o_04wi19zyTd8ZCuxax1ZSH4KEYYtBihFEDL2u7nv1wvU8h48YZKP1_X8mQ1bRpSI0_yFouFzbnoUI97h3QdB-MTltjb6IXGstu0G9cTI6ynXlNbA0_33R3FAtLbc0rBWCnJmWCg6ejqDdSEgxoD9pcnAlXsqhTqw92sHBlhD-iaP2i9lbUQybUUmgB0FvT_N2G-Cr7zfd3y8Rm9i_nsfNjw.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-10-19",
-    "source": "搜狐",
-    "title": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” - 搜狐",
-    "desc": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” 搜狐",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZk1SM2lMSFUyT1JJSEZ2bTdqRWVWNUgyRTA1Ty05Q1lsZUxteTBidTQ0azMwWTR1TTU3OWlkYVh0WjNCSk8yRjlKT2JmQ0c0aFQzNFdyRElNVjVXa3RoSXJPQVpTZWs1OVFQTEdRQVgtZWNjUHJ0Ukw3MlZZMjl4ZWdDSHdITHph?oc=5",
-    "overviewRu": "Накануне Праздника двойной девятки в Орочонском автономном хошуне провели занятие по финансовой безопасности для пожилых людей. На примерах разобрали мошенничество с медицинскими товарами, незаконные вложения пенсионных накоплений и обман с помощью дипфейков; участникам объяснили, как распознавать такие схемы и что делать, если они уже столкнулись с мошенниками."
   },
   {
     "region": "Якутия",
@@ -8685,6 +8818,17 @@ window.newsStories=[
     "link": "https://arun-rb.ru/strelki-evenki-protiv-samuraev.-kadetam-rasskazali%2C-kak-razgromili-militaristskuyu-yaponiyu.html"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-10-30",
+    "source": "凤凰网",
+    "title": "Полиция орочонского района укрепила безопасность во время снегопада",
+    "desc": "Публикация рассказывает о работе полиции орочонского района в условиях снегопада и о мерах по обеспечению безопасности жителей.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DVjNEcjdVd1pERWRsQ3RueHplVkJyM0JNZWN6SXdXLUtpaDZuQTVEUXRoaloySFRNVDVkLWs3M0lacld3Mm9fck4xa0s?oc=5",
+    "overviewRu": "Публикация рассказывает о работе полиции орочонского района в условиях снегопада и о мерах по обеспечению безопасности жителей."
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-13",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8694,17 +8838,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91300",
     "image": "https://cdn4.telesco.pe/file/S0JIN07DTLZ33oVdgMjNR8o5dMjeUnxZ3kpakQAQ4bvr_5L67kv6UykBVbmQ1tyUs__K8722DgyOUnH3vVCZt1ju2KSyZ1z7pC7STvHK2ZGz_QDOQb0QvyvwDTnBF_o_04wi19zyTd8ZCuxax1ZSH4KEYYtBihFEDL2u7nv1wvU8h48YZKP1_X8mQ1bRpSI0_yFouFzbnoUI97h3QdB-MTltjb6IXGstu0G9cTI6ynXlNbA0_33R3FAtLbc0rBWCnJmWCg6ejqDdSEgxoD9pcnAlXsqhTqw92sHBlhD-iaP2i9lbUQybUUmgB0FvT_N2G-Cr7zfd3y8Rm9i_nsfNjw.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-10-19",
-    "source": "新浪财经",
-    "title": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” - 新浪财经",
-    "desc": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” 新浪财经",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ET3VuVzZiS2k2dEF3WmYwVDNXVFdLcVR6anVsOG9KaXBWZmR1OWVDeWZyb18wVzFLZGJONzN2OGRoRk1kNGtsY3Z4MjdLQzVZRmU1LUN0VnVjbVFNcG8yNmNKRk1hYUs3aVBlR0d5RUVRc0lYUGIyUg?oc=5",
-    "overviewRu": "Накануне Праздника двойной девятки в Орочонском автономном хошуне провели занятие по финансовой безопасности для пожилых людей. На примерах разобрали мошенничество с медицинскими товарами, незаконные вложения пенсионных накоплений и обман с помощью дипфейков; участникам объяснили, как распознавать такие схемы и что делать, если они уже столкнулись с мошенниками."
   },
   {
     "region": "Якутия",
@@ -8739,6 +8872,17 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/T6eBdOVxhkhWBxEgu4YfjYAWjRYb9RRjYk-_s6m0lK7jvYzRo5kJxu9y_P7v2g2Erw8emGB53pEQT2l7lJpz-fNf-AIYUnOjk-le5qEYqHhvsrB1J6oFbQaSvNe08hLIeU7idemlZSduWKIp3xlrUtT1uzB_XoWoq9UVqbHTUbgHA1CkInfbytk1M1EXXwJjwssQM4Nrny5UIAanJHyzCL6b1-hs9qwPeh3Pm1gpk5CGJq2R4OH4nFaE-SmHesA7-zyKzQZeWd0trsD8m6Po9CTi4GJ0tqMy6b9rPVa1Jand9vtQL367lbFI0dK-HdVjXbmfa-gdgjGgnotOBwB61Q.jpg"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-10-30",
+    "source": "凤凰网",
+    "title": "Снег в Хингане: зимнее путешествие к орочонам",
+    "desc": "Материал приглашает познакомиться с зимней жизнью орочонов в горах Большого Хингана и с культурой народа, связанной с тайгой.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxUkVCRnMtR2dMX0I0NndFMDVva3NTYWRXWERULVB1dTBJVzU4Zm11dmktZ2hnWUVtMm5MeHFod1dKWGtYcE9IWTlaRWs?oc=5",
+    "overviewRu": "Материал приглашает познакомиться с зимней жизнью орочонов в горах Большого Хингана и с культурой народа, связанной с тайгой."
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-09",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8748,17 +8892,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91206",
     "image": "https://cdn4.telesco.pe/file/etOcX2xSPK1B2xQ74-8_6COtH94_81UV6BrhK0Vd0oxojE8pljOHt30LGK0YQM6U2fcoq8gnWMoERb69tbb8AYKofN9Zso5XWCtLCbilz6A3jtVbwHcqjljktnzLrdiNvoYDDur5baOkWvPamIrpuJnfXmtdIj8wSMiNT5yoFdKAou-0N8hewLVvgw6tq_SLC4wAzyY2jbx_dazqBBLvhr3PAIkIIMqtOEI4n50DQ_qQZd4Tcqhd4u0uvYSuTwYF-vKgyeMVMuX3edoJ-UKvH061qInSUrRD3RkmwHno49ARKpFohwFGjooS4_2kj5blikzEFxLRs83Obm636lRSJA.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-10-19",
-    "source": "凤凰网",
-    "title": "大爱老区公益计划走进鄂伦春 助力老年人守住钱袋子 - 凤凰网",
-    "desc": "大爱老区公益计划走进鄂伦春 助力老年人守住钱袋子 凤凰网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWZE1JS1ZLRWpVbTk3LVFBSEpRNVVjWVAxN1VBeEJwT0NDdWJoYUdLREJlYU5Zdl9UQXdYZkxYSk5nZ2tZNmc2Zw?oc=5",
-    "overviewRu": "В Орочонском автономном хошуне для почти ста пожилых людей провели занятие по финансовой безопасности. Участникам объяснили, как распознавать распространённые схемы мошенничества — от обмана с медицинскими товарами и сомнительными вложениями до подделки голоса и лица с помощью ИИ, — и что делать, если они столкнулись с обманом."
   },
   {
     "region": "Новости на эвенкийском",
@@ -8794,6 +8927,17 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/f-3fDYfeVktXoV_Z269pmcLm7Jj9O9FJyDle3r2s4_O3zn40CVUAkfR2N8A5SfTAfcYXADFxLBUPiDWQRc07ZbEMA-ky3ruuMZ_6wFbxgi8tn5sacg0U6QBug6lIDcfGSwtB-5MI9KieYKJmIcbt3cmjF5GvrZL2ZnItVU1p4nhWqW_puQx2X2LRAUcVHjehPEsdmspe3XlnYjAuBa2fXvnEMhDTnvnB3JQZGkxTGgHA5RsBaJRea5CRhb_uduGcakF-yJNpsgBoR4jDPdSuqoplLXPuC5tZRnEWagdiPg68YGS-EuC4GQpGew5CYB6boL4bWApWXkDzUyzmwJch4g.jpg"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-10-19",
+    "source": "经济参考报",
+    "title": "大爱老区公益计划走进鄂伦春 助力老年人守住钱袋子 - 经济参考报",
+    "desc": "大爱老区公益计划走进鄂伦春 助力老年人守住钱袋子 经济参考报",
+    "overviewRu": "В Орочонском автономном хошуне для почти ста пожилых людей провели занятие по финансовой безопасности. Участникам объяснили, как распознавать распространённые схемы мошенничества — от обмана с медицинскими товарами и сомнительными вложениями до подделки голоса и лица с помощью ИИ, — и что делать, если они столкнулись с обманом.",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONFI1Q3BqRF9qcDdhM3Jqd1hiWHhrN1hmSWJ5ZlB6bHFTVXo1V1N0V2NRWGt0MkotY1hWRlFIaXJzTUVJRmI5QmpQRFo5MG9kTDJwZHZ6eTV2MWkybTg0U1VMd3g1cXg5RFd5RjRpYjNiWU1iQ0J4RTVtOGh1dDVZNQ?oc=5"
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-09",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8803,17 +8947,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91190",
     "image": "https://cdn4.telesco.pe/file/etOcX2xSPK1B2xQ74-8_6COtH94_81UV6BrhK0Vd0oxojE8pljOHt30LGK0YQM6U2fcoq8gnWMoERb69tbb8AYKofN9Zso5XWCtLCbilz6A3jtVbwHcqjljktnzLrdiNvoYDDur5baOkWvPamIrpuJnfXmtdIj8wSMiNT5yoFdKAou-0N8hewLVvgw6tq_SLC4wAzyY2jbx_dazqBBLvhr3PAIkIIMqtOEI4n50DQ_qQZd4Tcqhd4u0uvYSuTwYF-vKgyeMVMuX3edoJ-UKvH061qInSUrRD3RkmwHno49ARKpFohwFGjooS4_2kj5blikzEFxLRs83Obm636lRSJA.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-10-19",
-    "source": "金融界",
-    "title": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” - 金融界",
-    "desc": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” 金融界",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1NGtQRkFuMnljOW5ZUHhWLURMN0Y2c1hCdEYtTHlYSjBvVEt1d0MyUmhLS3ViSVVYTzNtYlpReDBkbDdDZ2FwV0kyMTdnSGtCZlFNUDZBLXY5cnl1WnE2dFNxY1lpSk8yZ3dKbjY3cGU?oc=5",
-    "overviewRu": "Накануне Праздника двойной девятки в Орочонском автономном хошуне провели занятие по финансовой безопасности для пожилых людей. На примерах разобрали мошенничество с медицинскими товарами, незаконные вложения пенсионных накоплений и обман с помощью дипфейков; участникам объяснили, как распознавать такие схемы и что делать, если они уже столкнулись с мошенниками."
   },
   {
     "region": "Якутия",
@@ -8848,6 +8981,17 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/f-3fDYfeVktXoV_Z269pmcLm7Jj9O9FJyDle3r2s4_O3zn40CVUAkfR2N8A5SfTAfcYXADFxLBUPiDWQRc07ZbEMA-ky3ruuMZ_6wFbxgi8tn5sacg0U6QBug6lIDcfGSwtB-5MI9KieYKJmIcbt3cmjF5GvrZL2ZnItVU1p4nhWqW_puQx2X2LRAUcVHjehPEsdmspe3XlnYjAuBa2fXvnEMhDTnvnB3JQZGkxTGgHA5RsBaJRea5CRhb_uduGcakF-yJNpsgBoR4jDPdSuqoplLXPuC5tZRnEWagdiPg68YGS-EuC4GQpGew5CYB6boL4bWApWXkDzUyzmwJch4g.jpg"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-10-19",
+    "source": "搜狐",
+    "title": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” - 搜狐",
+    "desc": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” 搜狐",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZk1SM2lMSFUyT1JJSEZ2bTdqRWVWNUgyRTA1Ty05Q1lsZUxteTBidTQ0azMwWTR1TTU3OWlkYVh0WjNCSk8yRjlKT2JmQ0c0aFQzNFdyRElNVjVXa3RoSXJPQVpTZWs1OVFQTEdRQVgtZWNjUHJ0Ukw3MlZZMjl4ZWdDSHdITHph?oc=5",
+    "overviewRu": "Накануне Праздника двойной девятки в Орочонском автономном хошуне провели занятие по финансовой безопасности для пожилых людей. На примерах разобрали мошенничество с медицинскими товарами, незаконные вложения пенсионных накоплений и обман с помощью дипфейков; участникам объяснили, как распознавать такие схемы и что делать, если они уже столкнулись с мошенниками."
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-07",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8856,17 +9000,6 @@ window.newsStories=[
     "tags": "региональный контекст север традиционные промыслы",
     "relevance": "context",
     "link": "https://t.me/yk24ru/91101"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-10-15",
-    "source": "中国新闻网",
-    "title": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 - 中国新闻网",
-    "desc": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 中国新闻网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://www.chinanews.com.cn/gj/2026/10-15/10714797.shtml",
-    "overviewRu": "В Рейкьявике во время Арктического круга прошла встреча о климатических и социальных изменениях в сообществах эвенков-оленеводов. Учёные и оленеводы из Аолугуи рассказали о традиционных экологических знаниях, сезонных маршрутах и взаимосвязи людей, оленей и тайги; участники обсудили, как учитывать этот опыт в международном диалоге об Арктике."
   },
   {
     "region": "Якутия",
@@ -8901,6 +9034,17 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/LUyMzeDHGm0g1bG_Ksq5ITMONjWNWNUXaWXODhzDVHS2q3xZcNQGXjtQHZBSc024D0PMrYmmPCOd3-2tqKvRmgEwRh29bOgbm8Em1y_2iNTpKQsJXTQTCjbvgWuAXXFbD29PT4xVCwMGID8eRLAjfgEAWAvqiR-Ern_ZuELtPJw3g1pjJhzfWiWAHGpbBPwk5apoNvUXwrSBR1quKJMeNRYtb9V1tKaepFxOQPHmlvhcnnZTzZgAkFO1M2VWbTmtdz8b5mgTveKEITWSHrM76BjrM5xJn81DvGeQElOn2e3vAiu37SKTuWbHc_R5KLZrNwSKa7mnlDzjU31E9099kQ.jpg"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-10-19",
+    "source": "新浪财经",
+    "title": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” - 新浪财经",
+    "desc": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” 新浪财经",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ET3VuVzZiS2k2dEF3WmYwVDNXVFdLcVR6anVsOG9KaXBWZmR1OWVDeWZyb18wVzFLZGJONzN2OGRoRk1kNGtsY3Z4MjdLQzVZRmU1LUN0VnVjbVFNcG8yNmNKRk1hYUs3aVBlR0d5RUVRc0lYUGIyUg?oc=5",
+    "overviewRu": "Накануне Праздника двойной девятки в Орочонском автономном хошуне провели занятие по финансовой безопасности для пожилых людей. На примерах разобрали мошенничество с медицинскими товарами, незаконные вложения пенсионных накоплений и обман с помощью дипфейков; участникам объяснили, как распознавать такие схемы и что делать, если они уже столкнулись с мошенниками."
+  },
+  {
     "region": "Якутия",
     "date": "2026-10-07",
     "source": "Новости «Якутия 24» · Telegram",
@@ -8910,17 +9054,6 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/yk24ru/91138",
     "image": "https://cdn4.telesco.pe/file/etOcX2xSPK1B2xQ74-8_6COtH94_81UV6BrhK0Vd0oxojE8pljOHt30LGK0YQM6U2fcoq8gnWMoERb69tbb8AYKofN9Zso5XWCtLCbilz6A3jtVbwHcqjljktnzLrdiNvoYDDur5baOkWvPamIrpuJnfXmtdIj8wSMiNT5yoFdKAou-0N8hewLVvgw6tq_SLC4wAzyY2jbx_dazqBBLvhr3PAIkIIMqtOEI4n50DQ_qQZd4Tcqhd4u0uvYSuTwYF-vKgyeMVMuX3edoJ-UKvH061qInSUrRD3RkmwHno49ARKpFohwFGjooS4_2kj5blikzEFxLRs83Obm636lRSJA.jpg"
-  },
-  {
-    "region": "Зарубежные источники",
-    "date": "2026-10-15",
-    "source": "中国新闻网",
-    "title": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 - 中国新闻网",
-    "desc": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 中国新闻网",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JcS04bTRJNzBaQU1TcE9QRDBwYVh0S01BaUtmYk9QN1B4RGxZRWRhTFhXWFB1b0NTZFZveFQ1bm1kN285NE9wTVNpT2Q2TFpLX3JPV3YzUlctR20yVVR0WjNWeUpqbENn?oc=5",
-    "overviewRu": "В Рейкьявике на полях форума Arctic Circle прошла встреча об изменении климата и жизни сообщества эвенков-оленеводов. Жители Аолугуи рассказали о сезонном выпасе оленей и традиционных знаниях о тайге; участники обсудили, как этот опыт помогает сохранять культуру и может учитываться в диалоге об устойчивом развитии Арктики."
   },
   {
     "region": "Якутия",
@@ -8956,14 +9089,14 @@ window.newsStories=[
   },
   {
     "region": "Зарубежные источники",
-    "date": "2026-10-14",
-    "source": "新华网",
-    "title": "沟渠贯通、路网成型 鄂伦春烟囱石村2万亩高标准农田焕新颜 - 新华网",
-    "desc": "沟渠贯通、路网成型 鄂伦春烟囱石村2万亩高标准农田焕新颜 新华网",
-    "overviewRu": "В деревне Яньцаоши Орочонского автономного хошуна модернизируют сельскохозяйственную инфраструктуру: прокладывают водоотводные каналы и дороги для обработки и вывоза урожая. Проект охватывает 20 тысяч му сельхозземель; на момент публикации он был выполнен более чем на 97%. Статья рассказывает о сельском хозяйстве в Орочонском хошуне, а не об эвенках.",
-    "tags": "орочоны сельское хозяйство китай внутренняя монголия",
-    "relevance": "context",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcDNDNkluYzU4Rll3WnpLYlhlektFTkEzZlMxQmlURDdNenREdkY5YkU4R2Y3NVNvaGRqQWVmaGNmb2JXZ2tfQktVaUhIdFZid3llR0drT1JVUkUyYVBsMF85dHo4NEJXOV92T0o3UHk3YXQyT2JnaFo4S0FXVE5VWTZkQQ?oc=5"
+    "date": "2026-10-19",
+    "source": "凤凰网",
+    "title": "大爱老区公益计划走进鄂伦春 助力老年人守住钱袋子 - 凤凰网",
+    "desc": "大爱老区公益计划走进鄂伦春 助力老年人守住钱袋子 凤凰网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWZE1JS1ZLRWpVbTk3LVFBSEpRNVVjWVAxN1VBeEJwT0NDdWJoYUdLREJlYU5Zdl9UQXdYZkxYSk5nZ2tZNmc2Zw?oc=5",
+    "overviewRu": "В Орочонском автономном хошуне для почти ста пожилых людей провели занятие по финансовой безопасности. Участникам объяснили, как распознавать распространённые схемы мошенничества — от обмана с медицинскими товарами и сомнительными вложениями до подделки голоса и лица с помощью ИИ, — и что делать, если они столкнулись с обманом."
   },
   {
     "region": "Якутия",
@@ -8998,6 +9131,17 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/vehmTMhT7xIWzNoJQB4QThfK2KGL3XfqaM1NuLRHmY2IGsMlIavidiBdvfD3_l388ytUWvkkSm50JJ1LPnlFBIJBmoak-maupzqMb0lbtP32KbW6uI4UyFeYUxroKM0IEX1LxMpCOGSpxb4RfR5s0UgJGa7gpoYVf-srv_8OZBoRWho9lRoWN9NUSy85cAUE52AlAikAKjWA0yd1O3DimJn12HBkOd46B1SidsD3tadb01YZyRjKIZ7IVLn6d53aO5uOwvG9SKNLvYkn2lUz8itSGFiReOClPtXGemF7ifXo22uRmM34a5oeSCm_geHXevJroz-6zAUVVmKBRpuNvg.jpg"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-10-19",
+    "source": "金融界",
+    "title": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” - 金融界",
+    "desc": "重阳节，诺安基金“银发族金融课”为鄂伦春老人筑牢反诈“防火墙” 金融界",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1NGtQRkFuMnljOW5ZUHhWLURMN0Y2c1hCdEYtTHlYSjBvVEt1d0MyUmhLS3ViSVVYTzNtYlpReDBkbDdDZ2FwV0kyMTdnSGtCZlFNUDZBLXY5cnl1WnE2dFNxY1lpSk8yZ3dKbjY3cGU?oc=5",
+    "overviewRu": "Накануне Праздника двойной девятки в Орочонском автономном хошуне провели занятие по финансовой безопасности для пожилых людей. На примерах разобрали мошенничество с медицинскими товарами, незаконные вложения пенсионных накоплений и обман с помощью дипфейков; участникам объяснили, как распознавать такие схемы и что делать, если они уже столкнулись с мошенниками."
+  },
+  {
     "region": "Якутия",
     "date": "2026-11-30",
     "source": "Илкэн · Улгур",
@@ -9028,6 +9172,17 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/biraria/4302",
     "image": "https://cdn4.telesco.pe/file/vehmTMhT7xIWzNoJQB4QThfK2KGL3XfqaM1NuLRHmY2IGsMlIavidiBdvfD3_l388ytUWvkkSm50JJ1LPnlFBIJBmoak-maupzqMb0lbtP32KbW6uI4UyFeYUxroKM0IEX1LxMpCOGSpxb4RfR5s0UgJGa7gpoYVf-srv_8OZBoRWho9lRoWN9NUSy85cAUE52AlAikAKjWA0yd1O3DimJn12HBkOd46B1SidsD3tadb01YZyRjKIZ7IVLn6d53aO5uOwvG9SKNLvYkn2lUz8itSGFiReOClPtXGemF7ifXo22uRmM34a5oeSCm_geHXevJroz-6zAUVVmKBRpuNvg.jpg"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-10-15",
+    "source": "中国新闻网",
+    "title": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 - 中国新闻网",
+    "desc": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 中国新闻网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://www.chinanews.com.cn/gj/2026/10-15/10714797.shtml",
+    "overviewRu": "В Рейкьявике во время Арктического круга прошла встреча о климатических и социальных изменениях в сообществах эвенков-оленеводов. Учёные и оленеводы из Аолугуи рассказали о традиционных экологических знаниях, сезонных маршрутах и взаимосвязи людей, оленей и тайги; участники обсудили, как учитывать этот опыт в международном диалоге об Арктике."
   },
   {
     "region": "Якутия",
@@ -9062,6 +9217,17 @@ window.newsStories=[
     "image": "https://cdn4.telesco.pe/file/GicKeKpgjebUIYt56gAiVEqHmhj5XgG6PB8N_s9rmfdw9NDDVAZkqpgbhp6w5VVtGE9UFc5T0OF49Fu7s5JBKA5BY8s88TWNBRQ9UtFgzklfc5d__iYqPlM1ejzsdQHZ3uOLNnn-3dEQvUqH75veZWE-aGw6fz_ZnHyPMkj4Sf-5arbBNsIB01nzY-gFIQ-LMxkNMLZT9mVrfWxLlGlIpPuRlW4nRhoHmLQ2D_S2sCuWxeNF2C1-ovrqMkI5OcC04C7uN2IFezBGx60ExADL614k701uBW0ccnCw-bZv-DTmvTC6iI0iILhRd8QFmQDx3LLY8u8ekhmsjNyTAK8bDA.jpg"
   },
   {
+    "region": "Зарубежные источники",
+    "date": "2026-10-15",
+    "source": "中国新闻网",
+    "title": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 - 中国新闻网",
+    "desc": "“中国鄂温克驯鹿社区的气候与社会变迁”边会在冰岛举行 中国新闻网",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JcS04bTRJNzBaQU1TcE9QRDBwYVh0S01BaUtmYk9QN1B4RGxZRWRhTFhXWFB1b0NTZFZveFQ1bm1kN285NE9wTVNpT2Q2TFpLX3JPV3YzUlctR20yVVR0WjNWeUpqbENn?oc=5",
+    "overviewRu": "В Рейкьявике на полях форума Arctic Circle прошла встреча об изменении климата и жизни сообщества эвенков-оленеводов. Жители Аолугуи рассказали о сезонном выпасе оленей и традиционных знаниях о тайге; участники обсудили, как этот опыт помогает сохранять культуру и может учитываться в диалоге об устойчивом развитии Арктики."
+  },
+  {
     "region": "Общие новости",
     "date": "2026-11-29",
     "source": "Илкэн · Улгур",
@@ -9092,6 +9258,17 @@ window.newsStories=[
     "relevance": "context",
     "link": "https://t.me/biraria/4288",
     "image": "https://cdn4.telesco.pe/file/GicKeKpgjebUIYt56gAiVEqHmhj5XgG6PB8N_s9rmfdw9NDDVAZkqpgbhp6w5VVtGE9UFc5T0OF49Fu7s5JBKA5BY8s88TWNBRQ9UtFgzklfc5d__iYqPlM1ejzsdQHZ3uOLNnn-3dEQvUqH75veZWE-aGw6fz_ZnHyPMkj4Sf-5arbBNsIB01nzY-gFIQ-LMxkNMLZT9mVrfWxLlGlIpPuRlW4nRhoHmLQ2D_S2sCuWxeNF2C1-ovrqMkI5OcC04C7uN2IFezBGx60ExADL614k701uBW0ccnCw-bZv-DTmvTC6iI0iILhRd8QFmQDx3LLY8u8ekhmsjNyTAK8bDA.jpg"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-10-14",
+    "source": "新华网",
+    "title": "沟渠贯通、路网成型 鄂伦春烟囱石村2万亩高标准农田焕新颜 - 新华网",
+    "desc": "沟渠贯通、路网成型 鄂伦春烟囱石村2万亩高标准农田焕新颜 新华网",
+    "overviewRu": "В деревне Яньцаоши Орочонского автономного хошуна модернизируют сельскохозяйственную инфраструктуру: прокладывают водоотводные каналы и дороги для обработки и вывоза урожая. Проект охватывает 20 тысяч му сельхозземель; на момент публикации он был выполнен более чем на 97%. Статья рассказывает о сельском хозяйстве в Орочонском хошуне, а не об эвенках.",
+    "tags": "орочоны сельское хозяйство китай внутренняя монголия",
+    "relevance": "context",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcDNDNkluYzU4Rll3WnpLYlhlektFTkEzZlMxQmlURDdNenREdkY5YkU4R2Y3NVNvaGRqQWVmaGNmb2JXZ2tfQktVaUhIdFZid3llR0drT1JVUkUyYVBsMF85dHo4NEJXOV92T0o3UHk3YXQyT2JnaFo4S0FXVE5VWTZkQQ?oc=5"
   },
   {
     "region": "Якутия",
