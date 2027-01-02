@@ -1,5 +1,36 @@
 window.newsStories=[
   {
+    "region": "Еврейская автономная область",
+    "date": "2027-01-02",
+    "source": "Бирария · Telegram",
+    "title": "2026 год изменил историю «Апокачи» «Главным событием уходящего года для нашего сообщества стала победа проекта «Апокачи – детям Бирарии» (6+) в конкурсе Фонда президентских грантов",
+    "desc": "2026 год изменил историю «Апокачи» «Главным событием уходящего года для нашего сообщества стала победа проекта «Апокачи – детям Бирарии» (6+) в конкурсе Фонда президентских грантов. До этого мы проводили мастер-классы, турниры, знакомили детей с игрой на фестивалях. Благодаря поддержке фонда нам удалось перейти от отдельных мероприятий к системной работе. С 1 марта 2026 года в четырёх школах Еврейской автономной обла",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4598",
+    "image": "https://cdn4.telesco.pe/file/aVQYUcNKyajrhHBvKyuLjPah3mHQxer2LQkYdD2UPEPuuUOINlvuTdCd5vd_bLptQGcJ_bvs0-Duu4QfgmR1mWo8YD39xeK-VaZYveAMvN8YKrChPBReOga7nlz06BwMAKQPGEz0vvJBUQ9PEfLOuiP391Ch9e97N_KuWyrkh1VkTtcdtYsgYkOovDCPvNZOvYGHR68cjnVsPVdNtYwyEEhhBg7A69QES4NaR3ahIvzMdv18ODRpEmqhZlrWpV4ol3nh-9yiB7BB8eiB4I2TSLs9ikKlKig_nUMITHVowMSwz8wnBkWIFuxEhTJ4fniOKUVbvVHTjZDVL2FvN4xyuQ.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2027-01-02",
+    "source": "14.ru",
+    "title": "Старейшине эвенков в Якутии отпраздновала 100-летие. Ей подарили сертификат на миллион рублей - 14.ru",
+    "desc": "Старейшине эвенков в Якутии отпраздновала 100-летие. Ей подарили сертификат на миллион рублей 14.ru",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTzZxd18tbzkyaDg2RXNQR09CUkR0N0pMMmpOYjUybnR0UWtKbTE4RFZWVXBibDY3aWdqck9OSVJkdUlHV0VfZV9JY0ZMdTR6VXVEVWxEZlEtN1k?oc=5"
+  },
+  {
+    "region": "Якутия",
+    "date": "2027-01-02",
+    "source": "«Наш Север»",
+    "title": "Старейшина эвенков отметила 100-летие в Якутии - «Наш Север»",
+    "desc": "Старейшина эвенков отметила 100-летие в Якутии «Наш Север»",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjUmVWZVpLbTU0U2s1S0kzREpHS0dmMEQxWXZvb2RRdVBjanctbEFSWk5CdXQ4bjgxY2ZaQ1dnc3ktcERoaXNXTjRtTmIwMGpsX3c?oc=5"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2027-01-01",
     "source": "amurmedia.ru",
@@ -8,17 +39,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2729315"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2027-01-01",
-    "source": "Бирария · Telegram",
-    "title": "Начинаем новый год с душевных поздравлений! Сегодня, 1января, свой день рождения отмечает талантливая мастерица Приамурья, замечательный человек и член команды «Бирарии» Елена Петр",
-    "desc": "Начинаем новый год с душевных поздравлений! Сегодня, 1января, свой день рождения отмечает талантливая мастерица Приамурья, замечательный человек и член команды «Бирарии» Елена Петровна Заренбина! Многие знают Елену Петровну благодаря её творчеству, прекрасным народным куклам, любви к традициям и умению передавать свои знания другим. В каждую свою работу она вкладывает частичку души, сохраняя и приумножая культурное н",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4596",
-    "image": "https://cdn4.telesco.pe/file/kIBle5NEfKktzdzW6z0Q3b_HP4cNkmTB2gmao0pLEzjAgIwCT7_6xfxR1_p2fvzmhqP4gsCaRIDGuanj5UmrzqIiWLyMaMlO6edy7CHVkpBn3HpGDzfWDql6_R1QIQDDZpT_ZirYZUR57avQv7sTG8E4E1KyO8Cayl2CsaExqswox29GR7T0lmpSHAS3sHfYYlns00WCdU7iHJO-NDreyCF8AVPtOKgrbXA435ub2-M37Fo-BwlMZD8bXvthTmWkY_aitHj6PnC7koNxaTmvO9fzytwpwYSkZkRCV0T9sYc7JPD2EwXPUb--zq7_5L3xvguxNERR-YvT2O8lu967Hg.jpg"
   },
   {
     "region": "Общие новости",
@@ -157,16 +177,6 @@ window.newsStories=[
   {
     "region": "Якутия",
     "date": "2026-12-29",
-    "source": "14.ru",
-    "title": "Принял фонарь товарища за оленя. Охотника осудили в Якутии за убийство",
-    "desc": "Умер даже не тот, в кого стреляли",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://14.ru/text/criminal/2026/12/29/76862699"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-12-29",
     "source": "Новости «Якутия 24» · Telegram",
     "title": "Якутия улучшила результаты ЕГЭ по 9 предметам и стала лидером «Профессионалитета» Глава Якутии Айсен Николаев в передаче «Якутия вперед» сообщил, что качество образования в республ",
     "desc": "Якутия улучшила результаты ЕГЭ по 9 предметам и стала лидером «Профессионалитета» Глава Якутии Айсен Николаев в передаче «Якутия вперед» сообщил, что качество образования в республике растет: в 2026 году улучшены результаты ЕГЭ по 9 предметам, много стобалльников. Впервые в истории Якутии выпускница из Нюрбы получила 100 баллов по эвенкийскому языку. Подробнее смотрите в видео yk24.ru в MAКС | Telegram | ВК | VK Виде",
@@ -245,6 +255,17 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWdGtOdFVucDRRNTdVdjJrR19RYzRRemxSSFdQODQxNm11TUJFX09qMDNyNE93SXNGaWF2TlJvN21ZTjhaVGg4V3I5Zm5IV1lFeFQweGJB?oc=5",
     "overviewRu": "Если вы приедете во Внутреннюю Монголию этой зимой, Хулунбуир — не единственное место, которое стоит посетить. Орокен, фестиваль льда и снега, — отличное место для посещения! Новости QQ"
+  },
+  {
+    "region": "Зарубежные источники",
+    "date": "2026-12-28",
+    "source": "Arizona Chinese News",
+    "title": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 - Arizona Chinese News",
+    "desc": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化 Arizona Chinese News",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZmctbUVsWHZpR3dHWWd0SjFEMS1BeEJ3WEN5SzBTZnNTb1NJY3dZT2tRY2RrR25VUVlIZWxjWG5vSVk3c0gxRENkMHp6Ym9fdnRqOS05cFA1V3kxRDBRSy16b2o2ZjBmSm95V09OY1U5Sm9YRUlnRjFfa1gweDZVU0xKcTFHSjFxZ3pncA?oc=5",
+    "overviewRu": "Стартует Фестиваль льда и снега Орокен, туристы из дома и из-за границы знакомятся с тысячелетней охотничьей культурой Аризона Китайские новости"
   },
   {
     "region": "Общие новости",
@@ -1936,6 +1957,27 @@ window.newsStories=[
     "link": "https://www.press-line.ru/news/2026/06/v-krasnoyarskom-krae-otprazdnovali-evenkijskij-novyj-god"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2027-01-01",
+    "source": "Бирария · Telegram",
+    "title": "Начинаем новый год с душевных поздравлений! Сегодня, 1января, свой день рождения отмечает талантливая мастерица Приамурья, замечательный человек и член команды «Бирарии» Елена Петр",
+    "desc": "Начинаем новый год с душевных поздравлений! Сегодня, 1января, свой день рождения отмечает талантливая мастерица Приамурья, замечательный человек и член команды «Бирарии» Елена Петровна Заренбина! Многие знают Елену Петровну благодаря её творчеству, прекрасным народным куклам, любви к традициям и умению передавать свои знания другим. В каждую свою работу она вкладывает частичку души, сохраняя и приумножая культурное н",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4596",
+    "image": "https://cdn4.telesco.pe/file/kIBle5NEfKktzdzW6z0Q3b_HP4cNkmTB2gmao0pLEzjAgIwCT7_6xfxR1_p2fvzmhqP4gsCaRIDGuanj5UmrzqIiWLyMaMlO6edy7CHVkpBn3HpGDzfWDql6_R1QIQDDZpT_ZirYZUR57avQv7sTG8E4E1KyO8Cayl2CsaExqswox29GR7T0lmpSHAS3sHfYYlns00WCdU7iHJO-NDreyCF8AVPtOKgrbXA435ub2-M37Fo-BwlMZD8bXvthTmWkY_aitHj6PnC7koNxaTmvO9fzytwpwYSkZkRCV0T9sYc7JPD2EwXPUb--zq7_5L3xvguxNERR-YvT2O8lu967Hg.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2027-01-02",
+    "source": "14.ru",
+    "title": "Старейшине эвенков в Якутии отпраздновала 100-летие. Ей подарили сертификат на миллион рублей",
+    "desc": "Также бабушке вручили награду за долголетие",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://14.ru/text/culture/2027/01/02/76873711"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-12-31",
     "source": "amurmedia.ru",
@@ -1944,17 +1986,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2705999"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-30",
-    "source": "Бирария · Telegram",
-    "title": "Итоги 2026 года: открываем новые горизонты Бирарии! Друзья, в этом году мы продолжили открывать для вас удивительный мир Приамурья — его природные сокровища, историю и культуру нар",
-    "desc": "Итоги 2026 года: открываем новые горизонты Бирарии! Друзья, в этом году мы продолжили открывать для вас удивительный мир Приамурья — его природные сокровища, историю и культуру народов, веками живущих на берегах Амура и его притоков. ▫ Расширили географию путешествий В мае впервые отправились с туристами «Бирарии» за пределы ЕАО — к древним петроглифам Сикачи-Аляна в Хабаровском крае. В каталоге появился маршрут, зна",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4584",
-    "image": "https://cdn4.telesco.pe/file/AxUb49WXqOg_ZAlLAppDlGDy_l1lJ6ev2QYwGWsywVx991ZdNWhSFNHNyRZeQd6pDwb4xX2vpDqIw-RwjIXqfwnregEq9QGzpjVusbUB7hcgueMQX7hnsvBg-iI0JHm-DKlJcjs7Hi77E2mXwFz81531Aghqt4P38lKK1d90QVFgg6WJASUysbnEhNLecQm8l0RaMaFLkdQjT-vvkodJeO7ueY_viasd3sJuiUcDfKDY8dLThnsX2kLkaBuM49tdyzMiz59sNOeVWESYzKT5suFRWrV9us7vTJl0yiCe7-A92qQ0i3ADw-k6kwjTFuGIRZ7ITp8HwSffE8_mVS6WVw.jpg"
   },
   {
     "region": "Общие новости",
@@ -2069,16 +2100,6 @@ window.newsStories=[
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOS1U0bWRiRTg5b1hWeWw5NzRpVFJkN3E5S3Y3eFpIMS1VYUZRdW1JN3hGdnd3YlcwQ2pNRHUzeldSTDV5RlhveHZwRFZHQXA1bk82bF9FQ1ZIMlk3Q0hsUVJfUlJEbXNxQXh5VkhFTk1oUlFWSlE?oc=5",
     "overviewRu": "[Народная песня Китая] Орокенская народная песня «Oroqen Little Sing» Исполнитель: Гэ Ренна Официальный сайт программы CCTV"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-12-28",
-    "source": "14.ru",
-    "title": "Фото северных оленей из Якутии признали «Лучшим кадром года» по версии любителей путешествий",
-    "desc": "Снимок сделал Александр Писарев",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://14.ru/text/culture/2026/12/28/76864621"
   },
   {
     "region": "Якутия",
@@ -3003,6 +3024,27 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
+    "date": "2026-12-30",
+    "source": "Бирария · Telegram",
+    "title": "Итоги 2026 года: открываем новые горизонты Бирарии! Друзья, в этом году мы продолжили открывать для вас удивительный мир Приамурья — его природные сокровища, историю и культуру нар",
+    "desc": "Итоги 2026 года: открываем новые горизонты Бирарии! Друзья, в этом году мы продолжили открывать для вас удивительный мир Приамурья — его природные сокровища, историю и культуру народов, веками живущих на берегах Амура и его притоков. ▫ Расширили географию путешествий В мае впервые отправились с туристами «Бирарии» за пределы ЕАО — к древним петроглифам Сикачи-Аляна в Хабаровском крае. В каталоге появился маршрут, зна",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4584",
+    "image": "https://cdn4.telesco.pe/file/AxUb49WXqOg_ZAlLAppDlGDy_l1lJ6ev2QYwGWsywVx991ZdNWhSFNHNyRZeQd6pDwb4xX2vpDqIw-RwjIXqfwnregEq9QGzpjVusbUB7hcgueMQX7hnsvBg-iI0JHm-DKlJcjs7Hi77E2mXwFz81531Aghqt4P38lKK1d90QVFgg6WJASUysbnEhNLecQm8l0RaMaFLkdQjT-vvkodJeO7ueY_viasd3sJuiUcDfKDY8dLThnsX2kLkaBuM49tdyzMiz59sNOeVWESYzKT5suFRWrV9us7vTJl0yiCe7-A92qQ0i3ADw-k6kwjTFuGIRZ7ITp8HwSffE8_mVS6WVw.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-12-29",
+    "source": "14.ru",
+    "title": "Принял фонарь товарища за оленя. Охотника осудили в Якутии за убийство",
+    "desc": "Умер даже не тот, в кого стреляли",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://14.ru/text/criminal/2026/12/29/76862699"
+  },
+  {
+    "region": "Общие новости",
     "date": "2026-12-31",
     "source": "amurmedia.ru",
     "title": "Билет в юность без пересадок: 8 вопросов про советский Новый год — пройдут только \"свои\"",
@@ -3010,17 +3052,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2718281"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-28",
-    "source": "Бирария · Telegram",
-    "title": "Книжная полка Бирарии: «Мэргэн и его друзья» Знаете ли вы, что имя нашего новогоднего волшебника Деда Мэргэна встречается в сказках коренных народов Приамурья? Сегодня знакомим вас",
-    "desc": "Книжная полка Бирарии: «Мэргэн и его друзья» Знаете ли вы, что имя нашего новогоднего волшебника Деда Мэргэна встречается в сказках коренных народов Приамурья? Сегодня знакомим вас с нанайской народной сказкой «Мэргэн и его друзья» (0+). Её главный герой — отважный и добрый молодой охотник, которому предстоит пройти испытания, обрести верных друзей и убедиться в силе взаимопомощи. Сказку записали и обработали исследо",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4580",
-    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
   },
   {
     "region": "Якутия",
@@ -3124,16 +3155,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53RDdreXlOcm5LQXZjdy1fRWNWcFFzTUx2Vm0tYlhfMWFmZlpnZ1R1Z1dScWtXN3JHM1lPbndVa04wZ3JCTFFQOEZ5UjNEVktraFJFSTJGMVdHR0FNLTNXZjVzRjRLcXlW?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-24",
-    "source": "14.ru",
-    "title": "«Она доверяла людям»: в Териберке охотник хладнокровно застрелил прикормленную лису на глазах у туристов — зачем он это сделал",
-    "desc": "Животные выходили на трассу в Мурманской области в ожидании вкусностей",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://14.ru/text/incidents/2026/12/25/76856641"
   },
   {
     "region": "Якутия",
@@ -3698,6 +3719,27 @@ window.newsStories=[
     "link": "https://www.vesti-krasnoyarsk.ru/news/proisshestviya/post-61696/"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-28",
+    "source": "Бирария · Telegram",
+    "title": "Книжная полка Бирарии: «Мэргэн и его друзья» Знаете ли вы, что имя нашего новогоднего волшебника Деда Мэргэна встречается в сказках коренных народов Приамурья? Сегодня знакомим вас",
+    "desc": "Книжная полка Бирарии: «Мэргэн и его друзья» Знаете ли вы, что имя нашего новогоднего волшебника Деда Мэргэна встречается в сказках коренных народов Приамурья? Сегодня знакомим вас с нанайской народной сказкой «Мэргэн и его друзья» (0+). Её главный герой — отважный и добрый молодой охотник, которому предстоит пройти испытания, обрести верных друзей и убедиться в силе взаимопомощи. Сказку записали и обработали исследо",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4580",
+    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-12-28",
+    "source": "14.ru",
+    "title": "Фото северных оленей из Якутии признали «Лучшим кадром года» по версии любителей путешествий",
+    "desc": "Снимок сделал Александр Писарев",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://14.ru/text/culture/2026/12/28/76864621"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-12-30",
     "source": "amurmedia.ru",
@@ -3706,17 +3748,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2728028"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-28",
-    "source": "Бирария · Telegram",
-    "title": "«Апокачи»: год, когда мудрость предков стала увлечением детей Бирарии В 2026 году мы вместе сделали большой шаг к возрождению традиционной нанайской настольной игры «Апокачи» (0+)",
-    "desc": "«Апокачи»: год, когда мудрость предков стала увлечением детей Бирарии В 2026 году мы вместе сделали большой шаг к возрождению традиционной нанайской настольной игры «Апокачи» (0+) и сохранению культурного наследия коренных народов Приамурья. Проект реализуется при поддержке Фонда президентских грантов. Чего удалось достичь за этот год? ▪ В четырёх школах Еврейской автономной области открылись бесплатные кружки по «Ап",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4570",
-    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
   },
   {
     "region": "Якутия",
@@ -3820,16 +3851,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3NHVGbUJPSW9LcU9vbVc5X2JnZ2c1dS1mUTdOVGxhdklfM2VKYVVjRTFydEE4TWdCVTNvZDgtZUhqN0VMa1NPcDFjdzMzd21EdmI3OFJTanNTUlVyazNwUFlkUm9oeDBG?oc=5"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-07",
-    "source": "14.ru",
-    "title": "«Чтобы снять оленя, сидел в засаде пять часов». Российский школьник сделал фото, которое покорило весь мир",
-    "desc": "16-летний парень стал финалистом престижного международного фотоконкурса",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://14.ru/text/world/2026/12/07/76814336"
   },
   {
     "region": "Якутия",
@@ -4214,6 +4235,27 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/09/07/nacionalnyj-prazdnik-bakaldyn-voshyol-chislo-finalistov-vserossijskoj-premii-turizma-russian-event-awards/"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-28",
+    "source": "Бирария · Telegram",
+    "title": "«Апокачи»: год, когда мудрость предков стала увлечением детей Бирарии В 2026 году мы вместе сделали большой шаг к возрождению традиционной нанайской настольной игры «Апокачи» (0+)",
+    "desc": "«Апокачи»: год, когда мудрость предков стала увлечением детей Бирарии В 2026 году мы вместе сделали большой шаг к возрождению традиционной нанайской настольной игры «Апокачи» (0+) и сохранению культурного наследия коренных народов Приамурья. Проект реализуется при поддержке Фонда президентских грантов. Чего удалось достичь за этот год? ▪ В четырёх школах Еврейской автономной области открылись бесплатные кружки по «Ап",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4570",
+    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-24",
+    "source": "14.ru",
+    "title": "«Она доверяла людям»: в Териберке охотник хладнокровно застрелил прикормленную лису на глазах у туристов — зачем он это сделал",
+    "desc": "Животные выходили на трассу в Мурманской области в ожидании вкусностей",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://14.ru/text/incidents/2026/12/25/76856641"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-12-30",
     "source": "amurmedia.ru",
@@ -4222,17 +4264,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2705988"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-12-27",
-    "source": "Бирария · Telegram",
-    "title": "Декабрь. Время немного остановиться В этом году я решил практически весь декабрь посвятить себе и своим близким. Провёл неделю с сыном, побывал в родной Бире, помогал родителям с р",
-    "desc": "Декабрь. Время немного остановиться В этом году я решил практически весь декабрь посвятить себе и своим близким. Провёл неделю с сыном, побывал в родной Бире, помогал родителям с ремонтом. Уже неделю нахожусь в Москве, проводим время вместе с любимой Эвелиной. Если честно, за этот год я сильно устал. В какой-то момент поймал себя на мысли, что даже результаты проектов, в которые вложил столько сил, уже не приносят пр",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4569",
-    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
   },
   {
     "region": "Якутия",
@@ -4325,16 +4356,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UaVd5Uko1LXJGOVdyQk9YX21Pb3hPUl85a3N4cy1BNHA4U2QxRzRWV19oWmF0MnJ2QnhWU19kNEF6b1hFdHFOd1lFcVV2cVpYMVNYejRZMUtUNDJMYnM4OTFIb3NIREdS?oc=5"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-11-27",
-    "source": "14.ru",
-    "title": "Пошел на охоту в Якутии с тепловизором и случайно застрелили человека",
-    "desc": "Его будут судить",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://14.ru/text/incidents/2026/11/27/76791084"
   },
   {
     "region": "Якутия",
@@ -4611,6 +4632,27 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
+    "date": "2026-12-27",
+    "source": "Бирария · Telegram",
+    "title": "Декабрь. Время немного остановиться В этом году я решил практически весь декабрь посвятить себе и своим близким. Провёл неделю с сыном, побывал в родной Бире, помогал родителям с р",
+    "desc": "Декабрь. Время немного остановиться В этом году я решил практически весь декабрь посвятить себе и своим близким. Провёл неделю с сыном, побывал в родной Бире, помогал родителям с ремонтом. Уже неделю нахожусь в Москве, проводим время вместе с любимой Эвелиной. Если честно, за этот год я сильно устал. В какой-то момент поймал себя на мысли, что даже результаты проектов, в которые вложил столько сил, уже не приносят пр",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4569",
+    "image": "https://cdn4.telesco.pe/file/voR48-76YQy-HhH141xJFT3TYBaIOI7JZAEesRPvxxHdqaxFrWbqHIYYdYnoXne2TPMSv7g2qFTDegtxOZIBkkFFwWpaM8fGA_XHdXvUZWS5Yynm7UVO3BciIUsdLnPwPpjlBLkTzj4HnHjJCu5GLQIJ1vuCv2RNS9mz8eXfVZLJ9H8cr_05jLLhJj9paW_CNjvKroseDTZQq9ksTk6d6m_paFhuPrjTRYqpmWAufx1MGhEodEph9YIXvYs8gxrfeJzkXqmHMbde1ZLZRCXs0gHHKpvZXQJRkYUrC9tbOlCbMhGQOZ0I-6RhejWbJJNNX_RKCn4dSyoNChBDQulOgA.jpg"
+  },
+  {
+    "region": "Общие новости",
+    "date": "2026-12-07",
+    "source": "14.ru",
+    "title": "«Чтобы снять оленя, сидел в засаде пять часов». Российский школьник сделал фото, которое покорило весь мир",
+    "desc": "16-летний парень стал финалистом престижного международного фотоконкурса",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://14.ru/text/world/2026/12/07/76814336"
+  },
+  {
+    "region": "Общие новости",
     "date": "2026-12-30",
     "source": "amurmedia.ru",
     "title": "Вы — главный сказочник страны, если ответите на 10/10 о Деде Морозе и Новом годе — тест",
@@ -4618,17 +4660,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2727714"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-26",
-    "source": "Бирария · Telegram",
-    "title": "Итоги 2026 года: два Этнофеста «Бирария», одна большая семья! Уходящий год стал особенным для нашей команды. Впервые за историю «Бирарии» мы провели сразу два этнофестиваля в разны",
-    "desc": "Итоги 2026 года: два Этнофеста «Бирария», одна большая семья! Уходящий год стал особенным для нашей команды. Впервые за историю «Бирарии» мы провели сразу два этнофестиваля в разных уголках Еврейской автономной области, которые суммарно собрали более 3 000 участников. III Этнофест «Бирария» в Долине тигров В 20 июне мы вновь встретились на берегу реки Биры, среди живописных сопок Малого Хингана в посёлке Теплоозёрск.",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4558",
-    "image": "https://cdn4.telesco.pe/file/j65QBZ7cXC8PSzqSYHknwe_b-3ci2JF4mNH94L5ZJkWTyNHoFG6RVFz3l6EvFwNSyaqUneskR3zrTXfZ_2iwH9N9gddw5pgUYOnho3Q1gVb2OKhoKER2BJSJ0EMDKHzTstwYCPJ2rNLTyN3yZJbzcINmQ2dR3pjMcIpVlN6eWtXXEhPgB9bBqpmin9Mqa5tfVhSXs0df7HqXCkBM7Yh83xEoSPBk6oTBWo3QTZYy6lXo0zg8QyLRPAftDYwV9Kq-3a2P5CKizhKeutlWbQ2N6qJfaBkVvdP_9v21nkWrZN1rLE9RTaN_MUNt972MSERnUiHtMN-bh9aQY2PZiKsjEw.jpg"
   },
   {
     "region": "Якутия",
@@ -4711,16 +4742,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pb0ZURTVWU2hnREg2VExwSlA0Und4TlctYXFubGlXT2JEUEEtUS1MMVB3N0huYUREc1ZjWmlKMTQ0QjdtVS12N0wxamFycDJqUWNnY2ZsRjZ6Z0hhQjFxeGdsc3h2NEpU?oc=5"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-11-12",
-    "source": "14.ru",
-    "title": "Блогер и трофейный охотник снимет фильм про Якутию. Он остался в приятном шоке от логистики",
-    "desc": "Мужчину возили на внедорожниках и аэролодках",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://14.ru/text/culture/2026/11/12/76760189"
   },
   {
     "region": "Якутия",
@@ -4956,6 +4977,27 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSklyNERwbFNTb2NYUkZFT2hHR2h2dzJZdFJPekdKbUw1bF9PbFNyRDVRdHBHSEItZUdWSmtFYTdLRTF1N2RISjZDSmotcWttZTVRcVQ4bHRjS0xHUS1PQURDR0M2QzduWlRYRFh6bXlRQ3lvRGxWVGktdV9xTFNybEpjbHFqRm56a29EcnpRcF9MWlJOcEVZckxTODVVNlliM2c?oc=5"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-26",
+    "source": "Бирария · Telegram",
+    "title": "Итоги 2026 года: два Этнофеста «Бирария», одна большая семья! Уходящий год стал особенным для нашей команды. Впервые за историю «Бирарии» мы провели сразу два этнофестиваля в разны",
+    "desc": "Итоги 2026 года: два Этнофеста «Бирария», одна большая семья! Уходящий год стал особенным для нашей команды. Впервые за историю «Бирарии» мы провели сразу два этнофестиваля в разных уголках Еврейской автономной области, которые суммарно собрали более 3 000 участников. III Этнофест «Бирария» в Долине тигров В 20 июне мы вновь встретились на берегу реки Биры, среди живописных сопок Малого Хингана в посёлке Теплоозёрск.",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4558",
+    "image": "https://cdn4.telesco.pe/file/j65QBZ7cXC8PSzqSYHknwe_b-3ci2JF4mNH94L5ZJkWTyNHoFG6RVFz3l6EvFwNSyaqUneskR3zrTXfZ_2iwH9N9gddw5pgUYOnho3Q1gVb2OKhoKER2BJSJ0EMDKHzTstwYCPJ2rNLTyN3yZJbzcINmQ2dR3pjMcIpVlN6eWtXXEhPgB9bBqpmin9Mqa5tfVhSXs0df7HqXCkBM7Yh83xEoSPBk6oTBWo3QTZYy6lXo0zg8QyLRPAftDYwV9Kq-3a2P5CKizhKeutlWbQ2N6qJfaBkVvdP_9v21nkWrZN1rLE9RTaN_MUNt972MSERnUiHtMN-bh9aQY2PZiKsjEw.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-11-27",
+    "source": "14.ru",
+    "title": "Пошел на охоту в Якутии с тепловизором и случайно застрелили человека",
+    "desc": "Его будут судить",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://14.ru/text/incidents/2026/11/27/76791084"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-12-29",
     "source": "amurmedia.ru",
@@ -4964,17 +5006,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2727226"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-25",
-    "source": "Бирария · Telegram",
-    "title": "Не знаешь, куда сходить в Биробиджане? КТЦ «Бирария» приглашает на Дни открытых дверей 4 и 5 января В новогодние праздники культурно‑туристический центр «Бирария» в Биробиджане отк",
-    "desc": "Не знаешь, куда сходить в Биробиджане? КТЦ «Бирария» приглашает на Дни открытых дверей 4 и 5 января В новогодние праздники культурно‑туристический центр «Бирария» в Биробиджане открывает свои двери для всех желающих! 4 и 5 января мы приглашаем жителей и гостей города на бесплатные экскурсии по экспозиции проекта «Хранители древностей Бирарии». Это уникальная возможность в праздничные дни увидеть более 300 подлинных а",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4536",
-    "image": "https://cdn4.telesco.pe/file/DzWBzU0spKdT43zyAKIt-cAXW-cA0HPtxhheUdk56xpTh6aV3VJ4xUGw7fP6vYDC4oWR6aY6xCkDfYExz74YxVMf5Yjwr-K0tD4AO8kAl3D61myg7Ib7gnve91pF7amWJuwxLLvyFXlEG-bVghQAxGdrZXDsJaK0exefaDRZMC7kuLwlMxqC66Rkp1Szctg5jU4O_niEahSw7BqABJoI18wrigkrfBQ_geKUGnfrg0Q9deGZpHLIgs81_5rD_eevii2MKqw2Z3_7128Odmgkn6GIqQRp0hZvCviZEDdgszhnippMW4yg1SP8oFDz0BIBUlxtoydgRAfmRTDOdAsYJA.jpg"
   },
   {
     "region": "Якутия",
@@ -5057,16 +5088,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96X0J0eTJoMFBISkZMbWZfNW5OVkxMNUR6TlFnN2huWW50bC1BMEluemxlTXNWeURja05reEtVZkt3eHI0NTNmWlJ4Tkg0SzB1bHA1ZUtFYVJHUkV4di1kUnVUcTF0aDVY?oc=5"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-11-04",
-    "source": "14.ru",
-    "title": "«Пойдем вырвем глаза Куренаю!» Читаем сказки якутских эвенков и ужасаемся",
-    "desc": "Герои произведений залезали в ухо коню и воскресали из мертвых",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://14.ru/text/culture/2026/11/04/76701643"
   },
   {
     "region": "Общие новости",
@@ -5231,6 +5252,27 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/26/300-tonn-zolota-za-vsyu-istoriyu-raboty-zolotoizvlekatelnoj-fabriki-na-kuranahskom-rudnom-pole"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-25",
+    "source": "Бирария · Telegram",
+    "title": "Не знаешь, куда сходить в Биробиджане? КТЦ «Бирария» приглашает на Дни открытых дверей 4 и 5 января В новогодние праздники культурно‑туристический центр «Бирария» в Биробиджане отк",
+    "desc": "Не знаешь, куда сходить в Биробиджане? КТЦ «Бирария» приглашает на Дни открытых дверей 4 и 5 января В новогодние праздники культурно‑туристический центр «Бирария» в Биробиджане открывает свои двери для всех желающих! 4 и 5 января мы приглашаем жителей и гостей города на бесплатные экскурсии по экспозиции проекта «Хранители древностей Бирарии». Это уникальная возможность в праздничные дни увидеть более 300 подлинных а",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4536",
+    "image": "https://cdn4.telesco.pe/file/DzWBzU0spKdT43zyAKIt-cAXW-cA0HPtxhheUdk56xpTh6aV3VJ4xUGw7fP6vYDC4oWR6aY6xCkDfYExz74YxVMf5Yjwr-K0tD4AO8kAl3D61myg7Ib7gnve91pF7amWJuwxLLvyFXlEG-bVghQAxGdrZXDsJaK0exefaDRZMC7kuLwlMxqC66Rkp1Szctg5jU4O_niEahSw7BqABJoI18wrigkrfBQ_geKUGnfrg0Q9deGZpHLIgs81_5rD_eevii2MKqw2Z3_7128Odmgkn6GIqQRp0hZvCviZEDdgszhnippMW4yg1SP8oFDz0BIBUlxtoydgRAfmRTDOdAsYJA.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-11-12",
+    "source": "14.ru",
+    "title": "Блогер и трофейный охотник снимет фильм про Якутию. Он остался в приятном шоке от логистики",
+    "desc": "Мужчину возили на внедорожниках и аэролодках",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://14.ru/text/culture/2026/11/12/76760189"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-12-29",
     "source": "amurmedia.ru",
@@ -5239,17 +5281,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2726626"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-24",
-    "source": "Бирария · Telegram",
-    "title": "«Бирария» получила звание «Признание года» от Центра «Мой бизнес» в ЕАО В Еврейской автономной области подвели «Итоги года 2026» от Центра «Мой бизнес ЕАО» — церемонию, где чествов",
-    "desc": "«Бирария» получила звание «Признание года» от Центра «Мой бизнес» в ЕАО В Еврейской автономной области подвели «Итоги года 2026» от Центра «Мой бизнес ЕАО» — церемонию, где чествовали предпринимателей и команды, которые в течение года создавали новые проекты, развивали локальную экономику и вдохновляли других. Звание «Признание года» в этом году получил культурно-туристический бренд «Бирария». Награду вручили сооснов",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4535",
-    "image": "https://cdn4.telesco.pe/file/LrfWqrdlI10PhdmRSKK06WmP2sPrThwDgKp9qsNAq0Zn0Xt5jFOI7yqEzVNzaG94-3VzIU6bV03M8zSCThcylLxxLZCWHkO3VT3tFcR1RQ9DIGd6W-9Xm7lPjicoarvlGMEvYAPjtw2vRnjI2PURukX4sBsfM7y0zm64ICsPp5p7W0bg08N0HTfsJFZdsxBECSo-qt_9InGN-NLeoy8cP02coXx-gcUn51-NPN_QY38xjArPSX9uY4aAp1TX52gQXXXw9UHQpXK3_kEaRy-fgdTlsvpOJQeUMiQBjd9yuMsx52tlUf_BGHqtYE4B5twxCDzIZX0XYg-KmK318l5iwQ.jpg"
   },
   {
     "region": "Общие новости",
@@ -5322,16 +5353,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWlZoZzFocE9scjYwU2R6V2RGZWxxUmZsU3lUSE1hVmJBUkdTU3ZrSmZUcTJSMmpsYUZET1pPcDJMS3pMWUpKMUZ1U2RZVW5hdTZDdFk2M3ROaWlCaVZEby1pOFlPTUxR?oc=5"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-11-04",
-    "source": "14.ru",
-    "title": "«Пойдем вырвем глаза Куренаю!» Читаем сказки якутских эвенков и ужасаемся - 14.ru",
-    "desc": "«Пойдем вырвем глаза Куренаю!» Читаем сказки якутских эвенков и ужасаемся 14.ru",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uNkpoWDlyTk01SG0xQmpPbzVMeWUybmRJQjBIQ1BRVzZXUzBGUDc4UGNSVGJYUXpyNHVud083aTluQTl6RktIS0RVMDdrZk12RHNRVUdZOTRjams?oc=5"
   },
   {
     "region": "Якутия",
@@ -5476,6 +5497,27 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/25/uchenye-inzhenery-i-gejmery-yakutii-mogut-stat-uchastnikami-mezhdunarodnogo-simpoziuma-sozdavaya-budushee"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-24",
+    "source": "Бирария · Telegram",
+    "title": "«Бирария» получила звание «Признание года» от Центра «Мой бизнес» в ЕАО В Еврейской автономной области подвели «Итоги года 2026» от Центра «Мой бизнес ЕАО» — церемонию, где чествов",
+    "desc": "«Бирария» получила звание «Признание года» от Центра «Мой бизнес» в ЕАО В Еврейской автономной области подвели «Итоги года 2026» от Центра «Мой бизнес ЕАО» — церемонию, где чествовали предпринимателей и команды, которые в течение года создавали новые проекты, развивали локальную экономику и вдохновляли других. Звание «Признание года» в этом году получил культурно-туристический бренд «Бирария». Награду вручили сооснов",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4535",
+    "image": "https://cdn4.telesco.pe/file/LrfWqrdlI10PhdmRSKK06WmP2sPrThwDgKp9qsNAq0Zn0Xt5jFOI7yqEzVNzaG94-3VzIU6bV03M8zSCThcylLxxLZCWHkO3VT3tFcR1RQ9DIGd6W-9Xm7lPjicoarvlGMEvYAPjtw2vRnjI2PURukX4sBsfM7y0zm64ICsPp5p7W0bg08N0HTfsJFZdsxBECSo-qt_9InGN-NLeoy8cP02coXx-gcUn51-NPN_QY38xjArPSX9uY4aAp1TX52gQXXXw9UHQpXK3_kEaRy-fgdTlsvpOJQeUMiQBjd9yuMsx52tlUf_BGHqtYE4B5twxCDzIZX0XYg-KmK318l5iwQ.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-11-04",
+    "source": "14.ru",
+    "title": "«Пойдем вырвем глаза Куренаю!» Читаем сказки якутских эвенков и ужасаемся",
+    "desc": "Герои произведений залезали в ухо коню и воскресали из мертвых",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://14.ru/text/culture/2026/11/04/76701643"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-12-29",
     "source": "amurmedia.ru",
@@ -5484,17 +5526,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2690536"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-24",
-    "source": "Бирария · Telegram",
-    "title": "Более 300 человек уже стали участниками экспозиции «Хранители древностей Бирарии» Экспозиция «Хранители древностей Бирарии» (6+) в культурно‑туристическом центре «Бирария» продолжа",
-    "desc": "Более 300 человек уже стали участниками экспозиции «Хранители древностей Бирарии» Экспозиция «Хранители древностей Бирарии» (6+) в культурно‑туристическом центре «Бирария» продолжает собирать гостей. На сегодняшний день её участниками стали более 300 человек — жителей и гостей Еврейской автономной области, которым удалось своими глазами увидеть подлинные артефакты коренных народов Приамурья. Проект реализуется при по",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4528",
-    "image": "https://cdn4.telesco.pe/file/LrfWqrdlI10PhdmRSKK06WmP2sPrThwDgKp9qsNAq0Zn0Xt5jFOI7yqEzVNzaG94-3VzIU6bV03M8zSCThcylLxxLZCWHkO3VT3tFcR1RQ9DIGd6W-9Xm7lPjicoarvlGMEvYAPjtw2vRnjI2PURukX4sBsfM7y0zm64ICsPp5p7W0bg08N0HTfsJFZdsxBECSo-qt_9InGN-NLeoy8cP02coXx-gcUn51-NPN_QY38xjArPSX9uY4aAp1TX52gQXXXw9UHQpXK3_kEaRy-fgdTlsvpOJQeUMiQBjd9yuMsx52tlUf_BGHqtYE4B5twxCDzIZX0XYg-KmK318l5iwQ.jpg"
   },
   {
     "region": "Общие новости",
@@ -5567,16 +5598,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83VkF1Rk1UcmFGdjYyOEZKalRnNE00bk5WRUYxUUFwbnBQdVd2dTVMVU9JRWR5MUxzdTZVd0I3RFFlSnFRWndPRkItaVpBbktpQkROcEhpbjltNmZ0d0RVeGJfb2I4Yl9X?oc=5"
-  },
-  {
-    "region": "Красноярский край",
-    "date": "2026-10-28",
-    "source": "14.ru",
-    "title": "«Самый дорогой сокол оценивался в 600 тысяч долларов». Как в России приживается главное развлечение арабских шейхов",
-    "desc": "В Сибири приручают хищников и учат их охотиться",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://14.ru/text/animals/2026/10/28/76727294"
   },
   {
     "region": "Якутия",
@@ -5721,6 +5742,27 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/23/associaciya-evenkov-yakutii-priglashaet-na-prazdnik-pervogo-snega-siilgen"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-24",
+    "source": "Бирария · Telegram",
+    "title": "Более 300 человек уже стали участниками экспозиции «Хранители древностей Бирарии» Экспозиция «Хранители древностей Бирарии» (6+) в культурно‑туристическом центре «Бирария» продолжа",
+    "desc": "Более 300 человек уже стали участниками экспозиции «Хранители древностей Бирарии» Экспозиция «Хранители древностей Бирарии» (6+) в культурно‑туристическом центре «Бирария» продолжает собирать гостей. На сегодняшний день её участниками стали более 300 человек — жителей и гостей Еврейской автономной области, которым удалось своими глазами увидеть подлинные артефакты коренных народов Приамурья. Проект реализуется при по",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4528",
+    "image": "https://cdn4.telesco.pe/file/LrfWqrdlI10PhdmRSKK06WmP2sPrThwDgKp9qsNAq0Zn0Xt5jFOI7yqEzVNzaG94-3VzIU6bV03M8zSCThcylLxxLZCWHkO3VT3tFcR1RQ9DIGd6W-9Xm7lPjicoarvlGMEvYAPjtw2vRnjI2PURukX4sBsfM7y0zm64ICsPp5p7W0bg08N0HTfsJFZdsxBECSo-qt_9InGN-NLeoy8cP02coXx-gcUn51-NPN_QY38xjArPSX9uY4aAp1TX52gQXXXw9UHQpXK3_kEaRy-fgdTlsvpOJQeUMiQBjd9yuMsx52tlUf_BGHqtYE4B5twxCDzIZX0XYg-KmK318l5iwQ.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-11-04",
+    "source": "14.ru",
+    "title": "«Пойдем вырвем глаза Куренаю!» Читаем сказки якутских эвенков и ужасаемся - 14.ru",
+    "desc": "«Пойдем вырвем глаза Куренаю!» Читаем сказки якутских эвенков и ужасаемся 14.ru",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uNkpoWDlyTk01SG0xQmpPbzVMeWUybmRJQjBIQ1BRVzZXUzBGUDc4UGNSVGJYUXpyNHVud083aTluQTl6RktIS0RVMDdrZk12RHNRVUdZOTRjams?oc=5"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-12-29",
     "source": "amurmedia.ru",
@@ -5729,17 +5771,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2722159"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-20",
-    "source": "Бирария · Telegram",
-    "title": "Сильнейшие выпускники «МедиаАкселератора ЕАО» получили призы от «Бирарии» В биробиджанском центре «МОСТ» состоялась торжественная церемония закрытия образовательного молодёжного пр",
-    "desc": "Сильнейшие выпускники «МедиаАкселератора ЕАО» получили призы от «Бирарии» В биробиджанском центре «МОСТ» состоялась торжественная церемония закрытия образовательного молодёжного проекта для юных журналистов «МедиаАкселератор ЕАО» (0+). Проект длился почти полгода: школьники работали с наставниками, выполняли домашние задания и учились у экспертов в сфере медиа на творческой смене в лагере «Алые паруса», показав отлич",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4518",
-    "image": "https://cdn4.telesco.pe/file/nS8fjFZmXdLhOhrftn-pFGpqdjl1A8SYdlYR_-NITl81O-64t8eyNfeFoY9dY8pfB_WsXptINJnRrogXd7BqQTR68JZ-JGwADwleSmWvjtyjPUYiKbJHsg5GdaunZzwfy_J-zzHlSeJzHQr-ocMBTUhsH1IXwalRSF3piP3qVw3eYVFMzPDjGSD_PK_x6THNS6MWDTYbGMpumTJLdpcUKAH6gGHSVQmAWW3g4rmnNpOh0fzQ1WsTzfxbUDpPNStP3hGC8l0zd-cpH8B_X_t8f7M4GB_S_1pzNzMUudfjyMDMsJynBrMInlGuxrbPJUTWEHzVFSwVJCEc8iVrdhLH6A.jpg"
   },
   {
     "region": "Якутия",
@@ -5802,16 +5833,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ycXAtTHVvUDltZ0FuM0g1WXc2bS16MG1Tbm5WX0RJQUVDV1dmOTljb0UtYWg3cVY3SDJuaG9HMUFYdHBNSE9LcEN5UGt4djl3VWdDaDhIVUVtNmtlQUFQTEwzeHJiQUZt?oc=5"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-10-21",
-    "source": "14.ru",
-    "title": "«Если я не сделаю это, то за меня не сделает никто». Как школьница из Якутска решила спасать замерзающих уток",
-    "desc": "Но движение под угрозой срыва",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://14.ru/text/animals/2026/10/21/76709665"
   },
   {
     "region": "Якутия",
@@ -5936,6 +5957,27 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/23/opershtab-yakutii-soobshaet-dannye-po-otpusku-topliva-na-azs-po-sostoyaniyu-na-1800-23-oktyabrya"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-20",
+    "source": "Бирария · Telegram",
+    "title": "Сильнейшие выпускники «МедиаАкселератора ЕАО» получили призы от «Бирарии» В биробиджанском центре «МОСТ» состоялась торжественная церемония закрытия образовательного молодёжного пр",
+    "desc": "Сильнейшие выпускники «МедиаАкселератора ЕАО» получили призы от «Бирарии» В биробиджанском центре «МОСТ» состоялась торжественная церемония закрытия образовательного молодёжного проекта для юных журналистов «МедиаАкселератор ЕАО» (0+). Проект длился почти полгода: школьники работали с наставниками, выполняли домашние задания и учились у экспертов в сфере медиа на творческой смене в лагере «Алые паруса», показав отлич",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4518",
+    "image": "https://cdn4.telesco.pe/file/nS8fjFZmXdLhOhrftn-pFGpqdjl1A8SYdlYR_-NITl81O-64t8eyNfeFoY9dY8pfB_WsXptINJnRrogXd7BqQTR68JZ-JGwADwleSmWvjtyjPUYiKbJHsg5GdaunZzwfy_J-zzHlSeJzHQr-ocMBTUhsH1IXwalRSF3piP3qVw3eYVFMzPDjGSD_PK_x6THNS6MWDTYbGMpumTJLdpcUKAH6gGHSVQmAWW3g4rmnNpOh0fzQ1WsTzfxbUDpPNStP3hGC8l0zd-cpH8B_X_t8f7M4GB_S_1pzNzMUudfjyMDMsJynBrMInlGuxrbPJUTWEHzVFSwVJCEc8iVrdhLH6A.jpg"
+  },
+  {
+    "region": "Красноярский край",
+    "date": "2026-10-28",
+    "source": "14.ru",
+    "title": "«Самый дорогой сокол оценивался в 600 тысяч долларов». Как в России приживается главное развлечение арабских шейхов",
+    "desc": "В Сибири приручают хищников и учат их охотиться",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://14.ru/text/animals/2026/10/28/76727294"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-12-29",
     "source": "amurmedia.ru",
@@ -5944,17 +5986,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2701501"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-19",
-    "source": "Бирария · Telegram",
-    "title": "В Биробиджане открылась новая минералогическая выставка В гимназии №1 Биробиджана открылось демонстрационное пространство, посвящённое истории освоения и добычи полезных ископаемых",
-    "desc": "В Биробиджане открылась новая минералогическая выставка В гимназии №1 Биробиджана открылось демонстрационное пространство, посвящённое истории освоения и добычи полезных ископаемых в ЕАО. Реализация проекта стала возможна благодаря команде единомышленников: представителям регионального отделения Русского географического общества в ЕАО, энтузиастам, местным организациям и неравнодушным жителям. Геологическая экспозици",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4513",
-    "image": "https://cdn4.telesco.pe/file/DGZlXmHIjGl3EED8oHQ6j0mY_vSAjP02KKg0ZPQf_QhaWSAfiA8FVb92WbzDuFTlC_9x4R0vbdK3KV-bfgwQobD6UTNjpcr4F2F_ivMWoyMhedbc3wvfBfWIiV52qkn5tghB01J-rYBh3rAfmafM9rVf_8QsCLkyJioPNAA-7e0lWRXZpzl3FYFwqerobJwmPV8QHSE5FkHl3pJSSpWVxMLRqPl_0CEijK1bWcy4WC23RHeMmwCopYbw0gaKCU0jtYnXKVAEQf0ljLIM7mWKs-N0Y5OAr88bqEenW1MkmmUppK8HniS7S6JYTQnAE8JBgOKFmYzW-ZS0uiFEsX2Ibw.jpg"
   },
   {
     "region": "Якутия",
@@ -6016,16 +6047,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44bWpaRHVyamJjZnFTdy1tbko1cWZrM2g2dFJUVC1tNDlwSHJjWEJvblB2RVFacG9XSGh0TU1taEw5c0tQOFN6OWJlUVNWVHZabXhhaEItRU4zQ3FzU0lOcVA5WlN3Sjlh?oc=5"
-  },
-  {
-    "region": "Приморский край",
-    "date": "2026-10-20",
-    "source": "14.ru",
-    "title": "«Впервые такое бешенство медведей»: репортаж из деревни у Белого моря, где высадился десант опытных охотников",
-    "desc": "О беде жителей северной глубинки узнала вся страна",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://14.ru/text/animals/2026/10/20/76708265"
   },
   {
     "region": "Якутия",
@@ -6150,6 +6171,27 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/23/v-yakutii-ustanovleno-bolee-32-tysyach-avtonomnyh-dymovyh-pozharnyh-izveshatelej"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-19",
+    "source": "Бирария · Telegram",
+    "title": "В Биробиджане открылась новая минералогическая выставка В гимназии №1 Биробиджана открылось демонстрационное пространство, посвящённое истории освоения и добычи полезных ископаемых",
+    "desc": "В Биробиджане открылась новая минералогическая выставка В гимназии №1 Биробиджана открылось демонстрационное пространство, посвящённое истории освоения и добычи полезных ископаемых в ЕАО. Реализация проекта стала возможна благодаря команде единомышленников: представителям регионального отделения Русского географического общества в ЕАО, энтузиастам, местным организациям и неравнодушным жителям. Геологическая экспозици",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4513",
+    "image": "https://cdn4.telesco.pe/file/DGZlXmHIjGl3EED8oHQ6j0mY_vSAjP02KKg0ZPQf_QhaWSAfiA8FVb92WbzDuFTlC_9x4R0vbdK3KV-bfgwQobD6UTNjpcr4F2F_ivMWoyMhedbc3wvfBfWIiV52qkn5tghB01J-rYBh3rAfmafM9rVf_8QsCLkyJioPNAA-7e0lWRXZpzl3FYFwqerobJwmPV8QHSE5FkHl3pJSSpWVxMLRqPl_0CEijK1bWcy4WC23RHeMmwCopYbw0gaKCU0jtYnXKVAEQf0ljLIM7mWKs-N0Y5OAr88bqEenW1MkmmUppK8HniS7S6JYTQnAE8JBgOKFmYzW-ZS0uiFEsX2Ibw.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-10-21",
+    "source": "14.ru",
+    "title": "«Если я не сделаю это, то за меня не сделает никто». Как школьница из Якутска решила спасать замерзающих уток",
+    "desc": "Но движение под угрозой срыва",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://14.ru/text/animals/2026/10/21/76709665"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-12-22",
     "source": "amurmedia.ru",
@@ -6158,17 +6200,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2719616"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-19",
-    "source": "Бирария · Telegram",
-    "title": "Самый волшебный подарок на Новый год — книга, в которой оживает Дальний Восток До Нового года остались считанные дни, а вы всё ещё выбираете, чем порадовать детей, внуков и близких",
-    "desc": "Самый волшебный подарок на Новый год — книга, в которой оживает Дальний Восток До Нового года остались считанные дни, а вы всё ещё выбираете, чем порадовать детей, внуков и близких? В сувенирной лавке «Бирария» уже ждёт подборка книг, которые не просто развлекут, а перенесут читателя в мир древних преданий, северного сияния и таёжных троп. Для юных читателей: «Дальневосточные сказки» (0+) — с историей про украденную ",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4504",
-    "image": "https://cdn4.telesco.pe/file/DGZlXmHIjGl3EED8oHQ6j0mY_vSAjP02KKg0ZPQf_QhaWSAfiA8FVb92WbzDuFTlC_9x4R0vbdK3KV-bfgwQobD6UTNjpcr4F2F_ivMWoyMhedbc3wvfBfWIiV52qkn5tghB01J-rYBh3rAfmafM9rVf_8QsCLkyJioPNAA-7e0lWRXZpzl3FYFwqerobJwmPV8QHSE5FkHl3pJSSpWVxMLRqPl_0CEijK1bWcy4WC23RHeMmwCopYbw0gaKCU0jtYnXKVAEQf0ljLIM7mWKs-N0Y5OAr88bqEenW1MkmmUppK8HniS7S6JYTQnAE8JBgOKFmYzW-ZS0uiFEsX2Ibw.jpg"
   },
   {
     "region": "Красноярский край",
@@ -6221,16 +6252,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OWFlHcGQtbTh1SjlvMVc4eGlMcHB1UDlBdVVmeXV0ZjVkVUVnNTdDOU14aEhIMFpJSVNfczZQWlo2S21TQjVKdU01Q2xjbjE0aHB0S0pPUFNIRUt6OTl6ZVV4SjNaVUh5?oc=5"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-10-02",
-    "source": "14.RU",
-    "title": "Фильм якутского режиссера покажут на фестивале в Берлине",
-    "desc": "Фильм Дмитрия Давыдова «Маут» рассказывает о семье, которая разводит оленей в якутском селе. Главные роли исполнили жители Хатыстыра — места расселения эвенков, отмеченного на карте сайта. Материал относится к региональному культурному контексту.",
-    "tags": "Якутия Хатыстыр оленеводство культура региональный контекст",
-    "relevance": "context",
-    "link": "https://14.ru/text/world/2026/10/02/76673876/"
   },
   {
     "region": "Якутия",
@@ -6335,6 +6356,27 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/23/bolee-200-chelovek-posetili-dvuhdnevnyj-seminar-minfina-yakutii"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-19",
+    "source": "Бирария · Telegram",
+    "title": "Самый волшебный подарок на Новый год — книга, в которой оживает Дальний Восток До Нового года остались считанные дни, а вы всё ещё выбираете, чем порадовать детей, внуков и близких",
+    "desc": "Самый волшебный подарок на Новый год — книга, в которой оживает Дальний Восток До Нового года остались считанные дни, а вы всё ещё выбираете, чем порадовать детей, внуков и близких? В сувенирной лавке «Бирария» уже ждёт подборка книг, которые не просто развлекут, а перенесут читателя в мир древних преданий, северного сияния и таёжных троп. Для юных читателей: «Дальневосточные сказки» (0+) — с историей про украденную ",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4504",
+    "image": "https://cdn4.telesco.pe/file/DGZlXmHIjGl3EED8oHQ6j0mY_vSAjP02KKg0ZPQf_QhaWSAfiA8FVb92WbzDuFTlC_9x4R0vbdK3KV-bfgwQobD6UTNjpcr4F2F_ivMWoyMhedbc3wvfBfWIiV52qkn5tghB01J-rYBh3rAfmafM9rVf_8QsCLkyJioPNAA-7e0lWRXZpzl3FYFwqerobJwmPV8QHSE5FkHl3pJSSpWVxMLRqPl_0CEijK1bWcy4WC23RHeMmwCopYbw0gaKCU0jtYnXKVAEQf0ljLIM7mWKs-N0Y5OAr88bqEenW1MkmmUppK8HniS7S6JYTQnAE8JBgOKFmYzW-ZS0uiFEsX2Ibw.jpg"
+  },
+  {
+    "region": "Приморский край",
+    "date": "2026-10-20",
+    "source": "14.ru",
+    "title": "«Впервые такое бешенство медведей»: репортаж из деревни у Белого моря, где высадился десант опытных охотников",
+    "desc": "О беде жителей северной глубинки узнала вся страна",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://14.ru/text/animals/2026/10/20/76708265"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-12-14",
     "source": "amurmedia.ru",
@@ -6343,17 +6385,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2711944"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-18",
-    "source": "Бирария · Telegram",
-    "title": "Авторская керамика, в которой живёт душа мастера В сувенирной лавке «Бирария» можно найти уникальные авторские керамические сувениры от мастера Татьяны Фоменко — и это именно тот п",
-    "desc": "Авторская керамика, в которой живёт душа мастера В сувенирной лавке «Бирария» можно найти уникальные авторские керамические сувениры от мастера Татьяны Фоменко — и это именно тот подарок, который невозможно повторить. Каждое изделие создано вручную, поэтому ни одно не похоже на другое. Своя форма, свой рисунок, свой характер — в каждой фигурке чувствуется тепло рук мастера, внимание к деталям и любовь к своему делу. ",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4495",
-    "image": "https://cdn4.telesco.pe/file/RRDKGM4jtIY_A7QQzjRthj-NnM54fvS0GB6uk1_ZaZCt6lt6kNs2C4LHesIO_V4L31Xox4NSoATeR8Bvafybw5LBgbB_ZtmXeHdnols881jBYCCVYkYXfPnn9GrhnY3ANegwO3_qjbuJ4dlyeMwoCgsvFYqBGSjM2CQbG2DSnIpbE_gu60PoBKpaskekWiZADkP7b1FR5Zyp6D_WCKnWFf-j29z-q_UBn0lxYZ76xJDlAifpWPbTqt6-VZGRDT0Flc2gZ_LgdxHDrkOeDskbtr_FftNQwAafD08Rx2LhwWdGqyAgB55UDV0VS6zJEkBT5_jStGACOxsiw0oItag5HQ.jpg"
   },
   {
     "region": "Якутия",
@@ -6406,15 +6437,6 @@ window.newsStories=[
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BazFvVUVvM1VPRm9IRklmakg1OU9NamFSS2dWdVBBWDUzZTF2WXprbkZDNlhTazhaZlE5S0MxX3hDU24yejNGQWgzc2h6d1ZFX05RNWJXZ243VHJ6MGxSV1hyV0E3YVNu?oc=5"
-  },
-  {
-    "region": "Якутия",
-    "date": "2026-06-20",
-    "source": "14.RU",
-    "title": "Эвенки из разных регионов России встретились на празднике «Бакалдын»",
-    "desc": "В Нерюнгринский район приехали делегации из Якутии, Сибири и Дальнего Востока, а также орочоны Китая.",
-    "tags": "эвенки якутия бакалдын праздник",
-    "link": "https://14.ru/text/culture/2026/06/20/76489628/"
   },
   {
     "region": "Якутия",
@@ -6519,6 +6541,27 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/23/v-yakutii-chestvovali-pervogo-predsedatelya-konstitucionnogo-suda-respubliki-dmitriya-mironova"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-18",
+    "source": "Бирария · Telegram",
+    "title": "Авторская керамика, в которой живёт душа мастера В сувенирной лавке «Бирария» можно найти уникальные авторские керамические сувениры от мастера Татьяны Фоменко — и это именно тот п",
+    "desc": "Авторская керамика, в которой живёт душа мастера В сувенирной лавке «Бирария» можно найти уникальные авторские керамические сувениры от мастера Татьяны Фоменко — и это именно тот подарок, который невозможно повторить. Каждое изделие создано вручную, поэтому ни одно не похоже на другое. Своя форма, свой рисунок, свой характер — в каждой фигурке чувствуется тепло рук мастера, внимание к деталям и любовь к своему делу. ",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4495",
+    "image": "https://cdn4.telesco.pe/file/RRDKGM4jtIY_A7QQzjRthj-NnM54fvS0GB6uk1_ZaZCt6lt6kNs2C4LHesIO_V4L31Xox4NSoATeR8Bvafybw5LBgbB_ZtmXeHdnols881jBYCCVYkYXfPnn9GrhnY3ANegwO3_qjbuJ4dlyeMwoCgsvFYqBGSjM2CQbG2DSnIpbE_gu60PoBKpaskekWiZADkP7b1FR5Zyp6D_WCKnWFf-j29z-q_UBn0lxYZ76xJDlAifpWPbTqt6-VZGRDT0Flc2gZ_LgdxHDrkOeDskbtr_FftNQwAafD08Rx2LhwWdGqyAgB55UDV0VS6zJEkBT5_jStGACOxsiw0oItag5HQ.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-10-02",
+    "source": "14.RU",
+    "title": "Фильм якутского режиссера покажут на фестивале в Берлине",
+    "desc": "Фильм Дмитрия Давыдова «Маут» рассказывает о семье, которая разводит оленей в якутском селе. Главные роли исполнили жители Хатыстыра — места расселения эвенков, отмеченного на карте сайта. Материал относится к региональному культурному контексту.",
+    "tags": "Якутия Хатыстыр оленеводство культура региональный контекст",
+    "relevance": "context",
+    "link": "https://14.ru/text/world/2026/10/02/76673876/"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-12-06",
     "source": "amurmedia.ru",
@@ -6527,17 +6570,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2704209"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-17",
-    "source": "Бирария · Telegram",
-    "title": "Маска-оберег «Хранитель рода» с ВЭФ-2026 стала частью культурного кода ЕАО Проект «Хранители древностей Бирарии» (6+) продолжает рассказывать о живой связи времён. Сегодня наш геро",
-    "desc": "Маска-оберег «Хранитель рода» с ВЭФ-2026 стала частью культурного кода ЕАО Проект «Хранители древностей Бирарии» (6+) продолжает рассказывать о живой связи времён. Сегодня наш герой — произведение современного мастера, которое уже получило признание на федеральном уровне. Речь о маске-обереге «Хранитель рода», созданной мастером по дереву Андреем Киле. В культуре нанайцев-бирани, которые веками жили в Смидовичском ра",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4484",
-    "image": "https://cdn4.telesco.pe/file/oo1iEUZP3uhQFIGKW7lTOF07w0ycKpxY7UfWTvlE15N9W2u7tsboZqXXMEV5eMl7hnVyrs9FZnsMzhNDs81eNITTy5mqMa0S1s3AS4PLSfy7oWRywdGfkRTi86kSJpLGsNixcmfTm64Ty6G1EK2Yw3ublt5bTA7yEYkESE_UTxZWB36rA2PELjdovbDmWmSTVzSHO5fXf5OdvRptdT_gOwZ7TogYG8zAkK9ALscMY24XX1AbCoKorFs1DNMWF_4Uv1mkZwrHqWPoPpi7RJHfIPvgb0MoPGkzQpEFOAtYJ6MsPxaH2M2VxBo5GVz5S4ryLXGE4F2eGt26nVMyc9c8cA.jpg"
   },
   {
     "region": "Якутия",
@@ -6674,6 +6706,26 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/tv/2026/10/23/vypusk-vesti-saha-23102026-1130"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-17",
+    "source": "Бирария · Telegram",
+    "title": "Маска-оберег «Хранитель рода» с ВЭФ-2026 стала частью культурного кода ЕАО Проект «Хранители древностей Бирарии» (6+) продолжает рассказывать о живой связи времён. Сегодня наш геро",
+    "desc": "Маска-оберег «Хранитель рода» с ВЭФ-2026 стала частью культурного кода ЕАО Проект «Хранители древностей Бирарии» (6+) продолжает рассказывать о живой связи времён. Сегодня наш герой — произведение современного мастера, которое уже получило признание на федеральном уровне. Речь о маске-обереге «Хранитель рода», созданной мастером по дереву Андреем Киле. В культуре нанайцев-бирани, которые веками жили в Смидовичском ра",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4484",
+    "image": "https://cdn4.telesco.pe/file/oo1iEUZP3uhQFIGKW7lTOF07w0ycKpxY7UfWTvlE15N9W2u7tsboZqXXMEV5eMl7hnVyrs9FZnsMzhNDs81eNITTy5mqMa0S1s3AS4PLSfy7oWRywdGfkRTi86kSJpLGsNixcmfTm64Ty6G1EK2Yw3ublt5bTA7yEYkESE_UTxZWB36rA2PELjdovbDmWmSTVzSHO5fXf5OdvRptdT_gOwZ7TogYG8zAkK9ALscMY24XX1AbCoKorFs1DNMWF_4Uv1mkZwrHqWPoPpi7RJHfIPvgb0MoPGkzQpEFOAtYJ6MsPxaH2M2VxBo5GVz5S4ryLXGE4F2eGt26nVMyc9c8cA.jpg"
+  },
+  {
+    "region": "Якутия",
+    "date": "2026-06-20",
+    "source": "14.RU",
+    "title": "Эвенки из разных регионов России встретились на празднике «Бакалдын»",
+    "desc": "В Нерюнгринский район приехали делегации из Якутии, Сибири и Дальнего Востока, а также орочоны Китая.",
+    "tags": "эвенки якутия бакалдын праздник",
+    "link": "https://14.ru/text/culture/2026/06/20/76489628/"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-12-03",
     "source": "amurmedia.ru",
@@ -6682,17 +6734,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2699869"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-17",
-    "source": "Бирария · Telegram",
-    "title": "С днем рождения, Ольга Валерьевна! Сегодня празднует день рождения замечательный художник, педагог и талантливый мастер «Бирарии» — Ольга Доманова. Ольга Валерьевна — живописец и г",
-    "desc": "С днем рождения, Ольга Валерьевна! Сегодня празднует день рождения замечательный художник, педагог и талантливый мастер «Бирарии» — Ольга Доманова. Ольга Валерьевна — живописец и график-акварелист, член Союза художников России, преподаватель с более чем 25-летним стажем. Она учила рисовать детей в Детской художественной школе Биробиджана, преподавала в Биробиджанском колледже культуры и университете им. Шолом-Алейхем",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4483",
-    "image": "https://cdn4.telesco.pe/file/oo1iEUZP3uhQFIGKW7lTOF07w0ycKpxY7UfWTvlE15N9W2u7tsboZqXXMEV5eMl7hnVyrs9FZnsMzhNDs81eNITTy5mqMa0S1s3AS4PLSfy7oWRywdGfkRTi86kSJpLGsNixcmfTm64Ty6G1EK2Yw3ublt5bTA7yEYkESE_UTxZWB36rA2PELjdovbDmWmSTVzSHO5fXf5OdvRptdT_gOwZ7TogYG8zAkK9ALscMY24XX1AbCoKorFs1DNMWF_4Uv1mkZwrHqWPoPpi7RJHfIPvgb0MoPGkzQpEFOAtYJ6MsPxaH2M2VxBo5GVz5S4ryLXGE4F2eGt26nVMyc9c8cA.jpg"
   },
   {
     "region": "Якутия",
@@ -6829,6 +6870,17 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/20/v-yakutii-podveli-predvaritelnye-itogi-navigacii-2026-goda"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-17",
+    "source": "Бирария · Telegram",
+    "title": "С днем рождения, Ольга Валерьевна! Сегодня празднует день рождения замечательный художник, педагог и талантливый мастер «Бирарии» — Ольга Доманова. Ольга Валерьевна — живописец и г",
+    "desc": "С днем рождения, Ольга Валерьевна! Сегодня празднует день рождения замечательный художник, педагог и талантливый мастер «Бирарии» — Ольга Доманова. Ольга Валерьевна — живописец и график-акварелист, член Союза художников России, преподаватель с более чем 25-летним стажем. Она учила рисовать детей в Детской художественной школе Биробиджана, преподавала в Биробиджанском колледже культуры и университете им. Шолом-Алейхем",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4483",
+    "image": "https://cdn4.telesco.pe/file/oo1iEUZP3uhQFIGKW7lTOF07w0ycKpxY7UfWTvlE15N9W2u7tsboZqXXMEV5eMl7hnVyrs9FZnsMzhNDs81eNITTy5mqMa0S1s3AS4PLSfy7oWRywdGfkRTi86kSJpLGsNixcmfTm64Ty6G1EK2Yw3ublt5bTA7yEYkESE_UTxZWB36rA2PELjdovbDmWmSTVzSHO5fXf5OdvRptdT_gOwZ7TogYG8zAkK9ALscMY24XX1AbCoKorFs1DNMWF_4Uv1mkZwrHqWPoPpi7RJHfIPvgb0MoPGkzQpEFOAtYJ6MsPxaH2M2VxBo5GVz5S4ryLXGE4F2eGt26nVMyc9c8cA.jpg"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-11-27",
     "source": "amurmedia.ru",
@@ -6837,17 +6889,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2695501"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-16",
-    "source": "Бирария · Telegram",
-    "title": "«Биробиджан Молодой» официально стал межрегиональным Региональная молодежная общественная организация «Биробиджан Молодой» в Еврейской автономной области официально сменила названи",
-    "desc": "«Биробиджан Молодой» официально стал межрегиональным Региональная молодежная общественная организация «Биробиджан Молодой» в Еврейской автономной области официально сменила название и статус. Теперь мы — Дальневосточная межрегиональная культурно-просветительская общественная организация «Биробиджан молодой» (сокращенно — ОО «БМ»). Все изменения утверждены Министерством юстиции и внесены в Единый государственный реест",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4478",
-    "image": "https://cdn4.telesco.pe/file/FiQzEt8hSXHXGLtKRb4zwilIr4SR3aQiDX_ic6IR1xUHpIBg9JObUTq0UzRNTuHchBhYDbw_GkY_hSqzDC1XiINKdhraIyKYZAEdc8ojgBPkQDDLB60LquX4hHibWAMouQDbugqHj3y2BQR3_RgoYr7Vk_cHZhWzZP5qLdjRNI_vVy7TIUJ9ZcAHr-v3n9vM0wQiu0LVCjgmWSdndwdbbyOMPC816iW8I9gjkQ01aVlS0EdA5O6BgEgsoYbAw2JsvLpIdRNEAfqEIn09CvUBqJ8nDlxwuX8zWZG3O-VqwKASo5MNAmVTEDHtyz96rZtCf6JZQbc3BZuGID-BrJxVkw.jpg"
   },
   {
     "region": "Якутия",
@@ -6984,6 +7025,17 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/19/mostovoj-perehod-cherez-lenu-v-yakutii-vstupil-v-klyuchevuyu-fazu-stroitelstva"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-16",
+    "source": "Бирария · Telegram",
+    "title": "«Биробиджан Молодой» официально стал межрегиональным Региональная молодежная общественная организация «Биробиджан Молодой» в Еврейской автономной области официально сменила названи",
+    "desc": "«Биробиджан Молодой» официально стал межрегиональным Региональная молодежная общественная организация «Биробиджан Молодой» в Еврейской автономной области официально сменила название и статус. Теперь мы — Дальневосточная межрегиональная культурно-просветительская общественная организация «Биробиджан молодой» (сокращенно — ОО «БМ»). Все изменения утверждены Министерством юстиции и внесены в Единый государственный реест",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4478",
+    "image": "https://cdn4.telesco.pe/file/FiQzEt8hSXHXGLtKRb4zwilIr4SR3aQiDX_ic6IR1xUHpIBg9JObUTq0UzRNTuHchBhYDbw_GkY_hSqzDC1XiINKdhraIyKYZAEdc8ojgBPkQDDLB60LquX4hHibWAMouQDbugqHj3y2BQR3_RgoYr7Vk_cHZhWzZP5qLdjRNI_vVy7TIUJ9ZcAHr-v3n9vM0wQiu0LVCjgmWSdndwdbbyOMPC816iW8I9gjkQ01aVlS0EdA5O6BgEgsoYbAw2JsvLpIdRNEAfqEIn09CvUBqJ8nDlxwuX8zWZG3O-VqwKASo5MNAmVTEDHtyz96rZtCf6JZQbc3BZuGID-BrJxVkw.jpg"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-11-27",
     "source": "amurmedia.ru",
@@ -6992,17 +7044,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2695168"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-15",
-    "source": "Бирария · Telegram",
-    "title": "Как украшение нанайского халата стало музейной ценностью В рамках проекта «Хранители древностей Бирарии» (6+) продолжаем рассказывать о предметах, которые стали частью публичной эк",
-    "desc": "Как украшение нанайского халата стало музейной ценностью В рамках проекта «Хранители древностей Бирарии» (6+) продолжаем рассказывать о предметах, которые стали частью публичной экспозиции, посвящённой культуре коренных народов Приамурья. Сегодняшний герой — комплекс традиционных нанайских бус. Экспертиза, проведенная при поддержке Фонда президентских грантов, подтвердила их подлинность предметов — пастовых и каменны",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4474",
-    "image": "https://cdn4.telesco.pe/file/FiQzEt8hSXHXGLtKRb4zwilIr4SR3aQiDX_ic6IR1xUHpIBg9JObUTq0UzRNTuHchBhYDbw_GkY_hSqzDC1XiINKdhraIyKYZAEdc8ojgBPkQDDLB60LquX4hHibWAMouQDbugqHj3y2BQR3_RgoYr7Vk_cHZhWzZP5qLdjRNI_vVy7TIUJ9ZcAHr-v3n9vM0wQiu0LVCjgmWSdndwdbbyOMPC816iW8I9gjkQ01aVlS0EdA5O6BgEgsoYbAw2JsvLpIdRNEAfqEIn09CvUBqJ8nDlxwuX8zWZG3O-VqwKASo5MNAmVTEDHtyz96rZtCf6JZQbc3BZuGID-BrJxVkw.jpg"
   },
   {
     "region": "Якутия",
@@ -7129,6 +7170,17 @@ window.newsStories=[
     "link": "https://gtrksakha.ru/news/2026/10/13/yakutiya-vystupila-za-sovershenstvovanie-mehanizmov-federalnoj-podderzhki-severnogo-zavoza"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-15",
+    "source": "Бирария · Telegram",
+    "title": "Как украшение нанайского халата стало музейной ценностью В рамках проекта «Хранители древностей Бирарии» (6+) продолжаем рассказывать о предметах, которые стали частью публичной эк",
+    "desc": "Как украшение нанайского халата стало музейной ценностью В рамках проекта «Хранители древностей Бирарии» (6+) продолжаем рассказывать о предметах, которые стали частью публичной экспозиции, посвящённой культуре коренных народов Приамурья. Сегодняшний герой — комплекс традиционных нанайских бус. Экспертиза, проведенная при поддержке Фонда президентских грантов, подтвердила их подлинность предметов — пастовых и каменны",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4474",
+    "image": "https://cdn4.telesco.pe/file/FiQzEt8hSXHXGLtKRb4zwilIr4SR3aQiDX_ic6IR1xUHpIBg9JObUTq0UzRNTuHchBhYDbw_GkY_hSqzDC1XiINKdhraIyKYZAEdc8ojgBPkQDDLB60LquX4hHibWAMouQDbugqHj3y2BQR3_RgoYr7Vk_cHZhWzZP5qLdjRNI_vVy7TIUJ9ZcAHr-v3n9vM0wQiu0LVCjgmWSdndwdbbyOMPC816iW8I9gjkQ01aVlS0EdA5O6BgEgsoYbAw2JsvLpIdRNEAfqEIn09CvUBqJ8nDlxwuX8zWZG3O-VqwKASo5MNAmVTEDHtyz96rZtCf6JZQbc3BZuGID-BrJxVkw.jpg"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-11-14",
     "source": "amurmedia.ru",
@@ -7137,17 +7189,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2681876"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-14",
-    "source": "Бирария · Telegram",
-    "title": "Новогодний маскарадный слёт волонтёров «Бирарии» На горнолыжной базе отдыха «Фома» прошёл новогодний костюмированный корпоратив для волонтёров этнофестов «Бирария». И это был по-на",
-    "desc": "Новогодний маскарадный слёт волонтёров «Бирарии» На горнолыжной базе отдыха «Фома» прошёл новогодний костюмированный корпоратив для волонтёров этнофестов «Бирария». И это был по-настоящему тёплый и яркий праздник! Все пришли в карнавальных костюмах и ярких образах, поэтому волшебное настроение создалось с первых минут. Развлекательная программа, конкурсы, интерактивы, флешмоб и, конечно, встреча с Дедом Морозом и Сне",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4464",
-    "image": "https://cdn4.telesco.pe/file/B_sQhBsdW7x_AMW5qC0_bUlgVlgTafqh3i1JX33ugAlgdAyYRrnRlBxbyjo2VRC8Jor2BfM1an_lXSy7N3u422aj4V6vUUeWi4nND7SLDJcxiGG-dRwFAvJn5nbRDhDRTPBSgpws6ueAkKXWnvyPeBAEG4RDs5E5GRBeA6p_GjkP-Leliht7exUe5-o8Jg6kM7EfGbP_NG8Y--QFXc3D1mqTeuhNKRyY5V9_XQAb_Gi7oOc03Vrn1SRH1cqBld_S7ghpNCPxCTDTWAkSK1VfFrjrAMfu0o_Br1vYu33ygziByTEik_6D0tmvMUc67e3zcXcT6yBuvxMTJ9FPOzdeEw.jpg"
   },
   {
     "region": "Якутия",
@@ -7264,6 +7305,17 @@ window.newsStories=[
     "link": "https://yakutia-daily.ru/severnyj-zavoz-v-yakutii-vypolnen-na-949-ot-plana"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-14",
+    "source": "Бирария · Telegram",
+    "title": "Новогодний маскарадный слёт волонтёров «Бирарии» На горнолыжной базе отдыха «Фома» прошёл новогодний костюмированный корпоратив для волонтёров этнофестов «Бирария». И это был по-на",
+    "desc": "Новогодний маскарадный слёт волонтёров «Бирарии» На горнолыжной базе отдыха «Фома» прошёл новогодний костюмированный корпоратив для волонтёров этнофестов «Бирария». И это был по-настоящему тёплый и яркий праздник! Все пришли в карнавальных костюмах и ярких образах, поэтому волшебное настроение создалось с первых минут. Развлекательная программа, конкурсы, интерактивы, флешмоб и, конечно, встреча с Дедом Морозом и Сне",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4464",
+    "image": "https://cdn4.telesco.pe/file/B_sQhBsdW7x_AMW5qC0_bUlgVlgTafqh3i1JX33ugAlgdAyYRrnRlBxbyjo2VRC8Jor2BfM1an_lXSy7N3u422aj4V6vUUeWi4nND7SLDJcxiGG-dRwFAvJn5nbRDhDRTPBSgpws6ueAkKXWnvyPeBAEG4RDs5E5GRBeA6p_GjkP-Leliht7exUe5-o8Jg6kM7EfGbP_NG8Y--QFXc3D1mqTeuhNKRyY5V9_XQAb_Gi7oOc03Vrn1SRH1cqBld_S7ghpNCPxCTDTWAkSK1VfFrjrAMfu0o_Br1vYu33ygziByTEik_6D0tmvMUc67e3zcXcT6yBuvxMTJ9FPOzdeEw.jpg"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-11-13",
     "source": "amurmedia.ru",
@@ -7272,17 +7324,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2680590"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-11",
-    "source": "Бирария · Telegram",
-    "title": "⏳ Уникальные артефакты можно увидеть в КТЦ «Бирария» Экспозиция «Хранители древностей Бирарии» (6+) созданная при поддержке Фонда президентских грантов познакомит вас с удивительны",
-    "desc": "⏳ Уникальные артефакты можно увидеть в КТЦ «Бирария» Экспозиция «Хранители древностей Бирарии» (6+) созданная при поддержке Фонда президентских грантов познакомит вас с удивительными артефактами из Еврейской АО. Сегодня наш герой — комплекс из четырёх предметов, прошедший культурную экспертизу и признанный подлинной культурной ценностью. Перед нами настоящие сэвэны — ритуальные скульптуры, игравшие ключевую роль в ду",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4463",
-    "image": "https://cdn4.telesco.pe/file/bech-5iSe_scviKwbPoxuPoCjGkUrUWTHW_fJg-UxKUyW2GfR50IT9j9NmWjWr29axjRAFDb9BbIzeqbZelP_77mUR5rXdhFDbnj8XgeNi07NT60JIY4dDIJx4F434wTEhKJb24O44_OHAsVu4Up_mwDuO-5s9gjnc4o41_MCrG0cCShxcgx32V_8RFGhqTo8xExGrboXsvYyGYGkrI8pD84lXtsmgWL3Dc9-fi8tBkzi_RYxD8-c0_zORblnHZFNdvlgLxz1jp1iWTwuiWi6pz7eXntE2i1emls6WJyKfZ0J7PLh25Pei1X2cC91cDlReedq8klwSWRsHysF8eMsw.jpg"
   },
   {
     "region": "Якутия",
@@ -7398,6 +7439,17 @@ window.newsStories=[
     "link": "https://yakutia-daily.ru/verhovnyj-sud-yakutii-ostavil-v-sile-prigovor-vinovniku-smertelnogo-dtp-s-molodym-sportsmenom"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-11",
+    "source": "Бирария · Telegram",
+    "title": "⏳ Уникальные артефакты можно увидеть в КТЦ «Бирария» Экспозиция «Хранители древностей Бирарии» (6+) созданная при поддержке Фонда президентских грантов познакомит вас с удивительны",
+    "desc": "⏳ Уникальные артефакты можно увидеть в КТЦ «Бирария» Экспозиция «Хранители древностей Бирарии» (6+) созданная при поддержке Фонда президентских грантов познакомит вас с удивительными артефактами из Еврейской АО. Сегодня наш герой — комплекс из четырёх предметов, прошедший культурную экспертизу и признанный подлинной культурной ценностью. Перед нами настоящие сэвэны — ритуальные скульптуры, игравшие ключевую роль в ду",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4463",
+    "image": "https://cdn4.telesco.pe/file/bech-5iSe_scviKwbPoxuPoCjGkUrUWTHW_fJg-UxKUyW2GfR50IT9j9NmWjWr29axjRAFDb9BbIzeqbZelP_77mUR5rXdhFDbnj8XgeNi07NT60JIY4dDIJx4F434wTEhKJb24O44_OHAsVu4Up_mwDuO-5s9gjnc4o41_MCrG0cCShxcgx32V_8RFGhqTo8xExGrboXsvYyGYGkrI8pD84lXtsmgWL3Dc9-fi8tBkzi_RYxD8-c0_zORblnHZFNdvlgLxz1jp1iWTwuiWi6pz7eXntE2i1emls6WJyKfZ0J7PLh25Pei1X2cC91cDlReedq8klwSWRsHysF8eMsw.jpg"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-11-09",
     "source": "amurmedia.ru",
@@ -7406,17 +7458,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2675597"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-06",
-    "source": "Бирария · Telegram",
-    "title": "С днем рождения, Артур! Сегодня принимает поздравления замечательный биробиджанский ремесленник, мастер работы по дереву и участник Союза мастеров и ремесленников Приамурья – Артур",
-    "desc": "С днем рождения, Артур! Сегодня принимает поздравления замечательный биробиджанский ремесленник, мастер работы по дереву и участник Союза мастеров и ремесленников Приамурья – Артур Воробьёв. Когда-то Артур начинал дома с базового набора инструментов, а сегодня у него собственная уютная мастерская, где оживает массив благородного дерева. Его кулоны, фибулы, таежные сувениры и авторские броши в виде краснокнижных дальн",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4432",
-    "image": "https://cdn4.telesco.pe/file/UH_W7Z6TY37e3QoWht2qau7UXwYewB1wilw0Shs9JFwKWa6_SrakOrBukMzimZ9G3kR27vNxqKUDwJNdlojBfT7auDXfAnxvqvJM6-gDyLuG51FDWKK95jTAB6OA4-f_DugPqiAx26dtR1wx8cWbGOE9xrUxwiDjtxhUu6Di-Ati6i9sYCoKU9OLbVbVITueacDlAIpVhiUYVsUN4mJpFr9HKVt4hl-affvvfh2zkFAxmCg4LB9sk5bq1zEI5BpEh9cpYDTvzYcXa0TJlNOuw5qpox8qvjZvv2neRy1MUnj_hFQKVDobADvFzgF1ut22QF_2BNxicIj8ngnJnrKXJg.jpg"
   },
   {
     "region": "Общие новости",
@@ -7522,6 +7563,17 @@ window.newsStories=[
     "link": "https://yakutia-daily.ru/v-yakutii-otremontiruyut-95-km-dorog-v-2026-godu"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-06",
+    "source": "Бирария · Telegram",
+    "title": "С днем рождения, Артур! Сегодня принимает поздравления замечательный биробиджанский ремесленник, мастер работы по дереву и участник Союза мастеров и ремесленников Приамурья – Артур",
+    "desc": "С днем рождения, Артур! Сегодня принимает поздравления замечательный биробиджанский ремесленник, мастер работы по дереву и участник Союза мастеров и ремесленников Приамурья – Артур Воробьёв. Когда-то Артур начинал дома с базового набора инструментов, а сегодня у него собственная уютная мастерская, где оживает массив благородного дерева. Его кулоны, фибулы, таежные сувениры и авторские броши в виде краснокнижных дальн",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4432",
+    "image": "https://cdn4.telesco.pe/file/UH_W7Z6TY37e3QoWht2qau7UXwYewB1wilw0Shs9JFwKWa6_SrakOrBukMzimZ9G3kR27vNxqKUDwJNdlojBfT7auDXfAnxvqvJM6-gDyLuG51FDWKK95jTAB6OA4-f_DugPqiAx26dtR1wx8cWbGOE9xrUxwiDjtxhUu6Di-Ati6i9sYCoKU9OLbVbVITueacDlAIpVhiUYVsUN4mJpFr9HKVt4hl-affvvfh2zkFAxmCg4LB9sk5bq1zEI5BpEh9cpYDTvzYcXa0TJlNOuw5qpox8qvjZvv2neRy1MUnj_hFQKVDobADvFzgF1ut22QF_2BNxicIj8ngnJnrKXJg.jpg"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-11-02",
     "source": "amurmedia.ru",
@@ -7530,17 +7582,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2669412"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-03",
-    "source": "Бирария · Telegram",
-    "title": "Сооснователь «Бирарии» Александр Музыка отмечен наградой Российского общества «Знание» В Биробиджане состоялся яркий и объединяющий Молодежный межнациональный фестиваль языков и ку",
-    "desc": "Сооснователь «Бирарии» Александр Музыка отмечен наградой Российского общества «Знание» В Биробиджане состоялся яркий и объединяющий Молодежный межнациональный фестиваль языков и культур, собравший более ста активных молодых людей региона. Событие прошло в рамках нацпроекта «Молодежь и дети» и программы «Регион для молодых». На открытии министр молодежной политики ЕАО Людмила Князькова отметила важность межнационально",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4422",
-    "image": "https://cdn4.telesco.pe/file/OOPtDXBRUsOBfIQyt1oGumXN4IaOoAekt1LY5FHDRumAwjiv2SO9TRLxIGmnmwgJVsMKE4P9N5DyFz73g2EQLbuldt82DRlPsQfw06fGtGoYFizUFNN4HmpLApxbHDMss30q5I9zedpzFHLu4qcj_JfuHV8zi5n5QtTmTIa5fTKzofZSRNM6iC45JKbNjT7a-Hq2dclyOI1IOcdcZsBbBuMjVrkB5Y2gnE9YQIfTRaCGptS1NAobHnxfD9Ssot7TD9hW5LFOsBueHhf0soh5hq_Tiqh2-Sf_DkhreVLF0Kyh-SRGl4EMUITZpBZPevq0M0qtDMlRinadeVFiaaWzaw.jpg"
   },
   {
     "region": "Общие новости",
@@ -7647,6 +7688,17 @@ window.newsStories=[
     "link": "https://yakutia-daily.ru/put-k-uglerodnoj-nejtralnosti-kak-dobycha-almazov-snizhaet-parnikovyj-effekt"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-03",
+    "source": "Бирария · Telegram",
+    "title": "Сооснователь «Бирарии» Александр Музыка отмечен наградой Российского общества «Знание» В Биробиджане состоялся яркий и объединяющий Молодежный межнациональный фестиваль языков и ку",
+    "desc": "Сооснователь «Бирарии» Александр Музыка отмечен наградой Российского общества «Знание» В Биробиджане состоялся яркий и объединяющий Молодежный межнациональный фестиваль языков и культур, собравший более ста активных молодых людей региона. Событие прошло в рамках нацпроекта «Молодежь и дети» и программы «Регион для молодых». На открытии министр молодежной политики ЕАО Людмила Князькова отметила важность межнационально",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4422",
+    "image": "https://cdn4.telesco.pe/file/OOPtDXBRUsOBfIQyt1oGumXN4IaOoAekt1LY5FHDRumAwjiv2SO9TRLxIGmnmwgJVsMKE4P9N5DyFz73g2EQLbuldt82DRlPsQfw06fGtGoYFizUFNN4HmpLApxbHDMss30q5I9zedpzFHLu4qcj_JfuHV8zi5n5QtTmTIa5fTKzofZSRNM6iC45JKbNjT7a-Hq2dclyOI1IOcdcZsBbBuMjVrkB5Y2gnE9YQIfTRaCGptS1NAobHnxfD9Ssot7TD9hW5LFOsBueHhf0soh5hq_Tiqh2-Sf_DkhreVLF0Kyh-SRGl4EMUITZpBZPevq0M0qtDMlRinadeVFiaaWzaw.jpg"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-11-01",
     "source": "amurmedia.ru",
@@ -7655,17 +7707,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2668933"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-12-03",
-    "source": "Бирария · Telegram",
-    "title": "⏳ У тебя еще есть шанс увидеть бесплатно первую экспозицию артефактов, найденных в ЕАО Приходите в гости к хранителям древностей! По субботам с 11:00 до 17:00 культурно-туристическ",
-    "desc": "⏳ У тебя еще есть шанс увидеть бесплатно первую экспозицию артефактов, найденных в ЕАО Приходите в гости к хранителям древностей! По субботам с 11:00 до 17:00 культурно-туристический центр «Бирария» открывает двери для всех, кто любит истории, тайны и настоящие артефакты. Что вас ждёт: Экспозиция артефактов «Хранители древностей Бирарии» (6+), созданная при поддержке Фонда президентских грантов. Здесь можно рассмотре",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4423",
-    "image": "https://cdn4.telesco.pe/file/PB3nj3ITuFJGLehZbc7EzackPnhDIeBgV9pWR9BoNXHOhPu64R3SfNNB9c0mVzgE57tDvr6SSx2glZzBwU0xVrLDM0xpHytkj4--ODqv545j5Ayi1MYjR-HOWS_uTnTK7PzPfcnQNF_uLjLd7LYcxdNe4CTaOaJ5OUBOEpctdnyqHEX87eVmbvC4yEh2Epj3r9x77I4v4WB5RAllxJMR6WsZwnFTdSEHg7c6mjqty0NoMe2Rf4fhDjmFx4_3kXTJCA3-Mks-mxygQoR1w3e_L6rmY9h1OofuIg5phUz-XWw6EdCa8M4xhiAeVCbBO4LGq68W8gB1Pkg0HnhHhYKKHQ.jpg"
   },
   {
     "region": "Якутия",
@@ -7772,6 +7813,17 @@ window.newsStories=[
     "link": "https://yakutia-daily.ru/matkapital-na-vtorogo-rebenka-v-2027-godu-mozhet-dostignut-1029-mln-rublej"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-12-03",
+    "source": "Бирария · Telegram",
+    "title": "⏳ У тебя еще есть шанс увидеть бесплатно первую экспозицию артефактов, найденных в ЕАО Приходите в гости к хранителям древностей! По субботам с 11:00 до 17:00 культурно-туристическ",
+    "desc": "⏳ У тебя еще есть шанс увидеть бесплатно первую экспозицию артефактов, найденных в ЕАО Приходите в гости к хранителям древностей! По субботам с 11:00 до 17:00 культурно-туристический центр «Бирария» открывает двери для всех, кто любит истории, тайны и настоящие артефакты. Что вас ждёт: Экспозиция артефактов «Хранители древностей Бирарии» (6+), созданная при поддержке Фонда президентских грантов. Здесь можно рассмотре",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4423",
+    "image": "https://cdn4.telesco.pe/file/PB3nj3ITuFJGLehZbc7EzackPnhDIeBgV9pWR9BoNXHOhPu64R3SfNNB9c0mVzgE57tDvr6SSx2glZzBwU0xVrLDM0xpHytkj4--ODqv545j5Ayi1MYjR-HOWS_uTnTK7PzPfcnQNF_uLjLd7LYcxdNe4CTaOaJ5OUBOEpctdnyqHEX87eVmbvC4yEh2Epj3r9x77I4v4WB5RAllxJMR6WsZwnFTdSEHg7c6mjqty0NoMe2Rf4fhDjmFx4_3kXTJCA3-Mks-mxygQoR1w3e_L6rmY9h1OofuIg5phUz-XWw6EdCa8M4xhiAeVCbBO4LGq68W8gB1Pkg0HnhHhYKKHQ.jpg"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-10-31",
     "source": "amurmedia.ru",
@@ -7780,17 +7832,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2668395"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-26",
-    "source": "Бирария · Telegram",
-    "title": "Туризм в ЕАО набирает обороты: Губернатор Мария Костюк отметила вклад «Бирарии» На прямой линии губернатор ЕАО Мария Костюк ответила на несколько десятков вопросов, и одна из актуа",
-    "desc": "Туризм в ЕАО набирает обороты: Губернатор Мария Костюк отметила вклад «Бирарии» На прямой линии губернатор ЕАО Мария Костюк ответила на несколько десятков вопросов, и одна из актуальных тем – развитие туризма в регионе. Нам особенно приятно, что в своем выступлении глава региона отметила наш проект. Цитата губернатора: «Есть наш туристический центр \"Бирария\", Саша Музыка (и Михаил Задорожный — прим. ред.), который ув",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4414",
-    "image": "https://cdn4.telesco.pe/file/eV7mnBlxzUng23JNEys8p8W8piZMR61tkD-0FbkBlZ2tcEKVtqEsd10I6avQKOu_RFwwbPqKVbBmKpdncBnV7m6rNmfYbD2s9OWfCtJTdgKAHhCD9qZXdLpD7Onf1BdiGuOGYkYZ69thfJMc_tZwux_JifOu3nBGVx1KI2ZV_mCgqX2y1D46lHZ8WSvYJfbWZTz0brDF41OxeHRSYDhSyt5yczKXSSLbPRfI-S9NOt775AzyK-q_Gpd1Mz3WeQuH6rDsl13kYnh95XFF3cEadF2Rir9DUDOJezqAAx_fCrTJ0zXeh1rweqIJs3AAl8tkUT_kjduFIDKN_QR3_J9XNQ.jpg"
   },
   {
     "region": "Общие новости",
@@ -7885,6 +7926,17 @@ window.newsStories=[
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTm1LMy1UVjBvWHZiMVhMbDN5Q3o3VW93VExfZWs3Z0hNaC1JSk9yNW1ERERiT0JsSVFjTjExbnVjUWRBbUwxdXcwMVZTSDF3YWNoTWw2b20wZTBySmtsWWQtU3dTdTduekhaVjhHVEhPWDB1R1VUUFlrZVZGbWFiRFpDUXo0QdIBhgFBVV95cUxQTm1LMy1UVjBvWHZiMVhMbDN5Q3o3VW93VExfZWs3Z0hNaC1JSk9yNW1ERERiT0JsSVFjTjExbnVjUWRBbUwxdXcwMVZTSDF3YWNoTWw2b20wZTBySmtsWWQtU3dTdTduekhaVjhHVEhPWDB1R1VUUFlrZVZGbWFiRFpDUXo0QQ?oc=5"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-26",
+    "source": "Бирария · Telegram",
+    "title": "Туризм в ЕАО набирает обороты: Губернатор Мария Костюк отметила вклад «Бирарии» На прямой линии губернатор ЕАО Мария Костюк ответила на несколько десятков вопросов, и одна из актуа",
+    "desc": "Туризм в ЕАО набирает обороты: Губернатор Мария Костюк отметила вклад «Бирарии» На прямой линии губернатор ЕАО Мария Костюк ответила на несколько десятков вопросов, и одна из актуальных тем – развитие туризма в регионе. Нам особенно приятно, что в своем выступлении глава региона отметила наш проект. Цитата губернатора: «Есть наш туристический центр \"Бирария\", Саша Музыка (и Михаил Задорожный — прим. ред.), который ув",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4414",
+    "image": "https://cdn4.telesco.pe/file/eV7mnBlxzUng23JNEys8p8W8piZMR61tkD-0FbkBlZ2tcEKVtqEsd10I6avQKOu_RFwwbPqKVbBmKpdncBnV7m6rNmfYbD2s9OWfCtJTdgKAHhCD9qZXdLpD7Onf1BdiGuOGYkYZ69thfJMc_tZwux_JifOu3nBGVx1KI2ZV_mCgqX2y1D46lHZ8WSvYJfbWZTz0brDF41OxeHRSYDhSyt5yczKXSSLbPRfI-S9NOt775AzyK-q_Gpd1Mz3WeQuH6rDsl13kYnh95XFF3cEadF2Rir9DUDOJezqAAx_fCrTJ0zXeh1rweqIJs3AAl8tkUT_kjduFIDKN_QR3_J9XNQ.jpg"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-10-31",
     "source": "amurmedia.ru",
@@ -7893,17 +7945,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2668370"
-  },
-  {
-    "region": "Общие новости",
-    "date": "2026-11-26",
-    "source": "Бирария · Telegram",
-    "title": "Опыт «Бирарии» – для креативного бизнеса Забайкалья! В Чите прошел первый образовательный интенсив для креативных предпринимателей «КОД 75». Экспертом площадки выступил соосновател",
-    "desc": "Опыт «Бирарии» – для креативного бизнеса Забайкалья! В Чите прошел первый образовательный интенсив для креативных предпринимателей «КОД 75». Экспертом площадки выступил сооснователь бренда «Бирария» и руководитель «БМ Холдинга» Александр Музыка. Интерес к событию превзошел ожидания: более 200 регистраций собрали участников в главном корпусе ЗабГУ. С открытием гостей поздравили министр экономразвития Забайкалья Жаргал",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4407",
-    "image": "https://cdn4.telesco.pe/file/eV7mnBlxzUng23JNEys8p8W8piZMR61tkD-0FbkBlZ2tcEKVtqEsd10I6avQKOu_RFwwbPqKVbBmKpdncBnV7m6rNmfYbD2s9OWfCtJTdgKAHhCD9qZXdLpD7Onf1BdiGuOGYkYZ69thfJMc_tZwux_JifOu3nBGVx1KI2ZV_mCgqX2y1D46lHZ8WSvYJfbWZTz0brDF41OxeHRSYDhSyt5yczKXSSLbPRfI-S9NOt775AzyK-q_Gpd1Mz3WeQuH6rDsl13kYnh95XFF3cEadF2Rir9DUDOJezqAAx_fCrTJ0zXeh1rweqIJs3AAl8tkUT_kjduFIDKN_QR3_J9XNQ.jpg"
   },
   {
     "region": "Якутия",
@@ -7979,6 +8020,17 @@ window.newsStories=[
     "link": "https://news.kmnsoyuz.ru/news/53787"
   },
   {
+    "region": "Общие новости",
+    "date": "2026-11-26",
+    "source": "Бирария · Telegram",
+    "title": "Опыт «Бирарии» – для креативного бизнеса Забайкалья! В Чите прошел первый образовательный интенсив для креативных предпринимателей «КОД 75». Экспертом площадки выступил соосновател",
+    "desc": "Опыт «Бирарии» – для креативного бизнеса Забайкалья! В Чите прошел первый образовательный интенсив для креативных предпринимателей «КОД 75». Экспертом площадки выступил сооснователь бренда «Бирария» и руководитель «БМ Холдинга» Александр Музыка. Интерес к событию превзошел ожидания: более 200 регистраций собрали участников в главном корпусе ЗабГУ. С открытием гостей поздравили министр экономразвития Забайкалья Жаргал",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4407",
+    "image": "https://cdn4.telesco.pe/file/eV7mnBlxzUng23JNEys8p8W8piZMR61tkD-0FbkBlZ2tcEKVtqEsd10I6avQKOu_RFwwbPqKVbBmKpdncBnV7m6rNmfYbD2s9OWfCtJTdgKAHhCD9qZXdLpD7Onf1BdiGuOGYkYZ69thfJMc_tZwux_JifOu3nBGVx1KI2ZV_mCgqX2y1D46lHZ8WSvYJfbWZTz0brDF41OxeHRSYDhSyt5yczKXSSLbPRfI-S9NOt775AzyK-q_Gpd1Mz3WeQuH6rDsl13kYnh95XFF3cEadF2Rir9DUDOJezqAAx_fCrTJ0zXeh1rweqIJs3AAl8tkUT_kjduFIDKN_QR3_J9XNQ.jpg"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-10-30",
     "source": "amurmedia.ru",
@@ -7987,17 +8039,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2667447"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-25",
-    "source": "Бирария · Telegram",
-    "title": "С Днем рождения, Надежда! Сегодня праздник у человека, чьи чуткие и умелые руки оживляют древнее ремесло нашей земли. Надежда Ионенко – мастер по лозоплетению из города Облучье, пе",
-    "desc": "С Днем рождения, Надежда! Сегодня праздник у человека, чьи чуткие и умелые руки оживляют древнее ремесло нашей земли. Надежда Ионенко – мастер по лозоплетению из города Облучье, педагог дополнительного образования и один из самых верных и активных мастеров сообщества «Бирария» с самых первых дней проекта! Каждый её мастер-класс – это настоящее таинство: гибкая лоза в руках Надежды превращается то в изящные цветы и ко",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4406",
-    "image": "https://cdn4.telesco.pe/file/rUauoxTvf2tAq0eM8-t5xZSKB1Otd7ZOD_eiQEJtSHH_vN1tqKPj6y86Vc1eDIu61FxSdWGvulwES1Gk4L6hnkRH0tT3vfkt28u6rdEqstAwn1NTIOXTQSU0cBP7KGxADtTJ8lZLEpgE5Sm65S9ORIBBeIOVbghxKcwf1Lr0EXFNGwPqkp-dXQat_w3cMkir4q7P4Dl_3pe6OeJgnxxxHVvgVf5B78pgmqjkySaWx7QeTaQx-Nvp68vV_JPBCvhpua8uxEudlwBh1m_TuKEOD8qn_QBoJE4M8TEhb0Inbn7zqeMNifFr1F3oxbiVMXkj1ONQ2g8zklU1XXI0ugfW6w.jpg"
   },
   {
     "region": "Красноярский край",
@@ -8063,6 +8104,17 @@ window.newsStories=[
     "link": "https://news.kmnsoyuz.ru/news/53775"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-25",
+    "source": "Бирария · Telegram",
+    "title": "С Днем рождения, Надежда! Сегодня праздник у человека, чьи чуткие и умелые руки оживляют древнее ремесло нашей земли. Надежда Ионенко – мастер по лозоплетению из города Облучье, пе",
+    "desc": "С Днем рождения, Надежда! Сегодня праздник у человека, чьи чуткие и умелые руки оживляют древнее ремесло нашей земли. Надежда Ионенко – мастер по лозоплетению из города Облучье, педагог дополнительного образования и один из самых верных и активных мастеров сообщества «Бирария» с самых первых дней проекта! Каждый её мастер-класс – это настоящее таинство: гибкая лоза в руках Надежды превращается то в изящные цветы и ко",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4406",
+    "image": "https://cdn4.telesco.pe/file/rUauoxTvf2tAq0eM8-t5xZSKB1Otd7ZOD_eiQEJtSHH_vN1tqKPj6y86Vc1eDIu61FxSdWGvulwES1Gk4L6hnkRH0tT3vfkt28u6rdEqstAwn1NTIOXTQSU0cBP7KGxADtTJ8lZLEpgE5Sm65S9ORIBBeIOVbghxKcwf1Lr0EXFNGwPqkp-dXQat_w3cMkir4q7P4Dl_3pe6OeJgnxxxHVvgVf5B78pgmqjkySaWx7QeTaQx-Nvp68vV_JPBCvhpua8uxEudlwBh1m_TuKEOD8qn_QBoJE4M8TEhb0Inbn7zqeMNifFr1F3oxbiVMXkj1ONQ2g8zklU1XXI0ugfW6w.jpg"
+  },
+  {
     "region": "Амурская область",
     "date": "2026-10-30",
     "source": "amurmedia.ru",
@@ -8071,17 +8123,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2667306"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-23",
-    "source": "Бирария · Telegram",
-    "title": "«Бирария» – снова в полуфинале главной креативной премии страны! Стал известен лонг-лист номинантов Российской национальной премии в сфере креативных индустрий 2026 года. Наш культ",
-    "desc": "«Бирария» – снова в полуфинале главной креативной премии страны! Стал известен лонг-лист номинантов Российской национальной премии в сфере креативных индустрий 2026 года. Наш культурно-туристический бренд вошел в число полуфиналистов специальной номинации «Креативный код наследия» (при поддержке ПАО «Газпром»). Второй год подряд мы подтверждаем статус одного из сильнейших проектов России по работе с идентичностью и т",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4405",
-    "image": "https://cdn4.telesco.pe/file/sjLUyL5MagkAdkwfHI1lDOFo2x62f_zlcJPmIL8M8UfN-aXtiev9LGBvCk-MJrYwRlaa4OUOGV7QYVwAzPC1h375uGOM015MyFdEvheWFz0MbD16cNvIong4TS4U8rFRmjoUEb5HaVOzqWQYC-3vGHkFkVZpgrhzUNbA1oyALY68GlukU-ecEp-FfUV72jtbHFhycjzIJFoOyAEycOfKJT0BW48PHv88MlUZeHv18bfbJQhKx0sk4Kkbb4x97y9lNyCrNZfzN0rLrb-DWTjMOFcizGO_5uomtF6j0aiVFgnLDTFNfcQoP-F7qHrJglTMz4C57HGbCjlwDEe_ZcxM7A.jpg"
   },
   {
     "region": "Красноярский край",
@@ -8146,6 +8187,17 @@ window.newsStories=[
     "link": "https://news.kmnsoyuz.ru/news/53765"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-23",
+    "source": "Бирария · Telegram",
+    "title": "«Бирария» – снова в полуфинале главной креативной премии страны! Стал известен лонг-лист номинантов Российской национальной премии в сфере креативных индустрий 2026 года. Наш культ",
+    "desc": "«Бирария» – снова в полуфинале главной креативной премии страны! Стал известен лонг-лист номинантов Российской национальной премии в сфере креативных индустрий 2026 года. Наш культурно-туристический бренд вошел в число полуфиналистов специальной номинации «Креативный код наследия» (при поддержке ПАО «Газпром»). Второй год подряд мы подтверждаем статус одного из сильнейших проектов России по работе с идентичностью и т",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4405",
+    "image": "https://cdn4.telesco.pe/file/sjLUyL5MagkAdkwfHI1lDOFo2x62f_zlcJPmIL8M8UfN-aXtiev9LGBvCk-MJrYwRlaa4OUOGV7QYVwAzPC1h375uGOM015MyFdEvheWFz0MbD16cNvIong4TS4U8rFRmjoUEb5HaVOzqWQYC-3vGHkFkVZpgrhzUNbA1oyALY68GlukU-ecEp-FfUV72jtbHFhycjzIJFoOyAEycOfKJT0BW48PHv88MlUZeHv18bfbJQhKx0sk4Kkbb4x97y9lNyCrNZfzN0rLrb-DWTjMOFcizGO_5uomtF6j0aiVFgnLDTFNfcQoP-F7qHrJglTMz4C57HGbCjlwDEe_ZcxM7A.jpg"
+  },
+  {
     "region": "Общие новости",
     "date": "2026-10-29",
     "source": "amurmedia.ru",
@@ -8154,17 +8206,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2666607"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-16",
-    "source": "Бирария · Telegram",
-    "title": "Подарки с душой: покупайте изделия «Сделано в ЕАО» в КТЦ «Бирария» Ищете особенный подарок для близких? Хотите поддержать местных мастеров и привезти друзьям в другой город частичк",
-    "desc": "Подарки с душой: покупайте изделия «Сделано в ЕАО» в КТЦ «Бирария» Ищете особенный подарок для близких? Хотите поддержать местных мастеров и привезти друзьям в другой город частичку Еврейской автономной области? Тогда вам точно в наш Культурно-туристический центр «Бирария». В сувенирной лавке центра представлены уникальные изделия ручной работы от мастеров Еврейской автономной области: ▪ керамика и резьба по кости; ▪",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4384",
-    "image": "https://cdn4.telesco.pe/file/NFyToIUXap8N0ubrYEpD8BrYAtrBhW4Ivzr3yadR3YIBYGYQqoCl-QXtlqRvOzFisxvMgAqz1iq6fe_S6UUtgzDwazw3us7uhgvqKUBKw9O9_6E_FjIM9QClUYQTvOIrITVe5xYGf-xFRxUEyqONJX6dtxDq3eMBfwp51QSiZarw4HQFoH7YMjthPR0zHrf8gXD-9pdhMWWjGlVEo6Xn1BYXwu2BviWuOxM5-0DSNek7SXLyKNwhLAcFdnX2OpvwO3SYW7Jyhyrce0loC3nln8CHvWmcSPp42U374wyrElrdavs3JB36bLg80mBzut-ZllWwQ4eiN7Pb5nxf6Hrc9Q.jpg"
   },
   {
     "region": "Красноярский край",
@@ -8230,6 +8271,17 @@ window.newsStories=[
     "link": "https://news.kmnsoyuz.ru/news/53738"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-16",
+    "source": "Бирария · Telegram",
+    "title": "Подарки с душой: покупайте изделия «Сделано в ЕАО» в КТЦ «Бирария» Ищете особенный подарок для близких? Хотите поддержать местных мастеров и привезти друзьям в другой город частичк",
+    "desc": "Подарки с душой: покупайте изделия «Сделано в ЕАО» в КТЦ «Бирария» Ищете особенный подарок для близких? Хотите поддержать местных мастеров и привезти друзьям в другой город частичку Еврейской автономной области? Тогда вам точно в наш Культурно-туристический центр «Бирария». В сувенирной лавке центра представлены уникальные изделия ручной работы от мастеров Еврейской автономной области: ▪ керамика и резьба по кости; ▪",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4384",
+    "image": "https://cdn4.telesco.pe/file/NFyToIUXap8N0ubrYEpD8BrYAtrBhW4Ivzr3yadR3YIBYGYQqoCl-QXtlqRvOzFisxvMgAqz1iq6fe_S6UUtgzDwazw3us7uhgvqKUBKw9O9_6E_FjIM9QClUYQTvOIrITVe5xYGf-xFRxUEyqONJX6dtxDq3eMBfwp51QSiZarw4HQFoH7YMjthPR0zHrf8gXD-9pdhMWWjGlVEo6Xn1BYXwu2BviWuOxM5-0DSNek7SXLyKNwhLAcFdnX2OpvwO3SYW7Jyhyrce0loC3nln8CHvWmcSPp42U374wyrElrdavs3JB36bLg80mBzut-ZllWwQ4eiN7Pb5nxf6Hrc9Q.jpg"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-10-15",
     "source": "amurmedia.ru",
@@ -8238,17 +8290,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2652209"
-  },
-  {
-    "region": "Еврейская автономная область",
-    "date": "2026-11-15",
-    "source": "Бирария · Telegram",
-    "title": "Наконец-то добрался до граффити в центре Биробиджана, у скейт-парка и городской набережной. Его мы создали к 10-летию нашей организации «Биробиджан Молодой». На нём изображены амур",
-    "desc": "Наконец-то добрался до граффити в центре Биробиджана, у скейт-парка и городской набережной. Его мы создали к 10-летию нашей организации «Биробиджан Молодой». На нём изображены амурские тигры – сильные и бесстрашные. Как члены нашего движения. А ведь всё начиналось в 2015 году. Перед глазами тот момент: я, Роман Колупаев и Егор Мерингер принимаем решение о создании организации. Перед этим я побывал на Алтае, и мне оче",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4374",
-    "image": "https://cdn4.telesco.pe/file/fl8VtA1ytzyq4pMZDeavSAkug9lPadAJYoTUPiBpBjOcNF2QOb-BLOt7BhIHusS33vJ3tBGM3g7I8K5Vn7jj2ygAlKkXnKVKiNhnSo9x_c4ImOTfh15pkE7UiqTwwYqzOiE8We6LMYun0DvRNd9xP19w6qseFoHuVjxmyrSn-vRCu2k3615MiJNkI_RF9vWnj0OqgZ5k7aoL2dnZtskWpqa3DZ-a7tWUC0Wd6B9GYBlHzDxNJw2-AtJlpJc3AKAQJS-D_ojrrFBbjDqKahxl_0gwlbuxkk9PgjIYxZBYg0lfywBZmDcX5gI5N148VKRt-rP_1xp9PCsKNwRaK7J2BQ.jpg"
   },
   {
     "region": "Красноярский край",
@@ -8313,6 +8354,17 @@ window.newsStories=[
     "link": "https://news.kmnsoyuz.ru/news/53729"
   },
   {
+    "region": "Еврейская автономная область",
+    "date": "2026-11-15",
+    "source": "Бирария · Telegram",
+    "title": "Наконец-то добрался до граффити в центре Биробиджана, у скейт-парка и городской набережной. Его мы создали к 10-летию нашей организации «Биробиджан Молодой». На нём изображены амур",
+    "desc": "Наконец-то добрался до граффити в центре Биробиджана, у скейт-парка и городской набережной. Его мы создали к 10-летию нашей организации «Биробиджан Молодой». На нём изображены амурские тигры – сильные и бесстрашные. Как члены нашего движения. А ведь всё начиналось в 2015 году. Перед глазами тот момент: я, Роман Колупаев и Егор Мерингер принимаем решение о создании организации. Перед этим я побывал на Алтае, и мне оче",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4374",
+    "image": "https://cdn4.telesco.pe/file/fl8VtA1ytzyq4pMZDeavSAkug9lPadAJYoTUPiBpBjOcNF2QOb-BLOt7BhIHusS33vJ3tBGM3g7I8K5Vn7jj2ygAlKkXnKVKiNhnSo9x_c4ImOTfh15pkE7UiqTwwYqzOiE8We6LMYun0DvRNd9xP19w6qseFoHuVjxmyrSn-vRCu2k3615MiJNkI_RF9vWnj0OqgZ5k7aoL2dnZtskWpqa3DZ-a7tWUC0Wd6B9GYBlHzDxNJw2-AtJlpJc3AKAQJS-D_ojrrFBbjDqKahxl_0gwlbuxkk9PgjIYxZBYg0lfywBZmDcX5gI5N148VKRt-rP_1xp9PCsKNwRaK7J2BQ.jpg"
+  },
+  {
     "region": "Хабаровский край",
     "date": "2026-10-15",
     "source": "amurmedia.ru",
@@ -8321,17 +8373,6 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://amurmedia.ru/news/2652036"
-  },
-  {
-    "region": "Амурская область",
-    "date": "2026-11-14",
-    "source": "Бирария · Telegram",
-    "title": "С днем рождения! Сегодня свой день рождения отмечает Виктория Коркина – талантливый мастер-костерез из Амурской области, чья душа и творчество верны эвенкийской культуре. Она – важ",
-    "desc": "С днем рождения! Сегодня свой день рождения отмечает Виктория Коркина – талантливый мастер-костерез из Амурской области, чья душа и творчество верны эвенкийской культуре. Она – важная часть сообщества «Бирарии» и настоящая хранительница традиций. Работы Виктории из кости и рога – это удивительное сочетание древности и современности. Она – Отличник культуры Республики Саха (Якутия). Её изделия покорили Арктику, получи",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4373",
-    "image": "https://cdn4.telesco.pe/file/sjhL5CPBVusmbA2Cp14wySlg_M2SQrH3FJRGRrKRLhvM-9DnYHP5Y_4f_U1HPkN1IZx0l87sEMMEALAiOAWsQB-ehb7kkp1FmFB3v1F5TN5QSscnEgOaNIyC4l_LJ1koJmQiUdmGlqpBCmrJFkRnq5lpscsDvF1jJxfw5sY8zm8e0m1O4x0Lse8KogC920rzTnsW4aPcEwUqQIHHWoScRqrvnDTcBVD-sHS5bm0FxbckR7ZSDTaMmIX8vVmYtzMcwJsFiTrRiqpxAHrZoTzwaAtNP4mdPDC8pmCagyNhMP17fuj8YV6tX-m1wco72ZlS_5jjlSaccjyGP7R8fuoW8Q.jpg"
   },
   {
     "region": "Красноярский край",
@@ -8386,15 +8427,15 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/09/nasha-mariya-sredi-stipendiatov-minobrnauki-rossii/"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-13",
+    "region": "Амурская область",
+    "date": "2026-11-14",
     "source": "Бирария · Telegram",
-    "title": "Сегодня проснулся в 7:00. Несмотря на пять часов сна, чувствовал себя бодрым. Собрался и поехал к нашему дорогому другу Леониду Сунгоркину. В 9:00 нас ждала швея Виктория — почти ф",
-    "desc": "Сегодня проснулся в 7:00. Несмотря на пять часов сна, чувствовал себя бодрым. Собрался и поехал к нашему дорогому другу Леониду Сунгоркину. В 9:00 нас ждала швея Виктория — почти финальная примерка костюма Деда Мэргэна, самого восточного Деда Мороза России. Решили заодно снять видеопоздравление для Всероссийского Деда Мороза из Великого Устюга (оно 18 ноября). Видео получилось и уже улетело в резиденцию. Я примерил ш",
+    "title": "С днем рождения! Сегодня свой день рождения отмечает Виктория Коркина – талантливый мастер-костерез из Амурской области, чья душа и творчество верны эвенкийской культуре. Она – важ",
+    "desc": "С днем рождения! Сегодня свой день рождения отмечает Виктория Коркина – талантливый мастер-костерез из Амурской области, чья душа и творчество верны эвенкийской культуре. Она – важная часть сообщества «Бирарии» и настоящая хранительница традиций. Работы Виктории из кости и рога – это удивительное сочетание древности и современности. Она – Отличник культуры Республики Саха (Якутия). Её изделия покорили Арктику, получи",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://t.me/biraria/4364",
-    "image": "https://cdn4.telesco.pe/file/TtzM9C9jxWkJKqI_krOISCDhW1GpBiRhxn_EJHq-WZ2iK4wmfpqsSqxW3U7y-BMzINF-x5eMbiJJ2zfrSoO82mpkK8W3zdNjh5WBQQY1-BTD7wj6ACOPKHtkuT-Y75xdD0TeAWF2mb5sAIhuf-eEY-MTiqwzD5KL-syH1UEkXRj0bid3B326eBeW9eQo9Ynfn77YoOFsxW2pMC0rj4G7YO2WS5h_fXNF9oQh4AGVo4jf_rMhcXp61Wzsr6sTvffb6CPvUmNk-0szwngys9bV4rSXA6lCrYRi5dBraDOAfZEq62iO2KFMx0RUqxMaxMu8If51baJSSSOXz5mDQXcfmA.jpg"
+    "link": "https://t.me/biraria/4373",
+    "image": "https://cdn4.telesco.pe/file/sjhL5CPBVusmbA2Cp14wySlg_M2SQrH3FJRGRrKRLhvM-9DnYHP5Y_4f_U1HPkN1IZx0l87sEMMEALAiOAWsQB-ehb7kkp1FmFB3v1F5TN5QSscnEgOaNIyC4l_LJ1koJmQiUdmGlqpBCmrJFkRnq5lpscsDvF1jJxfw5sY8zm8e0m1O4x0Lse8KogC920rzTnsW4aPcEwUqQIHHWoScRqrvnDTcBVD-sHS5bm0FxbckR7ZSDTaMmIX8vVmYtzMcwJsFiTrRiqpxAHrZoTzwaAtNP4mdPDC8pmCagyNhMP17fuj8YV6tX-m1wco72ZlS_5jjlSaccjyGP7R8fuoW8Q.jpg"
   },
   {
     "region": "Красноярский край",
@@ -8449,14 +8490,14 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/09/festival-konkurs-tala-stroganina-2026-vstrechaemsya-12-dekabrya/"
   },
   {
-    "region": "Еврейская автономная область",
+    "region": "Общие новости",
     "date": "2026-11-13",
     "source": "Бирария · Telegram",
-    "title": "Скребок для выделки шкур: орудие, которое кормило и одевало В экспозиции «Хранители древностей Бирарии» в КТЦ «Бирария» представлен кованый металлический скребок для обработки шкур",
-    "desc": "Скребок для выделки шкур: орудие, которое кормило и одевало В экспозиции «Хранители древностей Бирарии» в КТЦ «Бирария» представлен кованый металлический скребок для обработки шкур. Этот простой на первый взгляд инструмент был жизненно необходим в традиционном хозяйстве коренных народов Приамурья. Этот скребок (его ещё называют скребком для мездрения) представляет собой узкую металлическую пластину с двусторонней зат",
+    "title": "Сегодня проснулся в 7:00. Несмотря на пять часов сна, чувствовал себя бодрым. Собрался и поехал к нашему дорогому другу Леониду Сунгоркину. В 9:00 нас ждала швея Виктория — почти ф",
+    "desc": "Сегодня проснулся в 7:00. Несмотря на пять часов сна, чувствовал себя бодрым. Собрался и поехал к нашему дорогому другу Леониду Сунгоркину. В 9:00 нас ждала швея Виктория — почти финальная примерка костюма Деда Мэргэна, самого восточного Деда Мороза России. Решили заодно снять видеопоздравление для Всероссийского Деда Мороза из Великого Устюга (оно 18 ноября). Видео получилось и уже улетело в резиденцию. Я примерил ш",
     "tags": "эвенки эвенкийский язык новости",
     "relevance": "direct",
-    "link": "https://t.me/biraria/4363",
+    "link": "https://t.me/biraria/4364",
     "image": "https://cdn4.telesco.pe/file/TtzM9C9jxWkJKqI_krOISCDhW1GpBiRhxn_EJHq-WZ2iK4wmfpqsSqxW3U7y-BMzINF-x5eMbiJJ2zfrSoO82mpkK8W3zdNjh5WBQQY1-BTD7wj6ACOPKHtkuT-Y75xdD0TeAWF2mb5sAIhuf-eEY-MTiqwzD5KL-syH1UEkXRj0bid3B326eBeW9eQo9Ynfn77YoOFsxW2pMC0rj4G7YO2WS5h_fXNF9oQh4AGVo4jf_rMhcXp61Wzsr6sTvffb6CPvUmNk-0szwngys9bV4rSXA6lCrYRi5dBraDOAfZEq62iO2KFMx0RUqxMaxMu8If51baJSSSOXz5mDQXcfmA.jpg"
   },
   {
@@ -8514,14 +8555,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-11-12",
+    "date": "2026-11-13",
     "source": "Бирария · Telegram",
-    "title": "Мы разработали отличительный знак для продукции, сделанной в ЕАО! Друзья, мы часто слышим от гостей: «А где купить что-то настоящее, сделанное здесь, в Еврейской автономной области",
-    "desc": "Мы разработали отличительный знак для продукции, сделанной в ЕАО! Друзья, мы часто слышим от гостей: «А где купить что-то настоящее, сделанное здесь, в Еврейской автономной области?» В наш культурно-туристический центр (Пионерская, 62Ф) приходят туристы за локальными товарами – мёдом, чаем, изделиями мастеров. Но до сих пор не было единого символа, который бы объединял эту продукцию и говорил: «Это сделано у нас, в Е",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4352",
-    "image": "https://cdn4.telesco.pe/file/pFnnNtcw5L1DfsWy58X2WUxM4UDHpa_JBgGGToPirjFYcRg1tluAp_fBxELH8ofdEAayZwrQQJrw22X-Zkkthx6I6Q8k2Gzj8fhy03VaXhpUAvXSRopm-yewhej8EDxJHeNvmP097y8ZCJUbIi4pLMuk77SxQnVf4g0Tu0wt-NNYsRs7fbKFopz3laSQ3yvdAIZDRcBMM2HXyg2DrE6wM1DNZwZPyCGOUcEQirBEISvi5E06dqQW8JrqLP6WcPIo2STkzeJDMxMGyBUAZZ9oaDF43Jzh7U4kgoAqRXC5X19CSjIM1xMM-7WDzLAwRfSGcX_LPc7l3FlhGbJQMoHqHw.jpg"
+    "title": "Скребок для выделки шкур: орудие, которое кормило и одевало В экспозиции «Хранители древностей Бирарии» в КТЦ «Бирария» представлен кованый металлический скребок для обработки шкур",
+    "desc": "Скребок для выделки шкур: орудие, которое кормило и одевало В экспозиции «Хранители древностей Бирарии» в КТЦ «Бирария» представлен кованый металлический скребок для обработки шкур. Этот простой на первый взгляд инструмент был жизненно необходим в традиционном хозяйстве коренных народов Приамурья. Этот скребок (его ещё называют скребком для мездрения) представляет собой узкую металлическую пластину с двусторонней зат",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4363",
+    "image": "https://cdn4.telesco.pe/file/TtzM9C9jxWkJKqI_krOISCDhW1GpBiRhxn_EJHq-WZ2iK4wmfpqsSqxW3U7y-BMzINF-x5eMbiJJ2zfrSoO82mpkK8W3zdNjh5WBQQY1-BTD7wj6ACOPKHtkuT-Y75xdD0TeAWF2mb5sAIhuf-eEY-MTiqwzD5KL-syH1UEkXRj0bid3B326eBeW9eQo9Ynfn77YoOFsxW2pMC0rj4G7YO2WS5h_fXNF9oQh4AGVo4jf_rMhcXp61Wzsr6sTvffb6CPvUmNk-0szwngys9bV4rSXA6lCrYRi5dBraDOAfZEq62iO2KFMx0RUqxMaxMu8If51baJSSSOXz5mDQXcfmA.jpg"
   },
   {
     "region": "Красноярский край",
@@ -8578,14 +8619,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-11-09",
+    "date": "2026-11-12",
     "source": "Бирария · Telegram",
-    "title": "Керамические грузила: как ловили рыбу в древности на Амуре В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлены 4 керамических грузила для рыболовных сетей",
-    "desc": "Керамические грузила: как ловили рыбу в древности на Амуре В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлены 4 керамических грузила для рыболовных сетей, возраст которых охватывает период с VI по XX век. Эти простые, но незаменимые предметы рассказывают о том, как жили и промышляли древние народы Приамурья. Грузила имеют форму параллелепипеда с врезными параллельными бороздками с обеих сто",
+    "title": "Мы разработали отличительный знак для продукции, сделанной в ЕАО! Друзья, мы часто слышим от гостей: «А где купить что-то настоящее, сделанное здесь, в Еврейской автономной области",
+    "desc": "Мы разработали отличительный знак для продукции, сделанной в ЕАО! Друзья, мы часто слышим от гостей: «А где купить что-то настоящее, сделанное здесь, в Еврейской автономной области?» В наш культурно-туристический центр (Пионерская, 62Ф) приходят туристы за локальными товарами – мёдом, чаем, изделиями мастеров. Но до сих пор не было единого символа, который бы объединял эту продукцию и говорил: «Это сделано у нас, в Е",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4349",
-    "image": "https://cdn4.telesco.pe/file/bYCxlRjR6MSpCxmWU0rHOqQxf-QdeYmM7BvMNOzGbj8_8jcBVE-OZxD51x4tukOolWG9fk1Ss2dfVQx_FEjB4H2oveih1WUZz16JpURJy89RTMZvxc4LcjEK2X1RgK123aIS7h3wDI9C7Fjza2o6qAJcx3a4frdNsvp3VPovb13Os7eZMvUNVa4jTsh0Mb8TG31dksicXWUwcbGGA8RHnBDTBXsWdG4bSLCGsrQN1e5KY3BPyvJ_PJfqn5A0d5RShmq1ncnsD5jBKC2pD6BTjxsV407074RBx0zXZvNM-RhkHBBoTpA6kgGeJ9sUl4Q6TE7Svj7KRudyJnUelRtp2A.jpg"
+    "link": "https://t.me/biraria/4352",
+    "image": "https://cdn4.telesco.pe/file/pFnnNtcw5L1DfsWy58X2WUxM4UDHpa_JBgGGToPirjFYcRg1tluAp_fBxELH8ofdEAayZwrQQJrw22X-Zkkthx6I6Q8k2Gzj8fhy03VaXhpUAvXSRopm-yewhej8EDxJHeNvmP097y8ZCJUbIi4pLMuk77SxQnVf4g0Tu0wt-NNYsRs7fbKFopz3laSQ3yvdAIZDRcBMM2HXyg2DrE6wM1DNZwZPyCGOUcEQirBEISvi5E06dqQW8JrqLP6WcPIo2STkzeJDMxMGyBUAZZ9oaDF43Jzh7U4kgoAqRXC5X19CSjIM1xMM-7WDzLAwRfSGcX_LPc7l3FlhGbJQMoHqHw.jpg"
   },
   {
     "region": "Красноярский край",
@@ -8640,14 +8681,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-11-06",
+    "date": "2026-11-09",
     "source": "Бирария · Telegram",
-    "title": "Фарфоровая тарелка с карпом: китайский фарфор в быту нанайцев В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена изящная фарфоровая тарелка второй полови",
-    "desc": "Фарфоровая тарелка с карпом: китайский фарфор в быту нанайцев В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена изящная фарфоровая тарелка второй половины XIX века с подглазурной росписью. На внутренней стороне изображена рыба (карп), плывущая в стилизованных волнах, а на внешней — тонкий орнамент из синих черточек. Эта тарелка — семейная реликвия, переданная в дар КТЦ «Бирария». Для нанай",
+    "title": "Керамические грузила: как ловили рыбу в древности на Амуре В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлены 4 керамических грузила для рыболовных сетей",
+    "desc": "Керамические грузила: как ловили рыбу в древности на Амуре В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлены 4 керамических грузила для рыболовных сетей, возраст которых охватывает период с VI по XX век. Эти простые, но незаменимые предметы рассказывают о том, как жили и промышляли древние народы Приамурья. Грузила имеют форму параллелепипеда с врезными параллельными бороздками с обеих сто",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4347",
-    "image": "https://cdn4.telesco.pe/file/T6JpDByVOM2vciudsamq3qTb0chkoF1yN_yPgGg2gymg9-Asv3z3bdMJi5LyBZHN1xbASyg4TQgSC5H9DUO919HzZwXYTfYDpfANCeSWzHNBbrTYPHWRza-eDRynw7V26skRMe2gwuelSiLhr1xzVdquNRpKANlpVOdsgF5reujiHV1tq5mCApuCWUlON4iVdJrMS8AXBJe4oZoOO05VCop0fYzVovs8nSTRqvKcYxltJX1WC_BBPzh69V_ovRVYSZnkNNYRZK5MS4sLvHqzbk2DiF0Y-KImkrac6e8Te2c_ef2wRsOXbIdG38mPnxwqBwXU3WP-twkEKklsu3cPLg.jpg"
+    "link": "https://t.me/biraria/4349",
+    "image": "https://cdn4.telesco.pe/file/bYCxlRjR6MSpCxmWU0rHOqQxf-QdeYmM7BvMNOzGbj8_8jcBVE-OZxD51x4tukOolWG9fk1Ss2dfVQx_FEjB4H2oveih1WUZz16JpURJy89RTMZvxc4LcjEK2X1RgK123aIS7h3wDI9C7Fjza2o6qAJcx3a4frdNsvp3VPovb13Os7eZMvUNVa4jTsh0Mb8TG31dksicXWUwcbGGA8RHnBDTBXsWdG4bSLCGsrQN1e5KY3BPyvJ_PJfqn5A0d5RShmq1ncnsD5jBKC2pD6BTjxsV407074RBx0zXZvNM-RhkHBBoTpA6kgGeJ9sUl4Q6TE7Svj7KRudyJnUelRtp2A.jpg"
   },
   {
     "region": "Общие новости",
@@ -8703,14 +8744,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-11-04",
+    "date": "2026-11-06",
     "source": "Бирария · Telegram",
-    "title": "Древние нашивки: что носили на одежде жители средневекового Приамурья В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена удивительная коллекция из 10 бро",
-    "desc": "Древние нашивки: что носили на одежде жители средневекового Приамурья В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена удивительная коллекция из 10 бронзовых нашивок и подвесок, датируемых VI–XVII веками. Эти изящные изделия когда-то украшали одежду и пояса, а сегодня рассказывают о моде, верованиях и культурных связях народов Дальнего Востока. Проект реализуется при поддержке Фонда прези",
+    "title": "Фарфоровая тарелка с карпом: китайский фарфор в быту нанайцев В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена изящная фарфоровая тарелка второй полови",
+    "desc": "Фарфоровая тарелка с карпом: китайский фарфор в быту нанайцев В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена изящная фарфоровая тарелка второй половины XIX века с подглазурной росписью. На внутренней стороне изображена рыба (карп), плывущая в стилизованных волнах, а на внешней — тонкий орнамент из синих черточек. Эта тарелка — семейная реликвия, переданная в дар КТЦ «Бирария». Для нанай",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4338",
-    "image": "https://cdn4.telesco.pe/file/NW4I_K-Bo3-7pV1BK8LbROAKjBFHHYOIUpgspHTDqCVPfzvFufaFyt9UN6jt_cH7-G5sag0YCeAzTrfNvImFjGrGa5sUsOkh599GAEB_LoDKlWMT-39oCylHPMHffEVxqNJzesWr-CiSBNd5QalaMKni1yp25TCEnnaFWG1CJZJuTBq84D5BIPe6zmQ5dZtx73WawqmyvBnADFdyhBdNwRitFN1CK23VuzwOZ4aBY6z7WPK0okI8Q70_Rf7DE7syp4YQB6YGrFn9JG684UKKzLldNmfC1HOJuq_FYAKaQKo2yhWzaM7Zhe_rt7LGXC8mrOeoXs4PEiFJ1km_el2V4w.jpg"
+    "link": "https://t.me/biraria/4347",
+    "image": "https://cdn4.telesco.pe/file/T6JpDByVOM2vciudsamq3qTb0chkoF1yN_yPgGg2gymg9-Asv3z3bdMJi5LyBZHN1xbASyg4TQgSC5H9DUO919HzZwXYTfYDpfANCeSWzHNBbrTYPHWRza-eDRynw7V26skRMe2gwuelSiLhr1xzVdquNRpKANlpVOdsgF5reujiHV1tq5mCApuCWUlON4iVdJrMS8AXBJe4oZoOO05VCop0fYzVovs8nSTRqvKcYxltJX1WC_BBPzh69V_ovRVYSZnkNNYRZK5MS4sLvHqzbk2DiF0Y-KImkrac6e8Te2c_ef2wRsOXbIdG38mPnxwqBwXU3WP-twkEKklsu3cPLg.jpg"
   },
   {
     "region": "Красноярский край",
@@ -8764,15 +8805,15 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/02/ushla-epoha-hranitelya-nivhskogo-slova-s-glubokoj-skorbyu-soobshhaem-o-konchine-vladimira-mihajlovicha-sangi/"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-11-03",
+    "region": "Еврейская автономная область",
+    "date": "2026-11-04",
     "source": "Бирария · Telegram",
-    "title": "Креативная команда из ЕАО представила проект «Биручены» на Сахалине В Южно-Сахалинске завершился финальный модуль программы «Управление креативной экономикой». Организатором выступ",
-    "desc": "Креативная команда из ЕАО представила проект «Биручены» на Сахалине В Южно-Сахалинске завершился финальный модуль программы «Управление креативной экономикой». Организатором выступила Корпорация развития Дальнего Востока и Арктики. Участники защищали проекты, команда бренда «Бирария» и партнеры представили идею семейной этнодеревни «Биручены». Проект предусматривает создание туристического кластера на дальневосточном",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4331",
-    "image": "https://cdn4.telesco.pe/file/Gq7l-c4mL7ED8QmKSz96N0kbJ8G053NoaMZelR2FbKAWHb_uL9g2a2zeyhBo4P_qfdFw7HH0KOI8JQfjXkpJNWDPqWthBHKMlZZrrAIaWhqzJsSQmOJCf6a988XGWKrYtkodALQIcnzmMmkTNKuopV23Sy5BeF7B3Jl9Oay-HDxLxZnQezvNweIGKULoQFiJHDE0o4M8ZRTICBWAwg8044OS87CxGiK2J4VmJg-r80sRdDD8lP8jRCm3wOM6orgXlzMuDtQ6fM_WPmzJKiD-GOnVFUcph0QZZI6yLjdRELNampUw9LhmJ0X9n1ERbURZPVXd35NZRiamtr3BT9_8rQ.jpg"
+    "title": "Древние нашивки: что носили на одежде жители средневекового Приамурья В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена удивительная коллекция из 10 бро",
+    "desc": "Древние нашивки: что носили на одежде жители средневекового Приамурья В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена удивительная коллекция из 10 бронзовых нашивок и подвесок, датируемых VI–XVII веками. Эти изящные изделия когда-то украшали одежду и пояса, а сегодня рассказывают о моде, верованиях и культурных связях народов Дальнего Востока. Проект реализуется при поддержке Фонда прези",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4338",
+    "image": "https://cdn4.telesco.pe/file/NW4I_K-Bo3-7pV1BK8LbROAKjBFHHYOIUpgspHTDqCVPfzvFufaFyt9UN6jt_cH7-G5sag0YCeAzTrfNvImFjGrGa5sUsOkh599GAEB_LoDKlWMT-39oCylHPMHffEVxqNJzesWr-CiSBNd5QalaMKni1yp25TCEnnaFWG1CJZJuTBq84D5BIPe6zmQ5dZtx73WawqmyvBnADFdyhBdNwRitFN1CK23VuzwOZ4aBY6z7WPK0okI8Q70_Rf7DE7syp4YQB6YGrFn9JG684UKKzLldNmfC1HOJuq_FYAKaQKo2yhWzaM7Zhe_rt7LGXC8mrOeoXs4PEiFJ1km_el2V4w.jpg"
   },
   {
     "region": "Красноярский край",
@@ -8827,14 +8868,14 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/12/02/pod-svetom-tayozhnogo-sozvezdiya-dinastiya-nikitinyh-sohranyaet-nasledie-predkov/"
   },
   {
-    "region": "Еврейская автономная область",
+    "region": "Общие новости",
     "date": "2026-11-03",
     "source": "Бирария · Telegram",
-    "title": "С днём рождения, Андрей! Есть люди, без которых проект — просто идея на бумаге. Для «Бирарии» таким человеком стал Андрей Лесничук — тот, кто подарил нашему сообществу цифровое дых",
-    "desc": "С днём рождения, Андрей! Есть люди, без которых проект — просто идея на бумаге. Для «Бирарии» таким человеком стал Андрей Лесничук — тот, кто подарил нашему сообществу цифровое дыхание. История началась в сентябре 2019 года на чужой свадьбе в Биробиджане. Случайный разговор с Алексеем Мазуровым (еще один друг Бирарии) превратился в обсуждение того, как сделать общественные инициативы видимыми. Андрей, к тому моменту ",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4330",
+    "title": "Креативная команда из ЕАО представила проект «Биручены» на Сахалине В Южно-Сахалинске завершился финальный модуль программы «Управление креативной экономикой». Организатором выступ",
+    "desc": "Креативная команда из ЕАО представила проект «Биручены» на Сахалине В Южно-Сахалинске завершился финальный модуль программы «Управление креативной экономикой». Организатором выступила Корпорация развития Дальнего Востока и Арктики. Участники защищали проекты, команда бренда «Бирария» и партнеры представили идею семейной этнодеревни «Биручены». Проект предусматривает создание туристического кластера на дальневосточном",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4331",
     "image": "https://cdn4.telesco.pe/file/Gq7l-c4mL7ED8QmKSz96N0kbJ8G053NoaMZelR2FbKAWHb_uL9g2a2zeyhBo4P_qfdFw7HH0KOI8JQfjXkpJNWDPqWthBHKMlZZrrAIaWhqzJsSQmOJCf6a988XGWKrYtkodALQIcnzmMmkTNKuopV23Sy5BeF7B3Jl9Oay-HDxLxZnQezvNweIGKULoQFiJHDE0o4M8ZRTICBWAwg8044OS87CxGiK2J4VmJg-r80sRdDD8lP8jRCm3wOM6orgXlzMuDtQ6fM_WPmzJKiD-GOnVFUcph0QZZI6yLjdRELNampUw9LhmJ0X9n1ERbURZPVXd35NZRiamtr3BT9_8rQ.jpg"
   },
   {
@@ -8891,14 +8932,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-30",
+    "date": "2026-11-03",
     "source": "Бирария · Telegram",
-    "title": "Поясной набор тюркского типа: что носили знатные люди Приамурья в Средневековье В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлен уникальный комплекс из",
-    "desc": "Поясной набор тюркского типа: что носили знатные люди Приамурья в Средневековье В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлен уникальный комплекс из 11 элементов поясного набора тюркского типа, датируемый XII–XIII веками. Это бронзовые и железные пряжки, накладки и пронизки, которые когда-то украшали пояс знатного человека. Экспозиция создана при поддержке Фонда президентских грантов. П",
+    "title": "С днём рождения, Андрей! Есть люди, без которых проект — просто идея на бумаге. Для «Бирарии» таким человеком стал Андрей Лесничук — тот, кто подарил нашему сообществу цифровое дых",
+    "desc": "С днём рождения, Андрей! Есть люди, без которых проект — просто идея на бумаге. Для «Бирарии» таким человеком стал Андрей Лесничук — тот, кто подарил нашему сообществу цифровое дыхание. История началась в сентябре 2019 года на чужой свадьбе в Биробиджане. Случайный разговор с Алексеем Мазуровым (еще один друг Бирарии) превратился в обсуждение того, как сделать общественные инициативы видимыми. Андрей, к тому моменту ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4328",
-    "image": "https://cdn4.telesco.pe/file/U3PG8k3H7LlW0UmSldclCJoTRS3tusRdSqB96GdkwIRnm-HzuSCTqF5dW-stpfQWJX3Qunh7NqToWsxi-3W1NDC6wzkvQQZVFohwOZ4KHAdkI1sbS26LPyzt8DBztHYC0_FJoWD0ExoF56qnBb__fBIevrv0AnQJ2K9cmiEIIK6qLFtILvvm5vUYTXdQZOOGuxuxwIV7gHFOVDkSQsl13qn-BUza7htGgAzWnhsYtiVqgesSAhcwKykgGP62dq9oWVN5wxmsonioyUY3eJxyv_adafuQUMSkhvdPKkJglW8C31ULnXRn1-dMfK0e6WlNxs5oLDOaINnajLwB1LLUKg.jpg"
+    "link": "https://t.me/biraria/4330",
+    "image": "https://cdn4.telesco.pe/file/Gq7l-c4mL7ED8QmKSz96N0kbJ8G053NoaMZelR2FbKAWHb_uL9g2a2zeyhBo4P_qfdFw7HH0KOI8JQfjXkpJNWDPqWthBHKMlZZrrAIaWhqzJsSQmOJCf6a988XGWKrYtkodALQIcnzmMmkTNKuopV23Sy5BeF7B3Jl9Oay-HDxLxZnQezvNweIGKULoQFiJHDE0o4M8ZRTICBWAwg8044OS87CxGiK2J4VmJg-r80sRdDD8lP8jRCm3wOM6orgXlzMuDtQ6fM_WPmzJKiD-GOnVFUcph0QZZI6yLjdRELNampUw9LhmJ0X9n1ERbURZPVXd35NZRiamtr3BT9_8rQ.jpg"
   },
   {
     "region": "Общие новости",
@@ -8945,15 +8986,15 @@ window.newsStories=[
     "languageNews": true
   },
   {
-    "region": "Общие новости",
-    "date": "2026-10-29",
+    "region": "Еврейская автономная область",
+    "date": "2026-10-30",
     "source": "Бирария · Telegram",
-    "title": "Легенда места «Биручены»: Там, где спит Чёрный Дракон Давным-давно, когда мир был моложе, а реки текли иначе, на Дальнем Востоке возвышалась Золотая империя Чжурчжэней — Цзинь. Это",
-    "desc": "Легенда места «Биручены»: Там, где спит Чёрный Дракон Давным-давно, когда мир был моложе, а реки текли иначе, на Дальнем Востоке возвышалась Золотая империя Чжурчжэней — Цзинь. Это было государство, чья слава гремела от Жёлтого моря до берегов Амура. Чжурчжэни были непревзойдёнными воинами и мудрыми правителями, но их век закончился, когда с юга пришла несокрушимая конница Чингисхана . Монголы разрушили Цзинь, но лег",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4327",
-    "image": "https://cdn4.telesco.pe/file/T6eBdOVxhkhWBxEgu4YfjYAWjRYb9RRjYk-_s6m0lK7jvYzRo5kJxu9y_P7v2g2Erw8emGB53pEQT2l7lJpz-fNf-AIYUnOjk-le5qEYqHhvsrB1J6oFbQaSvNe08hLIeU7idemlZSduWKIp3xlrUtT1uzB_XoWoq9UVqbHTUbgHA1CkInfbytk1M1EXXwJjwssQM4Nrny5UIAanJHyzCL6b1-hs9qwPeh3Pm1gpk5CGJq2R4OH4nFaE-SmHesA7-zyKzQZeWd0trsD8m6Po9CTi4GJ0tqMy6b9rPVa1Jand9vtQL367lbFI0dK-HdVjXbmfa-gdgjGgnotOBwB61Q.jpg"
+    "title": "Поясной набор тюркского типа: что носили знатные люди Приамурья в Средневековье В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлен уникальный комплекс из",
+    "desc": "Поясной набор тюркского типа: что носили знатные люди Приамурья в Средневековье В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлен уникальный комплекс из 11 элементов поясного набора тюркского типа, датируемый XII–XIII веками. Это бронзовые и железные пряжки, накладки и пронизки, которые когда-то украшали пояс знатного человека. Экспозиция создана при поддержке Фонда президентских грантов. П",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4328",
+    "image": "https://cdn4.telesco.pe/file/U3PG8k3H7LlW0UmSldclCJoTRS3tusRdSqB96GdkwIRnm-HzuSCTqF5dW-stpfQWJX3Qunh7NqToWsxi-3W1NDC6wzkvQQZVFohwOZ4KHAdkI1sbS26LPyzt8DBztHYC0_FJoWD0ExoF56qnBb__fBIevrv0AnQJ2K9cmiEIIK6qLFtILvvm5vUYTXdQZOOGuxuxwIV7gHFOVDkSQsl13qn-BUza7htGgAzWnhsYtiVqgesSAhcwKykgGP62dq9oWVN5wxmsonioyUY3eJxyv_adafuQUMSkhvdPKkJglW8C31ULnXRn1-dMfK0e6WlNxs5oLDOaINnajLwB1LLUKg.jpg"
   },
   {
     "region": "Общие новости",
@@ -9000,14 +9041,14 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
-    "date": "2026-10-28",
+    "date": "2026-10-29",
     "source": "Бирария · Telegram",
-    "title": "«Бирария» и Колледж креативных индустрий Хабаровского края: начало большого сотрудничества Сооснователь бренда Александр Музыка презентовал наш проект студентам и преподавателям Ко",
-    "desc": "«Бирария» и Колледж креативных индустрий Хабаровского края: начало большого сотрудничества Сооснователь бренда Александр Музыка презентовал наш проект студентам и преподавателям Колледжа креативных индустрий Хабаровского края. Встреча получилась по-настоящему продуктивной. В колледже сейчас создаётся уникальный этноцентр. И мы с радостью откликнулись на предложение подключиться к его созданию. Александр дал несколько",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4324",
-    "image": "https://cdn4.telesco.pe/file/f-3fDYfeVktXoV_Z269pmcLm7Jj9O9FJyDle3r2s4_O3zn40CVUAkfR2N8A5SfTAfcYXADFxLBUPiDWQRc07ZbEMA-ky3ruuMZ_6wFbxgi8tn5sacg0U6QBug6lIDcfGSwtB-5MI9KieYKJmIcbt3cmjF5GvrZL2ZnItVU1p4nhWqW_puQx2X2LRAUcVHjehPEsdmspe3XlnYjAuBa2fXvnEMhDTnvnB3JQZGkxTGgHA5RsBaJRea5CRhb_uduGcakF-yJNpsgBoR4jDPdSuqoplLXPuC5tZRnEWagdiPg68YGS-EuC4GQpGew5CYB6boL4bWApWXkDzUyzmwJch4g.jpg"
+    "title": "Легенда места «Биручены»: Там, где спит Чёрный Дракон Давным-давно, когда мир был моложе, а реки текли иначе, на Дальнем Востоке возвышалась Золотая империя Чжурчжэней — Цзинь. Это",
+    "desc": "Легенда места «Биручены»: Там, где спит Чёрный Дракон Давным-давно, когда мир был моложе, а реки текли иначе, на Дальнем Востоке возвышалась Золотая империя Чжурчжэней — Цзинь. Это было государство, чья слава гремела от Жёлтого моря до берегов Амура. Чжурчжэни были непревзойдёнными воинами и мудрыми правителями, но их век закончился, когда с юга пришла несокрушимая конница Чингисхана . Монголы разрушили Цзинь, но лег",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4327",
+    "image": "https://cdn4.telesco.pe/file/T6eBdOVxhkhWBxEgu4YfjYAWjRYb9RRjYk-_s6m0lK7jvYzRo5kJxu9y_P7v2g2Erw8emGB53pEQT2l7lJpz-fNf-AIYUnOjk-le5qEYqHhvsrB1J6oFbQaSvNe08hLIeU7idemlZSduWKIp3xlrUtT1uzB_XoWoq9UVqbHTUbgHA1CkInfbytk1M1EXXwJjwssQM4Nrny5UIAanJHyzCL6b1-hs9qwPeh3Pm1gpk5CGJq2R4OH4nFaE-SmHesA7-zyKzQZeWd0trsD8m6Po9CTi4GJ0tqMy6b9rPVa1Jand9vtQL367lbFI0dK-HdVjXbmfa-gdgjGgnotOBwB61Q.jpg"
   },
   {
     "region": "Красноярский край",
@@ -9055,11 +9096,11 @@ window.newsStories=[
     "region": "Общие новости",
     "date": "2026-10-28",
     "source": "Бирария · Telegram",
-    "title": "Пряжки «амурского типа»: как выглядела мода чжурчжэней XII–XIII веков В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция из 11 бронз",
-    "desc": "Пряжки «амурского типа»: как выглядела мода чжурчжэней XII–XIII веков В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция из 11 бронзовых пряжек поясного набора амурского типа, датируемых XII–XIII веками. Это настоящий индикатор культуры амурских чжурчжэней! Пряжки имеют прямоугольную форму, нижний край оформлен в виде трапециевидных зубцов, а лицевая часть украшена изящ",
+    "title": "«Бирария» и Колледж креативных индустрий Хабаровского края: начало большого сотрудничества Сооснователь бренда Александр Музыка презентовал наш проект студентам и преподавателям Ко",
+    "desc": "«Бирария» и Колледж креативных индустрий Хабаровского края: начало большого сотрудничества Сооснователь бренда Александр Музыка презентовал наш проект студентам и преподавателям Колледжа креативных индустрий Хабаровского края. Встреча получилась по-настоящему продуктивной. В колледже сейчас создаётся уникальный этноцентр. И мы с радостью откликнулись на предложение подключиться к его созданию. Александр дал несколько",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4323",
+    "link": "https://t.me/biraria/4324",
     "image": "https://cdn4.telesco.pe/file/f-3fDYfeVktXoV_Z269pmcLm7Jj9O9FJyDle3r2s4_O3zn40CVUAkfR2N8A5SfTAfcYXADFxLBUPiDWQRc07ZbEMA-ky3ruuMZ_6wFbxgi8tn5sacg0U6QBug6lIDcfGSwtB-5MI9KieYKJmIcbt3cmjF5GvrZL2ZnItVU1p4nhWqW_puQx2X2LRAUcVHjehPEsdmspe3XlnYjAuBa2fXvnEMhDTnvnB3JQZGkxTGgHA5RsBaJRea5CRhb_uduGcakF-yJNpsgBoR4jDPdSuqoplLXPuC5tZRnEWagdiPg68YGS-EuC4GQpGew5CYB6boL4bWApWXkDzUyzmwJch4g.jpg"
   },
   {
@@ -9107,14 +9148,14 @@ window.newsStories=[
   },
   {
     "region": "Общие новости",
-    "date": "2026-10-26",
+    "date": "2026-10-28",
     "source": "Бирария · Telegram",
-    "title": "«Лёгкий» маршрут — не значит «простой». Давайте честно поговорим о нагрузке Мы часто пишем: «уровень сложности — средний, можно с детьми от 10 лет». Но что это значит лично для вас",
-    "desc": "«Лёгкий» маршрут — не значит «простой». Давайте честно поговорим о нагрузке Мы часто пишем: «уровень сложности — средний, можно с детьми от 10 лет». Но что это значит лично для вас? Категория сложности — вещь объективная: рельеф, километраж, переправы. Но для каждого из нас важнее субъективная трудность — как именно вы переносите нагрузку. Вот простой пример. 10 км по ровной дороге и 10 км по осыпи с набором 600 метр",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4320",
-    "image": "https://cdn4.telesco.pe/file/LUyMzeDHGm0g1bG_Ksq5ITMONjWNWNUXaWXODhzDVHS2q3xZcNQGXjtQHZBSc024D0PMrYmmPCOd3-2tqKvRmgEwRh29bOgbm8Em1y_2iNTpKQsJXTQTCjbvgWuAXXFbD29PT4xVCwMGID8eRLAjfgEAWAvqiR-Ern_ZuELtPJw3g1pjJhzfWiWAHGpbBPwk5apoNvUXwrSBR1quKJMeNRYtb9V1tKaepFxOQPHmlvhcnnZTzZgAkFO1M2VWbTmtdz8b5mgTveKEITWSHrM76BjrM5xJn81DvGeQElOn2e3vAiu37SKTuWbHc_R5KLZrNwSKa7mnlDzjU31E9099kQ.jpg"
+    "title": "Пряжки «амурского типа»: как выглядела мода чжурчжэней XII–XIII веков В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция из 11 бронз",
+    "desc": "Пряжки «амурского типа»: как выглядела мода чжурчжэней XII–XIII веков В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция из 11 бронзовых пряжек поясного набора амурского типа, датируемых XII–XIII веками. Это настоящий индикатор культуры амурских чжурчжэней! Пряжки имеют прямоугольную форму, нижний край оформлен в виде трапециевидных зубцов, а лицевая часть украшена изящ",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4323",
+    "image": "https://cdn4.telesco.pe/file/f-3fDYfeVktXoV_Z269pmcLm7Jj9O9FJyDle3r2s4_O3zn40CVUAkfR2N8A5SfTAfcYXADFxLBUPiDWQRc07ZbEMA-ky3ruuMZ_6wFbxgi8tn5sacg0U6QBug6lIDcfGSwtB-5MI9KieYKJmIcbt3cmjF5GvrZL2ZnItVU1p4nhWqW_puQx2X2LRAUcVHjehPEsdmspe3XlnYjAuBa2fXvnEMhDTnvnB3JQZGkxTGgHA5RsBaJRea5CRhb_uduGcakF-yJNpsgBoR4jDPdSuqoplLXPuC5tZRnEWagdiPg68YGS-EuC4GQpGew5CYB6boL4bWApWXkDzUyzmwJch4g.jpg"
   },
   {
     "region": "Общие новости",
@@ -9149,14 +9190,14 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/11/30/eposy-narodov-severa-rezultaty-oprosa-k-dekade-olo%d2%a5ho/"
   },
   {
-    "region": "Еврейская автономная область",
+    "region": "Общие новости",
     "date": "2026-10-26",
     "source": "Бирария · Telegram",
-    "title": "Тайны древних бубенчиков: что звенело над просторами Приамурья? В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция металлических буб",
-    "desc": "Тайны древних бубенчиков: что звенело над просторами Приамурья? В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция металлических бубенчиков — 14 изделий, которые перенесут вас в эпоху средневековья. Проект реализуется при поддержке Фонда президентских грантов. Представленные бубенчики (VII в. до н.э. — XVII в. н.э.) имеют прямые аналогии с бохайскими бубенчиками и широк",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4319",
+    "title": "«Лёгкий» маршрут — не значит «простой». Давайте честно поговорим о нагрузке Мы часто пишем: «уровень сложности — средний, можно с детьми от 10 лет». Но что это значит лично для вас",
+    "desc": "«Лёгкий» маршрут — не значит «простой». Давайте честно поговорим о нагрузке Мы часто пишем: «уровень сложности — средний, можно с детьми от 10 лет». Но что это значит лично для вас? Категория сложности — вещь объективная: рельеф, километраж, переправы. Но для каждого из нас важнее субъективная трудность — как именно вы переносите нагрузку. Вот простой пример. 10 км по ровной дороге и 10 км по осыпи с набором 600 метр",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4320",
     "image": "https://cdn4.telesco.pe/file/LUyMzeDHGm0g1bG_Ksq5ITMONjWNWNUXaWXODhzDVHS2q3xZcNQGXjtQHZBSc024D0PMrYmmPCOd3-2tqKvRmgEwRh29bOgbm8Em1y_2iNTpKQsJXTQTCjbvgWuAXXFbD29PT4xVCwMGID8eRLAjfgEAWAvqiR-Ern_ZuELtPJw3g1pjJhzfWiWAHGpbBPwk5apoNvUXwrSBR1quKJMeNRYtb9V1tKaepFxOQPHmlvhcnnZTzZgAkFO1M2VWbTmtdz8b5mgTveKEITWSHrM76BjrM5xJn81DvGeQElOn2e3vAiu37SKTuWbHc_R5KLZrNwSKa7mnlDzjU31E9099kQ.jpg"
   },
   {
@@ -9193,14 +9234,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-24",
+    "date": "2026-10-26",
     "source": "Бирария · Telegram",
-    "title": "«Бирария» на форуме «Медиа-волна НКО»: делимся опытом и поддерживаем коллег В Биробиджане состоялся двухдневный форум «Медиа-волна НКО», объединивший более 200 представителей неком",
-    "desc": "«Бирария» на форуме «Медиа-волна НКО»: делимся опытом и поддерживаем коллег В Биробиджане состоялся двухдневный форум «Медиа-волна НКО», объединивший более 200 представителей некоммерческих организаций, общественных палат регионов Дальнего Востока и экспертов. Мероприятие прошло при поддержке губернатора ЕАО Марии Костюк. Культурно-туристический бренд «Бирария» не только выступил спонсором форума, но и стал одним из ",
+    "title": "Тайны древних бубенчиков: что звенело над просторами Приамурья? В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция металлических буб",
+    "desc": "Тайны древних бубенчиков: что звенело над просторами Приамурья? В экспозиции «Хранители древностей Бирарии» (0+) в КТЦ «Бирария» представлена уникальная коллекция металлических бубенчиков — 14 изделий, которые перенесут вас в эпоху средневековья. Проект реализуется при поддержке Фонда президентских грантов. Представленные бубенчики (VII в. до н.э. — XVII в. н.э.) имеют прямые аналогии с бохайскими бубенчиками и широк",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4312",
-    "image": "https://cdn4.telesco.pe/file/vehmTMhT7xIWzNoJQB4QThfK2KGL3XfqaM1NuLRHmY2IGsMlIavidiBdvfD3_l388ytUWvkkSm50JJ1LPnlFBIJBmoak-maupzqMb0lbtP32KbW6uI4UyFeYUxroKM0IEX1LxMpCOGSpxb4RfR5s0UgJGa7gpoYVf-srv_8OZBoRWho9lRoWN9NUSy85cAUE52AlAikAKjWA0yd1O3DimJn12HBkOd46B1SidsD3tadb01YZyRjKIZ7IVLn6d53aO5uOwvG9SKNLvYkn2lUz8itSGFiReOClPtXGemF7ifXo22uRmM34a5oeSCm_geHXevJroz-6zAUVVmKBRpuNvg.jpg"
+    "link": "https://t.me/biraria/4319",
+    "image": "https://cdn4.telesco.pe/file/LUyMzeDHGm0g1bG_Ksq5ITMONjWNWNUXaWXODhzDVHS2q3xZcNQGXjtQHZBSc024D0PMrYmmPCOd3-2tqKvRmgEwRh29bOgbm8Em1y_2iNTpKQsJXTQTCjbvgWuAXXFbD29PT4xVCwMGID8eRLAjfgEAWAvqiR-Ern_ZuELtPJw3g1pjJhzfWiWAHGpbBPwk5apoNvUXwrSBR1quKJMeNRYtb9V1tKaepFxOQPHmlvhcnnZTzZgAkFO1M2VWbTmtdz8b5mgTveKEITWSHrM76BjrM5xJn81DvGeQElOn2e3vAiu37SKTuWbHc_R5KLZrNwSKa7mnlDzjU31E9099kQ.jpg"
   },
   {
     "region": "Общие новости",
@@ -9236,13 +9277,13 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-23",
+    "date": "2026-10-24",
     "source": "Бирария · Telegram",
-    "title": "Станьте участником бесплатной экскурсии по выставке «Хранители древностей Бирарии» Мы запустили бронирование мест на бесплатную экскурсию по постоянной экспозиции «Хранители древно",
-    "desc": "Станьте участником бесплатной экскурсии по выставке «Хранители древностей Бирарии» Мы запустили бронирование мест на бесплатную экскурсию по постоянной экспозиции «Хранители древностей Бирарии» в культурно-туристическом центре «Бирария» (г. Биробиджан, ул. Пионерская, 62-Ф). Выставка станет доступна для всех с 7 ноября благодаря поддержке Фонда президентских грантов. Экскурсии проводятся каждую субботу. Вы сможете ув",
+    "title": "«Бирария» на форуме «Медиа-волна НКО»: делимся опытом и поддерживаем коллег В Биробиджане состоялся двухдневный форум «Медиа-волна НКО», объединивший более 200 представителей неком",
+    "desc": "«Бирария» на форуме «Медиа-волна НКО»: делимся опытом и поддерживаем коллег В Биробиджане состоялся двухдневный форум «Медиа-волна НКО», объединивший более 200 представителей некоммерческих организаций, общественных палат регионов Дальнего Востока и экспертов. Мероприятие прошло при поддержке губернатора ЕАО Марии Костюк. Культурно-туристический бренд «Бирария» не только выступил спонсором форума, но и стал одним из ",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4302",
+    "link": "https://t.me/biraria/4312",
     "image": "https://cdn4.telesco.pe/file/vehmTMhT7xIWzNoJQB4QThfK2KGL3XfqaM1NuLRHmY2IGsMlIavidiBdvfD3_l388ytUWvkkSm50JJ1LPnlFBIJBmoak-maupzqMb0lbtP32KbW6uI4UyFeYUxroKM0IEX1LxMpCOGSpxb4RfR5s0UgJGa7gpoYVf-srv_8OZBoRWho9lRoWN9NUSy85cAUE52AlAikAKjWA0yd1O3DimJn12HBkOd46B1SidsD3tadb01YZyRjKIZ7IVLn6d53aO5uOwvG9SKNLvYkn2lUz8itSGFiReOClPtXGemF7ifXo22uRmM34a5oeSCm_geHXevJroz-6zAUVVmKBRpuNvg.jpg"
   },
   {
@@ -9279,14 +9320,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-22",
+    "date": "2026-10-23",
     "source": "Бирария · Telegram",
-    "title": "4 ноября — День народного единства. А вы знали, что лучшие подарки к празднику делают в Бирарии? В этот день мы особенно остро чувствуем: сила — в единстве. В единстве культур, тра",
-    "desc": "4 ноября — День народного единства. А вы знали, что лучшие подарки к празднику делают в Бирарии? В этот день мы особенно остро чувствуем: сила — в единстве. В единстве культур, традиций и людей, которые живут на этой земле. И лучший способ это почувствовать — прикоснуться к вещам, созданным руками наших мастеров. В КТЦ «Бирария» работает уникальная сувенирная лавка, где собраны работы членов Союза мастеров и ремеслен",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4294",
-    "image": "https://cdn4.telesco.pe/file/GicKeKpgjebUIYt56gAiVEqHmhj5XgG6PB8N_s9rmfdw9NDDVAZkqpgbhp6w5VVtGE9UFc5T0OF49Fu7s5JBKA5BY8s88TWNBRQ9UtFgzklfc5d__iYqPlM1ejzsdQHZ3uOLNnn-3dEQvUqH75veZWE-aGw6fz_ZnHyPMkj4Sf-5arbBNsIB01nzY-gFIQ-LMxkNMLZT9mVrfWxLlGlIpPuRlW4nRhoHmLQ2D_S2sCuWxeNF2C1-ovrqMkI5OcC04C7uN2IFezBGx60ExADL614k701uBW0ccnCw-bZv-DTmvTC6iI0iILhRd8QFmQDx3LLY8u8ekhmsjNyTAK8bDA.jpg"
+    "title": "Станьте участником бесплатной экскурсии по выставке «Хранители древностей Бирарии» Мы запустили бронирование мест на бесплатную экскурсию по постоянной экспозиции «Хранители древно",
+    "desc": "Станьте участником бесплатной экскурсии по выставке «Хранители древностей Бирарии» Мы запустили бронирование мест на бесплатную экскурсию по постоянной экспозиции «Хранители древностей Бирарии» в культурно-туристическом центре «Бирария» (г. Биробиджан, ул. Пионерская, 62-Ф). Выставка станет доступна для всех с 7 ноября благодаря поддержке Фонда президентских грантов. Экскурсии проводятся каждую субботу. Вы сможете ув",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4302",
+    "image": "https://cdn4.telesco.pe/file/vehmTMhT7xIWzNoJQB4QThfK2KGL3XfqaM1NuLRHmY2IGsMlIavidiBdvfD3_l388ytUWvkkSm50JJ1LPnlFBIJBmoak-maupzqMb0lbtP32KbW6uI4UyFeYUxroKM0IEX1LxMpCOGSpxb4RfR5s0UgJGa7gpoYVf-srv_8OZBoRWho9lRoWN9NUSy85cAUE52AlAikAKjWA0yd1O3DimJn12HBkOd46B1SidsD3tadb01YZyRjKIZ7IVLn6d53aO5uOwvG9SKNLvYkn2lUz8itSGFiReOClPtXGemF7ifXo22uRmM34a5oeSCm_geHXevJroz-6zAUVVmKBRpuNvg.jpg"
   },
   {
     "region": "Красноярский край",
@@ -9324,11 +9365,11 @@ window.newsStories=[
     "region": "Еврейская автономная область",
     "date": "2026-10-22",
     "source": "Бирария · Telegram",
-    "title": "В КТЦ «Бирария» открылась библиотека редких книг! У нас отличная новость для всех, кто любит историю и ценит живую память поколений. В культурно-туристическом центре «Бирария» (0+)",
-    "desc": "В КТЦ «Бирария» открылась библиотека редких книг! У нас отличная новость для всех, кто любит историю и ценит живую память поколений. В культурно-туристическом центре «Бирария» (0+) начала работать библиотека редких изданий, посвящённых освоению Дальнего Востока и истории Еврейской автономной области. Эти книги — настоящие семейные реликвии, которые бережно хранились в домах наших земляков десятилетиями. Огромное спас",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4288",
+    "title": "4 ноября — День народного единства. А вы знали, что лучшие подарки к празднику делают в Бирарии? В этот день мы особенно остро чувствуем: сила — в единстве. В единстве культур, тра",
+    "desc": "4 ноября — День народного единства. А вы знали, что лучшие подарки к празднику делают в Бирарии? В этот день мы особенно остро чувствуем: сила — в единстве. В единстве культур, традиций и людей, которые живут на этой земле. И лучший способ это почувствовать — прикоснуться к вещам, созданным руками наших мастеров. В КТЦ «Бирария» работает уникальная сувенирная лавка, где собраны работы членов Союза мастеров и ремеслен",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4294",
     "image": "https://cdn4.telesco.pe/file/GicKeKpgjebUIYt56gAiVEqHmhj5XgG6PB8N_s9rmfdw9NDDVAZkqpgbhp6w5VVtGE9UFc5T0OF49Fu7s5JBKA5BY8s88TWNBRQ9UtFgzklfc5d__iYqPlM1ejzsdQHZ3uOLNnn-3dEQvUqH75veZWE-aGw6fz_ZnHyPMkj4Sf-5arbBNsIB01nzY-gFIQ-LMxkNMLZT9mVrfWxLlGlIpPuRlW4nRhoHmLQ2D_S2sCuWxeNF2C1-ovrqMkI5OcC04C7uN2IFezBGx60ExADL614k701uBW0ccnCw-bZv-DTmvTC6iI0iILhRd8QFmQDx3LLY8u8ekhmsjNyTAK8bDA.jpg"
   },
   {
@@ -9354,14 +9395,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-21",
+    "date": "2026-10-22",
     "source": "Бирария · Telegram",
-    "title": "Дружба «Бирарии» с туристическими фирмами Тунцзяна крепнет Сотрудничество, начавшееся в августе этого года на Форуме креативных индустрий и гостеприимства в Биробиджане, получило с",
-    "desc": "Дружба «Бирарии» с туристическими фирмами Тунцзяна крепнет Сотрудничество, начавшееся в августе этого года на Форуме креативных индустрий и гостеприимства в Биробиджане, получило своё продолжение. Представители китайских туристических компаний снова побывали в культурно-туристическом центре «Бирария». На этот раз наш центр посетили: Юй Дахай – директор Тунцзянского филиала Хэйлунцзянской зарубежной туристической корп",
+    "title": "В КТЦ «Бирария» открылась библиотека редких книг! У нас отличная новость для всех, кто любит историю и ценит живую память поколений. В культурно-туристическом центре «Бирария» (0+)",
+    "desc": "В КТЦ «Бирария» открылась библиотека редких книг! У нас отличная новость для всех, кто любит историю и ценит живую память поколений. В культурно-туристическом центре «Бирария» (0+) начала работать библиотека редких изданий, посвящённых освоению Дальнего Востока и истории Еврейской автономной области. Эти книги — настоящие семейные реликвии, которые бережно хранились в домах наших земляков десятилетиями. Огромное спас",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4284",
-    "image": "https://cdn4.telesco.pe/file/Kj4pAWW_WfIa7DLa3yoOzvT9naovSpuGbtyyDXZv3h0QTFk3GdUqX7tnLUMqxzLSFWNhUSw7ZW2IBUiFnzbQUVb6RSOJuMiwJGpR_1TbpltaL2cK3_so8QtnC6j5BBVq25m3v9HKR0P2sYqsXBpDhlQ-SBIL7FVQyBDsRX_3qMBK5hLmqZkmPb6ZhjC79NFcWO9cCCb74scJeZBOPm3QgUEVOjH0OMB9solyiEpHPQhiBNNxC78lCfYJfZKOACHIs0RkNpWZL8kzy0m3Kt9tbaPKtl2OIYxOTBS6_2QCSBHp5-ISQ9xtzDgv9qRYimspTrkq5LQkiZoKecQSxRz2VA.jpg"
+    "link": "https://t.me/biraria/4288",
+    "image": "https://cdn4.telesco.pe/file/GicKeKpgjebUIYt56gAiVEqHmhj5XgG6PB8N_s9rmfdw9NDDVAZkqpgbhp6w5VVtGE9UFc5T0OF49Fu7s5JBKA5BY8s88TWNBRQ9UtFgzklfc5d__iYqPlM1ejzsdQHZ3uOLNnn-3dEQvUqH75veZWE-aGw6fz_ZnHyPMkj4Sf-5arbBNsIB01nzY-gFIQ-LMxkNMLZT9mVrfWxLlGlIpPuRlW4nRhoHmLQ2D_S2sCuWxeNF2C1-ovrqMkI5OcC04C7uN2IFezBGx60ExADL614k701uBW0ccnCw-bZv-DTmvTC6iI0iILhRd8QFmQDx3LLY8u8ekhmsjNyTAK8bDA.jpg"
   },
   {
     "region": "Красноярский край",
@@ -9385,14 +9426,14 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/11/27/elena-golomareva-analiz-naznacheniya-pensii-olenevodam-pokazyvaet-chto-iz-goda-v-god-kolichestvo-naznachennyh-pensij-sokrashhaetsya/"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-10-20",
+    "region": "Еврейская автономная область",
+    "date": "2026-10-21",
     "source": "Бирария · Telegram",
-    "title": "Пять причин сказать «да» — и ни одного повода остаться дома 4 ноября ▫ «Я не в форме» — маршрут лёгкий, всего 1,5 км в одну сторону. А треккинговые палки мы выдаём бесплатно — с ни",
-    "desc": "Пять причин сказать «да» — и ни одного повода остаться дома 4 ноября ▫ «Я не в форме» — маршрут лёгкий, всего 1,5 км в одну сторону. А треккинговые палки мы выдаём бесплатно — с ними подъём становится приятной прогулкой. ▫ «А безопасно?» — группа зарегистрирована в МЧС, с вами опытный проводник, спутниковый GPS-трекер и средства защиты. Всё продумано. ▫ «Дорого» — 3500 ₽ за целый день в заповедной тишине, с гидом, па",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4282",
+    "title": "Дружба «Бирарии» с туристическими фирмами Тунцзяна крепнет Сотрудничество, начавшееся в августе этого года на Форуме креативных индустрий и гостеприимства в Биробиджане, получило с",
+    "desc": "Дружба «Бирарии» с туристическими фирмами Тунцзяна крепнет Сотрудничество, начавшееся в августе этого года на Форуме креативных индустрий и гостеприимства в Биробиджане, получило своё продолжение. Представители китайских туристических компаний снова побывали в культурно-туристическом центре «Бирария». На этот раз наш центр посетили: Юй Дахай – директор Тунцзянского филиала Хэйлунцзянской зарубежной туристической корп",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4284",
     "image": "https://cdn4.telesco.pe/file/Kj4pAWW_WfIa7DLa3yoOzvT9naovSpuGbtyyDXZv3h0QTFk3GdUqX7tnLUMqxzLSFWNhUSw7ZW2IBUiFnzbQUVb6RSOJuMiwJGpR_1TbpltaL2cK3_so8QtnC6j5BBVq25m3v9HKR0P2sYqsXBpDhlQ-SBIL7FVQyBDsRX_3qMBK5hLmqZkmPb6ZhjC79NFcWO9cCCb74scJeZBOPm3QgUEVOjH0OMB9solyiEpHPQhiBNNxC78lCfYJfZKOACHIs0RkNpWZL8kzy0m3Kt9tbaPKtl2OIYxOTBS6_2QCSBHp5-ISQ9xtzDgv9qRYimspTrkq5LQkiZoKecQSxRz2VA.jpg"
   },
   {
@@ -9417,15 +9458,15 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/11/27/o-chyom-rasskazyvaet-arkticheskoe-selo-chto-pokazali-socziolingvisty-o-yazykah-kmns/"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-10-19",
+    "region": "Общие новости",
+    "date": "2026-10-20",
     "source": "Бирария · Telegram",
-    "title": "Куда сходить в Биробиджане в октябре Музей современного искусства ЕАО г. Биробиджан, ул. Шолом-Алейхема, 11 (Городской Дворец культуры, 2 этаж) До 31 октября 2026 года здесь проход",
-    "desc": "Куда сходить в Биробиджане в октябре Музей современного искусства ЕАО г. Биробиджан, ул. Шолом-Алейхема, 11 (Городской Дворец культуры, 2 этаж) До 31 октября 2026 года здесь проходит выставка «По линиям Твоим иду...» (6+) в рамках проекта «Восточный путь просветителя Николая Японского». Экспозиция реализуется при поддержке ПФКИ. Культурно-туристический центр «Бирария» г. Биробиджан, ул. Пионерская, 62-Ф По субботам с",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4280",
-    "image": "https://cdn4.telesco.pe/file/kuJs1aX2O3sUiatpnWsFHS92aZ7F_nr37UQf3xSz2fIyPLaUwYzjAIrN90t9Qh9kRSaPN8_5xK2vntrb2VdK_7oulrub_yn_kPk-vIA9xlvhMpnCYEVjReRDnRTuR24cXxN8RbrOnahzHhSOSn0f4TLgazyPr-mkAGMpA4YxR06CWcJORm2ao2XK3NClBzqnlTgvXCPNMCw5e5dxCcA4imk8r4hsJjcz-z_X3AtqDsjtZPbRkFKG8RZbCebiYgrrPq4yGpJH0Kkuo--YmOf3QwjGO1J7H1Z3gM5Wj46qI-QzEft8D5ZZAGyDWx-oyyoMmtr8NVKOyP4TvuHj2mAH0Q.jpg"
+    "title": "Пять причин сказать «да» — и ни одного повода остаться дома 4 ноября ▫ «Я не в форме» — маршрут лёгкий, всего 1,5 км в одну сторону. А треккинговые палки мы выдаём бесплатно — с ни",
+    "desc": "Пять причин сказать «да» — и ни одного повода остаться дома 4 ноября ▫ «Я не в форме» — маршрут лёгкий, всего 1,5 км в одну сторону. А треккинговые палки мы выдаём бесплатно — с ними подъём становится приятной прогулкой. ▫ «А безопасно?» — группа зарегистрирована в МЧС, с вами опытный проводник, спутниковый GPS-трекер и средства защиты. Всё продумано. ▫ «Дорого» — 3500 ₽ за целый день в заповедной тишине, с гидом, па",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4282",
+    "image": "https://cdn4.telesco.pe/file/Kj4pAWW_WfIa7DLa3yoOzvT9naovSpuGbtyyDXZv3h0QTFk3GdUqX7tnLUMqxzLSFWNhUSw7ZW2IBUiFnzbQUVb6RSOJuMiwJGpR_1TbpltaL2cK3_so8QtnC6j5BBVq25m3v9HKR0P2sYqsXBpDhlQ-SBIL7FVQyBDsRX_3qMBK5hLmqZkmPb6ZhjC79NFcWO9cCCb74scJeZBOPm3QgUEVOjH0OMB9solyiEpHPQhiBNNxC78lCfYJfZKOACHIs0RkNpWZL8kzy0m3Kt9tbaPKtl2OIYxOTBS6_2QCSBHp5-ISQ9xtzDgv9qRYimspTrkq5LQkiZoKecQSxRz2VA.jpg"
   },
   {
     "region": "Общие новости",
@@ -9450,14 +9491,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-18",
+    "date": "2026-10-19",
     "source": "Бирария · Telegram",
-    "title": "Твой следующий классный день — не в ленте. Он в Долине тигров! 4 ноября едем с «Бирарией» менять городской шум на кедровый лес, бесконечный скролл — на панорамы сопок, а «надо как-",
-    "desc": "Твой следующий классный день — не в ленте. Он в Долине тигров! 4 ноября едем с «Бирарией» менять городской шум на кедровый лес, бесконечный скролл — на панорамы сопок, а «надо как-нибудь встретиться» — на настоящее приключение с друзьями. Собирай компанию или присоединяйся самостоятельно. Вот план на день ▪ Одна тропа — три разных мира На маршруте «По следам бираров» всего за 1,5 км увидим широколиственный лес, веков",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4279",
-    "image": "https://cdn4.telesco.pe/file/UH8fh1NVFQXAUORDQE0t4cZrpS1bStzCXDFhQRtHSgLpxCCnpywvvzFCc3IYln_jvh6RGlqZkAZJAg5HWOzBrENseetifVv14C_dcT2yZNIdotpkYfDBz73w1y9e5kHxalbkfL00i7oG1CpdlgC5Xd22XbFJLFUu0cDGHQ2PjyUyGUATMFtvbDcUZRlaWfOV14HlZJ8cRFCqR39-n6sRDvKvvNUL8S40SJPLr58ikYjtwK41C1-GmKGZrOx6oZzCreNaMz9yworBA31tNWAQVqDfYgAnDow5u9PBDhXvE5K5e_5oMdNoPqycQ3-PlYARtA23VjRqGEoRbUAjzeiMKw.jpg"
+    "title": "Куда сходить в Биробиджане в октябре Музей современного искусства ЕАО г. Биробиджан, ул. Шолом-Алейхема, 11 (Городской Дворец культуры, 2 этаж) До 31 октября 2026 года здесь проход",
+    "desc": "Куда сходить в Биробиджане в октябре Музей современного искусства ЕАО г. Биробиджан, ул. Шолом-Алейхема, 11 (Городской Дворец культуры, 2 этаж) До 31 октября 2026 года здесь проходит выставка «По линиям Твоим иду...» (6+) в рамках проекта «Восточный путь просветителя Николая Японского». Экспозиция реализуется при поддержке ПФКИ. Культурно-туристический центр «Бирария» г. Биробиджан, ул. Пионерская, 62-Ф По субботам с",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4280",
+    "image": "https://cdn4.telesco.pe/file/kuJs1aX2O3sUiatpnWsFHS92aZ7F_nr37UQf3xSz2fIyPLaUwYzjAIrN90t9Qh9kRSaPN8_5xK2vntrb2VdK_7oulrub_yn_kPk-vIA9xlvhMpnCYEVjReRDnRTuR24cXxN8RbrOnahzHhSOSn0f4TLgazyPr-mkAGMpA4YxR06CWcJORm2ao2XK3NClBzqnlTgvXCPNMCw5e5dxCcA4imk8r4hsJjcz-z_X3AtqDsjtZPbRkFKG8RZbCebiYgrrPq4yGpJH0Kkuo--YmOf3QwjGO1J7H1Z3gM5Wj46qI-QzEft8D5ZZAGyDWx-oyyoMmtr8NVKOyP4TvuHj2mAH0Q.jpg"
   },
   {
     "region": "Красноярский край",
@@ -9482,14 +9523,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-17",
+    "date": "2026-10-18",
     "source": "Бирария · Telegram",
-    "title": "КТЦ «Бирария» переходит на зимний режим работы С 17 октября двери культурно-туристического центра «Бирария» в Биробиджане открыты для посещения по субботам с 11:00 до 17:00. 6+ Что",
-    "desc": "КТЦ «Бирария» переходит на зимний режим работы С 17 октября двери культурно-туристического центра «Бирария» в Биробиджане открыты для посещения по субботам с 11:00 до 17:00. 6+ Что посмотреть? – Выставки «Минералы Приамурья» и «Коренные народы Приамурья». – Зона с объёмным панно. – Игра «Апокачи» — нанайские шашки. – Фотозона с национальными костюмами. – Сувенирная лавка с работами мастеров Приамурья. Для корпоративн",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4278",
-    "image": "https://cdn4.telesco.pe/file/IqBNH_ixmaCi3q-uo6FWKI14qhYtk9ixdm9WTJPeADnuW-XPeF0rkDcMkCYmus-dgtgFQ958_tU0trYpclc0_Qd3pPpFV-ks978DXEtTNwV5ucNuCUXd9j6MVsCAJmaatXGn-dBv2pBbQK3b6toCRcjmVK6DMplCJu1WakglZyo4DqGJ3HnrlanfX8RTCtlIARgcmROfzMHxczJJYrTQLvH___CYLtCiKxeDQpOdfu3p4fSyISaKfOqIsjCxkjKVyJq17lY-Np7Vkl2VcmkOE6J9aGIMHhLfF2uPlt2VMvOy0UWZoDyHIz9JuvBLXcuDmspPm7iCgUmjzvftth1MFw.jpg"
+    "title": "Твой следующий классный день — не в ленте. Он в Долине тигров! 4 ноября едем с «Бирарией» менять городской шум на кедровый лес, бесконечный скролл — на панорамы сопок, а «надо как-",
+    "desc": "Твой следующий классный день — не в ленте. Он в Долине тигров! 4 ноября едем с «Бирарией» менять городской шум на кедровый лес, бесконечный скролл — на панорамы сопок, а «надо как-нибудь встретиться» — на настоящее приключение с друзьями. Собирай компанию или присоединяйся самостоятельно. Вот план на день ▪ Одна тропа — три разных мира На маршруте «По следам бираров» всего за 1,5 км увидим широколиственный лес, веков",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4279",
+    "image": "https://cdn4.telesco.pe/file/UH8fh1NVFQXAUORDQE0t4cZrpS1bStzCXDFhQRtHSgLpxCCnpywvvzFCc3IYln_jvh6RGlqZkAZJAg5HWOzBrENseetifVv14C_dcT2yZNIdotpkYfDBz73w1y9e5kHxalbkfL00i7oG1CpdlgC5Xd22XbFJLFUu0cDGHQ2PjyUyGUATMFtvbDcUZRlaWfOV14HlZJ8cRFCqR39-n6sRDvKvvNUL8S40SJPLr58ikYjtwK41C1-GmKGZrOx6oZzCreNaMz9yworBA31tNWAQVqDfYgAnDow5u9PBDhXvE5K5e_5oMdNoPqycQ3-PlYARtA23VjRqGEoRbUAjzeiMKw.jpg"
   },
   {
     "region": "Красноярский край",
@@ -9513,14 +9554,14 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/11/26/valentin-isakov-stipendiat-glavy-respubliki-saha-yakutiya-sredi-hranitelej-kulturnogo-naslediya/"
   },
   {
-    "region": "Амурская область",
+    "region": "Еврейская автономная область",
     "date": "2026-10-17",
     "source": "Бирария · Telegram",
-    "title": "Друзья, признаюсь: периодически с удовольствием провожу экскурсии сам. Особенно если маршрут ведёт в Долину тигров или в заповедник «Бастак» – дом амурских кошек. И да, в эти дни я",
-    "desc": "Друзья, признаюсь: периодически с удовольствием провожу экскурсии сам. Особенно если маршрут ведёт в Долину тигров или в заповедник «Бастак» – дом амурских кошек. И да, в эти дни я надеваю костюм тигра. Не для шоу. Для настроения. Первая задача такого костюма – заставить участников улыбнуться и расслабиться. Немного отвлечься и понять простую вещь: они едут отдыхать. Не работать, не решать проблемы, не соответствоват",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4277",
+    "title": "КТЦ «Бирария» переходит на зимний режим работы С 17 октября двери культурно-туристического центра «Бирария» в Биробиджане открыты для посещения по субботам с 11:00 до 17:00. 6+ Что",
+    "desc": "КТЦ «Бирария» переходит на зимний режим работы С 17 октября двери культурно-туристического центра «Бирария» в Биробиджане открыты для посещения по субботам с 11:00 до 17:00. 6+ Что посмотреть? – Выставки «Минералы Приамурья» и «Коренные народы Приамурья». – Зона с объёмным панно. – Игра «Апокачи» — нанайские шашки. – Фотозона с национальными костюмами. – Сувенирная лавка с работами мастеров Приамурья. Для корпоративн",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4278",
     "image": "https://cdn4.telesco.pe/file/IqBNH_ixmaCi3q-uo6FWKI14qhYtk9ixdm9WTJPeADnuW-XPeF0rkDcMkCYmus-dgtgFQ958_tU0trYpclc0_Qd3pPpFV-ks978DXEtTNwV5ucNuCUXd9j6MVsCAJmaatXGn-dBv2pBbQK3b6toCRcjmVK6DMplCJu1WakglZyo4DqGJ3HnrlanfX8RTCtlIARgcmROfzMHxczJJYrTQLvH___CYLtCiKxeDQpOdfu3p4fSyISaKfOqIsjCxkjKVyJq17lY-Np7Vkl2VcmkOE6J9aGIMHhLfF2uPlt2VMvOy0UWZoDyHIz9JuvBLXcuDmspPm7iCgUmjzvftth1MFw.jpg"
   },
   {
@@ -9545,14 +9586,14 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/11/26/olonho-za-polyarnym-krugom/"
   },
   {
-    "region": "Еврейская автономная область",
+    "region": "Амурская область",
     "date": "2026-10-17",
     "source": "Бирария · Telegram",
-    "title": "С Днём рождения! Сегодня мы поздравляем замечательного человека и нашего доброго друга — Алину Олейникову, редактора Центра управления регионом ЕАО. Алина, спасибо тебе за то, что",
-    "desc": "С Днём рождения! Сегодня мы поздравляем замечательного человека и нашего доброго друга — Алину Олейникову, редактора Центра управления регионом ЕАО. Алина, спасибо тебе за то, что ты всегда на связи, за оперативную помощь в информационном сопровождении наших проектов. Благодаря твоей работе о «Бирарии», этнофестивалях, экотропе и мастерах Приамурья узнают тысячи людей. Ты умеешь рассказать о важном просто и интересно",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4276",
+    "title": "Друзья, признаюсь: периодически с удовольствием провожу экскурсии сам. Особенно если маршрут ведёт в Долину тигров или в заповедник «Бастак» – дом амурских кошек. И да, в эти дни я",
+    "desc": "Друзья, признаюсь: периодически с удовольствием провожу экскурсии сам. Особенно если маршрут ведёт в Долину тигров или в заповедник «Бастак» – дом амурских кошек. И да, в эти дни я надеваю костюм тигра. Не для шоу. Для настроения. Первая задача такого костюма – заставить участников улыбнуться и расслабиться. Немного отвлечься и понять простую вещь: они едут отдыхать. Не работать, не решать проблемы, не соответствоват",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4277",
     "image": "https://cdn4.telesco.pe/file/IqBNH_ixmaCi3q-uo6FWKI14qhYtk9ixdm9WTJPeADnuW-XPeF0rkDcMkCYmus-dgtgFQ958_tU0trYpclc0_Qd3pPpFV-ks978DXEtTNwV5ucNuCUXd9j6MVsCAJmaatXGn-dBv2pBbQK3b6toCRcjmVK6DMplCJu1WakglZyo4DqGJ3HnrlanfX8RTCtlIARgcmROfzMHxczJJYrTQLvH___CYLtCiKxeDQpOdfu3p4fSyISaKfOqIsjCxkjKVyJq17lY-Np7Vkl2VcmkOE6J9aGIMHhLfF2uPlt2VMvOy0UWZoDyHIz9JuvBLXcuDmspPm7iCgUmjzvftth1MFw.jpg"
   },
   {
@@ -9578,14 +9619,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-16",
+    "date": "2026-10-17",
     "source": "Бирария · Telegram",
-    "title": "6 ноября в КТЦ «Бирария» откроется первая общественная выставка археологических артефактов, найденных в ЕАО Друзья, долгожданная новость! Уже 6 ноября в культурно-туристическом цен",
-    "desc": "6 ноября в КТЦ «Бирария» откроется первая общественная выставка археологических артефактов, найденных в ЕАО Друзья, долгожданная новость! Уже 6 ноября в культурно-туристическом центре «Бирария» (г. Биробиджан, ул. Пионерская, 62-Ф) начнёт работу постоянная экспозиция «Хранители древностей Бирарии». Мы представим более 300 подлинных артефактов, найденных на территории Еврейской автономной области. Проект реализуется п",
+    "title": "С Днём рождения! Сегодня мы поздравляем замечательного человека и нашего доброго друга — Алину Олейникову, редактора Центра управления регионом ЕАО. Алина, спасибо тебе за то, что",
+    "desc": "С Днём рождения! Сегодня мы поздравляем замечательного человека и нашего доброго друга — Алину Олейникову, редактора Центра управления регионом ЕАО. Алина, спасибо тебе за то, что ты всегда на связи, за оперативную помощь в информационном сопровождении наших проектов. Благодаря твоей работе о «Бирарии», этнофестивалях, экотропе и мастерах Приамурья узнают тысячи людей. Ты умеешь рассказать о важном просто и интересно",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4266",
-    "image": "https://cdn4.telesco.pe/file/cd2jx1wROpV3MO1EBxscWcxeJzsBU0AEDzNrTOQcWGWUJwBgK1hg7_NqVpSok4t_XYlUrEA0wtHJTf-JuWRfPhTiJH0L6pxzZuiIDLHVNDfAtQ8PO7BEbU9BE0Luc1zhew0sMgAnRAK3-DyimJKTPF7hYAzvhTJVLLstdoVtJzwEMKFJATO5vQbdCAeXEa59SaZcSNskq-m-RUWHsk1s7xxDwDeglYqvOKwGRIN2U14MoO5zP-UEToLKvfvHmLJn6bxZMh8c1B70Tv0jbgARwdQUQBI4QZmgT8T61ex063m01EqesmbZJG5-M4wGomUcJgCRsIJRiOIhP3XGtOgFGg.jpg"
+    "link": "https://t.me/biraria/4276",
+    "image": "https://cdn4.telesco.pe/file/IqBNH_ixmaCi3q-uo6FWKI14qhYtk9ixdm9WTJPeADnuW-XPeF0rkDcMkCYmus-dgtgFQ958_tU0trYpclc0_Qd3pPpFV-ks978DXEtTNwV5ucNuCUXd9j6MVsCAJmaatXGn-dBv2pBbQK3b6toCRcjmVK6DMplCJu1WakglZyo4DqGJ3HnrlanfX8RTCtlIARgcmROfzMHxczJJYrTQLvH___CYLtCiKxeDQpOdfu3p4fSyISaKfOqIsjCxkjKVyJq17lY-Np7Vkl2VcmkOE6J9aGIMHhLfF2uPlt2VMvOy0UWZoDyHIz9JuvBLXcuDmspPm7iCgUmjzvftth1MFw.jpg"
   },
   {
     "region": "Красноярский край",
@@ -9610,14 +9651,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-15",
+    "date": "2026-10-16",
     "source": "Бирария · Telegram",
-    "title": "Поехали 4 ноября всей семьей в Долину тигров с Бирарией Этот день — для тех, кто устал от шума, экранов и бесконечных дел. Для тех, кому нужно выдохнуть, расправить плечи и почувст",
-    "desc": "Поехали 4 ноября всей семьей в Долину тигров с Бирарией Этот день — для тех, кто устал от шума, экранов и бесконечных дел. Для тех, кому нужно выдохнуть, расправить плечи и почувствовать, что мир большой и живой. Что вас ждёт: ▪ Прогулка по экотропе «По следам бираров» Прогулка на сопку Тигриную — 1,5 км, на которых природа сменится трижды: широколиственные эндемики, вековые кедры и «марсианский» болотный пейзаж. Гид",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4265",
-    "image": "https://cdn4.telesco.pe/file/iRLlFDVgmZEqHlBRB7Ijr0g2MZvIlRJrbofssLjUIn103ha97EUkB9pg_Iu3Q8gW5VAI3bN_0vkxWdB9XNyvKvHby6iSarr4L8t9yHrKNRjQSxKK57s7pasyecdDGUZ7sk95RcTamSULaj45iJtTsnAmKVie5s_NNIC2-8sCtSbEJF08xuZ41SpuCtRP0fI94j6wsm-toRitAr8tyFKZP5Ve8IHbYD0RVGHHyGjF5OEuH3fM3kSQu6P6D0dq8FwYSikTMyUM6FfpwzebwyGNmVvecmcSa-TP8y38L1UHMxWlTIkAumLKwI1oiFP7T6ac5ychLyrJfKRawTl6Y1OTIw.jpg"
+    "title": "6 ноября в КТЦ «Бирария» откроется первая общественная выставка археологических артефактов, найденных в ЕАО Друзья, долгожданная новость! Уже 6 ноября в культурно-туристическом цен",
+    "desc": "6 ноября в КТЦ «Бирария» откроется первая общественная выставка археологических артефактов, найденных в ЕАО Друзья, долгожданная новость! Уже 6 ноября в культурно-туристическом центре «Бирария» (г. Биробиджан, ул. Пионерская, 62-Ф) начнёт работу постоянная экспозиция «Хранители древностей Бирарии». Мы представим более 300 подлинных артефактов, найденных на территории Еврейской автономной области. Проект реализуется п",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4266",
+    "image": "https://cdn4.telesco.pe/file/cd2jx1wROpV3MO1EBxscWcxeJzsBU0AEDzNrTOQcWGWUJwBgK1hg7_NqVpSok4t_XYlUrEA0wtHJTf-JuWRfPhTiJH0L6pxzZuiIDLHVNDfAtQ8PO7BEbU9BE0Luc1zhew0sMgAnRAK3-DyimJKTPF7hYAzvhTJVLLstdoVtJzwEMKFJATO5vQbdCAeXEa59SaZcSNskq-m-RUWHsk1s7xxDwDeglYqvOKwGRIN2U14MoO5zP-UEToLKvfvHmLJn6bxZMh8c1B70Tv0jbgARwdQUQBI4QZmgT8T61ex063m01EqesmbZJG5-M4wGomUcJgCRsIJRiOIhP3XGtOgFGg.jpg"
   },
   {
     "region": "Красноярский край",
@@ -9644,11 +9685,11 @@ window.newsStories=[
     "region": "Еврейская автономная область",
     "date": "2026-10-15",
     "source": "Бирария · Telegram",
-    "title": "С днём рождения, Татьяна Викторовна! Сегодня свой день рождения отмечает человек, чьё имя в Смидовичском районе знают далеко за его пределами, – Татьяна Томашевич, директор Музейно",
-    "desc": "С днём рождения, Татьяна Викторовна! Сегодня свой день рождения отмечает человек, чьё имя в Смидовичском районе знают далеко за его пределами, – Татьяна Томашевич, директор Музейно-выставочного центра имени В.И. Клипеля, Почётный житель Смидовичского района, депутат районного Собрания. Для «Бирарии» Татьяна Викторовна – настоящий друг и соратник. Именно она стояла у истоков нашего сотрудничества, и благодаря ей Музей",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4264",
+    "title": "Поехали 4 ноября всей семьей в Долину тигров с Бирарией Этот день — для тех, кто устал от шума, экранов и бесконечных дел. Для тех, кому нужно выдохнуть, расправить плечи и почувст",
+    "desc": "Поехали 4 ноября всей семьей в Долину тигров с Бирарией Этот день — для тех, кто устал от шума, экранов и бесконечных дел. Для тех, кому нужно выдохнуть, расправить плечи и почувствовать, что мир большой и живой. Что вас ждёт: ▪ Прогулка по экотропе «По следам бираров» Прогулка на сопку Тигриную — 1,5 км, на которых природа сменится трижды: широколиственные эндемики, вековые кедры и «марсианский» болотный пейзаж. Гид",
+    "tags": "эвенки эвенкийский язык новости",
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4265",
     "image": "https://cdn4.telesco.pe/file/iRLlFDVgmZEqHlBRB7Ijr0g2MZvIlRJrbofssLjUIn103ha97EUkB9pg_Iu3Q8gW5VAI3bN_0vkxWdB9XNyvKvHby6iSarr4L8t9yHrKNRjQSxKK57s7pasyecdDGUZ7sk95RcTamSULaj45iJtTsnAmKVie5s_NNIC2-8sCtSbEJF08xuZ41SpuCtRP0fI94j6wsm-toRitAr8tyFKZP5Ve8IHbYD0RVGHHyGjF5OEuH3fM3kSQu6P6D0dq8FwYSikTMyUM6FfpwzebwyGNmVvecmcSa-TP8y38L1UHMxWlTIkAumLKwI1oiFP7T6ac5ychLyrJfKRawTl6Y1OTIw.jpg"
   },
   {
@@ -9674,14 +9715,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-14",
+    "date": "2026-10-15",
     "source": "Бирария · Telegram",
-    "title": "Глава Смидовичского района вручил Благодарственное письмо команде «Бирарии» На IV Этнофесте «Бирария» на Тунгуске глава Смидовичского муниципального района Евгений Башкиров вручи",
-    "desc": "Глава Смидовичского района вручил Благодарственное письмо команде «Бирарии» На IV Этнофесте «Бирария» на Тунгуске глава Смидовичского муниципального района Евгений Башкиров вручил Благодарственное письмо команде культурно-туристического бренда «Бирария». за организацию и проведение IV Этнофеста «Бирария» на территории Смидовичского района, за значительный вклад в развитие культурного туризма, сохранение и популяр",
+    "title": "С днём рождения, Татьяна Викторовна! Сегодня свой день рождения отмечает человек, чьё имя в Смидовичском районе знают далеко за его пределами, – Татьяна Томашевич, директор Музейно",
+    "desc": "С днём рождения, Татьяна Викторовна! Сегодня свой день рождения отмечает человек, чьё имя в Смидовичском районе знают далеко за его пределами, – Татьяна Томашевич, директор Музейно-выставочного центра имени В.И. Клипеля, Почётный житель Смидовичского района, депутат районного Собрания. Для «Бирарии» Татьяна Викторовна – настоящий друг и соратник. Именно она стояла у истоков нашего сотрудничества, и благодаря ей Музей",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4262",
-    "image": "https://cdn4.telesco.pe/file/D_fh6SNwpd3kgEKdhKZwclYgP002iZvrPEnbVJCCPY7EKfBvVBPDlQ9tZMhhYCdvK3n-ylcm7cvEqe1nM53oE4Vmt0Rh-Z4wpC5B3wlyCMw6F-1gf8sPlDi2RBKGAOSG0a9k-FjIsP1RlGdG9OwzDx044BBJStYYQa1x1BwH6ugVfokMebHS8eu9eB8fin8DG_231LcKm-pnL44R29kiywOwWVB6xKHPY8H53GVUurIZyZzBjypUM_VHmB8oTPFnCnnT9CU9OLfPfBN6yvXyxbd7u86IrN_f-J-TfYdkJHP0hqkG-08TyzpfTVjwxuHsLmrYtIBQjXfvgocbxaWiFw.jpg"
+    "link": "https://t.me/biraria/4264",
+    "image": "https://cdn4.telesco.pe/file/iRLlFDVgmZEqHlBRB7Ijr0g2MZvIlRJrbofssLjUIn103ha97EUkB9pg_Iu3Q8gW5VAI3bN_0vkxWdB9XNyvKvHby6iSarr4L8t9yHrKNRjQSxKK57s7pasyecdDGUZ7sk95RcTamSULaj45iJtTsnAmKVie5s_NNIC2-8sCtSbEJF08xuZ41SpuCtRP0fI94j6wsm-toRitAr8tyFKZP5Ve8IHbYD0RVGHHyGjF5OEuH3fM3kSQu6P6D0dq8FwYSikTMyUM6FfpwzebwyGNmVvecmcSa-TP8y38L1UHMxWlTIkAumLKwI1oiFP7T6ac5ychLyrJfKRawTl6Y1OTIw.jpg"
   },
   {
     "region": "Красноярский край",
@@ -9707,14 +9748,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-13",
+    "date": "2026-10-14",
     "source": "Бирария · Telegram",
-    "title": "Спасибо волонтёрам IV Этнофеста «Бирария» Фестиваль на Тунгуске завершился, но тепло тех дней остаётся с нами. И это во многом благодаря вам — нашим волонтёрам. Вы были первыми,",
-    "desc": "Спасибо волонтёрам IV Этнофеста «Бирария» Фестиваль на Тунгуске завершился, но тепло тех дней остаётся с нами. И это во многом благодаря вам — нашим волонтёрам. Вы были первыми, кто приехал на площадку, и последними, кто её покинул. Вы помогали мастерам, встречали гостей, работали на почте, в музее, на сцене, в зоне «Апокачи» и на гастрофесте. Вы стали настоящей командой и сердцем «Бирарии». От всей души благодарим",
+    "title": "Глава Смидовичского района вручил Благодарственное письмо команде «Бирарии» На IV Этнофесте «Бирария» на Тунгуске глава Смидовичского муниципального района Евгений Башкиров вручи",
+    "desc": "Глава Смидовичского района вручил Благодарственное письмо команде «Бирарии» На IV Этнофесте «Бирария» на Тунгуске глава Смидовичского муниципального района Евгений Башкиров вручил Благодарственное письмо команде культурно-туристического бренда «Бирария». за организацию и проведение IV Этнофеста «Бирария» на территории Смидовичского района, за значительный вклад в развитие культурного туризма, сохранение и популяр",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4261",
-    "image": "https://cdn4.telesco.pe/file/CHsJlhr7QUy2Ldn-hq_-2myqY5sTYG5KE8zObEAJ7Z44WrrWEuYT9i9GXTtyJX2uS28WXqLGthGTyxoZBZ13HjJ6uuhV7ckIAOSzGhVK4Qyd7upboeE4orYxy4lHcuWNq4dHHj8Hq0_Sb0vu2T6iBjD3n4RMD_AKXV-ojBHpGJ5TrdICLG3Kpb260uuZfx3GP4lXhVL7nj4uxH4NVDvGeLjx3pZDA1RRXsL64wx2jHOKk3qAI1_Hvee78jrhB6sDY9NDIoVJWxWmGHEy7zQZO9KahNx0KlSlHMCqpPxzAJR2OW58odYiMFAtEHqy4bMuUn1952wyHkzDOhoMOfO9zg.jpg"
+    "link": "https://t.me/biraria/4262",
+    "image": "https://cdn4.telesco.pe/file/D_fh6SNwpd3kgEKdhKZwclYgP002iZvrPEnbVJCCPY7EKfBvVBPDlQ9tZMhhYCdvK3n-ylcm7cvEqe1nM53oE4Vmt0Rh-Z4wpC5B3wlyCMw6F-1gf8sPlDi2RBKGAOSG0a9k-FjIsP1RlGdG9OwzDx044BBJStYYQa1x1BwH6ugVfokMebHS8eu9eB8fin8DG_231LcKm-pnL44R29kiywOwWVB6xKHPY8H53GVUurIZyZzBjypUM_VHmB8oTPFnCnnT9CU9OLfPfBN6yvXyxbd7u86IrN_f-J-TfYdkJHP0hqkG-08TyzpfTVjwxuHsLmrYtIBQjXfvgocbxaWiFw.jpg"
   },
   {
     "region": "Общие новости",
@@ -9739,14 +9780,14 @@ window.newsStories=[
     "languageNews": true
   },
   {
-    "region": "Общие новости",
-    "date": "2026-10-12",
+    "region": "Еврейская автономная область",
+    "date": "2026-10-13",
     "source": "Бирария · Telegram",
-    "title": "Спасибо тем, кто сделал экотропу в Долине тигров реальностью Сегодня в Теплоозёрске прошло награждение тех, без кого наш проект «По следам бираров на Тигриную сопку» не состоялся",
-    "desc": "Спасибо тем, кто сделал экотропу в Долине тигров реальностью Сегодня в Теплоозёрске прошло награждение тех, без кого наш проект «По следам бираров на Тигриную сопку» не состоялся бы. Учащиеся и родители школы №18 п. Теплоозёрск получили благодарственные письма и подарки. Особые слова признательности — десяти старшеклассникам, которые несколько дней помогали устанавливать информационные щиты на экотропе. Их труд —",
-    "tags": "эвенки эвенкийский язык новости",
-    "relevance": "direct",
-    "link": "https://t.me/biraria/4246",
+    "title": "Спасибо волонтёрам IV Этнофеста «Бирария» Фестиваль на Тунгуске завершился, но тепло тех дней остаётся с нами. И это во многом благодаря вам — нашим волонтёрам. Вы были первыми,",
+    "desc": "Спасибо волонтёрам IV Этнофеста «Бирария» Фестиваль на Тунгуске завершился, но тепло тех дней остаётся с нами. И это во многом благодаря вам — нашим волонтёрам. Вы были первыми, кто приехал на площадку, и последними, кто её покинул. Вы помогали мастерам, встречали гостей, работали на почте, в музее, на сцене, в зоне «Апокачи» и на гастрофесте. Вы стали настоящей командой и сердцем «Бирарии». От всей души благодарим",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4261",
     "image": "https://cdn4.telesco.pe/file/CHsJlhr7QUy2Ldn-hq_-2myqY5sTYG5KE8zObEAJ7Z44WrrWEuYT9i9GXTtyJX2uS28WXqLGthGTyxoZBZ13HjJ6uuhV7ckIAOSzGhVK4Qyd7upboeE4orYxy4lHcuWNq4dHHj8Hq0_Sb0vu2T6iBjD3n4RMD_AKXV-ojBHpGJ5TrdICLG3Kpb260uuZfx3GP4lXhVL7nj4uxH4NVDvGeLjx3pZDA1RRXsL64wx2jHOKk3qAI1_Hvee78jrhB6sDY9NDIoVJWxWmGHEy7zQZO9KahNx0KlSlHMCqpPxzAJR2OW58odYiMFAtEHqy4bMuUn1952wyHkzDOhoMOfO9zg.jpg"
   },
   {
@@ -9771,14 +9812,15 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/11/22/nit-kotoraya-svyazyvaet-menya-s-predkami/"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-10-09",
+    "region": "Общие новости",
+    "date": "2026-10-12",
     "source": "Бирария · Telegram",
-    "title": "Клан «Амурские осетры»: триумфальный год школы №7 п. Николаевка В средней школе №7 п. Николаевка на постоянной основе работает кружок по нанайской игре «Апокачи». Сегодня в клане",
-    "desc": "Клан «Амурские осетры»: триумфальный год школы №7 п. Николаевка В средней школе №7 п. Николаевка на постоянной основе работает кружок по нанайской игре «Апокачи». Сегодня в клане «Амурские осетры» занимаются 15 ребят — и этот год стал для них по-настоящему триумфальным. Занятия проходят в двух форматах: ▪ Основной — в школьном кабинете, который стал настоящим штабом клана: здесь проходят плановые тренировки, ежеме",
+    "title": "Спасибо тем, кто сделал экотропу в Долине тигров реальностью Сегодня в Теплоозёрске прошло награждение тех, без кого наш проект «По следам бираров на Тигриную сопку» не состоялся",
+    "desc": "Спасибо тем, кто сделал экотропу в Долине тигров реальностью Сегодня в Теплоозёрске прошло награждение тех, без кого наш проект «По следам бираров на Тигриную сопку» не состоялся бы. Учащиеся и родители школы №18 п. Теплоозёрск получили благодарственные письма и подарки. Особые слова признательности — десяти старшеклассникам, которые несколько дней помогали устанавливать информационные щиты на экотропе. Их труд —",
     "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/biraria/4235",
-    "image": "https://cdn4.telesco.pe/file/k_zora9SbhdHgnjB3kEB-krxfGpGqMdHyxU3R-Tx1C1VxDoQ38NP7XH_-lijYQR8RBPyMiuZOhWhDgll31w7rm0LxUtLCEgDwH0P3eGhPFsepxZw9SCOu-mwdiZen_zA7-wLw-KAjgqate9hszitnDma832CiIn6HqQtY9Joss_EBTui901oPSdB1p4aovWrXbClpmiLSpfKhwlUlMe-IVXgiweRtmU0W3eflyI-hja14KbGl3_DXtqcoi8j70HlTYxKvap2-0yC63GNVGCJkAYMK_ee9CQrCBDse7mBUbrbeHYen9wkobTdramMmJ3g6llSC3Y4HPoaG-PfSb0jCQ.jpg"
+    "relevance": "direct",
+    "link": "https://t.me/biraria/4246",
+    "image": "https://cdn4.telesco.pe/file/CHsJlhr7QUy2Ldn-hq_-2myqY5sTYG5KE8zObEAJ7Z44WrrWEuYT9i9GXTtyJX2uS28WXqLGthGTyxoZBZ13HjJ6uuhV7ckIAOSzGhVK4Qyd7upboeE4orYxy4lHcuWNq4dHHj8Hq0_Sb0vu2T6iBjD3n4RMD_AKXV-ojBHpGJ5TrdICLG3Kpb260uuZfx3GP4lXhVL7nj4uxH4NVDvGeLjx3pZDA1RRXsL64wx2jHOKk3qAI1_Hvee78jrhB6sDY9NDIoVJWxWmGHEy7zQZO9KahNx0KlSlHMCqpPxzAJR2OW58odYiMFAtEHqy4bMuUn1952wyHkzDOhoMOfO9zg.jpg"
   },
   {
     "region": "Общие новости",
@@ -9805,10 +9847,10 @@ window.newsStories=[
     "region": "Еврейская автономная область",
     "date": "2026-10-09",
     "source": "Бирария · Telegram",
-    "title": "Едем 4 ноября в Кедровый бор у Сагды-Биры: место, где слышен голос леса Река Сагды-Бира переводится с языка коренных народов Приамурья как «река Бога грома». У гольдов Сагды был",
-    "desc": "Едем 4 ноября в Кедровый бор у Сагды-Биры: место, где слышен голос леса Река Сагды-Бира переводится с языка коренных народов Приамурья как «река Бога грома». У гольдов Сагды был богом грома, и, по преданию, в шуме вековых кедров до сих пор звучат голоса предков — они защищают, оберегают и дают силы для новых начинаний. Что вас ждёт? ▪ Прогулка по кедровому бору — ровные ряды корейского кедра. Вы узнаете, почему бе",
+    "title": "Клан «Амурские осетры»: триумфальный год школы №7 п. Николаевка В средней школе №7 п. Николаевка на постоянной основе работает кружок по нанайской игре «Апокачи». Сегодня в клане",
+    "desc": "Клан «Амурские осетры»: триумфальный год школы №7 п. Николаевка В средней школе №7 п. Николаевка на постоянной основе работает кружок по нанайской игре «Апокачи». Сегодня в клане «Амурские осетры» занимаются 15 ребят — и этот год стал для них по-настоящему триумфальным. Занятия проходят в двух форматах: ▪ Основной — в школьном кабинете, который стал настоящим штабом клана: здесь проходят плановые тренировки, ежеме",
     "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/biraria/4245",
+    "link": "https://t.me/biraria/4235",
     "image": "https://cdn4.telesco.pe/file/k_zora9SbhdHgnjB3kEB-krxfGpGqMdHyxU3R-Tx1C1VxDoQ38NP7XH_-lijYQR8RBPyMiuZOhWhDgll31w7rm0LxUtLCEgDwH0P3eGhPFsepxZw9SCOu-mwdiZen_zA7-wLw-KAjgqate9hszitnDma832CiIn6HqQtY9Joss_EBTui901oPSdB1p4aovWrXbClpmiLSpfKhwlUlMe-IVXgiweRtmU0W3eflyI-hja14KbGl3_DXtqcoi8j70HlTYxKvap2-0yC63GNVGCJkAYMK_ee9CQrCBDse7mBUbrbeHYen9wkobTdramMmJ3g6llSC3Y4HPoaG-PfSb0jCQ.jpg"
   },
   {
@@ -9833,15 +9875,14 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/11/20/olenej-stalo-bolshe-kak-i-volchih-shkur/"
   },
   {
-    "region": "Общие новости",
-    "date": "2026-10-08",
+    "region": "Еврейская автономная область",
+    "date": "2026-10-09",
     "source": "Бирария · Telegram",
-    "title": "Клан «Амурские тигры»: как школа Теплоозерска стала центром «Апокачи» В школе №18 посёлка Теплоозерск ЕАО на постоянной основе работает кружок по нанайской игре «Апокачи». Сегодн",
-    "desc": "Клан «Амурские тигры»: как школа Теплоозерска стала центром «Апокачи» В школе №18 посёлка Теплоозерск ЕАО на постоянной основе работает кружок по нанайской игре «Апокачи». Сегодня в нём занимаются на постоянно остове 12 ребят — и за плечами клана уже немало достижений. Занятия проходят в Центре детских инициатив. Игровая зона размещается в общем пространстве, а весь инвентарь хранится рядом. Каждый месяц в клане ус",
-    "tags": "северные регионы снабжение охота рыболовство",
-    "relevance": "context",
-    "link": "https://t.me/biraria/4225",
-    "image": "https://cdn4.telesco.pe/file/UlpBhGFKp3Vu23yQ-ZQWNuaKCNO0pgGcuenS5zVa9-Yul9P9a0DITN-uWnDntQyhulaNCd4vSNYaftcLyzh_hoCL4Bom2X6SIcYkLGQf2FBbEkuAnxqVv2fYa2tOoRl0nkk5b7vZgzta6onFEL0k2WfdNx6gqkF2MgtKoFrUrKJHRcCa0yuwGA7SsEKD4Laj_C2btaD_jrmrawDNfS_8iOUAHj0qY7XvJJF30n9m4jI3InZBLQa5eZVMPDgdagv9qrjTfWG34VL4SojCco-iVqzLvwzJR4qIUIkzUDBIqR7p9M9hExUmTwDiZNipWhcJBIQeGXLtYMBfX-q2kfxVYQ.jpg"
+    "title": "Едем 4 ноября в Кедровый бор у Сагды-Биры: место, где слышен голос леса Река Сагды-Бира переводится с языка коренных народов Приамурья как «река Бога грома». У гольдов Сагды был",
+    "desc": "Едем 4 ноября в Кедровый бор у Сагды-Биры: место, где слышен голос леса Река Сагды-Бира переводится с языка коренных народов Приамурья как «река Бога грома». У гольдов Сагды был богом грома, и, по преданию, в шуме вековых кедров до сих пор звучат голоса предков — они защищают, оберегают и дают силы для новых начинаний. Что вас ждёт? ▪ Прогулка по кедровому бору — ровные ряды корейского кедра. Вы узнаете, почему бе",
+    "tags": "эвенки эвенкийский язык новости",
+    "link": "https://t.me/biraria/4245",
+    "image": "https://cdn4.telesco.pe/file/k_zora9SbhdHgnjB3kEB-krxfGpGqMdHyxU3R-Tx1C1VxDoQ38NP7XH_-lijYQR8RBPyMiuZOhWhDgll31w7rm0LxUtLCEgDwH0P3eGhPFsepxZw9SCOu-mwdiZen_zA7-wLw-KAjgqate9hszitnDma832CiIn6HqQtY9Joss_EBTui901oPSdB1p4aovWrXbClpmiLSpfKhwlUlMe-IVXgiweRtmU0W3eflyI-hja14KbGl3_DXtqcoi8j70HlTYxKvap2-0yC63GNVGCJkAYMK_ee9CQrCBDse7mBUbrbeHYen9wkobTdramMmJ3g6llSC3Y4HPoaG-PfSb0jCQ.jpg"
   },
   {
     "region": "Красноярский край",
@@ -9865,14 +9906,14 @@ window.newsStories=[
     "link": "https://ilken.ru/2026/11/19/molodoj-pedagog-iz-bulunskogo-rajona-rasskazal-o-rabote-na-krajnem-severe/"
   },
   {
-    "region": "Еврейская автономная область",
-    "date": "2026-10-07",
+    "region": "Общие новости",
+    "date": "2026-10-08",
     "source": "Бирария · Telegram",
-    "title": "10 лет Инвестиционному агентству ЕАО Сегодня мы поздравляем наших надёжных партнёров — Инвестиционное агентство Еврейской автономной области и центр «Мой бизнес» — с юбилеем! А",
-    "desc": "10 лет Инвестиционному агентству ЕАО Сегодня мы поздравляем наших надёжных партнёров — Инвестиционное агентство Еврейской автономной области и центр «Мой бизнес» — с юбилеем! Агентство — целая экосистема поддержки бизнеса в ЕАО, которая включает: – поддержку предпринимателей – поддержку сельхозтоваропроизводителей – поддержку экспортёров – сопровождение инвестиционных проектов – предоставление поручительств и гар",
+    "title": "Клан «Амурские тигры»: как школа Теплоозерска стала центром «Апокачи» В школе №18 посёлка Теплоозерск ЕАО на постоянной основе работает кружок по нанайской игре «Апокачи». Сегодн",
+    "desc": "Клан «Амурские тигры»: как школа Теплоозерска стала центром «Апокачи» В школе №18 посёлка Теплоозерск ЕАО на постоянной основе работает кружок по нанайской игре «Апокачи». Сегодня в нём занимаются на постоянно остове 12 ребят — и за плечами клана уже немало достижений. Занятия проходят в Центре детских инициатив. Игровая зона размещается в общем пространстве, а весь инвентарь хранится рядом. Каждый месяц в клане ус",
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
-    "link": "https://t.me/biraria/4222",
+    "link": "https://t.me/biraria/4225",
     "image": "https://cdn4.telesco.pe/file/UlpBhGFKp3Vu23yQ-ZQWNuaKCNO0pgGcuenS5zVa9-Yul9P9a0DITN-uWnDntQyhulaNCd4vSNYaftcLyzh_hoCL4Bom2X6SIcYkLGQf2FBbEkuAnxqVv2fYa2tOoRl0nkk5b7vZgzta6onFEL0k2WfdNx6gqkF2MgtKoFrUrKJHRcCa0yuwGA7SsEKD4Laj_C2btaD_jrmrawDNfS_8iOUAHj0qY7XvJJF30n9m4jI3InZBLQa5eZVMPDgdagv9qrjTfWG34VL4SojCco-iVqzLvwzJR4qIUIkzUDBIqR7p9M9hExUmTwDiZNipWhcJBIQeGXLtYMBfX-q2kfxVYQ.jpg"
   },
   {
@@ -9898,12 +9939,14 @@ window.newsStories=[
   },
   {
     "region": "Еврейская автономная область",
-    "date": "2026-10-03",
+    "date": "2026-10-07",
     "source": "Бирария · Telegram",
-    "title": "От эвенкийского «Хадё» до русского хоровода: круг единства на IV Этнофесте «Бирария» Одним из самых ярких и объединяющих моментов IV Этнофеста «Бирария» на Тунгуске стали хоровод",
-    "desc": "От эвенкийского «Хадё» до русского хоровода: круг единства на IV Этнофесте «Бирария» Одним из самых ярких и объединяющих моментов IV Этнофеста «Бирария» на Тунгуске стали хороводы. Они открыли фестиваль и завершили его, собрав в круг сотни гостей. Фестиваль прошёл при поддержке ПФКИ. Эвенкийский хоровод «Хадё (ёхарьё)» Ровно в 12:00 на берегу Тунгуски зазвучал бубен, и под руководством хранительницы эвенкийских тра",
-    "tags": "эвенки эвенкийский язык новости",
-    "link": "https://t.me/biraria/4185"
+    "title": "10 лет Инвестиционному агентству ЕАО Сегодня мы поздравляем наших надёжных партнёров — Инвестиционное агентство Еврейской автономной области и центр «Мой бизнес» — с юбилеем! А",
+    "desc": "10 лет Инвестиционному агентству ЕАО Сегодня мы поздравляем наших надёжных партнёров — Инвестиционное агентство Еврейской автономной области и центр «Мой бизнес» — с юбилеем! Агентство — целая экосистема поддержки бизнеса в ЕАО, которая включает: – поддержку предпринимателей – поддержку сельхозтоваропроизводителей – поддержку экспортёров – сопровождение инвестиционных проектов – предоставление поручительств и гар",
+    "tags": "северные регионы снабжение охота рыболовство",
+    "relevance": "context",
+    "link": "https://t.me/biraria/4222",
+    "image": "https://cdn4.telesco.pe/file/UlpBhGFKp3Vu23yQ-ZQWNuaKCNO0pgGcuenS5zVa9-Yul9P9a0DITN-uWnDntQyhulaNCd4vSNYaftcLyzh_hoCL4Bom2X6SIcYkLGQf2FBbEkuAnxqVv2fYa2tOoRl0nkk5b7vZgzta6onFEL0k2WfdNx6gqkF2MgtKoFrUrKJHRcCa0yuwGA7SsEKD4Laj_C2btaD_jrmrawDNfS_8iOUAHj0qY7XvJJF30n9m4jI3InZBLQa5eZVMPDgdagv9qrjTfWG34VL4SojCco-iVqzLvwzJR4qIUIkzUDBIqR7p9M9hExUmTwDiZNipWhcJBIQeGXLtYMBfX-q2kfxVYQ.jpg"
   },
   {
     "region": "Красноярский край",
@@ -9925,6 +9968,15 @@ window.newsStories=[
     "tags": "северные регионы снабжение охота рыболовство",
     "relevance": "context",
     "link": "https://ilken.ru/2026/11/16/ust-yanskij-etnoispolnitel-garpani-solinga-poluchil-priglashenie-na-fabriku-zvezd/"
+  },
+  {
+    "region": "Еврейская автономная область",
+    "date": "2026-10-03",
+    "source": "Бирария · Telegram",
+    "title": "От эвенкийского «Хадё» до русского хоровода: круг единства на IV Этнофесте «Бирария» Одним из самых ярких и объединяющих моментов IV Этнофеста «Бирария» на Тунгуске стали хоровод",
+    "desc": "От эвенкийского «Хадё» до русского хоровода: круг единства на IV Этнофесте «Бирария» Одним из самых ярких и объединяющих моментов IV Этнофеста «Бирария» на Тунгуске стали хороводы. Они открыли фестиваль и завершили его, собрав в круг сотни гостей. Фестиваль прошёл при поддержке ПФКИ. Эвенкийский хоровод «Хадё (ёхарьё)» Ровно в 12:00 на берегу Тунгуски зазвучал бубен, и под руководством хранительницы эвенкийских тра",
+    "tags": "эвенки эвенкийский язык новости",
+    "link": "https://t.me/biraria/4185"
   },
   {
     "region": "Красноярский край",
